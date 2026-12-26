@@ -1,0 +1,13 @@
+---
+title: Selection of the assembly functions in FFmpeg
+---
+sequenceDiagram
+  participant A as avcodec_open2()
+  participant D as H264DSPContext
+  participant C as libavutil/cpu
+  A->>D: ff_h264dsp_init(ctx, bit depth)
+  D->>D: fill the pointers with C functions
+  D->>C: av_get_cpu_flags()
+  C-->>D: SSE2, SSSE3, AVX2
+  D->>D: replace pointers: SSE2, then SSSE3, then AVX2
+  A->>D: ctx.idct_add(...) for each block

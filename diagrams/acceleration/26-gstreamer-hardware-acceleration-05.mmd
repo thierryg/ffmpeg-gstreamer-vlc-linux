@@ -1,0 +1,13 @@
+---
+title: Selection of an encoder
+---
+flowchart TB
+  A[List of candidates, best first]:::user --> B{"Factory exists?"}:::net
+  B -->|no| N[Next candidate]:::kernel
+  B -->|yes| C{"A run of 5 frames with the real size?"}:::net
+  C -->|error or time-out| N
+  C -->|ok| D[Use it, save the choice]:::good
+  N --> B
+  N -->|list empty| X[x264enc, always present]:::bad
+  D --> E{"Error during the work?"}:::net
+  E -->|yes| N

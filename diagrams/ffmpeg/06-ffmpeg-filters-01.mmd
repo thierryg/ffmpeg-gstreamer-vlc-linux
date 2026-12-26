@@ -1,0 +1,14 @@
+---
+title: Simple graph and complex graph
+---
+flowchart LR
+  subgraph S["-vf: one input, one output"]
+    A1[decoder]:::hw --> A2[scale]:::sec --> A3[fps]:::sec --> A4[encoder]:::user
+  end
+  subgraph C["-filter_complex: any number"]
+    B1["[0:v]"]:::hw --> B3[overlay]:::sec
+    B2["[1:v]"]:::hw --> B4[scale]:::sec --> B3
+    B3 --> B5[split]:::sec
+    B5 --> B6["[hi]"]:::user
+    B5 --> B7["[lo]"]:::user
+  end

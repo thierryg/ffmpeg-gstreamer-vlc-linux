@@ -1,0 +1,349 @@
+{
+    "graphs": [
+        {
+            "graph_index": 0,
+            "name": "Graph 0.0",
+            "id": "Graph_0_0",
+            "description": "[0:v]split[a][b];[b]scale=320:-2[s];[a]negate[n];[n][s]overlay=W-w-20:H-h-20:format=yuv420p10[v]",
+            "graph_inputs": [
+                {
+                    "input_index": 0,
+                    "link_label": "0:v",
+                    "filter_id": "G0_graph_0_input_from_stream_0_0",
+                    "filter_name": "buffer",
+                    "media_type": "video"
+                }
+            ],
+            "graph_outputs": [
+                {
+                    "output_index": 0,
+                    "name": "#0:0",
+                    "filter_id": "G0_out__0_0",
+                    "filter_name": "buffersink",
+                    "media_type": "video"
+                }
+            ],
+            "filters": [
+                {
+                    "filter_name": "split",
+                    "description": "Pass on the input to N video outputs.",
+                    "nb_inputs": 1,
+                    "nb_outputs": 2,
+                    "filter_inputs": [
+                        {
+                            "input_index": 0,
+                            "pad_name": "default",
+                            "source_filter_id": "in_0_v",
+                            "source_pad_name": "default",
+                            "filter_id": "G0_Parsed_split_0",
+                            "media_type": "video",
+                            "format": "yuv420p10le",
+                            "width": 1280,
+                            "height": 720,
+                            "sar": "1:1",
+                            "color_range": "tv",
+                            "sample_rate": "1/15360"
+                        }
+                    ],
+                    "filter_outputs": [
+                        {
+                            "dest_filter_id": "G0_Parsed_negate_2",
+                            "output_index": 0,
+                            "pad_name": "output0",
+                            "dest_pad_name": "default",
+                            "filter_id": "G0_Parsed_split_0",
+                            "media_type": "video",
+                            "format": "yuv420p10le",
+                            "width": 1280,
+                            "height": 720,
+                            "sar": "1:1",
+                            "color_range": "tv",
+                            "sample_rate": "1/15360"
+                        },
+                        {
+                            "dest_filter_id": "G0_Parsed_scale_1",
+                            "output_index": 1,
+                            "pad_name": "output1",
+                            "dest_pad_name": "default",
+                            "filter_id": "G0_Parsed_split_0",
+                            "media_type": "video",
+                            "format": "yuv420p10le",
+                            "width": 1280,
+                            "height": 720,
+                            "sar": "1:1",
+                            "color_range": "tv",
+                            "sample_rate": "1/15360"
+                        }
+                    ]
+                },
+                {
+                    "filter_name": "scale",
+                    "description": "Scale the input video size and/or convert the image format.",
+                    "nb_inputs": 1,
+                    "nb_outputs": 1,
+                    "filter_inputs": [
+                        {
+                            "input_index": 0,
+                            "pad_name": "default",
+                            "source_filter_id": "G0_Parsed_split_0",
+                            "source_pad_name": "output1",
+                            "filter_id": "G0_Parsed_scale_1",
+                            "media_type": "video",
+                            "format": "yuv420p10le",
+                            "width": 1280,
+                            "height": 720,
+                            "sar": "1:1",
+                            "color_range": "tv",
+                            "sample_rate": "1/15360"
+                        }
+                    ],
+                    "filter_outputs": [
+                        {
+                            "dest_filter_id": "G0_Parsed_overlay_3",
+                            "output_index": 0,
+                            "pad_name": "default",
+                            "dest_pad_name": "overlay",
+                            "filter_id": "G0_Parsed_scale_1",
+                            "media_type": "video",
+                            "format": "yuva420p10le",
+                            "width": 320,
+                            "height": 180,
+                            "sar": "1:1",
+                            "color_range": "tv",
+                            "sample_rate": "1/15360"
+                        }
+                    ]
+                },
+                {
+                    "filter_name": "negate",
+                    "description": "Negate input video.",
+                    "nb_inputs": 1,
+                    "nb_outputs": 1,
+                    "filter_inputs": [
+                        {
+                            "input_index": 0,
+                            "pad_name": "default",
+                            "source_filter_id": "G0_Parsed_split_0",
+                            "source_pad_name": "output0",
+                            "filter_id": "G0_Parsed_negate_2",
+                            "media_type": "video",
+                            "format": "yuv420p10le",
+                            "width": 1280,
+                            "height": 720,
+                            "sar": "1:1",
+                            "color_range": "tv",
+                            "sample_rate": "1/15360"
+                        }
+                    ],
+                    "filter_outputs": [
+                        {
+                            "dest_filter_id": "G0_Parsed_overlay_3",
+                            "output_index": 0,
+                            "pad_name": "default",
+                            "dest_pad_name": "main",
+                            "filter_id": "G0_Parsed_negate_2",
+                            "media_type": "video",
+                            "format": "yuv420p10le",
+                            "width": 1280,
+                            "height": 720,
+                            "sar": "1:1",
+                            "color_range": "tv",
+                            "sample_rate": "1/15360"
+                        }
+                    ]
+                },
+                {
+                    "filter_name": "overlay",
+                    "description": "Overlay a video source on top of the input.",
+                    "nb_inputs": 2,
+                    "nb_outputs": 1,
+                    "filter_inputs": [
+                        {
+                            "input_index": 0,
+                            "pad_name": "main",
+                            "source_filter_id": "G0_Parsed_negate_2",
+                            "source_pad_name": "default",
+                            "filter_id": "G0_Parsed_overlay_3",
+                            "media_type": "video",
+                            "format": "yuv420p10le",
+                            "width": 1280,
+                            "height": 720,
+                            "sar": "1:1",
+                            "color_range": "tv",
+                            "sample_rate": "1/15360"
+                        },
+                        {
+                            "input_index": 1,
+                            "pad_name": "overlay",
+                            "source_filter_id": "G0_Parsed_scale_1",
+                            "source_pad_name": "default",
+                            "filter_id": "G0_Parsed_overlay_3",
+                            "media_type": "video",
+                            "format": "yuva420p10le",
+                            "width": 320,
+                            "height": 180,
+                            "sar": "1:1",
+                            "color_range": "tv",
+                            "sample_rate": "1/15360"
+                        }
+                    ],
+                    "filter_outputs": [
+                        {
+                            "dest_filter_id": "G0_format",
+                            "output_index": 0,
+                            "pad_name": "default",
+                            "dest_pad_name": "default",
+                            "filter_id": "G0_Parsed_overlay_3",
+                            "media_type": "video",
+                            "format": "yuv420p10le",
+                            "width": 1280,
+                            "height": 720,
+                            "sar": "1:1",
+                            "color_range": "tv",
+                            "sample_rate": "1/15360"
+                        }
+                    ]
+                },
+                {
+                    "filter_name": "buffer",
+                    "description": "Buffer video frames, and make them accessible to the filterchain.",
+                    "nb_inputs": 0,
+                    "nb_outputs": 1,
+                    "filter_inputs": [
+
+                    ],
+                    "filter_outputs": [
+                        {
+                            "dest_filter_id": "G0_Parsed_split_0",
+                            "output_index": 0,
+                            "pad_name": "default",
+                            "dest_pad_name": "default",
+                            "filter_id": "G0_graph_0_input_from_stream_0_0",
+                            "media_type": "video",
+                            "format": "yuv420p10le",
+                            "width": 1280,
+                            "height": 720,
+                            "sar": "1:1",
+                            "color_range": "tv",
+                            "sample_rate": "1/15360"
+                        }
+                    ]
+                },
+                {
+                    "filter_name": "buffersink",
+                    "description": "Buffer video frames, and make them available to the end of the filter graph.",
+                    "nb_inputs": 1,
+                    "nb_outputs": 0,
+                    "filter_inputs": [
+                        {
+                            "input_index": 0,
+                            "pad_name": "default",
+                            "source_filter_id": "G0_format",
+                            "source_pad_name": "default",
+                            "filter_id": "G0_out__0_0",
+                            "media_type": "video",
+                            "format": "yuv420p10le",
+                            "width": 1280,
+                            "height": 720,
+                            "sar": "1:1",
+                            "color_range": "tv",
+                            "sample_rate": "1/15360"
+                        }
+                    ],
+                    "filter_outputs": [
+
+                    ]
+                },
+                {
+                    "filter_name": "format",
+                    "description": "Convert the input video to one of the specified pixel formats.",
+                    "nb_inputs": 1,
+                    "nb_outputs": 1,
+                    "filter_inputs": [
+                        {
+                            "input_index": 0,
+                            "pad_name": "default",
+                            "source_filter_id": "G0_Parsed_overlay_3",
+                            "source_pad_name": "default",
+                            "filter_id": "G0_format",
+                            "media_type": "video",
+                            "format": "yuv420p10le",
+                            "width": 1280,
+                            "height": 720,
+                            "sar": "1:1",
+                            "color_range": "tv",
+                            "sample_rate": "1/15360"
+                        }
+                    ],
+                    "filter_outputs": [
+                        {
+                            "dest_filter_id": "out__0_0",
+                            "output_index": 0,
+                            "pad_name": "default",
+                            "dest_pad_name": "default",
+                            "filter_id": "G0_format",
+                            "media_type": "video",
+                            "format": "yuv420p10le",
+                            "width": 1280,
+                            "height": 720,
+                            "sar": "1:1",
+                            "color_range": "tv",
+                            "sample_rate": "1/15360"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "inputfiles": [
+        {
+            "index": "0",
+            "demuxer_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "file_extension": "mp4",
+            "url": "in.mp4",
+            "inputstreams": [
+                {
+                    "id": "r_in_0_0",
+                    "name": "H.265 / HEVC (High Efficiency Video Coding)",
+                    "index": "0",
+                    "media_type": "video"
+                }
+            ]
+        }
+    ],
+    "decoders": [
+        {
+            "source_id": "r_in_0_0",
+            "id": "in_0_0",
+            "name": "hevc",
+            "media_type": "video"
+        }
+    ],
+    "encoders": [
+        {
+            "id": "out__0_0",
+            "dest_id": "r_out__0_0",
+            "name": "ffv1",
+            "media_type": "video"
+        }
+    ],
+    "outputfiles": [
+        {
+            "index": "0",
+            "muxer_name": "matroska",
+            "file_extension": "mkv",
+            "url": "after.mkv",
+            "outputstreams": [
+                {
+                    "id": "r_out__0_0",
+                    "name": "FFmpeg video codec #1",
+                    "index": "0",
+                    "media_type": "video"
+                }
+            ]
+        }
+    ],
+    "streamlinks": [
+
+    ]
+}

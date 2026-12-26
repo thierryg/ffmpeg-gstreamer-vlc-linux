@@ -1,0 +1,18 @@
+---
+title: ICE and DTLS before the first media packet
+---
+sequenceDiagram
+  participant A as Peer A
+  participant S as STUN or TURN server
+  participant B as Peer B
+  A->>S: Binding request
+  S-->>A: Your public address
+  A->>B: Offer and candidates (through the signaling)
+  B->>S: Binding request
+  S-->>B: Your public address
+  B->>A: Answer and candidates (through the signaling)
+  A->>B: STUN check on each pair
+  B->>A: STUN check on each pair
+  Note over A,B: The controlling peer nominates the best pair
+  A->>B: DTLS handshake
+  Note over A,B: Keys for SRTP. Media starts

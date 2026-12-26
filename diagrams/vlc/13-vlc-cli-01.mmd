@@ -1,0 +1,11 @@
+---
+title: What a VLC command line builds
+---
+flowchart LR
+  A["MRL: file, URL, device"]:::hw --> I[Input: access, demux]:::kernel
+  I --> P[Playback: decoders, filters, vout, aout]:::user
+  I --> S["Stream output: --sout chain"]:::good
+  C[Interfaces: dummy, rc, http, dbus, Qt]:::sec --> I
+  S --> F[File]:::net
+  S --> N[Network]:::net
+  P --> D[Screen, speaker]:::hw

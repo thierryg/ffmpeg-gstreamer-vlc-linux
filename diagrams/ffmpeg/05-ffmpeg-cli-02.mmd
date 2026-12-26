@@ -1,0 +1,28 @@
+---
+title: Start, run, and stop of a transcoding
+---
+sequenceDiagram
+  participant U as Shell
+  participant S as Scheduler
+  participant D as Demuxer
+  participant C as Decoder
+  participant F as Filters
+  participant E as Encoder
+  participant M as Muxer
+  U->>S: parse the options, open the inputs, map the streams
+  S->>D: start
+  D->>C: packet
+  C->>F: first frame: the format is now known
+  F->>E: filtered frame: the encoder opens
+  E->>M: all encoders are open: write the header
+  loop until the end of the input or -t
+    D->>C: packets
+    C->>F: frames
+    F->>E: frames
+    E->>M: packets, sorted by DTS
+  end
+  D->>C: end of stream
+  C->>F: delayed frames, then end
+  F->>E: end
+  E->>M: delayed packets, then end
+  M->>S: trailer (index) written

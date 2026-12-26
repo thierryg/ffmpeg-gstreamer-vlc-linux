@@ -1,0 +1,76 @@
+<svg width="478pt" height="198pt"
+ viewBox="0.00 0.00 477.70 198.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 194.6)">
+<title>G</title>
+<!-- __p1 -->
+<g id="node1" class="node">
+<title>__p1</title>
+<ellipse fill="#1b2733" stroke="black" cx="282.5" cy="-186" rx="5" ry="5"/>
+</g>
+<!-- Connecting -->
+<g id="node2" class="node">
+<title>Connecting</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M307.17,-148C307.17,-148 257.83,-148 257.83,-148 254.17,-148 250.5,-144.33 250.5,-140.67 250.5,-140.67 250.5,-133.33 250.5,-133.33 250.5,-129.67 254.17,-126 257.83,-126 257.83,-126 307.17,-126 307.17,-126 310.83,-126 314.5,-129.67 314.5,-133.33 314.5,-133.33 314.5,-140.67 314.5,-140.67 314.5,-144.33 310.83,-148 307.17,-148"/>
+<text text-anchor="middle" x="282.5" y="-134.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Connecting</text>
+</g>
+<!-- __p1&#45;&gt;Connecting -->
+<g id="edge1" class="edge">
+<title>__p1&#45;&gt;Connecting</title>
+<path fill="none" stroke="#44576a" d="M282.5,-180.99C282.5,-175.26 282.5,-164.38 282.5,-155"/>
+<polygon fill="#44576a" stroke="#44576a" points="284.78,-154.72 282.5,-148.22 280.23,-154.72 284.78,-154.72"/>
+</g>
+<!-- Running -->
+<g id="node3" class="node">
+<title>Running</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M169.17,-85C169.17,-85 129.83,-85 129.83,-85 126.17,-85 122.5,-81.33 122.5,-77.67 122.5,-77.67 122.5,-70.33 122.5,-70.33 122.5,-66.67 126.17,-63 129.83,-63 129.83,-63 169.17,-63 169.17,-63 172.83,-63 176.5,-66.67 176.5,-70.33 176.5,-70.33 176.5,-77.67 176.5,-77.67 176.5,-81.33 172.83,-85 169.17,-85"/>
+<text text-anchor="middle" x="149.5" y="-71.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Running</text>
+</g>
+<!-- Connecting&#45;&gt;Running -->
+<g id="edge2" class="edge">
+<title>Connecting&#45;&gt;Running</title>
+<path fill="none" stroke="#44576a" d="M257.61,-125.97C246.23,-121.28 232.61,-115.52 220.5,-110 205.32,-103.08 188.57,-94.85 175.15,-88.11"/>
+<polygon fill="#44576a" stroke="#44576a" points="176.07,-86.03 169.24,-85.13 174.02,-90.09 176.07,-86.03"/>
+<text text-anchor="middle" x="239" y="-103.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">first buffer</text>
+</g>
+<!-- Waiting -->
+<g id="node4" class="node">
+<title>Waiting</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M302.17,-22C302.17,-22 262.83,-22 262.83,-22 259.17,-22 255.5,-18.33 255.5,-14.67 255.5,-14.67 255.5,-7.33 255.5,-7.33 255.5,-3.67 259.17,0 262.83,0 262.83,0 302.17,0 302.17,0 305.83,0 309.5,-3.67 309.5,-7.33 309.5,-7.33 309.5,-14.67 309.5,-14.67 309.5,-18.33 305.83,-22 302.17,-22"/>
+<text text-anchor="middle" x="282.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Waiting</text>
+</g>
+<!-- Connecting&#45;&gt;Waiting -->
+<g id="edge3" class="edge">
+<title>Connecting&#45;&gt;Waiting</title>
+<path fill="none" stroke="#44576a" d="M282.5,-125.85C282.5,-104.6 282.5,-55.21 282.5,-29.02"/>
+<polygon fill="#44576a" stroke="#44576a" points="284.78,-28.79 282.5,-22.29 280.23,-28.79 284.78,-28.79"/>
+<text text-anchor="middle" x="312.5" y="-72.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">error or time&#45;out</text>
+</g>
+<!-- Running&#45;&gt;Waiting -->
+<g id="edge4" class="edge">
+<title>Running&#45;&gt;Waiting</title>
+<path fill="none" stroke="#44576a" d="M145.17,-62.97C142.6,-55.28 140.83,-44.86 146.5,-38 159.23,-22.61 212.73,-16.24 248.71,-13.67"/>
+<polygon fill="#44576a" stroke="#44576a" points="248.88,-15.94 255.21,-13.24 248.57,-11.4 248.88,-15.94"/>
+<text text-anchor="middle" x="202" y="-40.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">error, end of stream, watchdog</text>
+</g>
+<!-- __p2 -->
+<g id="node5" class="node">
+<title>__p2</title>
+<ellipse fill="#1b2733" stroke="black" cx="8.5" cy="-11" rx="4.5" ry="4.5"/>
+<ellipse fill="none" stroke="black" cx="8.5" cy="-11" rx="8.5" ry="8.5"/>
+</g>
+<!-- Running&#45;&gt;__p2 -->
+<g id="edge6" class="edge">
+<title>Running&#45;&gt;__p2</title>
+<path fill="none" stroke="#44576a" d="M122.06,-72.9C96.27,-71.54 57.67,-66.08 30.5,-47 23.04,-41.76 17.56,-33.09 13.94,-25.7"/>
+<polygon fill="#44576a" stroke="#44576a" points="15.85,-24.41 11.13,-19.4 11.7,-26.26 15.85,-24.41"/>
+<text text-anchor="middle" x="82.5" y="-40.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">stop, end of stream to the file</text>
+</g>
+<!-- Waiting&#45;&gt;Connecting -->
+<g id="edge5" class="edge">
+<title>Waiting&#45;&gt;Connecting</title>
+<path fill="none" stroke="#44576a" d="M305.03,-22.01C320.95,-30.42 341.06,-44.13 350.5,-63 362.71,-87.42 334.1,-109.45 310.31,-122.77"/>
+<polygon fill="#44576a" stroke="#44576a" points="309.03,-120.87 304.39,-125.96 311.19,-124.88 309.03,-120.87"/>
+<text text-anchor="middle" x="411.5" y="-72.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">delay 1 s, 2 s, 4 s, maximum 30 s</text>
+</g>
+</g>
+</svg>

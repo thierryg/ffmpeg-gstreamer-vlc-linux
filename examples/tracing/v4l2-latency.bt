@@ -1,0 +1,21 @@
+#!/usr/bin/env bpftrace
+// v4l2-latency.bt: time of each buffer in the driver, then in the queue for the application.
+// Works with every driver built on videobuf2. Kernel >= 4.5, bpftrace >= 0.9, root.
+tracepoint:vb2:vb2_buf_queue { @q[args.owner, args.index] = nsecs; }
+
+tracepoint:vb2:vb2_buf_done /@q[args.owner, args.index]/ {
+    @driver_us = hist((nsecs - @q[args.owner, args.index]) / 1000);
+    delete(@q, (args.owner, args.index));
+    @d[args.owner, args.index] = nsecs;
+    if (@last[args.owner]) {
+        @interval_ms = lhist((nsecs - @last[args.owner]) / 1000000, 0, 300, 20);
+    }
+    @last[args.owner] = nsecs;
+}
+
+tracepoint:vb2:vb2_dqbuf /@d[args.owner, args.index]/ {
+    @wait_for_app_us = hist((nsecs - @d[args.owner, args.index]) / 1000);
+    delete(@d, (args.owner, args.index));
+}
+
+END { clear(@q); clear(@d); clear(@last); }

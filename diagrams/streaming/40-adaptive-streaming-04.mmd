@@ -1,0 +1,19 @@
+---
+title: A CMAF segment made of chunks
+---
+flowchart LR
+  I["Header: ftyp + moov"]:::sec
+  subgraph S[Segment: 2 seconds]
+    subgraph C1[Chunk 1]
+      A1[moof]:::kernel --> D1["mdat: key frame"]:::good
+    end
+    subgraph C2[Chunk 2]
+      A2[moof]:::kernel --> D2[mdat]:::user
+    end
+    subgraph C3[Chunk 3]
+      A3[moof]:::kernel --> D3[mdat]:::user
+    end
+  end
+  I --> C1
+  C1 --> C2
+  C2 --> C3

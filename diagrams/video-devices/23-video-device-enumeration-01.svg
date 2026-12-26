@@ -1,0 +1,139 @@
+<svg width="470pt" height="252pt"
+ viewBox="0.00 0.00 470.20 252.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 248.6)">
+<title>G</title>
+<!-- D -->
+<g id="node1" class="node">
+<title>D</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="326,-245 256,-245 256,-223 326,-223 326,-245"/>
+<text text-anchor="middle" x="291" y="-231.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Video device</text>
+</g>
+<!-- Q -->
+<g id="node2" class="node">
+<title>Q</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="291,-204 231.2,-193 291,-182 350.8,-193 291,-204"/>
+<text text-anchor="middle" x="291" y="-190.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">What does it do?</text>
+</g>
+<!-- D&#45;&gt;Q -->
+<g id="edge1" class="edge">
+<title>D&#45;&gt;Q</title>
+<path fill="none" stroke="#44576a" d="M291,-222.75C291,-219.05 291,-214.77 291,-210.66"/>
+<polygon fill="#44576a" stroke="#44576a" points="293.28,-210.54 291,-204.04 288.73,-210.54 293.28,-210.54"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="134,-155 47,-133 134,-111 221,-133 134,-155"/>
+<text text-anchor="middle" x="134" y="-135.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Is there an ISP or</text>
+<text text-anchor="middle" x="134" y="-125.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">several subdevices?</text>
+</g>
+<!-- Q&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>Q&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M272.68,-185.23C248.64,-176.35 205.79,-160.52 174.06,-148.8"/>
+<polygon fill="#44576a" stroke="#44576a" points="174.75,-146.63 167.87,-146.51 173.18,-150.9 174.75,-146.63"/>
+<text text-anchor="middle" x="254" y="-166.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> captures </text>
+</g>
+<!-- M -->
+<g id="node4" class="node">
+<title>M</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="291,-144 235.14,-133 291,-122 346.86,-133 291,-144"/>
+<text text-anchor="middle" x="291" y="-130.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">On which chip?</text>
+</g>
+<!-- Q&#45;&gt;M -->
+<g id="edge3" class="edge">
+<title>Q&#45;&gt;M</title>
+<path fill="none" stroke="#44576a" d="M291,-181.9C291,-173.35 291,-160.93 291,-150.88"/>
+<polygon fill="#44576a" stroke="#44576a" points="293.28,-150.88 291,-144.38 288.73,-150.88 293.28,-150.88"/>
+<text text-anchor="middle" x="329.5" y="-166.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> encodes or decodes </text>
+</g>
+<!-- K -->
+<g id="node5" class="node">
+<title>K</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="463,-144 361,-144 361,-122 463,-122 463,-144"/>
+<text text-anchor="middle" x="412" y="-130.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">DRM/KMS connector</text>
+</g>
+<!-- Q&#45;&gt;K -->
+<g id="edge4" class="edge">
+<title>Q&#45;&gt;K</title>
+<path fill="none" stroke="#44576a" d="M324.33,-188.11C339.26,-185.37 356.69,-180.76 371,-173 382.01,-167.03 392.23,-157.33 399.71,-149.1"/>
+<polygon fill="#44576a" stroke="#44576a" points="401.42,-150.59 403.99,-144.21 398,-147.59 401.42,-150.59"/>
+<text text-anchor="middle" x="400.5" y="-166.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> displays </text>
+</g>
+<!-- V -->
+<g id="node6" class="node">
+<title>V</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="90,-72 0,-72 0,-50 90,-50 90,-72"/>
+<text text-anchor="middle" x="45" y="-58.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">V4L2: /dev/video0</text>
+</g>
+<!-- C&#45;&gt;V -->
+<g id="edge5" class="edge">
+<title>C&#45;&gt;V</title>
+<path fill="none" stroke="#44576a" d="M105.41,-118.03C97.17,-113.43 88.42,-107.96 81,-102 72,-94.78 63.31,-85.21 56.72,-77.25"/>
+<polygon fill="#44576a" stroke="#44576a" points="58.37,-75.67 52.51,-72.04 54.83,-78.53 58.37,-75.67"/>
+<text text-anchor="middle" x="111.5" y="-95.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no: USB, HDMI </text>
+<text text-anchor="middle" x="111.5" y="-86.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> capture </text>
+</g>
+<!-- L -->
+<g id="node7" class="node">
+<title>L</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="209.5,-75 104.5,-75 104.5,-47 209.5,-47 209.5,-75"/>
+<text text-anchor="middle" x="157" y="-63.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">libcamera over Media</text>
+<text text-anchor="middle" x="157" y="-53.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Controller</text>
+</g>
+<!-- C&#45;&gt;L -->
+<g id="edge6" class="edge">
+<title>C&#45;&gt;L</title>
+<path fill="none" stroke="#44576a" d="M140.41,-112.5C143.56,-102.9 147.35,-91.36 150.52,-81.73"/>
+<polygon fill="#44576a" stroke="#44576a" points="152.72,-82.3 152.59,-75.42 148.4,-80.88 152.72,-82.3"/>
+<text text-anchor="middle" x="184.5" y="-91.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes: CSI&#45;2 sensor </text>
+</g>
+<!-- M2M -->
+<g id="node8" class="node">
+<title>M2M</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="333,-75 237,-75 237,-47 333,-47 333,-75"/>
+<text text-anchor="middle" x="285" y="-63.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">V4L2</text>
+<text text-anchor="middle" x="285" y="-53.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">memory&#45;to&#45;memory</text>
+</g>
+<!-- M&#45;&gt;M2M -->
+<g id="edge7" class="edge">
+<title>M&#45;&gt;M2M</title>
+<path fill="none" stroke="#44576a" d="M290.14,-121.97C289.24,-111.48 287.81,-94.73 286.68,-81.6"/>
+<polygon fill="#44576a" stroke="#44576a" points="288.95,-81.4 286.12,-75.11 284.41,-81.78 288.95,-81.4"/>
+<text text-anchor="middle" x="299.5" y="-91.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> SoC </text>
+</g>
+<!-- R -->
+<g id="node9" class="node">
+<title>R</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="445,-75 347,-75 347,-47 445,-47 445,-75"/>
+<text text-anchor="middle" x="396" y="-63.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">DRM render node:</text>
+<text text-anchor="middle" x="396" y="-53.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">/dev/dri/renderD128</text>
+</g>
+<!-- M&#45;&gt;R -->
+<g id="edge8" class="edge">
+<title>M&#45;&gt;R</title>
+<path fill="none" stroke="#44576a" d="M302.64,-124.24C319.01,-113.33 349.25,-93.17 370.88,-78.74"/>
+<polygon fill="#44576a" stroke="#44576a" points="372.31,-80.53 376.46,-75.03 369.79,-76.74 372.31,-80.53"/>
+<text text-anchor="middle" x="374" y="-91.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> GPU </text>
+</g>
+<!-- P -->
+<g id="node10" class="node">
+<title>P</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="148,-28 52,-28 52,0 148,0 148,-28"/>
+<text text-anchor="middle" x="100" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">PipeWire publishes</text>
+<text text-anchor="middle" x="100" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">both to the desktop</text>
+</g>
+<!-- V&#45;&gt;P -->
+<g id="edge9" class="edge">
+<title>V&#45;&gt;P</title>
+<path fill="none" stroke="#44576a" d="M57.48,-49.79C63.74,-44.66 71.51,-38.31 78.68,-32.44"/>
+<polygon fill="#44576a" stroke="#44576a" points="80.42,-33.96 84.01,-28.08 77.54,-30.44 80.42,-33.96"/>
+</g>
+<!-- L&#45;&gt;P -->
+<g id="edge10" class="edge">
+<title>L&#45;&gt;P</title>
+<path fill="none" stroke="#44576a" d="M140.51,-46.98C134.77,-42.45 128.24,-37.29 122.12,-32.46"/>
+<polygon fill="#44576a" stroke="#44576a" points="123.16,-30.38 116.65,-28.14 120.34,-33.96 123.16,-30.38"/>
+</g>
+</g>
+</svg>

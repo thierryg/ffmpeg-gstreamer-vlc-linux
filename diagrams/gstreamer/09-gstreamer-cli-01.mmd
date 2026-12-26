@@ -1,0 +1,12 @@
+---
+title: In which module does a plug-in go?
+---
+flowchart TB
+  A{{"Complete: review, documentation, tests, maintainer?"}}:::sec
+  A -->|no| BAD["gst-plugins-bad"]:::bad
+  A -->|yes| B{{"License or patents a problem for distributors?"}}:::sec
+  B -->|yes| UGLY["gst-plugins-ugly"]:::hw
+  B -->|no| C{{"Reference example for a type of element?"}}:::sec
+  C -->|yes| BASE["gst-plugins-base"]:::good
+  C -->|no| GOOD["gst-plugins-good"]:::good
+  BAD -.->|"work completed: promotion"| GOOD

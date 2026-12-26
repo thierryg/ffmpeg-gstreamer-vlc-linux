@@ -1,0 +1,18 @@
+---
+title: The three groups of threads of an application
+---
+flowchart LR
+  subgraph M[Main thread]
+    L[GLib main loop]:::user --> B[Bus watch]:::user
+    L --> T[Timers, user interface]:::user
+  end
+  subgraph S[Streaming threads]
+    P1[capture]:::hw --> P2[encode]:::hw --> P3[write or send]:::good
+  end
+  subgraph W[Your workers]
+    W1[analysis, storage, network API]:::net
+  end
+  P1 -->|messages| B
+  P2 -.->|appsink, bounded queue| W1
+  W1 -.->|post an element message| B
+  B -->|set_state, properties, events| S

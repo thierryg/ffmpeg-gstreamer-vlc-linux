@@ -1,0 +1,6 @@
+[package]
+name = "vlc-ffi"
+version = "0.1.0"
+edition = "2021"
+
+# No dependency: the crate vlc-rs dates from 2018; a small hand-written FFI is easier to maintain.

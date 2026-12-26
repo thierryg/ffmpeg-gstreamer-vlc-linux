@@ -1,0 +1,60 @@
+2026-12-26T10:36:30,285519+00:00 usb usb2: We don't know the algorithms for LPM for this host, disabling LPM.
+2026-12-26T10:36:30,285535+00:00 usb usb2: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 6.12
+2026-12-26T10:36:30,285538+00:00 usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+2026-12-26T10:36:30,285544+00:00 usb usb2: Product: xHCI Host Controller
+2026-12-26T10:36:30,285548+00:00 usb usb2: Manufacturer: Linux 6.12.122+deb13-amd64 xhci-hcd
+2026-12-26T10:36:30,285549+00:00 usb usb2: SerialNumber: 0000:00:0a.0
+2026-12-26T10:36:30,285645+00:00 hub 2-0:1.0: USB hub found
+2026-12-26T10:36:30,285671+00:00 hub 2-0:1.0: 4 ports detected
+2026-12-26T10:36:30,429937+00:00 RAPL PMU: API unit is 2^-32 Joules, 0 fixed counters, 10737418240 ms ovfl timer
+2026-12-26T10:36:30,445601+00:00 ata2: found unknown device (class 0)
+2026-12-26T10:36:30,447016+00:00 ata2.00: ATAPI: QEMU DVD-ROM, 2.5+, max UDMA/100
+2026-12-26T10:36:30,448855+00:00 scsi 1:0:0:0: CD-ROM            QEMU     QEMU DVD-ROM     2.5+ PQ: 0 ANSI: 5
+2026-12-26T10:36:30,519446+00:00 cryptd: max_cpu_qlen set to 1000
+2026-12-26T10:36:30,544385+00:00 usb 1-1: new full-speed USB device number 2 using xhci_hcd
+2026-12-26T10:36:30,566239+00:00 AES CTR mode by8 optimization enabled
+2026-12-26T10:36:30,694418+00:00 usb 1-1: New USB device found, idVendor=46f4, idProduct=0002, bcdDevice= 0.00
+2026-12-26T10:36:30,694425+00:00 usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+2026-12-26T10:36:30,694428+00:00 usb 1-1: Product: QEMU USB Audio
+2026-12-26T10:36:30,694429+00:00 usb 1-1: Manufacturer: QEMU
+2026-12-26T10:36:30,694431+00:00 usb 1-1: SerialNumber: 1-0000:00:0a.0-1
+2026-12-26T10:36:30,920501+00:00 scsi 1:0:0:0: Attached scsi generic sg0 type 5
+2026-12-26T10:36:31,030370+00:00 sr 1:0:0:0: [sr0] scsi3-mmc drive: 4x/4x cd/rw xa/form2 tray
+2026-12-26T10:36:31,068499+00:00 mc: Linux media interface: v0.10
+2026-12-26T10:36:31,103791+00:00 cdrom: Uniform CD-ROM driver Revision: 3.20
+2026-12-26T10:36:31,142282+00:00 sr 1:0:0:0: Attached scsi CD-ROM sr0
+2026-12-26T10:36:31,182327+00:00 intel_rapl_msr: PL4 support detected.
+2026-12-26T10:36:31,190839+00:00 usbcore: registered new interface driver snd-usb-audio
+2026-12-26T10:36:32,186318+00:00 virtme-init: udev is done
+2026-12-26T10:36:32,334066+00:00 virtme-init: Setting hostname to virtme-ng...
+2026-12-26T10:36:32,835783+00:00 virtme-init: starting script
+2026-12-26T10:36:33,363036+00:00 videodev: Linux video capture interface: v2.00
+2026-12-26T10:36:33,491825+00:00 vivid-000: using single planar format API
+2026-12-26T10:36:33,493066+00:00 Registered IR keymap rc-cec
+2026-12-26T10:36:33,493121+00:00 rc rc0: vivid-000-vid-cap0 as /devices/platform/vivid.0/rc/rc0
+2026-12-26T10:36:33,493165+00:00 input: vivid-000-vid-cap0 as /devices/platform/vivid.0/rc/rc0/input6
+2026-12-26T10:36:33,493282+00:00 vivid-000: CEC adapter cec0 registered for HDMI input
+2026-12-26T10:36:33,493343+00:00 vivid-000: V4L2 capture device registered as video0
+2026-12-26T10:36:33,493346+00:00 Registered IR keymap rc-cec
+2026-12-26T10:36:33,493367+00:00 rc rc1: vivid-000-vid-out0 as /devices/platform/vivid.0/rc/rc1
+2026-12-26T10:36:33,493404+00:00 input: vivid-000-vid-out0 as /devices/platform/vivid.0/rc/rc1/input7
+2026-12-26T10:36:33,493474+00:00 vivid-000: CEC adapter cec1 registered for HDMI output 0
+2026-12-26T10:36:33,493523+00:00 vivid-000: V4L2 output device registered as video1
+2026-12-26T10:36:33,493559+00:00 vivid-000: V4L2 capture device registered as vbi0, supports raw and sliced VBI
+2026-12-26T10:36:33,493592+00:00 vivid-000: V4L2 output device registered as vbi1, supports raw and sliced VBI
+2026-12-26T10:36:33,493624+00:00 vivid-000: V4L2 capture device registered as swradio0
+2026-12-26T10:36:33,493657+00:00 vivid-000: V4L2 receiver device registered as radio0
+2026-12-26T10:36:33,493689+00:00 vivid-000: V4L2 transmitter device registered as radio1
+2026-12-26T10:36:33,493720+00:00 vivid-000: V4L2 metadata capture device registered as video2
+2026-12-26T10:36:33,493751+00:00 vivid-000: V4L2 metadata output device registered as video3
+2026-12-26T10:36:33,493783+00:00 vivid-000: V4L2 touch capture device registered as v4l-touch0
+2026-12-26T10:36:35,770382+00:00 vivid-000: disconnect
+2026-12-26T10:36:35,783227+00:00 vivid-000: reconnect
+2026-12-26T10:37:18,819656+00:00 usb 1-1: USB disconnect, device number 2
+2026-12-26T10:37:18,926004+00:00 test_firmware: interface ready
+2026-12-26T10:37:18,927895+00:00 test_firmware: loading 'missing-codec.bin'
+2026-12-26T10:37:18,930193+00:00 misc test_firmware: firmware: failed to load missing-codec.bin (-2)
+2026-12-26T10:37:18,932303+00:00 misc test_firmware: firmware: failed to load missing-codec.bin (-2)
+2026-12-26T10:37:18,934377+00:00 misc test_firmware: firmware: failed to load missing-codec.bin (-2)
+2026-12-26T10:37:18,934404+00:00 misc test_firmware: Direct firmware load for missing-codec.bin failed with error -2
+2026-12-26T10:37:18,934410+00:00 test_firmware: load of 'missing-codec.bin' failed: -2

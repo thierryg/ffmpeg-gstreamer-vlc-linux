@@ -1,0 +1,7 @@
+---
+title: A pipeline with two inputs and one output file
+---
+flowchart LR
+  V[videotestsrc]:::hw --> VE[x264enc]:::user --> VP[h264parse]:::user --> VQ[queue]:::kernel --> M[mp4mux name=mux]:::good
+  A[audiotestsrc]:::hw --> AC[audioconvert]:::user --> AE[avenc_aac]:::user --> AQ[queue]:::kernel --> M
+  M --> F[filesink]:::good

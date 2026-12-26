@@ -1,0 +1,10 @@
+---
+title: States of the negotiation in WebRTC
+---
+stateDiagram-v2
+  [*] --> stable
+  stable --> have_local_offer: setLocalDescription(offer)
+  stable --> have_remote_offer: setRemoteDescription(offer)
+  have_local_offer --> stable: setRemoteDescription(answer)
+  have_remote_offer --> stable: setLocalDescription(answer)
+  have_local_offer --> stable: rollback

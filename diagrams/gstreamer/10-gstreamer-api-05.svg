@@ -1,0 +1,92 @@
+<svg width="388pt" height="203pt"
+ viewBox="0.00 0.00 388.20 203.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 199.6)">
+<title>G</title>
+<!-- B -->
+<g id="node1" class="node">
+<title>B</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="89,-116 0,-116 0,-88 89,-88 89,-116"/>
+<text text-anchor="middle" x="44.5" y="-104.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstBuffer: pts, dts,</text>
+<text text-anchor="middle" x="44.5" y="-94.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">duration, flags</text>
+</g>
+<!-- M1 -->
+<g id="node2" class="node">
+<title>M1</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="255,-188 184,-188 184,-166 255,-166 255,-188"/>
+<text text-anchor="middle" x="219.5" y="-174.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstMemory 0</text>
+</g>
+<!-- B&#45;&gt;M1 -->
+<g id="edge1" class="edge">
+<title>B&#45;&gt;M1</title>
+<path fill="none" stroke="#44576a" d="M67.23,-116.05C76.5,-121.72 87.57,-128.07 98,-133 123.78,-145.19 153.92,-156.2 177.61,-164.15"/>
+<polygon fill="#44576a" stroke="#44576a" points="176.91,-166.32 183.8,-166.21 178.35,-162 176.91,-166.32"/>
+</g>
+<!-- M2 -->
+<g id="node3" class="node">
+<title>M2</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="255,-152 184,-152 184,-130 255,-130 255,-152"/>
+<text text-anchor="middle" x="219.5" y="-138.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstMemory 1</text>
+</g>
+<!-- B&#45;&gt;M2 -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;M2</title>
+<path fill="none" stroke="#44576a" d="M89.16,-111.84C116.19,-117.94 150.7,-125.72 177.27,-131.71"/>
+<polygon fill="#44576a" stroke="#44576a" points="177.01,-133.98 183.85,-133.19 178.01,-129.54 177.01,-133.98"/>
+</g>
+<!-- V -->
+<g id="node4" class="node">
+<title>V</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="258,-116 181,-116 181,-88 258,-88 258,-116"/>
+<text text-anchor="middle" x="219.5" y="-104.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstVideoMeta:</text>
+<text text-anchor="middle" x="219.5" y="-94.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">strides, offsets</text>
+</g>
+<!-- B&#45;&gt;V -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;V</title>
+<path fill="none" stroke="#44576a" d="M89.16,-102C115.07,-102 147.84,-102 173.92,-102"/>
+<polygon fill="#44576a" stroke="#44576a" points="174.23,-104.28 180.73,-102 174.23,-99.73 174.23,-104.28"/>
+</g>
+<!-- R -->
+<g id="node5" class="node">
+<title>R</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="265,-74 174,-74 174,-36 265,-36 265,-74"/>
+<text text-anchor="middle" x="219.5" y="-62.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Other metas: crop,</text>
+<text text-anchor="middle" x="219.5" y="-52.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">ROI, captions,</text>
+<text text-anchor="middle" x="219.5" y="-42.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">analytics</text>
+</g>
+<!-- B&#45;&gt;R -->
+<g id="edge4" class="edge">
+<title>B&#45;&gt;R</title>
+<path fill="none" stroke="#44576a" d="M89.16,-90.14C112.95,-83.67 142.54,-75.64 167.41,-68.88"/>
+<polygon fill="#44576a" stroke="#44576a" points="168.28,-71 173.96,-67.1 167.09,-66.61 168.28,-71"/>
+</g>
+<!-- P -->
+<g id="node7" class="node">
+<title>P</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="256,-22 183,-22 183,0 256,0 256,-22"/>
+<text text-anchor="middle" x="219.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstBufferPool</text>
+</g>
+<!-- B&#45;&gt;P -->
+<g id="edge6" class="edge">
+<title>B&#45;&gt;P</title>
+<path fill="none" stroke="#44576a" stroke-dasharray="5,2" d="M56.59,-87.78C66.36,-76.14 81.56,-60.01 98,-50 122.14,-35.31 152.41,-25.54 176.57,-19.45"/>
+<polygon fill="#44576a" stroke="#44576a" points="177.12,-21.66 182.89,-17.91 176.04,-17.24 177.12,-21.66"/>
+<text text-anchor="middle" x="131.5" y="-61.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> returns at the last </text>
+<text text-anchor="middle" x="131.5" y="-52.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> unref </text>
+</g>
+<!-- A1 -->
+<g id="node6" class="node">
+<title>A1</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="381,-196 284,-196 284,-158 381,-158 381,-196"/>
+<text text-anchor="middle" x="332.5" y="-184.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstAllocator:</text>
+<text text-anchor="middle" x="332.5" y="-174.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">SystemMemory,</text>
+<text text-anchor="middle" x="332.5" y="-164.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">DMABuf, VA, CUDA</text>
+</g>
+<!-- M1&#45;&gt;A1 -->
+<g id="edge5" class="edge">
+<title>M1&#45;&gt;A1</title>
+<path fill="none" stroke="#44576a" d="M255.01,-177C262.03,-177 269.57,-177 277.09,-177"/>
+<polygon fill="#44576a" stroke="#44576a" points="277.46,-179.28 283.96,-177 277.46,-174.73 277.46,-179.28"/>
+</g>
+</g>
+</svg>

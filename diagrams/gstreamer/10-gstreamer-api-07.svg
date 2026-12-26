@@ -1,0 +1,97 @@
+<svg width="680pt" height="58pt"
+ viewBox="0.00 0.00 680.20 58.44" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 54.84)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="66,-46.24 0,-46.24 0,-8.24 66,-8.24 66,-46.24"/>
+<text text-anchor="middle" x="33" y="-35.04" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Your thread:</text>
+<text text-anchor="middle" x="33" y="-25.04" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">produces</text>
+<text text-anchor="middle" x="33" y="-15.04" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">frames</text>
+</g>
+<!-- S -->
+<g id="node2" class="node">
+<title>S</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="245,-46.24 180,-46.24 180,-8.24 245,-8.24 245,-46.24"/>
+<text text-anchor="middle" x="212.5" y="-35.04" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">appsrc:</text>
+<text text-anchor="middle" x="212.5" y="-25.04" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">queue,</text>
+<text text-anchor="middle" x="212.5" y="-15.04" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">max&#45;buffers</text>
+</g>
+<!-- A&#45;&gt;S -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;S</title>
+<path fill="none" stroke="#44576a" d="M66.23,-28.1C69.19,-28.16 72.15,-28.21 75,-28.24 117.66,-28.76 128.34,-28.77 171,-28.24 171.7,-28.23 172.41,-28.23 173.13,-28.21"/>
+<polygon fill="#44576a" stroke="#44576a" points="173.21,-30.49 179.67,-28.1 173.13,-25.94 173.21,-30.49"/>
+<text text-anchor="middle" x="123" y="-30.84" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> gst_app_src_push_buffer </text>
+</g>
+<!-- S&#45;&gt;A -->
+<g id="edge6" class="edge">
+<title>S&#45;&gt;A</title>
+<path fill="none" stroke="#44576a" stroke-dasharray="5,2" d="M179.73,-9.91C176.83,-8.84 173.9,-7.92 171,-7.24 129.45,2.46 116.57,2.36 75,-7.24 74.18,-7.43 73.35,-7.64 72.52,-7.87"/>
+<polygon fill="#44576a" stroke="#44576a" points="71.67,-5.75 66.18,-9.91 73.06,-10.08 71.67,-5.75"/>
+<text text-anchor="middle" x="123" y="-18.84" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> need&#45;data, </text>
+<text text-anchor="middle" x="123" y="-9.84" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> enough&#45;data </text>
+</g>
+<!-- E -->
+<g id="node3" class="node">
+<title>E</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="318,-38.24 264,-38.24 264,-16.24 318,-16.24 318,-38.24"/>
+<text text-anchor="middle" x="291" y="-25.04" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">encoder</text>
+</g>
+<!-- S&#45;&gt;E -->
+<g id="edge2" class="edge">
+<title>S&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M245.06,-27.24C249.06,-27.24 253.17,-27.24 257.2,-27.24"/>
+<polygon fill="#44576a" stroke="#44576a" points="257.37,-29.52 263.87,-27.24 257.37,-24.97 257.37,-29.52"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="391,-38.24 337,-38.24 337,-16.24 391,-16.24 391,-38.24"/>
+<text text-anchor="middle" x="364" y="-25.04" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">...</text>
+</g>
+<!-- E&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>E&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M318.03,-27.24C321.99,-27.24 326.11,-27.24 330.19,-27.24"/>
+<polygon fill="#44576a" stroke="#44576a" points="330.47,-29.52 336.97,-27.24 330.47,-24.97 330.47,-29.52"/>
+</g>
+<!-- K -->
+<g id="node5" class="node">
+<title>K</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="477,-51.24 410,-51.24 410,-3.24 477,-3.24 477,-51.24"/>
+<text text-anchor="middle" x="443.5" y="-40.04" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">appsink:</text>
+<text text-anchor="middle" x="443.5" y="-30.04" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">queue,</text>
+<text text-anchor="middle" x="443.5" y="-20.04" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">max&#45;buffers,</text>
+<text text-anchor="middle" x="443.5" y="-10.04" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">drop</text>
+</g>
+<!-- D&#45;&gt;K -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;K</title>
+<path fill="none" stroke="#44576a" d="M391.24,-27.24C395.06,-27.24 399.07,-27.24 403.09,-27.24"/>
+<polygon fill="#44576a" stroke="#44576a" points="403.33,-29.52 409.83,-27.24 403.33,-24.97 403.33,-29.52"/>
+</g>
+<!-- B -->
+<g id="node6" class="node">
+<title>B</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="673,-41.24 607,-41.24 607,-13.24 673,-13.24 673,-41.24"/>
+<text text-anchor="middle" x="640" y="-30.04" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Your thread:</text>
+<text text-anchor="middle" x="640" y="-20.04" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">uses frames</text>
+</g>
+<!-- K&#45;&gt;B -->
+<g id="edge5" class="edge">
+<title>K&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M477.05,-27.24C511.06,-27.24 564.37,-27.24 600.46,-27.24"/>
+<polygon fill="#44576a" stroke="#44576a" points="600.49,-29.52 606.99,-27.24 600.49,-24.97 600.49,-29.52"/>
+<text text-anchor="middle" x="542" y="-29.84" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> gst_app_sink_try_pull_sample </text>
+</g>
+<!-- K&#45;&gt;B -->
+<g id="edge7" class="edge">
+<title>K&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" stroke-dasharray="5,2" d="M477.39,-16.83C480.28,-16.19 483.18,-15.64 486,-15.24 535.29,-8.26 548.73,-8.18 598,-15.24 598.83,-15.36 599.66,-15.49 600.5,-15.64"/>
+<polygon fill="#44576a" stroke="#44576a" points="600.14,-17.88 606.96,-16.93 601.03,-13.42 600.14,-17.88"/>
+<text text-anchor="middle" x="542" y="-17.84" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> new&#45;sample </text>
+</g>
+</g>
+</svg>

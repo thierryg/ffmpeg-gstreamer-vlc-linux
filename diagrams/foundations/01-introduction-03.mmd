@@ -1,0 +1,10 @@
+---
+title: Three execution levels of the laboratory
+---
+flowchart LR
+  R[tests/run.sh]:::user --> C[Container: tools, compilers]:::good
+  R --> G[Container with the GPUs of the host]:::good
+  R --> V[Virtual machine inside the container]:::good
+  C --> C1[Commands, programs, protocols]:::user
+  G --> G1[VA-API, Quick Sync, NVENC, Vulkan]:::hw
+  V --> V1[Virtual cameras and sound cards, ftrace, eBPF]:::kernel

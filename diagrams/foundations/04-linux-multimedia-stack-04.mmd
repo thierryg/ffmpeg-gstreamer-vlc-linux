@@ -1,0 +1,20 @@
+---
+title: Screen capture under Wayland
+---
+sequenceDiagram
+  participant A as Application
+  participant P as xdg-desktop-portal
+  participant U as User
+  participant C as Compositor
+  participant W as PipeWire
+  A->>P: ScreenCast.CreateSession, SelectSources, Start
+  P->>U: which screen or window?
+  U-->>P: screen 1
+  P->>C: start the capture
+  C->>W: publish a video node
+  P-->>A: node id, file descriptor of PipeWire
+  A->>W: pw_stream_connect(node)
+  loop each new image
+    C->>W: DMA-BUF or shared memory
+    W->>A: process()
+  end

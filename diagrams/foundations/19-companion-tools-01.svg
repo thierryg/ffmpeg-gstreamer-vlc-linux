@@ -1,0 +1,118 @@
+<svg width="567pt" height="97pt"
+ viewBox="0.00 0.00 567.20 97.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 93.6)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="75,-64 0,-64 0,-16 75,-16 75,-64"/>
+<text text-anchor="middle" x="37.5" y="-52.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Capture: OBS,</text>
+<text text-anchor="middle" x="37.5" y="-42.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">wf&#45;recorder,</text>
+<text text-anchor="middle" x="37.5" y="-32.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">arecord,</text>
+<text text-anchor="middle" x="37.5" y="-22.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">v4l2&#45;ctl</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="151,-64 92,-64 92,-16 151,-16 151,-64"/>
+<text text-anchor="middle" x="121.5" y="-52.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Inspect:</text>
+<text text-anchor="middle" x="121.5" y="-42.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">MediaInfo,</text>
+<text text-anchor="middle" x="121.5" y="-32.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">ffprobe,</text>
+<text text-anchor="middle" x="121.5" y="-22.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">ExifTool</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M75.18,-40C78.53,-40 81.91,-40 85.24,-40"/>
+<polygon fill="#44576a" stroke="#44576a" points="85.47,-42.28 91.97,-40 85.47,-37.73 85.47,-42.28"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="223,-69 168,-69 168,-11 223,-11 223,-69"/>
+<text text-anchor="middle" x="195.5" y="-57.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Edit:</text>
+<text text-anchor="middle" x="195.5" y="-47.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Kdenlive,</text>
+<text text-anchor="middle" x="195.5" y="-37.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Shotcut,</text>
+<text text-anchor="middle" x="195.5" y="-27.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Blender,</text>
+<text text-anchor="middle" x="195.5" y="-17.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Audacity</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M151.37,-40C154.62,-40 157.96,-40 161.26,-40"/>
+<polygon fill="#44576a" stroke="#44576a" points="161.46,-42.28 167.96,-40 161.46,-37.73 161.46,-42.28"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="305,-69 240,-69 240,-11 305,-11 305,-69"/>
+<text text-anchor="middle" x="272.5" y="-57.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Encode:</text>
+<text text-anchor="middle" x="272.5" y="-47.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">HandBrake,</text>
+<text text-anchor="middle" x="272.5" y="-37.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">x264,</text>
+<text text-anchor="middle" x="272.5" y="-27.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">SVT&#45;AV1,</text>
+<text text-anchor="middle" x="272.5" y="-17.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">opusenc</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M223.15,-40C226.44,-40 229.84,-40 233.26,-40"/>
+<polygon fill="#44576a" stroke="#44576a" points="233.3,-42.28 239.8,-40 233.3,-37.73 233.3,-42.28"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="398,-90 326,-90 326,-42 398,-42 398,-90"/>
+<text text-anchor="middle" x="362" y="-78.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Package:</text>
+<text text-anchor="middle" x="362" y="-68.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">MKVToolNix,</text>
+<text text-anchor="middle" x="362" y="-58.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GPAC, Shaka</text>
+<text text-anchor="middle" x="362" y="-48.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Packager</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M305.09,-49.39C309.73,-50.77 314.58,-52.21 319.39,-53.63"/>
+<polygon fill="#44576a" stroke="#44576a" points="319.02,-55.9 325.9,-55.57 320.32,-51.54 319.02,-55.9"/>
+</g>
+<!-- H -->
+<g id="node8" class="node">
+<title>H</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="402,-28 322,-28 322,0 402,0 402,-28"/>
+<text text-anchor="middle" x="362" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Measure:</text>
+<text text-anchor="middle" x="362" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">VMAF, ebur128</text>
+</g>
+<!-- D&#45;&gt;H -->
+<g id="edge7" class="edge">
+<title>D&#45;&gt;H</title>
+<path fill="none" stroke="#44576a" d="M305.09,-30.61C308.52,-29.6 312.05,-28.54 315.6,-27.49"/>
+<polygon fill="#44576a" stroke="#44576a" points="316.4,-29.63 321.98,-25.59 315.11,-25.26 316.4,-29.63"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="482,-90 419,-90 419,-42 482,-42 482,-90"/>
+<text text-anchor="middle" x="450.5" y="-78.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Publish:</text>
+<text text-anchor="middle" x="450.5" y="-68.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">MediaMTX,</text>
+<text text-anchor="middle" x="450.5" y="-58.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">nginx&#45;rtmp,</text>
+<text text-anchor="middle" x="450.5" y="-48.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Icecast</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M398.18,-66C402.77,-66 407.48,-66 412.11,-66"/>
+<polygon fill="#44576a" stroke="#44576a" points="412.29,-68.28 418.79,-66 412.29,-63.73 412.29,-68.28"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="560,-80 499,-80 499,-52 560,-52 560,-80"/>
+<text text-anchor="middle" x="529.5" y="-68.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Play: mpv,</text>
+<text text-anchor="middle" x="529.5" y="-58.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">VLC, ffplay</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#44576a" d="M482.38,-66C485.56,-66 488.81,-66 492.04,-66"/>
+<polygon fill="#44576a" stroke="#44576a" points="492.12,-68.28 498.62,-66 492.12,-63.73 492.12,-68.28"/>
+</g>
+</g>
+</svg>

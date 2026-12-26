@@ -1,0 +1,9 @@
+---
+title: How an element name becomes an object
+---
+flowchart LR
+  A["Plug-in directories, GST_PLUGIN_PATH"]:::hw --> B[gst-plugin-scanner: separate process]:::user
+  B -->|loads correctly| C["Registry: factories, ranks, caps"]:::good
+  B -->|crash or missing library| D[Blacklist]:::bad
+  C --> E["gst_element_factory_make(x264enc)"]:::user
+  E --> F[The library is loaded now]:::user --> G[Element]:::good

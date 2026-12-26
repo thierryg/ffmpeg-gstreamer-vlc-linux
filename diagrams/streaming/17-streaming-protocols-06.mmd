@@ -1,0 +1,9 @@
+---
+title: One publication, several readers
+---
+flowchart LR
+  C["Camera or encoder: RTSP, SRT, RTMP, WHIP"]:::hw --> M["MediaMTX, or another server"]:::good
+  M --> R["RTSP: recorder"]:::net
+  M --> S["SRT: studio"]:::net
+  M --> H["HLS: many browsers"]:::net
+  M --> W["WebRTC: low latency browsers"]:::net

@@ -1,0 +1,12 @@
+---
+title: Which layer each audio tool talks to
+---
+flowchart LR
+  T1["pw-top, pw-dump, pw-link, wpctl"]:::user --> PW["PipeWire graph"]:::user
+  T2["pactl"]:::user --> PP["pipewire-pulse"]:::user --> PW
+  T3["jack_lsp, jack_iodelay"]:::user --> PJ["libjack of PipeWire"]:::user --> PW
+  T4["aplay, arecord, amixer"]:::user --> AL["alsa-lib"]:::user
+  AL -->|"PCM named default"| PW
+  AL -->|"PCM named hw:N"| KA["ALSA, kernel"]:::kernel
+  PW --> KA --> HW["Sound card"]:::hw
+  T5["cat /proc/asound"]:::user --> KA

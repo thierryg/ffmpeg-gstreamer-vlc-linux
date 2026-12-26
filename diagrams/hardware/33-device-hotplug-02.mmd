@@ -1,0 +1,19 @@
+---
+title: USB microphone insertion
+---
+sequenceDiagram
+  participant U as USB core
+  participant S as snd-usb-audio
+  participant D as udevd
+  participant W as WirePlumber
+  participant A as Application
+  U->>S: probe of the audio control interface
+  S->>S: create card 1, controls, PCM capture
+  S-->>D: add card1, add controlC1, add pcmC1D0c
+  D->>D: ID_SERIAL, ID_PATH, group audio, ACL
+  D->>D: controlC1 is ready, trigger change on card1
+  D-->>W: change card1, SOUND_INITIALIZED=1
+  W->>W: create the device, choose a profile
+  W-->>A: registry: device, then node Audio/Source
+  W-->>A: metadata: default.audio.source, if it changes
+  A->>W: connect a stream to the node

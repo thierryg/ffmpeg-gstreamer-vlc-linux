@@ -1,0 +1,94 @@
+<svg width="357pt" height="319pt"
+ viewBox="0.00 0.00 356.75 319.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 315.6)">
+<title>G</title>
+<!-- __p1 -->
+<g id="node1" class="node">
+<title>__p1</title>
+<ellipse fill="#1b2733" stroke="black" cx="170.55" cy="-307" rx="5" ry="5"/>
+</g>
+<!-- TryGPU -->
+<g id="node2" class="node">
+<title>TryGPU</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M190.22,-261C190.22,-261 150.88,-261 150.88,-261 147.22,-261 143.55,-257.33 143.55,-253.67 143.55,-253.67 143.55,-246.33 143.55,-246.33 143.55,-242.67 147.22,-239 150.88,-239 150.88,-239 190.22,-239 190.22,-239 193.88,-239 197.55,-242.67 197.55,-246.33 197.55,-246.33 197.55,-253.67 197.55,-253.67 197.55,-257.33 193.88,-261 190.22,-261"/>
+<text text-anchor="middle" x="170.55" y="-247.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">TryGPU</text>
+</g>
+<!-- __p1&#45;&gt;TryGPU -->
+<g id="edge1" class="edge">
+<title>__p1&#45;&gt;TryGPU</title>
+<path fill="none" stroke="#44576a" d="M170.55,-301.68C170.55,-294.55 170.55,-279.94 170.55,-268.23"/>
+<polygon fill="#44576a" stroke="#44576a" points="172.82,-267.9 170.55,-261.4 168.27,-267.9 172.82,-267.9"/>
+<text text-anchor="middle" x="225.05" y="-279.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">media option avcodec&#45;hw=any</text>
+</g>
+<!-- GPU -->
+<g id="node3" class="node">
+<title>GPU</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M129.22,-198C129.22,-198 89.88,-198 89.88,-198 86.22,-198 82.55,-194.33 82.55,-190.67 82.55,-190.67 82.55,-183.33 82.55,-183.33 82.55,-179.67 86.22,-176 89.88,-176 89.88,-176 129.22,-176 129.22,-176 132.88,-176 136.55,-179.67 136.55,-183.33 136.55,-183.33 136.55,-190.67 136.55,-190.67 136.55,-194.33 132.88,-198 129.22,-198"/>
+<text text-anchor="middle" x="109.55" y="-184.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GPU</text>
+</g>
+<!-- TryGPU&#45;&gt;GPU -->
+<g id="edge2" class="edge">
+<title>TryGPU&#45;&gt;GPU</title>
+<path fill="none" stroke="#44576a" d="M143.34,-245.15C129.88,-241.72 114.79,-235.24 106.55,-223 102.95,-217.65 102.83,-210.75 103.94,-204.49"/>
+<polygon fill="#44576a" stroke="#44576a" points="106.18,-204.91 105.51,-198.05 101.76,-203.83 106.18,-204.91"/>
+<text text-anchor="middle" x="156.55" y="-216.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">log says hardware decoding</text>
+</g>
+<!-- CPU -->
+<g id="node4" class="node">
+<title>CPU</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M155.22,-72C155.22,-72 115.88,-72 115.88,-72 112.22,-72 108.55,-68.33 108.55,-64.67 108.55,-64.67 108.55,-57.33 108.55,-57.33 108.55,-53.67 112.22,-50 115.88,-50 115.88,-50 155.22,-50 155.22,-50 158.88,-50 162.55,-53.67 162.55,-57.33 162.55,-57.33 162.55,-64.67 162.55,-64.67 162.55,-68.33 158.88,-72 155.22,-72"/>
+<text text-anchor="middle" x="135.55" y="-58.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">CPU</text>
+</g>
+<!-- TryGPU&#45;&gt;CPU -->
+<g id="edge3" class="edge">
+<title>TryGPU&#45;&gt;CPU</title>
+<path fill="none" stroke="#44576a" d="M194.29,-238.91C200.73,-234.94 206.91,-229.7 210.55,-223 239.17,-170.27 245.34,-136.88 210.55,-88 201.11,-74.74 184.41,-68.18 169.17,-64.96"/>
+<polygon fill="#44576a" stroke="#44576a" points="169.55,-62.72 162.75,-63.78 168.72,-67.19 169.55,-62.72"/>
+<text text-anchor="middle" x="291.55" y="-153.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">no such line after the first picture</text>
+</g>
+<!-- Retry -->
+<g id="node5" class="node">
+<title>Retry</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M59.22,-135C59.22,-135 19.88,-135 19.88,-135 16.22,-135 12.55,-131.33 12.55,-127.67 12.55,-127.67 12.55,-120.33 12.55,-120.33 12.55,-116.67 16.22,-113 19.88,-113 19.88,-113 59.22,-113 59.22,-113 62.88,-113 66.55,-116.67 66.55,-120.33 66.55,-120.33 66.55,-127.67 66.55,-127.67 66.55,-131.33 62.88,-135 59.22,-135"/>
+<text text-anchor="middle" x="39.55" y="-121.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Retry</text>
+</g>
+<!-- GPU&#45;&gt;Retry -->
+<g id="edge4" class="edge">
+<title>GPU&#45;&gt;Retry</title>
+<path fill="none" stroke="#44576a" d="M82.29,-183.18C53.93,-179.62 12.3,-172.4 2.55,-160 -3.47,-152.34 2.54,-144.8 11.34,-138.68"/>
+<polygon fill="#44576a" stroke="#44576a" points="12.8,-140.45 17.1,-135.07 10.38,-136.6 12.8,-140.45"/>
+<text text-anchor="middle" x="73.55" y="-153.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">EncounteredError, or many lost pictures</text>
+</g>
+<!-- __p3 -->
+<g id="node7" class="node">
+<title>__p3</title>
+<ellipse fill="#1b2733" stroke="black" cx="173.55" cy="-124" rx="4.5" ry="4.5"/>
+<ellipse fill="none" stroke="black" cx="173.55" cy="-124" rx="8.5" ry="8.5"/>
+</g>
+<!-- GPU&#45;&gt;__p3 -->
+<g id="edge7" class="edge">
+<title>GPU&#45;&gt;__p3</title>
+<path fill="none" stroke="#44576a" d="M130.69,-175.94C138.17,-171.71 146.27,-166.3 152.55,-160 158.83,-153.7 164,-145.16 167.64,-138.09"/>
+<polygon fill="#44576a" stroke="#44576a" points="169.75,-138.96 170.54,-132.12 165.65,-136.98 169.75,-138.96"/>
+</g>
+<!-- __p2 -->
+<g id="node6" class="node">
+<title>__p2</title>
+<ellipse fill="#1b2733" stroke="black" cx="135.55" cy="-8.5" rx="4.5" ry="4.5"/>
+<ellipse fill="none" stroke="black" cx="135.55" cy="-8.5" rx="8.5" ry="8.5"/>
+</g>
+<!-- CPU&#45;&gt;__p2 -->
+<g id="edge6" class="edge">
+<title>CPU&#45;&gt;__p2</title>
+<path fill="none" stroke="#44576a" d="M135.55,-49.78C135.55,-42.29 135.55,-32.03 135.55,-23.73"/>
+<polygon fill="#44576a" stroke="#44576a" points="137.82,-23.57 135.55,-17.07 133.27,-23.57 137.82,-23.57"/>
+</g>
+<!-- Retry&#45;&gt;CPU -->
+<g id="edge5" class="edge">
+<title>Retry&#45;&gt;CPU</title>
+<path fill="none" stroke="#44576a" d="M45.23,-112.86C50.03,-105.11 57.54,-94.66 66.55,-88 76.97,-80.29 89.94,-74.61 101.81,-70.56"/>
+<polygon fill="#44576a" stroke="#44576a" points="102.79,-72.64 108.27,-68.48 101.39,-68.31 102.79,-72.64"/>
+<text text-anchor="middle" x="136.55" y="-90.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">stop(), option avcodec&#45;hw=none, play()</text>
+</g>
+</g>
+</svg>

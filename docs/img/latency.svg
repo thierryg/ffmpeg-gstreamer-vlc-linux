@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="482pt" height="118pt" viewBox="0 0 482 118">
+<rect x="1" y="40" width="53.38263229308005" height="30" rx="1" fill="#e8e9ec" stroke="#5e6673" stroke-width="1"/>
+<text x="27.191316146540025" y="59" font-family="Liberation Sans, Arimo, Arial, sans-serif" font-size="8" text-anchor="middle" fill="#1b2733" font-weight="bold">16.7</text>
+<line x1="27.191316146540025" y1="39" x2="27.191316146540025" y2="32" stroke="#9fb0c0" stroke-width="0.7"/>
+<text x="27.191316146540025" y="29" font-family="Liberation Sans, Arimo, Arial, sans-serif" font-size="7.6" text-anchor="middle" fill="#1b2733">exposure</text>
+<rect x="55.38263229308005" y="40" width="64.12890094979647" height="30" rx="1" fill="#e8e9ec" stroke="#5e6673" stroke-width="1"/>
+<text x="86.94708276797829" y="59" font-family="Liberation Sans, Arimo, Arial, sans-serif" font-size="8" text-anchor="middle" fill="#1b2733" font-weight="bold">20</text>
+<line x1="86.94708276797829" y1="71" x2="86.94708276797829" y2="78" stroke="#9fb0c0" stroke-width="0.7"/>
+<text x="86.94708276797829" y="86" font-family="Liberation Sans, Arimo, Arial, sans-serif" font-size="7.6" text-anchor="middle" fill="#1b2733">readout, USB</text>
+<rect x="120.51153324287652" y="40" width="53.38263229308005" height="30" rx="1" fill="#fce6e4" stroke="#c0392b" stroke-width="1"/>
+<text x="146.70284938941654" y="59" font-family="Liberation Sans, Arimo, Arial, sans-serif" font-size="8" text-anchor="middle" fill="#1b2733" font-weight="bold">16.7</text>
+<line x1="146.70284938941654" y1="39" x2="146.70284938941654" y2="32" stroke="#9fb0c0" stroke-width="0.7"/>
+<text x="146.70284938941654" y="29" font-family="Liberation Sans, Arimo, Arial, sans-serif" font-size="7.6" text-anchor="middle" fill="#1b2733">queue</text>
+<rect x="174.89416553595657" y="40" width="25.051560379918588" height="30" rx="1" fill="#e3eefb" stroke="#2f6db3" stroke-width="1"/>
+<text x="186.91994572591588" y="59" font-family="Liberation Sans, Arimo, Arial, sans-serif" font-size="8" text-anchor="middle" fill="#1b2733" font-weight="bold">8</text>
+<line x1="186.91994572591588" y1="71" x2="186.91994572591588" y2="78" stroke="#9fb0c0" stroke-width="0.7"/>
+<text x="186.91994572591588" y="86" font-family="Liberation Sans, Arimo, Arial, sans-serif" font-size="7.6" text-anchor="middle" fill="#1b2733">encode</text>
+<rect x="200.94572591587516" y="40" width="47.84667571234735" height="30" rx="1" fill="#dff3f4" stroke="#1c8088" stroke-width="1"/>
+<text x="224.36906377204883" y="59" font-family="Liberation Sans, Arimo, Arial, sans-serif" font-size="8" text-anchor="middle" fill="#1b2733" font-weight="bold">15</text>
+<line x1="224.36906377204883" y1="39" x2="224.36906377204883" y2="32" stroke="#9fb0c0" stroke-width="0.7"/>
+<text x="224.36906377204883" y="29" font-family="Liberation Sans, Arimo, Arial, sans-serif" font-size="7.6" text-anchor="middle" fill="#1b2733">network</text>
+<rect x="249.7924016282225" y="40" width="129.25780189959295" height="30" rx="1" fill="#fce6e4" stroke="#c0392b" stroke-width="1"/>
+<text x="313.921302578019" y="59" font-family="Liberation Sans, Arimo, Arial, sans-serif" font-size="8" text-anchor="middle" fill="#1b2733" font-weight="bold">40</text>
+<line x1="313.921302578019" y1="71" x2="313.921302578019" y2="78" stroke="#9fb0c0" stroke-width="0.7"/>
+<text x="313.921302578019" y="86" font-family="Liberation Sans, Arimo, Arial, sans-serif" font-size="7.6" text-anchor="middle" fill="#1b2733">jitter buffer</text>
+<rect x="380.0502035278155" y="40" width="18.538670284938938" height="30" rx="1" fill="#e3eefb" stroke="#2f6db3" stroke-width="1"/>
+<text x="388.81953867028494" y="59" font-family="Liberation Sans, Arimo, Arial, sans-serif" font-size="8" text-anchor="middle" fill="#1b2733" font-weight="bold">6</text>
+<line x1="388.81953867028494" y1="39" x2="388.81953867028494" y2="32" stroke="#9fb0c0" stroke-width="0.7"/>
+<text x="388.81953867028494" y="29" font-family="Liberation Sans, Arimo, Arial, sans-serif" font-size="7.6" text-anchor="middle" fill="#1b2733">decode</text>
+<rect x="399.5888738127544" y="40" width="80.4111261872456" height="30" rx="1" fill="#efe6fa" stroke="#7447b0" stroke-width="1"/>
+<text x="439.2944369063772" y="59" font-family="Liberation Sans, Arimo, Arial, sans-serif" font-size="8" text-anchor="middle" fill="#1b2733" font-weight="bold">25</text>
+<line x1="439.2944369063772" y1="71" x2="439.2944369063772" y2="78" stroke="#9fb0c0" stroke-width="0.7"/>
+<text x="439.2944369063772" y="86" font-family="Liberation Sans, Arimo, Arial, sans-serif" font-size="7.6" text-anchor="middle" fill="#1b2733">compositor, scan-out</text>
+<text x="241" y="104" font-family="Liberation Sans, Arimo, Arial, sans-serif" font-size="7.8" text-anchor="middle" fill="#5b6b7a">Example of a 60 frames/s video call, in milliseconds. Total: 147 ms. The queues, not the codec, dominate.</text>
+</svg>

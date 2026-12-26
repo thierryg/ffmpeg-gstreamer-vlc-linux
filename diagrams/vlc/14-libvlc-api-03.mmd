@@ -1,0 +1,15 @@
+---
+title: States of a media player in LibVLC 3
+---
+stateDiagram-v2
+  [*] --> NothingSpecial
+  NothingSpecial --> Opening : play()
+  Opening --> Playing : first data decoded
+  Opening --> Error : no module accepts the media
+  Playing --> Paused : set_pause(1)
+  Paused --> Playing : set_pause(0)
+  Playing --> Ended : end of the media
+  Playing --> Stopped : stop()
+  Paused --> Stopped : stop()
+  Ended --> Stopped : stop()
+  Stopped --> Opening : play()

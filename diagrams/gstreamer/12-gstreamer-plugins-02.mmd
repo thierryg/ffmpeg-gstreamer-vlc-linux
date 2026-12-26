@@ -1,0 +1,9 @@
+---
+title: Two threads share the settings of the element
+---
+flowchart LR
+  A["Application thread: g_object_set"]:::user -->|lock, write, unlock| P["Settings: gain, threshold"]:::kernel
+  P -->|lock, copy, unlock| S["Streaming thread: work on the frame"]:::hw
+  S -->|lock, write, unlock| R["Result: mean"]:::kernel
+  R -->|"g_object_get"| A
+  S -->|"message luma-black"| B[Bus]:::good --> A

@@ -1,0 +1,19 @@
+---
+title: How one row is filled
+---
+sequenceDiagram
+  participant D as capdetect.py
+  participant S as sysfs
+  participant C as va_enum, nvcaps, vk_video
+  participant F as FFmpeg
+  participant H as Codec engine
+  D->>S: render nodes, PCI identifiers, driver
+  D->>D: theory table for this generation
+  D->>C: what does the driver announce?
+  C-->>D: profile, depth, maximum size
+  D->>F: lists of codecs; list of GStreamer elements
+  D->>F: decode a small stream with the hardware
+  F->>H: run
+  H-->>F: frames
+  F-->>D: raw pictures
+  D->>D: PSNR against the software decoder

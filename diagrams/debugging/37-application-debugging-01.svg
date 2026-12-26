@@ -1,0 +1,106 @@
+<svg width="495pt" height="182pt"
+ viewBox="0.00 0.00 495.20 182.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 178.6)">
+<title>G</title>
+<g id="clust1" class="cluster">
+<title>cluster_1</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M20,-31C20,-31 372,-31 372,-31 378,-31 384,-37 384,-43 384,-43 384,-155 384,-155 384,-161 378,-167 372,-167 372,-167 20,-167 20,-167 14,-167 8,-161 8,-155 8,-155 8,-43 8,-43 8,-37 14,-31 20,-31"/>
+<text text-anchor="middle" x="39" y="-155.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">Application</text>
+</g>
+<!-- ENG -->
+<g id="node1" class="node">
+<title>ENG</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="90,-101 17,-101 17,-79 90,-79 90,-101"/>
+<text text-anchor="middle" x="53.5" y="-87.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Media engine</text>
+</g>
+<!-- OBS -->
+<g id="node2" class="node">
+<title>OBS</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="283,-104 187,-104 187,-76 283,-76 283,-104"/>
+<text text-anchor="middle" x="235" y="-92.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Observer: counters,</text>
+<text text-anchor="middle" x="235" y="-82.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">probes</text>
+</g>
+<!-- ENG&#45;&gt;OBS -->
+<g id="edge1" class="edge">
+<title>ENG&#45;&gt;OBS</title>
+<path fill="none" stroke="#44576a" d="M90.39,-90C116.06,-90 151.06,-90 180.07,-90"/>
+<polygon fill="#44576a" stroke="#44576a" points="180.43,-92.28 186.93,-90 180.43,-87.73 180.43,-92.28"/>
+<text text-anchor="middle" x="145.5" y="-92.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> frames, times </text>
+</g>
+<!-- LOG -->
+<g id="node3" class="node">
+<title>LOG</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="262,-140 208,-140 208,-118 262,-118 262,-140"/>
+<text text-anchor="middle" x="235" y="-126.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Log filter</text>
+</g>
+<!-- ENG&#45;&gt;LOG -->
+<g id="edge2" class="edge">
+<title>ENG&#45;&gt;LOG</title>
+<path fill="none" stroke="#44576a" d="M90.39,-97.8C122.77,-104.83 169.99,-115.09 201.34,-121.9"/>
+<polygon fill="#44576a" stroke="#44576a" points="200.94,-124.14 207.77,-123.3 201.9,-119.7 200.94,-124.14"/>
+<text text-anchor="middle" x="145.5" y="-118.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> library messages </text>
+</g>
+<!-- EVT -->
+<g id="node4" class="node">
+<title>EVT</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="271,-62 199,-62 199,-40 271,-40 271,-62"/>
+<text text-anchor="middle" x="235" y="-48.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Event listener</text>
+</g>
+<!-- ENG&#45;&gt;EVT -->
+<g id="edge3" class="edge">
+<title>ENG&#45;&gt;EVT</title>
+<path fill="none" stroke="#44576a" d="M90.39,-82.2C119.81,-75.81 161.48,-66.76 192.36,-60.05"/>
+<polygon fill="#44576a" stroke="#44576a" points="192.91,-62.26 198.78,-58.65 191.95,-57.81 192.91,-62.26"/>
+<text text-anchor="middle" x="145.5" y="-78.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> errors, state </text>
+</g>
+<!-- REP -->
+<g id="node5" class="node">
+<title>REP</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="375,-101 302,-101 302,-79 375,-79 375,-101"/>
+<text text-anchor="middle" x="338.5" y="-87.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Report: JSON</text>
+</g>
+<!-- OBS&#45;&gt;REP -->
+<g id="edge5" class="edge">
+<title>OBS&#45;&gt;REP</title>
+<path fill="none" stroke="#44576a" d="M283.18,-90C287.23,-90 291.31,-90 295.31,-90"/>
+<polygon fill="#44576a" stroke="#44576a" points="295.46,-92.28 301.96,-90 295.46,-87.73 295.46,-92.28"/>
+</g>
+<!-- LOG&#45;&gt;REP -->
+<g id="edge6" class="edge">
+<title>LOG&#45;&gt;REP</title>
+<path fill="none" stroke="#44576a" d="M262.35,-118.92C269.09,-116.34 276.31,-113.57 283,-111 289.32,-108.57 296.05,-105.98 302.54,-103.48"/>
+<polygon fill="#44576a" stroke="#44576a" points="303.69,-105.48 308.94,-101.02 302.05,-101.23 303.69,-105.48"/>
+</g>
+<!-- EVT&#45;&gt;REP -->
+<g id="edge7" class="edge">
+<title>EVT&#45;&gt;REP</title>
+<path fill="none" stroke="#44576a" d="M264.84,-62.03C270.84,-64.33 277.13,-66.74 283,-69 289.32,-71.43 296.05,-74.02 302.54,-76.52"/>
+<polygon fill="#44576a" stroke="#44576a" points="302.05,-78.77 308.94,-78.98 303.69,-74.52 302.05,-78.77"/>
+</g>
+<!-- F -->
+<g id="node7" class="node">
+<title>F</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="488,-104 402,-104 402,-76 488,-76 488,-104"/>
+<text text-anchor="middle" x="445" y="-92.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">File, support</text>
+<text text-anchor="middle" x="445" y="-82.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">ticket, monitoring</text>
+</g>
+<!-- REP&#45;&gt;F -->
+<g id="edge8" class="edge">
+<title>REP&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M375.17,-90C381.56,-90 388.31,-90 394.99,-90"/>
+<polygon fill="#44576a" stroke="#44576a" points="395.14,-92.28 401.64,-90 395.14,-87.73 395.14,-92.28"/>
+</g>
+<!-- DEV -->
+<g id="node6" class="node">
+<title>DEV</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="104,-22 3,-22 3,0 104,0 104,-22"/>
+<text text-anchor="middle" x="53.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Devices and hotplug</text>
+</g>
+<!-- DEV&#45;&gt;EVT -->
+<g id="edge4" class="edge">
+<title>DEV&#45;&gt;EVT</title>
+<path fill="none" stroke="#44576a" d="M104.02,-22.04C131.77,-28.22 165.98,-35.84 192.33,-41.71"/>
+<polygon fill="#44576a" stroke="#44576a" points="192.02,-43.98 198.86,-43.17 193.01,-39.53 192.02,-43.98"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,122 @@
+<svg width="455pt" height="205pt"
+ viewBox="0.00 0.00 454.70 205.13" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 201.53)">
+<title>G</title>
+<!-- M -->
+<g id="node1" class="node">
+<title>M</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="256,-197.93 155,-197.93 155,-169.93 256,-169.93 256,-197.93"/>
+<text text-anchor="middle" x="205.5" y="-186.73" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Measure end to end:</text>
+<text text-anchor="middle" x="205.5" y="-176.73" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">p50, p95</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="255.5,-150.93 155.5,-150.93 155.5,-128.93 255.5,-128.93 255.5,-150.93"/>
+<text text-anchor="middle" x="205.5" y="-137.73" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Measure each stage</text>
+</g>
+<!-- M&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>M&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M205.5,-169.64C205.5,-165.85 205.5,-161.68 205.5,-157.71"/>
+<polygon fill="#44576a" stroke="#44576a" points="207.78,-157.43 205.5,-150.93 203.23,-157.43 207.78,-157.43"/>
+</g>
+<!-- W -->
+<g id="node3" class="node">
+<title>W</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="272.41,-91.96 238.95,-109.89 172.05,-109.89 138.59,-91.96 172.05,-74.04 238.95,-74.04 272.41,-91.96"/>
+<text text-anchor="middle" x="205.5" y="-94.76" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Largest stage: CPU</text>
+<text text-anchor="middle" x="205.5" y="-84.76" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">busy or waiting?</text>
+</g>
+<!-- B&#45;&gt;W -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;W</title>
+<path fill="none" stroke="#44576a" d="M205.5,-128.73C205.5,-125.12 205.5,-120.89 205.5,-116.63"/>
+<polygon fill="#44576a" stroke="#44576a" points="207.78,-116.5 205.5,-110 203.23,-116.5 207.78,-116.5"/>
+</g>
+<!-- C -->
+<g id="node4" class="node">
+<title>C</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="101,-38 0,-38 0,0 101,0 101,-38"/>
+<text text-anchor="middle" x="50.5" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">perf: faster code,</text>
+<text text-anchor="middle" x="50.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">preset, GPU, smaller</text>
+<text text-anchor="middle" x="50.5" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">picture</text>
+</g>
+<!-- W&#45;&gt;C -->
+<g id="edge3" class="edge">
+<title>W&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M163.36,-78.43C151.87,-74.56 139.56,-69.99 128.5,-65 113.54,-58.24 97.73,-49.46 84.28,-41.45"/>
+<polygon fill="#44576a" stroke="#44576a" points="85.42,-39.47 78.68,-38.07 83.07,-43.37 85.42,-39.47"/>
+<text text-anchor="middle" x="139.5" y="-54.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> Busy </text>
+</g>
+<!-- Q -->
+<g id="node5" class="node">
+<title>Q</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="201.5,-38 115.5,-38 115.5,0 201.5,0 201.5,-38"/>
+<text text-anchor="middle" x="158.5" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Look at the stage</text>
+<text text-anchor="middle" x="158.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">before, buffers,</text>
+<text text-anchor="middle" x="158.5" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">options</text>
+</g>
+<!-- W&#45;&gt;Q -->
+<g id="edge4" class="edge">
+<title>W&#45;&gt;Q</title>
+<path fill="none" stroke="#44576a" d="M167.9,-76.19C163.77,-73.09 160.12,-69.39 157.5,-65 153.96,-59.06 152.99,-51.85 153.23,-44.95"/>
+<polygon fill="#44576a" stroke="#44576a" points="155.52,-44.9 153.83,-38.23 150.98,-44.5 155.52,-44.9"/>
+<text text-anchor="middle" x="188" y="-54.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> Waiting for data </text>
+</g>
+<!-- S -->
+<g id="node6" class="node">
+<title>S</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="327.5,-38 251.5,-38 251.5,0 327.5,0 327.5,-38"/>
+<text text-anchor="middle" x="289.5" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Scheduling:</text>
+<text text-anchor="middle" x="289.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">priority, affinity,</text>
+<text text-anchor="middle" x="289.5" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">load</text>
+</g>
+<!-- W&#45;&gt;S -->
+<g id="edge5" class="edge">
+<title>W&#45;&gt;S</title>
+<path fill="none" stroke="#44576a" d="M215.45,-73.61C221.09,-64.85 228.77,-54.51 237.5,-47 239.97,-44.87 242.64,-42.86 245.42,-40.95"/>
+<polygon fill="#44576a" stroke="#44576a" points="247,-42.64 251.24,-37.21 244.55,-38.81 247,-42.64"/>
+<text text-anchor="middle" x="272.5" y="-54.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> Waiting for a CPU </text>
+</g>
+<!-- N -->
+<g id="node7" class="node">
+<title>N</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="447.5,-33 359.5,-33 359.5,-5 447.5,-5 447.5,-33"/>
+<text text-anchor="middle" x="403.5" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">RTT, loss, bit rate,</text>
+<text text-anchor="middle" x="403.5" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">send queue</text>
+</g>
+<!-- W&#45;&gt;N -->
+<g id="edge6" class="edge">
+<title>W&#45;&gt;N</title>
+<path fill="none" stroke="#44576a" d="M252.04,-80.88C269.35,-76.65 289.02,-71.24 306.5,-65 329.12,-56.92 353.65,-45.52 372.38,-36.21"/>
+<polygon fill="#44576a" stroke="#44576a" points="373.71,-38.09 378.5,-33.14 371.67,-34.02 373.71,-38.09"/>
+<text text-anchor="middle" x="379" y="-58.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> Waiting for the </text>
+<text text-anchor="middle" x="379" y="-49.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> network </text>
+</g>
+<!-- C&#45;&gt;M -->
+<g id="edge7" class="edge">
+<title>C&#45;&gt;M</title>
+<path fill="none" stroke="#44576a" d="M56.32,-38.4C66.14,-66.56 88.62,-120.3 125.5,-150.93 133.5,-157.57 143.07,-162.97 152.75,-167.31"/>
+<polygon fill="#44576a" stroke="#44576a" points="151.91,-169.42 158.78,-169.87 153.69,-165.24 151.91,-169.42"/>
+</g>
+<!-- Q&#45;&gt;M -->
+<g id="edge8" class="edge">
+<title>Q&#45;&gt;M</title>
+<path fill="none" stroke="#44576a" d="M115.29,-32.54C109.03,-36.21 103.4,-40.93 99.5,-47 95.18,-53.73 97.45,-57.27 99.5,-65 110.76,-107.49 117.31,-119.94 148.5,-150.93 154.6,-156.98 162.07,-162.25 169.58,-166.68"/>
+<polygon fill="#44576a" stroke="#44576a" points="168.52,-168.69 175.3,-169.89 170.75,-164.72 168.52,-168.69"/>
+</g>
+<!-- S&#45;&gt;M -->
+<g id="edge9" class="edge">
+<title>S&#45;&gt;M</title>
+<path fill="none" stroke="#44576a" d="M327.73,-30.96C353.28,-38.31 382.27,-46.7 382.5,-47 387.3,-53.4 386.16,-57.88 382.5,-65 355.72,-117.12 294.12,-149.94 251.17,-167.36"/>
+<polygon fill="#44576a" stroke="#44576a" points="250.17,-165.3 244.97,-169.81 251.85,-169.53 250.17,-165.3"/>
+</g>
+<!-- N&#45;&gt;M -->
+<g id="edge10" class="edge">
+<title>N&#45;&gt;M</title>
+<path fill="none" stroke="#44576a" d="M402.22,-33.11C399.74,-52.08 392.71,-87.37 373.5,-109.93 345.24,-143.11 299.08,-161.69 262.29,-171.79"/>
+<polygon fill="#44576a" stroke="#44576a" points="261.7,-169.59 256,-173.46 262.87,-173.99 261.7,-169.59"/>
+</g>
+</g>
+</svg>

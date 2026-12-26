@@ -1,0 +1,96 @@
+<svg width="691pt" height="83pt"
+ viewBox="0.00 0.00 691.20 83.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 79.6)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="101,-53 0,-53 0,-15 101,-15 101,-53"/>
+<text text-anchor="middle" x="50.5" y="-41.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Plug&#45;in</text>
+<text text-anchor="middle" x="50.5" y="-31.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">directories,</text>
+<text text-anchor="middle" x="50.5" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GST_PLUGIN_PATH</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="215,-53 120,-53 120,-15 215,-15 215,-53"/>
+<text text-anchor="middle" x="167.5" y="-41.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">gst&#45;plugin&#45;scanner:</text>
+<text text-anchor="middle" x="167.5" y="-31.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">separate</text>
+<text text-anchor="middle" x="167.5" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">process</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M101.27,-34C105.24,-34 109.25,-34 113.24,-34"/>
+<polygon fill="#44576a" stroke="#44576a" points="113.42,-36.28 119.92,-34 113.42,-31.73 113.42,-36.28"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="331,-76 268,-76 268,-38 331,-38 331,-76"/>
+<text text-anchor="middle" x="299.5" y="-64.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Registry:</text>
+<text text-anchor="middle" x="299.5" y="-54.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">factories,</text>
+<text text-anchor="middle" x="299.5" y="-44.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">ranks, caps</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M215.07,-42.24C230.23,-44.92 246.85,-47.86 261.24,-50.41"/>
+<polygon fill="#44576a" stroke="#44576a" points="260.88,-52.66 267.68,-51.55 261.68,-48.17 260.88,-52.66"/>
+<text text-anchor="middle" x="241.5" y="-61.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> loads </text>
+<text text-anchor="middle" x="241.5" y="-52.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> correctly </text>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="326.5,-22 272.5,-22 272.5,0 326.5,0 326.5,-22"/>
+<text text-anchor="middle" x="299.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Blacklist</text>
+</g>
+<!-- B&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M215.19,-17C218.15,-16.24 221.1,-15.56 224,-15 237.53,-12.37 252.69,-11.24 265.79,-10.81"/>
+<polygon fill="#44576a" stroke="#44576a" points="265.98,-13.08 272.43,-10.65 265.87,-8.53 265.98,-13.08"/>
+<text text-anchor="middle" x="241.5" y="-35.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> crash or </text>
+<text text-anchor="middle" x="241.5" y="-26.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> missing </text>
+<text text-anchor="middle" x="241.5" y="-17.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> library </text>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="518,-68 350,-68 350,-46 518,-46 518,-68"/>
+<text text-anchor="middle" x="434" y="-54.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">gst_element_factory_make(x264enc)</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M331.23,-57C335.04,-57 339.08,-57 343.26,-57"/>
+<polygon fill="#44576a" stroke="#44576a" points="343.43,-59.28 349.93,-57 343.43,-54.73 343.43,-59.28"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="611,-71 537,-71 537,-43 611,-43 611,-71"/>
+<text text-anchor="middle" x="574" y="-59.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">The library</text>
+<text text-anchor="middle" x="574" y="-49.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">is loaded now</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M518.06,-57C522.23,-57 526.33,-57 530.29,-57"/>
+<polygon fill="#44576a" stroke="#44576a" points="530.32,-59.28 536.82,-57 530.32,-54.73 530.32,-59.28"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="684,-68 630,-68 630,-46 684,-46 684,-68"/>
+<text text-anchor="middle" x="657" y="-54.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Element</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#44576a" d="M611.24,-57C615.23,-57 619.28,-57 623.23,-57"/>
+<polygon fill="#44576a" stroke="#44576a" points="623.25,-59.28 629.75,-57 623.25,-54.73 623.25,-59.28"/>
+</g>
+</g>
+</svg>

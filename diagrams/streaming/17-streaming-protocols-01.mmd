@@ -1,0 +1,15 @@
+---
+title: From the codec to the network
+---
+flowchart LR
+  V["H.264, HEVC, AV1, AAC, Opus"]:::hw --> TS["MPEG-TS"]:::kernel
+  V --> FLV[FLV]:::kernel
+  V --> RTP["RTP payload"]:::kernel
+  V --> FMP4["fragmented MP4, CMAF"]:::kernel
+  TS --> SRT["SRT, RIST, UDP"]:::net
+  FLV --> RTMP["RTMP over TCP"]:::net
+  RTP --> RTSP["RTSP session"]:::net
+  RTP --> WRTC["WebRTC: ICE, DTLS, SRTP"]:::sec
+  RTP --> PRO["ST 2110, AES67"]:::net
+  FMP4 --> HTTP["HLS, DASH over HTTP"]:::good
+  TS --> HTTP

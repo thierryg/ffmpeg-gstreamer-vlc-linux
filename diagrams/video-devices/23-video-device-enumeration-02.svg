@@ -1,0 +1,142 @@
+<svg width="321pt" height="453pt"
+ viewBox="0.00 0.00 321.10 453.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 449.6)">
+<title>G</title>
+<!-- __p1 -->
+<g id="node1" class="node">
+<title>__p1</title>
+<ellipse fill="#1b2733" stroke="black" cx="191.9" cy="-441" rx="5" ry="5"/>
+</g>
+<!-- Opened -->
+<g id="node2" class="node">
+<title>Opened</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M211.57,-395C211.57,-395 172.24,-395 172.24,-395 168.57,-395 164.9,-391.33 164.9,-387.67 164.9,-387.67 164.9,-380.33 164.9,-380.33 164.9,-376.67 168.57,-373 172.24,-373 172.24,-373 211.57,-373 211.57,-373 215.24,-373 218.9,-376.67 218.9,-380.33 218.9,-380.33 218.9,-387.67 218.9,-387.67 218.9,-391.33 215.24,-395 211.57,-395"/>
+<text text-anchor="middle" x="191.9" y="-381.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Opened</text>
+</g>
+<!-- __p1&#45;&gt;Opened -->
+<g id="edge1" class="edge">
+<title>__p1&#45;&gt;Opened</title>
+<path fill="none" stroke="#44576a" d="M191.9,-435.68C191.9,-428.55 191.9,-413.94 191.9,-402.23"/>
+<polygon fill="#44576a" stroke="#44576a" points="194.18,-401.9 191.9,-395.4 189.63,-401.9 194.18,-401.9"/>
+<text text-anchor="middle" x="201.4" y="-413.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">open</text>
+</g>
+<!-- Known -->
+<g id="node3" class="node">
+<title>Known</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M211.57,-332C211.57,-332 172.24,-332 172.24,-332 168.57,-332 164.9,-328.33 164.9,-324.67 164.9,-324.67 164.9,-317.33 164.9,-317.33 164.9,-313.67 168.57,-310 172.24,-310 172.24,-310 211.57,-310 211.57,-310 215.24,-310 218.9,-313.67 218.9,-317.33 218.9,-317.33 218.9,-324.67 218.9,-324.67 218.9,-328.33 215.24,-332 211.57,-332"/>
+<text text-anchor="middle" x="191.9" y="-318.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Known</text>
+</g>
+<!-- Opened&#45;&gt;Known -->
+<g id="edge2" class="edge">
+<title>Opened&#45;&gt;Known</title>
+<path fill="none" stroke="#44576a" d="M191.9,-372.93C191.9,-363.71 191.9,-349.89 191.9,-338.97"/>
+<polygon fill="#44576a" stroke="#44576a" points="194.18,-338.79 191.9,-332.29 189.63,-338.79 194.18,-338.79"/>
+<text text-anchor="middle" x="239.4" y="-350.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">QUERYCAP, ENUM_FMT</text>
+</g>
+<!-- Configured -->
+<g id="node4" class="node">
+<title>Configured</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M215.57,-269C215.57,-269 168.24,-269 168.24,-269 164.57,-269 160.9,-265.33 160.9,-261.67 160.9,-261.67 160.9,-254.33 160.9,-254.33 160.9,-250.67 164.57,-247 168.24,-247 168.24,-247 215.57,-247 215.57,-247 219.24,-247 222.9,-250.67 222.9,-254.33 222.9,-254.33 222.9,-261.67 222.9,-261.67 222.9,-265.33 219.24,-269 215.57,-269"/>
+<text text-anchor="middle" x="191.9" y="-255.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Configured</text>
+</g>
+<!-- Known&#45;&gt;Configured -->
+<g id="edge3" class="edge">
+<title>Known&#45;&gt;Configured</title>
+<path fill="none" stroke="#44576a" d="M191.9,-309.93C191.9,-300.71 191.9,-286.89 191.9,-275.97"/>
+<polygon fill="#44576a" stroke="#44576a" points="194.18,-275.79 191.9,-269.29 189.63,-275.79 194.18,-275.79"/>
+<text text-anchor="middle" x="223.4" y="-287.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">S_FMT, S_PARM</text>
+</g>
+<!-- Allocated -->
+<g id="node5" class="node">
+<title>Allocated</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M135.07,-206C135.07,-206 94.74,-206 94.74,-206 91.07,-206 87.4,-202.33 87.4,-198.67 87.4,-198.67 87.4,-191.33 87.4,-191.33 87.4,-187.67 91.07,-184 94.74,-184 94.74,-184 135.07,-184 135.07,-184 138.74,-184 142.4,-187.67 142.4,-191.33 142.4,-191.33 142.4,-198.67 142.4,-198.67 142.4,-202.33 138.74,-206 135.07,-206"/>
+<text text-anchor="middle" x="114.9" y="-192.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Allocated</text>
+</g>
+<!-- Configured&#45;&gt;Allocated -->
+<g id="edge4" class="edge">
+<title>Configured&#45;&gt;Allocated</title>
+<path fill="none" stroke="#44576a" d="M163.8,-246.94C154.89,-242.88 145.42,-237.58 137.9,-231 131.87,-225.72 126.77,-218.5 122.92,-211.98"/>
+<polygon fill="#44576a" stroke="#44576a" points="124.89,-210.85 119.73,-206.28 120.91,-213.06 124.89,-210.85"/>
+<text text-anchor="middle" x="157.9" y="-224.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">REQBUFS</text>
+</g>
+<!-- Busy -->
+<g id="node6" class="node">
+<title>Busy</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M276.57,-206C276.57,-206 237.24,-206 237.24,-206 233.57,-206 229.9,-202.33 229.9,-198.67 229.9,-198.67 229.9,-191.33 229.9,-191.33 229.9,-187.67 233.57,-184 237.24,-184 237.24,-184 276.57,-184 276.57,-184 280.24,-184 283.9,-187.67 283.9,-191.33 283.9,-191.33 283.9,-198.67 283.9,-198.67 283.9,-202.33 280.24,-206 276.57,-206"/>
+<text text-anchor="middle" x="256.9" y="-192.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Busy</text>
+</g>
+<!-- Configured&#45;&gt;Busy -->
+<g id="edge5" class="edge">
+<title>Configured&#45;&gt;Busy</title>
+<path fill="none" stroke="#44576a" d="M187.82,-246.92C185.5,-239.4 183.92,-229.23 188.9,-222 196.71,-210.65 210.2,-204.25 223.11,-200.65"/>
+<polygon fill="#44576a" stroke="#44576a" points="224.02,-202.77 229.78,-199 222.93,-198.35 224.02,-202.77"/>
+<text text-anchor="middle" x="230.9" y="-224.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">EBUSY, another owner</text>
+</g>
+<!-- Streaming -->
+<g id="node7" class="node">
+<title>Streaming</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M78.07,-143C78.07,-143 33.74,-143 33.74,-143 30.07,-143 26.4,-139.33 26.4,-135.67 26.4,-135.67 26.4,-128.33 26.4,-128.33 26.4,-124.67 30.07,-121 33.74,-121 33.74,-121 78.07,-121 78.07,-121 81.74,-121 85.4,-124.67 85.4,-128.33 85.4,-128.33 85.4,-135.67 85.4,-135.67 85.4,-139.33 81.74,-143 78.07,-143"/>
+<text text-anchor="middle" x="55.9" y="-129.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Streaming</text>
+</g>
+<!-- Allocated&#45;&gt;Streaming -->
+<g id="edge7" class="edge">
+<title>Allocated&#45;&gt;Streaming</title>
+<path fill="none" stroke="#44576a" d="M87.2,-191.46C57.51,-188.1 13.24,-181.01 2.9,-168 -5.32,-157.65 5.78,-149.32 19.91,-143.39"/>
+<polygon fill="#44576a" stroke="#44576a" points="20.86,-145.46 26.1,-140.99 19.22,-141.21 20.86,-145.46"/>
+<text text-anchor="middle" x="38.9" y="-161.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">QBUF, STREAMON</text>
+</g>
+<!-- NoBandwidth -->
+<g id="node8" class="node">
+<title>NoBandwidth</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M231.57,-143C231.57,-143 174.24,-143 174.24,-143 170.57,-143 166.9,-139.33 166.9,-135.67 166.9,-135.67 166.9,-128.33 166.9,-128.33 166.9,-124.67 170.57,-121 174.24,-121 174.24,-121 231.57,-121 231.57,-121 235.24,-121 238.9,-124.67 238.9,-128.33 238.9,-128.33 238.9,-135.67 238.9,-135.67 238.9,-139.33 235.24,-143 231.57,-143"/>
+<text text-anchor="middle" x="202.9" y="-129.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">NoBandwidth</text>
+</g>
+<!-- Allocated&#45;&gt;NoBandwidth -->
+<g id="edge8" class="edge">
+<title>Allocated&#45;&gt;NoBandwidth</title>
+<path fill="none" stroke="#44576a" d="M129.43,-183.93C143.96,-173.86 166.4,-158.3 182.67,-147.03"/>
+<polygon fill="#44576a" stroke="#44576a" points="184.3,-148.66 188.35,-143.09 181.71,-144.92 184.3,-148.66"/>
+<text text-anchor="middle" x="215.4" y="-161.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">ENOSPC, USB schedule full</text>
+</g>
+<!-- Busy&#45;&gt;Configured -->
+<g id="edge6" class="edge">
+<title>Busy&#45;&gt;Configured</title>
+<path fill="none" stroke="#44576a" d="M269.09,-206.19C276.2,-213.39 282.73,-223.12 276.9,-231 266.05,-245.68 247.07,-252.34 229.8,-255.26"/>
+<polygon fill="#44576a" stroke="#44576a" points="229.15,-253.06 223.04,-256.24 229.8,-257.56 229.15,-253.06"/>
+<text text-anchor="middle" x="296.4" y="-224.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">retry later</text>
+</g>
+<!-- Streaming&#45;&gt;Allocated -->
+<g id="edge9" class="edge">
+<title>Streaming&#45;&gt;Allocated</title>
+<path fill="none" stroke="#44576a" d="M65.86,-143.29C75.35,-153.11 89.77,-168.01 100.51,-179.12"/>
+<polygon fill="#44576a" stroke="#44576a" points="99.01,-180.84 105.16,-183.93 102.28,-177.67 99.01,-180.84"/>
+<text text-anchor="middle" x="115.4" y="-161.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">STREAMOFF</text>
+</g>
+<!-- Gone -->
+<g id="node9" class="node">
+<title>Gone</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M75.57,-80C75.57,-80 36.24,-80 36.24,-80 32.57,-80 28.9,-76.33 28.9,-72.67 28.9,-72.67 28.9,-65.33 28.9,-65.33 28.9,-61.67 32.57,-58 36.24,-58 36.24,-58 75.57,-58 75.57,-58 79.24,-58 82.9,-61.67 82.9,-65.33 82.9,-65.33 82.9,-72.67 82.9,-72.67 82.9,-76.33 79.24,-80 75.57,-80"/>
+<text text-anchor="middle" x="55.9" y="-66.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Gone</text>
+</g>
+<!-- Streaming&#45;&gt;Gone -->
+<g id="edge10" class="edge">
+<title>Streaming&#45;&gt;Gone</title>
+<path fill="none" stroke="#44576a" d="M55.9,-120.93C55.9,-111.71 55.9,-97.89 55.9,-86.97"/>
+<polygon fill="#44576a" stroke="#44576a" points="58.18,-86.79 55.9,-80.29 53.63,-86.79 58.18,-86.79"/>
+<text text-anchor="middle" x="93.9" y="-98.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">ENODEV, unplugged</text>
+</g>
+<!-- __p2 -->
+<g id="node10" class="node">
+<title>__p2</title>
+<ellipse fill="#1b2733" stroke="black" cx="55.9" cy="-8.5" rx="4.5" ry="4.5"/>
+<ellipse fill="none" stroke="black" cx="55.9" cy="-8.5" rx="8.5" ry="8.5"/>
+</g>
+<!-- Gone&#45;&gt;__p2 -->
+<g id="edge11" class="edge">
+<title>Gone&#45;&gt;__p2</title>
+<path fill="none" stroke="#44576a" d="M55.9,-57.81C55.9,-48.45 55.9,-34.47 55.9,-23.96"/>
+<polygon fill="#44576a" stroke="#44576a" points="58.18,-23.83 55.9,-17.33 53.63,-23.83 58.18,-23.83"/>
+<text text-anchor="middle" x="65.4" y="-35.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">close</text>
+</g>
+</g>
+</svg>

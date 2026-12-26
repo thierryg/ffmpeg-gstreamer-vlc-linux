@@ -1,0 +1,12 @@
+---
+title: Life of the memory of one packet
+---
+sequenceDiagram
+  participant B as AVBuffer
+  participant P as Your AVPacket
+  participant D as Decoder
+  P->>B: av_read_frame: count = 1
+  D->>B: avcodec_send_packet: count = 2
+  P->>B: av_packet_unref: count = 1
+  Note over D,B: the packet structure is free for the next read
+  D->>B: decoding finished: count = 0, memory returned to the pool

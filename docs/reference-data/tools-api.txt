@@ -1,0 +1,10 @@
+| Function | Purpose |
+|---|---|
+| `mpv_create`, `mpv_initialize` | Create a libmpv player; set the options between the two |
+| `mpv_command`, `mpv_wait_event` | Send a command; receive every notification |
+| `mpv_get_property_string` | Read a property, such as `hwdec-current` |
+| `ma_context_get_devices` | List the audio devices with miniaudio |
+| `ma_device_init`, `ma_device_start` | Open a device and start its real-time callback |
+| `RTCPeerConnection.createOffer`, `setLocalDescription` | Start a WebRTC negotiation (browser, aiortc, Pion) |
+| `RTCPeerConnection.getStats` | Statistics of a call |
+| `TrackLocalStaticRTP.WriteRTP` (Pion) | Forward a packet to all the subscribers of a track |

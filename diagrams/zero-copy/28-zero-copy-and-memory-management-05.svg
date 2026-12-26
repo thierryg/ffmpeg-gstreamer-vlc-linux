@@ -1,0 +1,79 @@
+<svg width="413pt" height="199pt"
+ viewBox="0.00 0.00 413.20 199.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 195.6)">
+<title>G</title>
+<g id="clust1" class="cluster">
+<title>cluster_1</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M20,-8C20,-8 198,-8 198,-8 204,-8 210,-14 210,-20 210,-20 210,-172 210,-172 210,-178 204,-184 198,-184 198,-184 20,-184 20,-184 14,-184 8,-178 8,-172 8,-172 8,-20 8,-20 8,-14 14,-8 20,-8"/>
+<text text-anchor="middle" x="109" y="-172.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">Implicit: the fence travels inside the DMA&#45;BUF</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_2</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M230,-8C230,-8 386,-8 386,-8 392,-8 398,-14 398,-20 398,-20 398,-172 398,-172 398,-178 392,-184 386,-184 386,-184 230,-184 230,-184 224,-184 218,-178 218,-172 218,-172 218,-20 218,-20 218,-14 224,-8 230,-8"/>
+<text text-anchor="middle" x="308" y="-172.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">Explicit: the application carries the fence</text>
+</g>
+<!-- A1 -->
+<g id="node1" class="node">
+<title>A1</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="132.5,-157 55.5,-157 55.5,-135 132.5,-135 132.5,-157"/>
+<text text-anchor="middle" x="94" y="-143.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GPU job writes</text>
+</g>
+<!-- B1 -->
+<g id="node2" class="node">
+<title>B1</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="160.5,-98 27.5,-98 27.5,-76 160.5,-76 160.5,-98"/>
+<text text-anchor="middle" x="94" y="-84.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">DMA&#45;BUF reservation object</text>
+</g>
+<!-- A1&#45;&gt;B1 -->
+<g id="edge1" class="edge">
+<title>A1&#45;&gt;B1</title>
+<path fill="none" stroke="#44576a" d="M94,-134.81C94,-126.46 94,-114.48 94,-104.72"/>
+<polygon fill="#44576a" stroke="#44576a" points="96.28,-104.6 94,-98.1 91.73,-104.6 96.28,-104.6"/>
+<text text-anchor="middle" x="137.5" y="-114.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> the driver adds a fence </text>
+</g>
+<!-- C1 -->
+<g id="node3" class="node">
+<title>C1</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="149,-39 39,-39 39,-17 149,-17 149,-39"/>
+<text text-anchor="middle" x="94" y="-25.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Display or codec reads</text>
+</g>
+<!-- B1&#45;&gt;C1 -->
+<g id="edge2" class="edge">
+<title>B1&#45;&gt;C1</title>
+<path fill="none" stroke="#44576a" d="M94,-75.81C94,-67.46 94,-55.48 94,-45.72"/>
+<polygon fill="#44576a" stroke="#44576a" points="96.28,-45.6 94,-39.1 91.73,-45.6 96.28,-45.6"/>
+<text text-anchor="middle" x="142.5" y="-55.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> the importer waits by itself </text>
+</g>
+<!-- A2 -->
+<g id="node4" class="node">
+<title>A2</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="337.5,-157 260.5,-157 260.5,-135 337.5,-135 337.5,-157"/>
+<text text-anchor="middle" x="299" y="-143.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GPU job writes</text>
+</g>
+<!-- F2 -->
+<g id="node5" class="node">
+<title>F2</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="358.5,-98 239.5,-98 239.5,-76 358.5,-76 358.5,-98"/>
+<text text-anchor="middle" x="299" y="-84.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Sync file or timeline point</text>
+</g>
+<!-- A2&#45;&gt;F2 -->
+<g id="edge3" class="edge">
+<title>A2&#45;&gt;F2</title>
+<path fill="none" stroke="#44576a" d="M299,-134.81C299,-126.46 299,-114.48 299,-104.72"/>
+<polygon fill="#44576a" stroke="#44576a" points="301.28,-104.6 299,-98.1 296.73,-104.6 301.28,-104.6"/>
+</g>
+<!-- C2 -->
+<g id="node6" class="node">
+<title>C2</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="354,-39 244,-39 244,-17 354,-17 354,-39"/>
+<text text-anchor="middle" x="299" y="-25.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Display or codec reads</text>
+</g>
+<!-- F2&#45;&gt;C2 -->
+<g id="edge4" class="edge">
+<title>F2&#45;&gt;C2</title>
+<path fill="none" stroke="#44576a" d="M299,-75.81C299,-67.46 299,-55.48 299,-45.72"/>
+<polygon fill="#44576a" stroke="#44576a" points="301.28,-45.6 299,-39.1 296.73,-45.6 301.28,-45.6"/>
+<text text-anchor="middle" x="337.5" y="-55.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> given with the buffer </text>
+</g>
+</g>
+</svg>

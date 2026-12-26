@@ -1,0 +1,15 @@
+---
+title: The user replaces a headset during a call
+---
+sequenceDiagram
+  participant A as Call application
+  participant W as WirePlumber
+  participant P as PipeWire
+  P-->>W: headset A leaves
+  W->>P: default = speakers, move the stream
+  Note over A: The echo canceller must restart: the path has changed
+  P-->>W: headset B arrives
+  W->>W: priority, or choice stored by the user
+  W->>P: default = headset B, move the stream
+  P-->>A: param_changed: other rate, latency, or channels
+  A->>A: accept the new format, reset the canceller

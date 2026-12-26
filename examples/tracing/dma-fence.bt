@@ -1,0 +1,8 @@
+#!/usr/bin/env bpftrace
+// dma-fence.bt: how long programs wait for the GPU or for another device.
+tracepoint:dma_fence:dma_fence_wait_start { @t[tid] = nsecs; @n[tid] = str(args.driver); }
+
+tracepoint:dma_fence:dma_fence_wait_end /@t[tid]/ {
+    @wait_us[comm, @n[tid]] = hist((nsecs - @t[tid]) / 1000);
+    delete(@t, tid); delete(@n, tid);
+}

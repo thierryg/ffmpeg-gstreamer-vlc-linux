@@ -1,0 +1,12 @@
+---
+title: A well-controlled ffmpeg subprocess
+---
+sequenceDiagram
+  participant A as Application
+  participant F as ffmpeg process
+  A->>F: argument list, never a shell string
+  A->>F: stdin closed, -nostdin
+  F-->>A: -progress pipe:1, key=value lines
+  F-->>A: stderr, kept for the error report
+  A->>F: SIGINT on cancel, SIGKILL after 10 s
+  F-->>A: exit status 0 = success

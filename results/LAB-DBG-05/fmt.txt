@@ -1,0 +1,1 @@
+width=1000 height=700 pixelformat=v4l2_fourcc('N' => width=1280 height=720 pixelformat=v4l2_fourcc('N' = 0 

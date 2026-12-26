@@ -1,0 +1,13 @@
+group,name,streams,fps,ms_per_frame,cpu_ms_per_frame,cpu_cores,rss_mib,gpu_render_pct,gpu_video_pct,spread_pct,nv_enc,nv_dec,nv_sm,nv_watt,nv_mem_mib
+streams,"VA-API, zero-copy",1,245.78,4.07,1.95,0.48,141.21,42.49,76.45,8.3,,,,,
+streams,"VA-API, zero-copy",2,435.51,2.3,1.92,0.84,282.62,75.97,135.56,16.8,,,,,
+streams,"VA-API, zero-copy",4,423.51,2.36,2.04,0.86,565.41,74.47,132.61,11.8,,,,,
+streams,"VA-API, zero-copy",8,439.19,2.28,2.09,0.95,1131.78,81.01,142.11,13.9,,,,,
+streams,"NVIDIA, zero-copy",1,294.21,3.4,1.17,0.34,349.7,,,2.5,47.4,28.2,5.7,20.8,291.1
+streams,"NVIDIA, zero-copy",2,300.18,3.33,1.46,0.42,698.86,,,10.7,74.4,59.5,10.0,22.5,565.1
+streams,"NVIDIA, zero-copy",4,309.3,3.23,1.64,0.51,1398.64,,,0.4,79.4,51.8,11.2,23.4,1245.4
+streams,"NVIDIA, zero-copy",8,318.21,3.14,1.81,0.57,2792.96,,,2.0,87.2,47.9,10.4,24.2,2353.4
+streams,CPU only,1,122.04,8.19,62.89,7.68,849.23,,,13.1,,,,,
+streams,CPU only,2,143.83,6.95,73.77,10.53,1676.93,,,5.5,,,,,
+streams,CPU only,4,176.0,5.68,71.87,12.6,3380.18,,,4.4,,,,,
+streams,CPU only,8,158.35,6.32,72.95,11.55,6674.07,,,18.6,,,,,

@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1",
+ "frames": 300,
+ "size": "1920x1080",
+ "loop": 4,
+ "repeat": 3,
+ "load_before": 36.0068359375,
+ "rows": [
+  {
+   "group": "filter",
+   "name": "scale 720p CPU bicubic",
+   "streams": 1,
+   "fps": 468.91,
+   "ms_per_frame": 2.13,
+   "cpu_ms_per_frame": 7.68,
+   "cpu_cores": 3.48,
+   "rss_mib": 119.37,
+   "spread_pct": 26.1
+  },
+  {
+   "group": "filter",
+   "name": "scale 720p VA-API, with transfers",
+   "streams": 1,
+   "fps": 176.16,
+   "ms_per_frame": 5.68,
+   "cpu_ms_per_frame": 5.74,
+   "cpu_cores": 1.01,
+   "rss_mib": 136.62,
+   "gpu_render_pct": 2.96,
+   "spread_pct": 15.8
+  },
+  {
+   "group": "filter",
+   "name": "scale 720p VA-API, inside GPU chain",
+   "streams": 1,
+   "fps": 689.47,
+   "ms_per_frame": 1.45,
+   "cpu_ms_per_frame": 0.86,
+   "cpu_cores": 0.59,
+   "rss_mib": 146.13,
+   "gpu_render_pct": 11.42,
+   "gpu_video_pct": 86.62,
+   "spread_pct": 10.6
+  },
+  {
+   "group": "filter",
+   "name": "scale 720p CUDA, inside GPU chain",
+   "streams": 1,
+   "fps": 518.08,
+   "ms_per_frame": 1.93,
+   "cpu_ms_per_frame": 0.6,
+   "cpu_cores": 0.31,
+   "rss_mib": 253.42,
+   "nv_enc": 0.0,
+   "nv_dec": 59.1,
+   "nv_sm": 13.7,
+   "nv_watt": 21.5,
+   "nv_mem_mib": 645.7,
+   "spread_pct": 73.9
+  }
+ ]
+}

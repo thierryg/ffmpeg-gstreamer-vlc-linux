@@ -1,0 +1,10 @@
+---
+title: With copies and without copies
+---
+flowchart LR
+  subgraph BAD["Two copies per frame"]
+    A1[Decode GPU]:::hw --> A2[hwdownload]:::bad --> A3[scale CPU]:::user --> A4[hwupload]:::bad --> A5[Encode GPU]:::hw
+  end
+  subgraph GOOD["No copy"]
+    B1[Decode GPU]:::hw --> B2[scale_vaapi]:::hw --> B3[Encode GPU]:::hw
+  end

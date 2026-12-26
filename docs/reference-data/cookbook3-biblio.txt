@@ -1,0 +1,8 @@
+gosrt: SRT in pure Go, datarhei, https://github.com/datarhei/gosrt
+srt-rs (srt-tokio): SRT in pure Rust, https://github.com/russelltg/srt-rs
+libdatachannel: WebRTC in C++, P.-L. Ageneau, https://github.com/paullouisageneau/libdatachannel
+werift: WebRTC in TypeScript, https://github.com/shinyoshiaki/werift-webrtc
+koffi: C function interface for Node.js, https://koffi.dev/
+webrtc-rs: WebRTC in Rust, https://github.com/webrtc-rs/webrtc
+RFC 5761: Multiplexing RTP Data and Control Packets on a Single Port, IETF, https://www.rfc-editor.org/rfc/rfc5761
+RFC 5905: Network Time Protocol Version 4, IETF, https://www.rfc-editor.org/rfc/rfc5905

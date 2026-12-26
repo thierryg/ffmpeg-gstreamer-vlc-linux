@@ -1,0 +1,46 @@
+/:  Bus 001.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/1p, 480M
+/:  Bus 002.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/2p, 20000M/x2
+    |__ Port 002: Dev 021, If 0, Class=Hub, Driver=hub/4p, 5000M
+        |__ Port 001: Dev 022, If 0, Class=Hub, Driver=hub/4p, 5000M
+            |__ Port 002: Dev 024, If 0, Class=Hub, Driver=hub/4p, 5000M
+                |__ Port 003: Dev 026, If 0, Class=Hub, Driver=hub/4p, 5000M
+                |__ Port 004: Dev 027, If 0, Class=Hub, Driver=hub/4p, 5000M
+                    |__ Port 004: Dev 028, If 0, Class=Mass Storage, Driver=uas, 5000M
+        |__ Port 002: Dev 023, If 0, Class=Mass Storage, Driver=usb-storage, 5000M
+        |__ Port 003: Dev 025, If 0, Class=Vendor Specific Class, Driver=r8152, 5000M
+/:  Bus 003.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/12p, 480M
+    |__ Port 002: Dev 038, If 0, Class=Hub, Driver=hub/5p, 480M
+        |__ Port 001: Dev 039, If 0, Class=Hub, Driver=hub/4p, 480M
+            |__ Port 001: Dev 041, If 0, Class=Hub, Driver=hub/4p, 480M
+                |__ Port 002: Dev 044, If 0, Class=Human Interface Device, Driver=usbhid, 1.5M
+                |__ Port 002: Dev 044, If 1, Class=Human Interface Device, Driver=usbhid, 1.5M
+                |__ Port 003: Dev 046, If 0, Class=Human Interface Device, Driver=usbhid, 1.5M
+                |__ Port 004: Dev 048, If 0, Class=Audio, Driver=snd-usb-audio, 12M
+                |__ Port 004: Dev 048, If 1, Class=Audio, Driver=snd-usb-audio, 12M
+                |__ Port 004: Dev 048, If 2, Class=Audio, Driver=snd-usb-audio, 12M
+                |__ Port 004: Dev 048, If 3, Class=Human Interface Device, Driver=usbhid, 12M
+            |__ Port 002: Dev 043, If 0, Class=Hub, Driver=hub/5p, 480M
+                |__ Port 003: Dev 047, If 0, Class=Hub, Driver=hub/4p, 480M
+                |__ Port 004: Dev 049, If 0, Class=Hub, Driver=hub/5p, 480M
+                    |__ Port 005: Dev 051, If 0, Class=Billboard, Driver=[none], 480M
+                |__ Port 005: Dev 050, If 0, Class=Billboard, Driver=[none], 480M
+            |__ Port 003: Dev 045, If 0, Class=Audio, Driver=snd-usb-audio, 12M
+            |__ Port 003: Dev 045, If 1, Class=Audio, Driver=snd-usb-audio, 12M
+            |__ Port 003: Dev 045, If 2, Class=Audio, Driver=snd-usb-audio, 12M
+            |__ Port 003: Dev 045, If 3, Class=Human Interface Device, Driver=usbhid, 12M
+        |__ Port 004: Dev 042, If 0, Class=Video, Driver=uvcvideo, 480M
+        |__ Port 004: Dev 042, If 1, Class=Video, Driver=uvcvideo, 480M
+        |__ Port 004: Dev 042, If 2, Class=Audio, Driver=snd-usb-audio, 480M
+        |__ Port 004: Dev 042, If 3, Class=Audio, Driver=snd-usb-audio, 480M
+        |__ Port 005: Dev 052, If 0, Class=Billboard, Driver=[none], 480M
+    |__ Port 003: Dev 021, If 0, Class=Human Interface Device, Driver=usbhid, 12M
+    |__ Port 003: Dev 021, If 1, Class=Human Interface Device, Driver=usbhid, 12M
+    |__ Port 003: Dev 021, If 2, Class=Chip/SmartCard, Driver=usbfs, 12M
+    |__ Port 006: Dev 004, If 0, Class=Video, Driver=uvcvideo, 480M
+    |__ Port 006: Dev 004, If 1, Class=Video, Driver=uvcvideo, 480M
+    |__ Port 006: Dev 004, If 2, Class=Application Specific Interface, Driver=[none], 480M
+    |__ Port 008: Dev 006, If 0, Class=Application Specific Interface, Driver=[none], 480M
+    |__ Port 008: Dev 006, If 1, Class=Chip/SmartCard, Driver=usbfs, 480M
+    |__ Port 010: Dev 009, If 0, Class=Wireless, Driver=btusb, 12M
+    |__ Port 010: Dev 009, If 1, Class=Wireless, Driver=btusb, 12M
+/:  Bus 004.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/4p, 10000M

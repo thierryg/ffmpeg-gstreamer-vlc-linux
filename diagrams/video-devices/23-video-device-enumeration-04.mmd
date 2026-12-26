@@ -1,0 +1,31 @@
+---
+title: Objects of the libcamera API
+---
+classDiagram
+  class CameraManager {
+    start, cameras, cameraAdded
+  }
+  class Camera {
+    acquire, configure, start, queueRequest
+  }
+  class CameraConfiguration {
+    validate
+  }
+  class StreamConfiguration {
+    pixelFormat, size, bufferCount
+  }
+  class Request {
+    controls, metadata, status
+  }
+  class FrameBuffer {
+    planes with DMA-BUF descriptors
+  }
+  class FrameBufferAllocator {
+    allocate
+  }
+  CameraManager --> Camera : lists
+  Camera --> CameraConfiguration : generates
+  CameraConfiguration --> StreamConfiguration : one per stream
+  Camera --> Request : creates
+  Request --> FrameBuffer : one per stream
+  FrameBufferAllocator --> FrameBuffer : owns

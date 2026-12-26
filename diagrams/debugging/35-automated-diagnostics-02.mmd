@@ -1,0 +1,21 @@
+---
+title: One run of mmdiag
+---
+sequenceDiagram
+  participant C as cli
+  participant K as collect
+  participant R as Runner
+  participant A as analyze
+  participant N as anonymize
+  participant O as output
+  C->>K: mode
+  loop each collector
+    K->>K: read sysfs and /proc
+    K->>R: run command, with a timeout
+    R-->>K: text, or empty with a status
+  end
+  K-->>A: facts
+  A->>A: rules give findings
+  A-->>N: report
+  N-->>O: without names, serial numbers, addresses
+  O-->>C: JSON, YAML, Markdown, HTML, CSV, SVG

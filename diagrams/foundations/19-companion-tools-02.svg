@@ -1,0 +1,96 @@
+<svg width="630pt" height="53pt"
+ viewBox="0.00 0.00 630.20 53.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 49.6)">
+<title>G</title>
+<!-- MIC -->
+<g id="node1" class="node">
+<title>MIC</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="294,-22 229,-22 229,0 294,0 294,-22"/>
+<text text-anchor="middle" x="261.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Microphone</text>
+</g>
+<!-- AEC -->
+<g id="node2" class="node">
+<title>AEC</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="385,-41 313,-41 313,-13 385,-13 385,-41"/>
+<text text-anchor="middle" x="349" y="-29.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">AEC: subtract</text>
+<text text-anchor="middle" x="349" y="-19.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">the echo</text>
+</g>
+<!-- MIC&#45;&gt;AEC -->
+<g id="edge1" class="edge">
+<title>MIC&#45;&gt;AEC</title>
+<path fill="none" stroke="#44576a" d="M294.34,-16.96C298.33,-17.7 302.45,-18.48 306.56,-19.24"/>
+<polygon fill="#44576a" stroke="#44576a" points="306.17,-21.49 312.98,-20.45 307.01,-17.01 306.17,-21.49"/>
+</g>
+<!-- NS -->
+<g id="node5" class="node">
+<title>NS</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="466,-41 404,-41 404,-13 466,-13 466,-41"/>
+<text text-anchor="middle" x="435" y="-29.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">NS: reduce</text>
+<text text-anchor="middle" x="435" y="-19.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">the noise</text>
+</g>
+<!-- AEC&#45;&gt;NS -->
+<g id="edge5" class="edge">
+<title>AEC&#45;&gt;NS</title>
+<path fill="none" stroke="#44576a" d="M385.14,-27C389.11,-27 393.17,-27 397.17,-27"/>
+<polygon fill="#44576a" stroke="#44576a" points="397.3,-29.28 403.8,-27 397.3,-24.73 397.3,-29.28"/>
+</g>
+<!-- FAR -->
+<g id="node3" class="node">
+<title>FAR</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="68,-46 0,-46 0,-8 68,-8 68,-46"/>
+<text text-anchor="middle" x="34" y="-34.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Far voice,</text>
+<text text-anchor="middle" x="34" y="-24.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">sent to the</text>
+<text text-anchor="middle" x="34" y="-14.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">loudspeaker</text>
+</g>
+<!-- FAR&#45;&gt;AEC -->
+<g id="edge2" class="edge">
+<title>FAR&#45;&gt;AEC</title>
+<path fill="none" stroke="#44576a" d="M68,-29.58C71.04,-29.75 74.08,-29.9 77,-30 77.44,-30.02 77.56,-30 78,-30 178.45,-29.78 203.59,-31.5 304,-29 304.73,-28.98 305.46,-28.96 306.2,-28.94"/>
+<polygon fill="#44576a" stroke="#44576a" points="306.52,-31.21 312.94,-28.72 306.37,-26.66 306.52,-31.21"/>
+</g>
+<!-- SPK -->
+<g id="node4" class="node">
+<title>SPK</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="158,-22 87,-22 87,0 158,0 158,-22"/>
+<text text-anchor="middle" x="122.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Loudspeaker</text>
+</g>
+<!-- FAR&#45;&gt;SPK -->
+<g id="edge3" class="edge">
+<title>FAR&#45;&gt;SPK</title>
+<path fill="none" stroke="#44576a" d="M68.2,-20.86C72.2,-20.12 76.32,-19.36 80.42,-18.6"/>
+<polygon fill="#44576a" stroke="#44576a" points="80.84,-20.84 86.82,-17.42 80.01,-16.36 80.84,-20.84"/>
+</g>
+<!-- SPK&#45;&gt;MIC -->
+<g id="edge4" class="edge">
+<title>SPK&#45;&gt;MIC</title>
+<path fill="none" stroke="#44576a" stroke-dasharray="5,2" d="M158.07,-11C177.58,-11 202.01,-11 222.12,-11"/>
+<polygon fill="#44576a" stroke="#44576a" points="222.26,-13.28 228.76,-11 222.26,-8.73 222.26,-13.28"/>
+<text text-anchor="middle" x="193.5" y="-13.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> acoustic echo </text>
+</g>
+<!-- AGC -->
+<g id="node6" class="node">
+<title>AGC</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="550,-41 485,-41 485,-13 550,-13 550,-41"/>
+<text text-anchor="middle" x="517.5" y="-29.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">AGC: adjust</text>
+<text text-anchor="middle" x="517.5" y="-19.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">the level</text>
+</g>
+<!-- NS&#45;&gt;AGC -->
+<g id="edge6" class="edge">
+<title>NS&#45;&gt;AGC</title>
+<path fill="none" stroke="#44576a" d="M466.43,-27C470.31,-27 474.32,-27 478.3,-27"/>
+<polygon fill="#44576a" stroke="#44576a" points="478.45,-29.28 484.95,-27 478.45,-24.73 478.45,-29.28"/>
+</g>
+<!-- ENC -->
+<g id="node7" class="node">
+<title>ENC</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="623,-38 569,-38 569,-16 623,-16 623,-38"/>
+<text text-anchor="middle" x="596" y="-24.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Encoder</text>
+</g>
+<!-- AGC&#45;&gt;ENC -->
+<g id="edge7" class="edge">
+<title>AGC&#45;&gt;ENC</title>
+<path fill="none" stroke="#44576a" d="M550.06,-27C554.06,-27 558.17,-27 562.2,-27"/>
+<polygon fill="#44576a" stroke="#44576a" points="562.37,-29.28 568.87,-27 562.37,-24.73 562.37,-29.28"/>
+</g>
+</g>
+</svg>

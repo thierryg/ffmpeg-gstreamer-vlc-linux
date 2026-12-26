@@ -1,0 +1,90 @@
+<svg width="603pt" height="45pt"
+ viewBox="0.00 0.00 603.20 45.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 41.6)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="69,-30 0,-30 0,-8 69,-8 69,-30"/>
+<text text-anchor="middle" x="34.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Encoder of A</text>
+</g>
+<!-- S1 -->
+<g id="node2" class="node">
+<title>S1</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="163,-33 86,-33 86,-5 163,-5 163,-33"/>
+<text text-anchor="middle" x="124.5" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">SFrame: group</text>
+<text text-anchor="middle" x="124.5" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">key</text>
+</g>
+<!-- A&#45;&gt;S1 -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;S1</title>
+<path fill="none" stroke="#44576a" d="M69.02,-19C72.39,-19 75.86,-19 79.32,-19"/>
+<polygon fill="#44576a" stroke="#44576a" points="79.46,-21.28 85.96,-19 79.46,-16.73 79.46,-21.28"/>
+</g>
+<!-- R1 -->
+<g id="node3" class="node">
+<title>R1</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="248,-33 180,-33 180,-5 248,-5 248,-33"/>
+<text text-anchor="middle" x="214" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">SRTP: key of</text>
+<text text-anchor="middle" x="214" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">A and SFU</text>
+</g>
+<!-- S1&#45;&gt;R1 -->
+<g id="edge2" class="edge">
+<title>S1&#45;&gt;R1</title>
+<path fill="none" stroke="#44576a" d="M163.12,-19C166.42,-19 169.76,-19 173.08,-19"/>
+<polygon fill="#44576a" stroke="#44576a" points="173.33,-21.28 179.83,-19 173.33,-16.73 173.33,-21.28"/>
+</g>
+<!-- F -->
+<g id="node4" class="node">
+<title>F</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="330,-38 265,-38 265,0 330,0 330,-38"/>
+<text text-anchor="middle" x="297.5" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">SFU: reads</text>
+<text text-anchor="middle" x="297.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">the headers</text>
+<text text-anchor="middle" x="297.5" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">only</text>
+</g>
+<!-- R1&#45;&gt;F -->
+<g id="edge3" class="edge">
+<title>R1&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M248.15,-19C251.53,-19 254.99,-19 258.42,-19"/>
+<polygon fill="#44576a" stroke="#44576a" points="258.46,-21.28 264.96,-19 258.46,-16.73 258.46,-21.28"/>
+</g>
+<!-- R2 -->
+<g id="node5" class="node">
+<title>R2</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="415,-33 347,-33 347,-5 415,-5 415,-33"/>
+<text text-anchor="middle" x="381" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">SRTP: key of</text>
+<text text-anchor="middle" x="381" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">SFU and B</text>
+</g>
+<!-- F&#45;&gt;R2 -->
+<g id="edge4" class="edge">
+<title>F&#45;&gt;R2</title>
+<path fill="none" stroke="#44576a" d="M330.24,-19C333.48,-19 336.8,-19 340.11,-19"/>
+<polygon fill="#44576a" stroke="#44576a" points="340.36,-21.28 346.86,-19 340.36,-16.73 340.36,-21.28"/>
+</g>
+<!-- S2 -->
+<g id="node6" class="node">
+<title>S2</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="509,-33 432,-33 432,-5 509,-5 509,-33"/>
+<text text-anchor="middle" x="470.5" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">SFrame: group</text>
+<text text-anchor="middle" x="470.5" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">key</text>
+</g>
+<!-- R2&#45;&gt;S2 -->
+<g id="edge5" class="edge">
+<title>R2&#45;&gt;S2</title>
+<path fill="none" stroke="#44576a" d="M415.08,-19C418.44,-19 421.89,-19 425.35,-19"/>
+<polygon fill="#44576a" stroke="#44576a" points="425.47,-21.28 431.97,-19 425.47,-16.73 425.47,-21.28"/>
+</g>
+<!-- D -->
+<g id="node7" class="node">
+<title>D</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="596,-30 526,-30 526,-8 596,-8 596,-30"/>
+<text text-anchor="middle" x="561" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Decoder of B</text>
+</g>
+<!-- S2&#45;&gt;D -->
+<g id="edge6" class="edge">
+<title>S2&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M509.03,-19C512.42,-19 515.86,-19 519.27,-19"/>
+<polygon fill="#44576a" stroke="#44576a" points="519.28,-21.28 525.78,-19 519.28,-16.73 519.28,-21.28"/>
+</g>
+</g>
+</svg>

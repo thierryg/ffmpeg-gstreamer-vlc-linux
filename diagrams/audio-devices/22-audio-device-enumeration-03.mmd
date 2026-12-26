@@ -1,0 +1,32 @@
+---
+title: PipeWire object types and their relations
+---
+classDiagram
+  class Core {
+    info, sync, error
+  }
+  class Registry {
+    global, global_remove
+  }
+  class Device {
+    profiles, routes
+  }
+  class Node {
+    media.class, formats, state
+  }
+  class Port {
+    one channel, direction
+  }
+  class Link {
+    output port, input port, state
+  }
+  class Client {
+    pid, permissions
+  }
+  Core --> Registry : gives
+  Registry --> Client : lists
+  Registry --> Device : lists
+  Device --> Node : creates by profile
+  Node --> Port : has
+  Port --> Link : joined by
+  Client --> Node : owns streams

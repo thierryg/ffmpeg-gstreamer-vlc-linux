@@ -1,0 +1,138 @@
+<svg width="445pt" height="239pt"
+ viewBox="0.00 0.00 445.20 239.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 235.6)">
+<title>G</title>
+<!-- V -->
+<g id="node1" class="node">
+<title>V</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="142,-169 0,-169 0,-147 142,-147 142,-169"/>
+<text text-anchor="middle" x="71" y="-155.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">H.264, HEVC, AV1, AAC, Opus</text>
+</g>
+<!-- TS -->
+<g id="node2" class="node">
+<title>TS</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="254.5,-232 197.5,-232 197.5,-210 254.5,-210 254.5,-232"/>
+<text text-anchor="middle" x="226" y="-218.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">MPEG&#45;TS</text>
+</g>
+<!-- V&#45;&gt;TS -->
+<g id="edge1" class="edge">
+<title>V&#45;&gt;TS</title>
+<path fill="none" stroke="#44576a" d="M96.58,-169.04C116.1,-177.72 144.16,-189.97 169,-200 176,-202.83 183.55,-205.74 190.76,-208.47"/>
+<polygon fill="#44576a" stroke="#44576a" points="190.38,-210.76 197.27,-210.91 191.98,-206.5 190.38,-210.76"/>
+</g>
+<!-- FLV -->
+<g id="node3" class="node">
+<title>FLV</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="253,-148 199,-148 199,-126 253,-126 253,-148"/>
+<text text-anchor="middle" x="226" y="-134.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">FLV</text>
+</g>
+<!-- V&#45;&gt;FLV -->
+<g id="edge2" class="edge">
+<title>V&#45;&gt;FLV</title>
+<path fill="none" stroke="#44576a" d="M142.23,-148.36C159.67,-145.97 177.55,-143.51 192.2,-141.5"/>
+<polygon fill="#44576a" stroke="#44576a" points="192.57,-143.75 198.7,-140.61 191.95,-139.24 192.57,-143.75"/>
+</g>
+<!-- RTP -->
+<g id="node4" class="node">
+<title>RTP</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="260.5,-85 191.5,-85 191.5,-63 260.5,-63 260.5,-85"/>
+<text text-anchor="middle" x="226" y="-71.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">RTP payload</text>
+</g>
+<!-- V&#45;&gt;RTP -->
+<g id="edge3" class="edge">
+<title>V&#45;&gt;RTP</title>
+<path fill="none" stroke="#44576a" d="M92.32,-146.85C119.75,-131.78 168.67,-104.93 198.83,-88.37"/>
+<polygon fill="#44576a" stroke="#44576a" points="200,-90.32 204.6,-85.2 197.81,-86.33 200,-90.32"/>
+</g>
+<!-- FMP4 -->
+<g id="node5" class="node">
+<title>FMP4</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="283,-190 169,-190 169,-168 283,-168 283,-190"/>
+<text text-anchor="middle" x="226" y="-176.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">fragmented MP4, CMAF</text>
+</g>
+<!-- V&#45;&gt;FMP4 -->
+<g id="edge4" class="edge">
+<title>V&#45;&gt;FMP4</title>
+<path fill="none" stroke="#44576a" d="M142.23,-167.64C148.95,-168.56 155.73,-169.49 162.37,-170.4"/>
+<polygon fill="#44576a" stroke="#44576a" points="162.2,-172.68 168.95,-171.31 162.82,-168.17 162.2,-172.68"/>
+</g>
+<!-- SRT -->
+<g id="node6" class="node">
+<title>SRT</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="414.5,-232 333.5,-232 333.5,-210 414.5,-210 414.5,-232"/>
+<text text-anchor="middle" x="374" y="-218.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">SRT, RIST, UDP</text>
+</g>
+<!-- TS&#45;&gt;SRT -->
+<g id="edge5" class="edge">
+<title>TS&#45;&gt;SRT</title>
+<path fill="none" stroke="#44576a" d="M254.81,-221C275.15,-221 303.21,-221 326.89,-221"/>
+<polygon fill="#44576a" stroke="#44576a" points="326.94,-223.28 333.44,-221 326.94,-218.73 326.94,-223.28"/>
+</g>
+<!-- HTTP -->
+<g id="node11" class="node">
+<title>HTTP</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="429,-190 319,-190 319,-168 429,-168 429,-190"/>
+<text text-anchor="middle" x="374" y="-176.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">HLS, DASH over HTTP</text>
+</g>
+<!-- TS&#45;&gt;HTTP -->
+<g id="edge11" class="edge">
+<title>TS&#45;&gt;HTTP</title>
+<path fill="none" stroke="#44576a" d="M254.81,-213C275.54,-207.04 304.29,-198.77 328.25,-191.87"/>
+<polygon fill="#44576a" stroke="#44576a" points="328.93,-194.05 334.55,-190.06 327.67,-189.67 328.93,-194.05"/>
+</g>
+<!-- RTMP -->
+<g id="node7" class="node">
+<title>RTMP</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="415,-148 333,-148 333,-126 415,-126 415,-148"/>
+<text text-anchor="middle" x="374" y="-134.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">RTMP over TCP</text>
+</g>
+<!-- FLV&#45;&gt;RTMP -->
+<g id="edge6" class="edge">
+<title>FLV&#45;&gt;RTMP</title>
+<path fill="none" stroke="#44576a" d="M253.1,-137C273.34,-137 301.93,-137 326.11,-137"/>
+<polygon fill="#44576a" stroke="#44576a" points="326.31,-139.28 332.81,-137 326.31,-134.73 326.31,-139.28"/>
+</g>
+<!-- RTSP -->
+<g id="node8" class="node">
+<title>RTSP</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="411,-106 337,-106 337,-84 411,-84 411,-106"/>
+<text text-anchor="middle" x="374" y="-92.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">RTSP session</text>
+</g>
+<!-- RTP&#45;&gt;RTSP -->
+<g id="edge7" class="edge">
+<title>RTP&#45;&gt;RTSP</title>
+<path fill="none" stroke="#44576a" d="M260.86,-78.87C281.47,-81.84 308,-85.65 330.07,-88.83"/>
+<polygon fill="#44576a" stroke="#44576a" points="330.01,-91.12 336.77,-89.79 330.66,-86.61 330.01,-91.12"/>
+</g>
+<!-- WRTC -->
+<g id="node9" class="node">
+<title>WRTC</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="438,-64 310,-64 310,-42 438,-42 438,-64"/>
+<text text-anchor="middle" x="374" y="-50.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">WebRTC: ICE, DTLS, SRTP</text>
+</g>
+<!-- RTP&#45;&gt;WRTC -->
+<g id="edge8" class="edge">
+<title>RTP&#45;&gt;WRTC</title>
+<path fill="none" stroke="#44576a" d="M260.86,-69.13C273.5,-67.31 288.36,-65.17 303.05,-63.06"/>
+<polygon fill="#44576a" stroke="#44576a" points="303.68,-65.27 309.78,-62.09 303.03,-60.77 303.68,-65.27"/>
+</g>
+<!-- PRO -->
+<g id="node10" class="node">
+<title>PRO</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="415.5,-22 332.5,-22 332.5,0 415.5,0 415.5,-22"/>
+<text text-anchor="middle" x="374" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">ST 2110, AES67</text>
+</g>
+<!-- RTP&#45;&gt;PRO -->
+<g id="edge9" class="edge">
+<title>RTP&#45;&gt;PRO</title>
+<path fill="none" stroke="#44576a" d="M246.74,-62.98C263.32,-53.97 287.79,-41.26 310,-32 316.52,-29.28 323.52,-26.66 330.41,-24.25"/>
+<polygon fill="#44576a" stroke="#44576a" points="331.27,-26.36 336.68,-22.1 329.8,-22.06 331.27,-26.36"/>
+</g>
+<!-- FMP4&#45;&gt;HTTP -->
+<g id="edge10" class="edge">
+<title>FMP4&#45;&gt;HTTP</title>
+<path fill="none" stroke="#44576a" d="M283.03,-179C292.57,-179 302.52,-179 312.17,-179"/>
+<polygon fill="#44576a" stroke="#44576a" points="312.3,-181.28 318.8,-179 312.3,-176.73 312.3,-181.28"/>
+</g>
+</g>
+</svg>

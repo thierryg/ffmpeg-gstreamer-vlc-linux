@@ -1,0 +1,163 @@
+<svg width="252pt" height="437pt"
+ viewBox="0.00 0.00 252.20 437.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 433.6)">
+<title>G</title>
+<!-- __p1 -->
+<g id="node1" class="node">
+<title>__p1</title>
+<ellipse fill="#1b2733" stroke="black" cx="103" cy="-425" rx="5" ry="5"/>
+</g>
+<!-- Received -->
+<g id="node2" class="node">
+<title>Received</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M123.67,-387C123.67,-387 82.33,-387 82.33,-387 78.67,-387 75,-383.33 75,-379.67 75,-379.67 75,-372.33 75,-372.33 75,-368.67 78.67,-365 82.33,-365 82.33,-365 123.67,-365 123.67,-365 127.33,-365 131,-368.67 131,-372.33 131,-372.33 131,-379.67 131,-379.67 131,-383.33 127.33,-387 123.67,-387"/>
+<text text-anchor="middle" x="103" y="-373.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Received</text>
+</g>
+<!-- __p1&#45;&gt;Received -->
+<g id="edge1" class="edge">
+<title>__p1&#45;&gt;Received</title>
+<path fill="none" stroke="#44576a" d="M103,-419.99C103,-414.26 103,-403.38 103,-394"/>
+<polygon fill="#44576a" stroke="#44576a" points="105.28,-393.72 103,-387.22 100.73,-393.72 105.28,-393.72"/>
+</g>
+<!-- Probed -->
+<g id="node3" class="node">
+<title>Probed</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M122.67,-324C122.67,-324 83.33,-324 83.33,-324 79.67,-324 76,-320.33 76,-316.67 76,-316.67 76,-309.33 76,-309.33 76,-305.67 79.67,-302 83.33,-302 83.33,-302 122.67,-302 122.67,-302 126.33,-302 130,-305.67 130,-309.33 130,-309.33 130,-316.67 130,-316.67 130,-320.33 126.33,-324 122.67,-324"/>
+<text text-anchor="middle" x="103" y="-310.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Probed</text>
+</g>
+<!-- Received&#45;&gt;Probed -->
+<g id="edge2" class="edge">
+<title>Received&#45;&gt;Probed</title>
+<path fill="none" stroke="#44576a" d="M103,-364.93C103,-355.71 103,-341.89 103,-330.97"/>
+<polygon fill="#44576a" stroke="#44576a" points="105.28,-330.79 103,-324.29 100.73,-330.79 105.28,-330.79"/>
+<text text-anchor="middle" x="127" y="-342.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">ffprobe, limits</text>
+</g>
+<!-- Rejected -->
+<g id="node4" class="node">
+<title>Rejected</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M79.67,-261C79.67,-261 40.33,-261 40.33,-261 36.67,-261 33,-257.33 33,-253.67 33,-253.67 33,-246.33 33,-246.33 33,-242.67 36.67,-239 40.33,-239 40.33,-239 79.67,-239 79.67,-239 83.33,-239 87,-242.67 87,-246.33 87,-246.33 87,-253.67 87,-253.67 87,-257.33 83.33,-261 79.67,-261"/>
+<text text-anchor="middle" x="60" y="-247.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Rejected</text>
+</g>
+<!-- Probed&#45;&gt;Rejected -->
+<g id="edge3" class="edge">
+<title>Probed&#45;&gt;Rejected</title>
+<path fill="none" stroke="#44576a" d="M85.43,-301.95C79.43,-297.73 73.18,-292.32 69,-286 65.46,-280.66 63.32,-274.02 62.01,-267.95"/>
+<polygon fill="#44576a" stroke="#44576a" points="64.2,-267.23 60.84,-261.22 59.72,-268.02 64.2,-267.23"/>
+<text text-anchor="middle" x="93" y="-279.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">not on the list</text>
+</g>
+<!-- Queued -->
+<g id="node5" class="node">
+<title>Queued</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M165.67,-261C165.67,-261 126.33,-261 126.33,-261 122.67,-261 119,-257.33 119,-253.67 119,-253.67 119,-246.33 119,-246.33 119,-242.67 122.67,-239 126.33,-239 126.33,-239 165.67,-239 165.67,-239 169.33,-239 173,-242.67 173,-246.33 173,-246.33 173,-253.67 173,-253.67 173,-257.33 169.33,-261 165.67,-261"/>
+<text text-anchor="middle" x="146" y="-247.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Queued</text>
+</g>
+<!-- Probed&#45;&gt;Queued -->
+<g id="edge4" class="edge">
+<title>Probed&#45;&gt;Queued</title>
+<path fill="none" stroke="#44576a" d="M110.1,-301.93C116.84,-292.36 127.09,-277.83 134.91,-266.74"/>
+<polygon fill="#44576a" stroke="#44576a" points="136.86,-267.92 138.75,-261.29 133.14,-265.29 136.86,-267.92"/>
+</g>
+<!-- __p3 -->
+<g id="node11" class="node">
+<title>__p3</title>
+<ellipse fill="#1b2733" stroke="black" cx="60" cy="-187" rx="4.5" ry="4.5"/>
+<ellipse fill="none" stroke="black" cx="60" cy="-187" rx="8.5" ry="8.5"/>
+</g>
+<!-- Rejected&#45;&gt;__p3 -->
+<g id="edge12" class="edge">
+<title>Rejected&#45;&gt;__p3</title>
+<path fill="none" stroke="#44576a" d="M60,-238.93C60,-228.93 60,-213.53 60,-202.27"/>
+<polygon fill="#44576a" stroke="#44576a" points="62.28,-202.08 60,-195.58 57.73,-202.08 62.28,-202.08"/>
+</g>
+<!-- Running -->
+<g id="node6" class="node">
+<title>Running</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M192.67,-198C192.67,-198 153.33,-198 153.33,-198 149.67,-198 146,-194.33 146,-190.67 146,-190.67 146,-183.33 146,-183.33 146,-179.67 149.67,-176 153.33,-176 153.33,-176 192.67,-176 192.67,-176 196.33,-176 200,-179.67 200,-183.33 200,-183.33 200,-190.67 200,-190.67 200,-194.33 196.33,-198 192.67,-198"/>
+<text text-anchor="middle" x="173" y="-184.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Running</text>
+</g>
+<!-- Queued&#45;&gt;Running -->
+<g id="edge5" class="edge">
+<title>Queued&#45;&gt;Running</title>
+<path fill="none" stroke="#44576a" d="M167.61,-238.81C173.71,-234.79 179.6,-229.55 183,-223 186,-217.23 184.97,-210.45 182.67,-204.41"/>
+<polygon fill="#44576a" stroke="#44576a" points="184.6,-203.16 179.81,-198.21 180.47,-205.07 184.6,-203.16"/>
+<text text-anchor="middle" x="212" y="-216.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">a worker is free</text>
+</g>
+<!-- Running&#45;&gt;Queued -->
+<g id="edge7" class="edge">
+<title>Running&#45;&gt;Queued</title>
+<path fill="none" stroke="#44576a" d="M145.73,-193.06C133.87,-196.77 121.09,-203.12 114,-214 109.18,-221.4 114.01,-228.74 121.26,-234.77"/>
+<polygon fill="#44576a" stroke="#44576a" points="120,-236.67 126.57,-238.73 122.71,-233.02 120,-236.67"/>
+<text text-anchor="middle" x="144.5" y="-216.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">worker lost, retry</text>
+</g>
+<!-- Verified -->
+<g id="node7" class="node">
+<title>Verified</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M139.67,-135C139.67,-135 100.33,-135 100.33,-135 96.67,-135 93,-131.33 93,-127.67 93,-127.67 93,-120.33 93,-120.33 93,-116.67 96.67,-113 100.33,-113 100.33,-113 139.67,-113 139.67,-113 143.33,-113 147,-116.67 147,-120.33 147,-120.33 147,-127.67 147,-127.67 147,-131.33 143.33,-135 139.67,-135"/>
+<text text-anchor="middle" x="120" y="-121.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Verified</text>
+</g>
+<!-- Running&#45;&gt;Verified -->
+<g id="edge6" class="edge">
+<title>Running&#45;&gt;Verified</title>
+<path fill="none" stroke="#44576a" d="M162.31,-175.92C157.49,-171.22 151.81,-165.47 147,-160 141.57,-153.82 135.95,-146.68 131.26,-140.47"/>
+<polygon fill="#44576a" stroke="#44576a" points="132.95,-138.93 127.24,-135.08 129.3,-141.65 132.95,-138.93"/>
+<text text-anchor="middle" x="166.5" y="-153.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">exit code 0</text>
+</g>
+<!-- Failed -->
+<g id="node8" class="node">
+<title>Failed</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M194.67,-72C194.67,-72 155.33,-72 155.33,-72 151.67,-72 148,-68.33 148,-64.67 148,-64.67 148,-57.33 148,-57.33 148,-53.67 151.67,-50 155.33,-50 155.33,-50 194.67,-50 194.67,-50 198.33,-50 202,-53.67 202,-57.33 202,-57.33 202,-64.67 202,-64.67 202,-68.33 198.33,-72 194.67,-72"/>
+<text text-anchor="middle" x="175" y="-58.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Failed</text>
+</g>
+<!-- Running&#45;&gt;Failed -->
+<g id="edge8" class="edge">
+<title>Running&#45;&gt;Failed</title>
+<path fill="none" stroke="#44576a" d="M181.63,-175.82C184.93,-171.29 188.31,-165.69 190,-160 199.14,-129.33 198.28,-118.91 190,-88 189.1,-84.65 187.66,-81.29 186.02,-78.15"/>
+<polygon fill="#44576a" stroke="#44576a" points="187.71,-76.54 182.47,-72.07 183.78,-78.83 187.71,-76.54"/>
+<text text-anchor="middle" x="220.5" y="-122.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">error, timeout</text>
+</g>
+<!-- Verified&#45;&gt;Failed -->
+<g id="edge10" class="edge">
+<title>Verified&#45;&gt;Failed</title>
+<path fill="none" stroke="#44576a" d="M122.92,-112.97C125.48,-105.48 129.76,-95.32 136,-88 139.95,-83.36 144.93,-79.21 150,-75.66"/>
+<polygon fill="#44576a" stroke="#44576a" points="151.31,-77.52 155.49,-72.05 148.81,-73.72 151.31,-77.52"/>
+<text text-anchor="middle" x="161" y="-90.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">check refused</text>
+</g>
+<!-- Published -->
+<g id="node9" class="node">
+<title>Published</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M50.67,-72C50.67,-72 7.33,-72 7.33,-72 3.67,-72 0,-68.33 0,-64.67 0,-64.67 0,-57.33 0,-57.33 0,-53.67 3.67,-50 7.33,-50 7.33,-50 50.67,-50 50.67,-50 54.33,-50 58,-53.67 58,-57.33 58,-57.33 58,-64.67 58,-64.67 58,-68.33 54.33,-72 50.67,-72"/>
+<text text-anchor="middle" x="29" y="-58.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Published</text>
+</g>
+<!-- Verified&#45;&gt;Published -->
+<g id="edge9" class="edge">
+<title>Verified&#45;&gt;Published</title>
+<path fill="none" stroke="#44576a" d="M92.76,-117.77C78.48,-113.93 61.44,-107.5 49,-97 43.15,-92.06 38.64,-84.94 35.4,-78.41"/>
+<polygon fill="#44576a" stroke="#44576a" points="37.33,-77.16 32.58,-72.18 33.19,-79.04 37.33,-77.16"/>
+<text text-anchor="middle" x="85.5" y="-90.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">full decode, duration</text>
+</g>
+<!-- __p4 -->
+<g id="node12" class="node">
+<title>__p4</title>
+<ellipse fill="#1b2733" stroke="black" cx="175" cy="-8.5" rx="4.5" ry="4.5"/>
+<ellipse fill="none" stroke="black" cx="175" cy="-8.5" rx="8.5" ry="8.5"/>
+</g>
+<!-- Failed&#45;&gt;__p4 -->
+<g id="edge13" class="edge">
+<title>Failed&#45;&gt;__p4</title>
+<path fill="none" stroke="#44576a" d="M175,-49.78C175,-42.29 175,-32.03 175,-23.73"/>
+<polygon fill="#44576a" stroke="#44576a" points="177.28,-23.57 175,-17.07 172.73,-23.57 177.28,-23.57"/>
+</g>
+<!-- __p2 -->
+<g id="node10" class="node">
+<title>__p2</title>
+<ellipse fill="#1b2733" stroke="black" cx="29" cy="-8.5" rx="4.5" ry="4.5"/>
+<ellipse fill="none" stroke="black" cx="29" cy="-8.5" rx="8.5" ry="8.5"/>
+</g>
+<!-- Published&#45;&gt;__p2 -->
+<g id="edge11" class="edge">
+<title>Published&#45;&gt;__p2</title>
+<path fill="none" stroke="#44576a" d="M29,-49.78C29,-42.29 29,-32.03 29,-23.73"/>
+<polygon fill="#44576a" stroke="#44576a" points="31.28,-23.57 29,-17.07 26.73,-23.57 31.28,-23.57"/>
+</g>
+</g>
+</svg>

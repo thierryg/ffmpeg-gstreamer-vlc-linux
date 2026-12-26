@@ -1,0 +1,4 @@
+2026-12-26T12:01:28+0000 [AVHWDeviceContext @ 0x5a8c52446080] [error] No VA display found for device /dev/dri/renderD190.
+2026-12-26T12:01:28+0000 [error] Device creation failed: -22.
+2026-12-26T12:01:28+0000 [error] Failed to set value '/dev/dri/renderD190' for option 'vaapi_device': Invalid argument
+2026-12-26T12:01:28+0000 [fatal] Error parsing global options: Invalid argument

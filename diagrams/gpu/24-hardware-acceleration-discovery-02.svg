@@ -1,0 +1,94 @@
+<svg width="538pt" height="249pt"
+ viewBox="0.00 0.00 538.20 249.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 245.6)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="497.5,-242 252.5,-242 252.5,-220 497.5,-220 497.5,-242"/>
+<text text-anchor="middle" x="375" y="-228.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">1. Theory: the vendor documents the feature for this chip</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="430,-191 150,-191 150,-169 430,-169 430,-191"/>
+<text text-anchor="middle" x="290" y="-177.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">2. Driver: kernel module, firmware, user&#45;space driver announce it</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M357.39,-219.85C344.62,-212.49 327.23,-202.46 313.32,-194.44"/>
+<polygon fill="#44576a" stroke="#44576a" points="314.36,-192.42 307.59,-191.14 312.08,-196.36 314.36,-192.42"/>
+</g>
+<!-- X -->
+<g id="node6" class="node">
+<title>X</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="376.5,-22 315.5,-22 315.5,0 376.5,0 376.5,-22"/>
+<text text-anchor="middle" x="346" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Not usable</text>
+</g>
+<!-- A&#45;&gt;X -->
+<g id="edge5" class="edge">
+<title>A&#45;&gt;X</title>
+<path fill="none" stroke="#44576a" stroke-dasharray="5,2" d="M424.03,-219.95C443.34,-212.86 461,-200.93 461,-181 461,-181 461,-181 461,-69 461,-33.59 416.69,-20.18 383.08,-15.1"/>
+<polygon fill="#44576a" stroke="#44576a" points="383.27,-12.83 376.52,-14.19 382.64,-17.33 383.27,-12.83"/>
+<text text-anchor="middle" x="496" y="-127.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no driver for Linux </text>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="349.5,-140 202.5,-140 202.5,-118 349.5,-118 349.5,-140"/>
+<text text-anchor="middle" x="276" y="-126.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">3. Library: compiled with the API</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M287.03,-168.61C285.19,-162.16 282.78,-153.72 280.68,-146.38"/>
+<polygon fill="#44576a" stroke="#44576a" points="282.84,-145.67 278.87,-140.04 278.47,-146.92 282.84,-145.67"/>
+</g>
+<!-- B&#45;&gt;X -->
+<g id="edge6" class="edge">
+<title>B&#45;&gt;X</title>
+<path fill="none" stroke="#44576a" stroke-dasharray="5,2" d="M321.05,-168.85C334.9,-162.7 350.08,-153.4 359,-140 379.02,-109.92 373.22,-94.41 366,-59 363.8,-48.23 359.05,-36.88 354.72,-28.02"/>
+<polygon fill="#44576a" stroke="#44576a" points="356.67,-26.83 351.7,-22.07 352.61,-28.89 356.67,-26.83"/>
+<text text-anchor="middle" x="405" y="-97.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> package missing </text>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="236,-81 38,-81 38,-59 236,-59 236,-81"/>
+<text text-anchor="middle" x="137" y="-67.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">4. Application: offers an option or an element</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M251.47,-117.94C228.19,-108.39 193.12,-94.01 167.93,-83.68"/>
+<polygon fill="#44576a" stroke="#44576a" points="168.63,-81.51 161.75,-81.15 166.9,-85.72 168.63,-81.51"/>
+</g>
+<!-- C&#45;&gt;X -->
+<g id="edge7" class="edge">
+<title>C&#45;&gt;X</title>
+<path fill="none" stroke="#44576a" stroke-dasharray="5,2" d="M276.21,-117.9C276.92,-103.77 279.8,-77.73 291,-59 299.03,-45.57 312.28,-34.08 323.75,-25.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="325.17,-27.6 329.22,-22.03 322.58,-23.86 325.17,-27.6"/>
+<text text-anchor="middle" x="328" y="-68.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> build option missing </text>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="260,-22 0,-22 0,0 260,0 260,-22"/>
+<text text-anchor="middle" x="130" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">5. Tested: a stream was processed and the pictures are right</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M135.75,-58.81C134.72,-50.46 133.25,-38.48 132.05,-28.72"/>
+<polygon fill="#44576a" stroke="#44576a" points="134.29,-28.28 131.24,-22.1 129.77,-28.83 134.29,-28.28"/>
+</g>
+<!-- D&#45;&gt;X -->
+<g id="edge8" class="edge">
+<title>D&#45;&gt;X</title>
+<path fill="none" stroke="#44576a" stroke-dasharray="5,2" d="M143.02,-58.87C148.13,-51.25 156.18,-41.25 166,-36 166.39,-35.79 255.98,-23.91 308.6,-16.95"/>
+<polygon fill="#44576a" stroke="#44576a" points="309,-19.19 315.14,-16.08 308.4,-14.68 309,-19.19"/>
+<text text-anchor="middle" x="213" y="-38.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> profile, level, size refused </text>
+</g>
+</g>
+</svg>

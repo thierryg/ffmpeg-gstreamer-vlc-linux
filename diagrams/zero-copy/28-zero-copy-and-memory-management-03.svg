@@ -1,0 +1,118 @@
+<svg width="514pt" height="313pt"
+ viewBox="0.00 0.00 513.70 313.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 309.6)">
+<title>G</title>
+<!-- DmaBuf -->
+<g id="node1" class="node">
+<title>DmaBuf</title>
+<polygon fill="#e3eefb" stroke="transparent" points="183,-177 183,-197 293,-197 293,-177 183,-177"/>
+<polygon fill="none" stroke="#2f6db3" points="183,-177 183,-197 293,-197 293,-177 183,-177"/>
+<text text-anchor="start" x="220" y="-185.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">DmaBuf</text>
+<polygon fill="white" stroke="transparent" points="183,-122 183,-177 293,-177 293,-122 183,-122"/>
+<polygon fill="none" stroke="#2f6db3" points="183,-122 183,-177 293,-177 293,-122 183,-122"/>
+<text text-anchor="start" x="188" y="-165.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+size</text>
+<text text-anchor="start" x="188" y="-156.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+inode</text>
+<text text-anchor="start" x="188" y="-147.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+name</text>
+<text text-anchor="start" x="188" y="-138.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+reservation object</text>
+<text text-anchor="start" x="188" y="-129.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+DMA_BUF_IOCTL_SYNC</text>
+<polygon fill="white" stroke="transparent" points="183,-103 183,-122 293,-122 293,-103 183,-103"/>
+<polygon fill="none" stroke="#2f6db3" points="183,-103 183,-122 293,-122 293,-103 183,-103"/>
+<text text-anchor="start" x="188" y="-110.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+mmap()</text>
+</g>
+<!-- Fence -->
+<g id="node5" class="node">
+<title>Fence</title>
+<polygon fill="#e3eefb" stroke="transparent" points="216,-38 216,-58 260,-58 260,-38 216,-38"/>
+<polygon fill="none" stroke="#2f6db3" points="216,-38 216,-58 260,-58 260,-38 216,-38"/>
+<text text-anchor="start" x="224.5" y="-46.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">Fence</text>
+<polygon fill="white" stroke="transparent" points="216,-19 216,-38 260,-38 260,-19 216,-19"/>
+<polygon fill="none" stroke="#2f6db3" points="216,-19 216,-38 260,-38 260,-19 216,-19"/>
+<text text-anchor="start" x="221" y="-26.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+signaled</text>
+<polygon fill="white" stroke="transparent" points="216,0 216,-19 260,-19 260,0 216,0"/>
+<polygon fill="none" stroke="#2f6db3" points="216,0 216,-19 260,-19 260,0 216,0"/>
+<text text-anchor="start" x="221" y="-7.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+wait()</text>
+</g>
+<!-- DmaBuf&#45;&gt;Fence -->
+<g id="edge4" class="edge">
+<title>DmaBuf&#45;&gt;Fence</title>
+<path fill="none" stroke="#44576a" d="M238,-102.99C238,-90.42 238,-76.99 238,-65.13"/>
+<polygon fill="#44576a" stroke="#44576a" points="238,-58.35 240.93,-64.85 238,-61.6 238,-64.85 238,-64.85 238,-64.85 238,-61.6 235.08,-64.85 238,-58.35 238,-58.35"/>
+<text text-anchor="middle" x="277" y="-78.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">read and write fences</text>
+</g>
+<!-- Exporter -->
+<g id="node2" class="node">
+<title>Exporter</title>
+<polygon fill="#e3eefb" stroke="transparent" points="0,-279 0,-305 110,-305 110,-279 0,-279"/>
+<polygon fill="none" stroke="#2f6db3" points="0,-279 0,-305 110,-305 110,-279 0,-279"/>
+<text text-anchor="start" x="42.5" y="-295.4" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="7.00" fill="#5b6b7a">«driver»</text>
+<text text-anchor="start" x="36" y="-286.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">Exporter</text>
+<polygon fill="white" stroke="transparent" points="0,-242 0,-279 110,-279 110,-242 0,-242"/>
+<polygon fill="none" stroke="#2f6db3" points="0,-242 0,-279 110,-279 110,-242 0,-242"/>
+<text text-anchor="start" x="5" y="-267.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+attach()</text>
+<text text-anchor="start" x="5" y="-258.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+map_dma_buf() scatter list</text>
+<text text-anchor="start" x="5" y="-249.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+begin_cpu_access()</text>
+</g>
+<!-- Exporter&#45;&gt;DmaBuf -->
+<g id="edge2" class="edge">
+<title>Exporter&#45;&gt;DmaBuf</title>
+<path fill="none" stroke="#44576a" d="M101.18,-242.21C124.21,-226.86 152.37,-208.08 177.15,-191.57"/>
+<polygon fill="#44576a" stroke="#44576a" points="182.71,-187.86 178.92,-193.9 180,-189.67 177.3,-191.47 177.3,-191.47 177.3,-191.47 180,-189.67 175.68,-189.03 182.71,-187.86 182.71,-187.86"/>
+<text text-anchor="middle" x="155.5" y="-217.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">creates</text>
+</g>
+<!-- Importer -->
+<g id="node3" class="node">
+<title>Importer</title>
+<polygon fill="#e3eefb" stroke="transparent" points="140,-280 140,-306 215,-306 215,-280 140,-280"/>
+<polygon fill="none" stroke="#2f6db3" points="140,-280 140,-306 215,-306 215,-280 140,-280"/>
+<text text-anchor="start" x="165" y="-296.4" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="7.00" fill="#5b6b7a">«driver»</text>
+<text text-anchor="start" x="159" y="-287.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">Importer</text>
+<polygon fill="white" stroke="transparent" points="140,-261 140,-280 215,-280 215,-261 140,-261"/>
+<polygon fill="none" stroke="#2f6db3" points="140,-261 140,-280 215,-280 215,-261 140,-261"/>
+<text text-anchor="start" x="145" y="-268.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+attachment</text>
+<polygon fill="white" stroke="transparent" points="140,-242 140,-261 215,-261 215,-242 140,-242"/>
+<polygon fill="none" stroke="#2f6db3" points="140,-242 140,-261 215,-261 215,-242 140,-242"/>
+<text text-anchor="start" x="145" y="-249.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+dma_buf_get(fd)</text>
+</g>
+<!-- Importer&#45;&gt;DmaBuf -->
+<g id="edge3" class="edge">
+<title>Importer&#45;&gt;DmaBuf</title>
+<path fill="none" stroke="#44576a" d="M192.55,-241.9C198.43,-230.14 205.29,-216.42 211.87,-203.26"/>
+<polygon fill="#44576a" stroke="#44576a" points="214.87,-197.25 214.58,-204.38 213.42,-200.16 211.97,-203.07 211.97,-203.07 211.97,-203.07 213.42,-200.16 209.35,-201.76 214.87,-197.25 214.87,-197.25"/>
+<text text-anchor="middle" x="221.5" y="-217.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">attaches</text>
+</g>
+<!-- FileDescriptor -->
+<g id="node4" class="node">
+<title>FileDescriptor</title>
+<polygon fill="#e3eefb" stroke="transparent" points="244,-273 244,-293 354,-293 354,-273 244,-273"/>
+<polygon fill="none" stroke="#2f6db3" points="244,-273 244,-293 354,-293 354,-273 244,-273"/>
+<text text-anchor="start" x="268.5" y="-281.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">FileDescriptor</text>
+<polygon fill="white" stroke="transparent" points="244,-254 244,-273 354,-273 354,-254 244,-254"/>
+<polygon fill="none" stroke="#2f6db3" points="244,-254 244,-273 354,-273 354,-254 244,-254"/>
+<text text-anchor="start" x="249" y="-261.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+one per process and dup()</text>
+</g>
+<!-- FileDescriptor&#45;&gt;DmaBuf -->
+<g id="edge1" class="edge">
+<title>FileDescriptor&#45;&gt;DmaBuf</title>
+<path fill="none" stroke="#44576a" d="M289.74,-254.47C282.91,-240.82 273.26,-221.53 264.15,-203.29"/>
+<polygon fill="#44576a" stroke="#44576a" points="261.08,-197.16 266.6,-201.67 262.53,-200.07 263.99,-202.97 263.99,-202.97 263.99,-202.97 262.53,-200.07 261.37,-204.28 261.08,-197.16 261.08,-197.16"/>
+<text text-anchor="middle" x="288.5" y="-217.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">refers to</text>
+</g>
+<!-- GemHandle -->
+<g id="node6" class="node">
+<title>GemHandle</title>
+<polygon fill="#e3eefb" stroke="transparent" points="384,-273 384,-293 507,-293 507,-273 384,-273"/>
+<polygon fill="none" stroke="#2f6db3" points="384,-273 384,-293 507,-293 507,-273 384,-273"/>
+<text text-anchor="start" x="420" y="-281.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">GemHandle</text>
+<polygon fill="white" stroke="transparent" points="384,-254 384,-273 507,-273 507,-254 384,-254"/>
+<polygon fill="none" stroke="#2f6db3" points="384,-254 384,-273 507,-273 507,-254 384,-254"/>
+<text text-anchor="start" x="389" y="-261.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+number, valid for one DRM file</text>
+</g>
+<!-- GemHandle&#45;&gt;DmaBuf -->
+<g id="edge5" class="edge">
+<title>GemHandle&#45;&gt;DmaBuf</title>
+<path fill="none" stroke="#44576a" d="M413.56,-254.47C383.29,-236.63 336.68,-209.16 299.1,-187.01"/>
+<polygon fill="#44576a" stroke="#44576a" points="293.15,-183.5 300.23,-184.28 295.94,-185.15 298.74,-186.8 298.74,-186.8 298.74,-186.8 295.94,-185.15 297.26,-189.32 293.15,-183.5 293.15,-183.5"/>
+<text text-anchor="middle" x="385.5" y="-217.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">PRIME export</text>
+</g>
+</g>
+</svg>

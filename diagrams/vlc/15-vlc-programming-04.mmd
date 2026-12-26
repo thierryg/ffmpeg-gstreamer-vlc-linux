@@ -1,0 +1,12 @@
+---
+title: Which level of programming?
+---
+flowchart TB
+  Q1{"Is the source or the format unknown to VLC?"}:::sec
+  Q1 -->|yes| Q2{"Only your application needs it?"}:::sec
+  Q2 -->|yes| A["libvlc_media_new_callbacks()"]:::good
+  Q2 -->|no| B["access or demux module"]:::kernel
+  Q1 -->|no| Q3{"Do you need the pixels?"}:::sec
+  Q3 -->|to analyze| C["LibVLC video callbacks"]:::good
+  Q3 -->|to modify in VLC| D["video filter module"]:::kernel
+  Q3 -->|no| E["LibVLC player, or rc and http interfaces"]:::good

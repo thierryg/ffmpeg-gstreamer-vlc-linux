@@ -1,0 +1,35 @@
+ABR: Adaptive bit rate. The player chooses, for each segment, one of several encodings of the content.
+ARQ: Automatic repeat request. The receiver asks for missing packets again.
+Bufferbloat: Excessive delay caused by very large network queues that fill.
+CENC: Common Encryption. Standard encryption of the samples of an MP4 file, shared by several DRM systems.
+Continuity counter: 4-bit number in each MPEG-TS packet that shows losses.
+DSCP: Differentiated Services Code Point. Priority mark in the IP header.
+DTLS: TLS for datagrams. WebRTC uses it to agree on the SRTP keys.
+FEC: Forward error correction. Redundant packets that repair losses without a new transmission.
+Glass-to-glass latency: Time from the light in front of the camera to the light of the screen.
+Head-of-line blocking: Delay of correct data because earlier data is missing.
+ICE: Method that tests all possible paths between two peers and selects one.
+IGMP: Protocol with which a host joins an IPv4 multicast group.
+Intra refresh: Replacement of key frames by a column of intra blocks that moves across the picture.
+Jitter: Variation of the network delay.
+Jitter buffer: Buffer that delays packets by a chosen time to hide jitter and reordering.
+Ladder: Set of resolutions and bit rates of an adaptive stream.
+Live edge: Most recent media that a player can request.
+LL-DASH: Low-latency DASH. CMAF chunks are transferred while the segment is produced.
+LL-HLS: Low-Latency HLS. Partial segments, preload hints, and blocking playlist requests.
+MPD: Media Presentation Description. The XML manifest of DASH.
+MTU: Largest packet that a link carries, 1500 bytes on Ethernet.
+NACK: Message that lists missing packets.
+Pacing: Regular spacing of packets instead of bursts.
+PLI: Picture Loss Indication. RTCP message that requests a key frame.
+PTP: Precision Time Protocol (IEEE 1588). Synchronizes clocks on a LAN below one microsecond.
+QUIC: Encrypted transport over UDP with independent streams.
+RTT: Round-trip time.
+SCTE-35: Messages that mark advertisement positions in a stream.
+SSRC: Number that identifies a source in RTP.
+STUN: Protocol with which a host discovers its public address.
+TURN: Relay server for WebRTC peers that have no direct path.
+TWCC: Transport-wide congestion control. Feedback with the arrival time of each packet.
+VBV: Video buffering verifier. Model that limits the size of the pictures.
+WHIP: WebRTC-HTTP Ingestion Protocol (RFC 9725). Publication with one HTTP request.
+WHEP: WebRTC-HTTP Egress Protocol. Playback with one HTTP request; a draft in 2026.

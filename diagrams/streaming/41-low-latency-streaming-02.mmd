@@ -1,0 +1,17 @@
+---
+title: Photodiode measurement
+---
+sequenceDiagram
+  participant M as Microcontroller
+  participant L as LED
+  participant C as Camera and chain
+  participant S as Screen
+  participant D as Photodiode
+  loop 200 times, at random intervals
+    M->>L: on, start of the timer
+    L->>C: light
+    C->>S: picture with the light
+    S->>D: brightness changes
+    D->>M: interrupt, stop of the timer
+  end
+  M->>M: p50, p95, p99

@@ -1,0 +1,22 @@
+digraph media {
+ rankdir=LR; node [shape=box,style=filled,fillcolor="#e3eefb"];
+ e1 [label="Sensor A\ncamera sensor\n/dev/v4l-subdev0"];
+ e3 [label="Sensor B\ncamera sensor\n/dev/v4l-subdev1"];
+ e5 [label="Debayer A\npixel encoding converter\n/dev/v4l-subdev2"];
+ e8 [label="Debayer B\npixel encoding converter\n/dev/v4l-subdev3"];
+ e11 [label="Raw Capture 0\nvideo node\n/dev/video5"];
+ e15 [label="Raw Capture 1\nvideo node\n/dev/video6"];
+ e19 [label="RGB/YUV Input\ncamera sensor\n/dev/v4l-subdev4"];
+ e21 [label="Scaler\nscaler\n/dev/v4l-subdev5"];
+ e24 [label="RGB/YUV Capture\nvideo node\n/dev/video7"];
+ e28 [label="Lens A\nlens\n/dev/v4l-subdev6"];
+ e29 [label="Lens B\nlens\n/dev/v4l-subdev7"];
+ e1 -> e5 [label="0:0",style=bold];
+ e1 -> e11 [label="0:0",style=bold];
+ e3 -> e8 [label="0:0",style=bold];
+ e3 -> e15 [label="0:0",style=bold];
+ e5 -> e21 [label="1:0",style=solid];
+ e8 -> e21 [label="1:0",style=dashed];
+ e19 -> e21 [label="0:0",style=dashed];
+ e21 -> e24 [label="1:0",style=bold];
+}

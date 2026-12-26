@@ -1,0 +1,35 @@
+---
+title: Main objects of LibVLC
+---
+classDiagram
+  class libvlc_instance_t {
+    options, modules, log
+    +libvlc_new(argc, argv)
+    +libvlc_log_set(cb)
+  }
+  class libvlc_media_t {
+    MRL, options, tracks, metadata
+    +new_path() new_location() new_callbacks()
+    +parse_with_options()
+  }
+  class libvlc_media_player_t {
+    one input, one playback state
+    +play() set_pause() stop()
+    +set_time() set_rate()
+  }
+  class libvlc_media_list_player_t {
+    +play_item() next()
+  }
+  class libvlc_event_manager_t {
+    +attach(type, cb)
+  }
+  class libvlc_renderer_discoverer_t {
+    Chromecast devices
+  }
+  libvlc_instance_t --> libvlc_media_t : creates
+  libvlc_instance_t --> libvlc_media_player_t : creates
+  libvlc_instance_t --> libvlc_renderer_discoverer_t : creates
+  libvlc_media_player_t --> libvlc_media_t : plays
+  libvlc_media_list_player_t --> libvlc_media_player_t : drives
+  libvlc_media_player_t --> libvlc_event_manager_t : owns
+  libvlc_media_t --> libvlc_event_manager_t : owns

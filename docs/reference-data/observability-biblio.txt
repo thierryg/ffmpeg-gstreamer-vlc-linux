@@ -1,0 +1,12 @@
+Linux Tracing Technologies (ftrace, events, kprobes), Linux kernel documentation, https://docs.kernel.org/trace/index.html
+Dynamic Debug, Linux kernel documentation, https://docs.kernel.org/admin-guide/dynamic-debug-howto.html
+trace-cmd, Steven Rostedt and contributors, https://www.trace-cmd.org/
+perf wiki, Linux kernel community, https://perf.wiki.kernel.org/
+bpftrace, bpftrace project, https://github.com/bpftrace/bpftrace
+BCC tools, IO Visor project, https://github.com/iovisor/bcc
+strace, strace project, https://strace.io/
+rr, rr project, https://rr-project.org/
+Debugging tools (GStreamer basic tutorial 11), GStreamer project, https://gstreamer.freedesktop.org/documentation/tutorials/basic/debugging-tools.html
+Graphviz documentation, Graphviz project, https://graphviz.org/documentation/
+Mermaid documentation, Mermaid project, https://mermaid.js.org/
+systemd journal native protocol, systemd project, https://systemd.io/JOURNAL_NATIVE_PROTOCOL/

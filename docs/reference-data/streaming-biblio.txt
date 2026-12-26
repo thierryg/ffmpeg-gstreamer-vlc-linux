@@ -1,0 +1,18 @@
+RFC 3550: RTP, A Transport Protocol for Real-Time Applications, IETF, https://www.rfc-editor.org/rfc/rfc3550
+RFC 6184: RTP Payload Format for H.264 Video, IETF, https://www.rfc-editor.org/rfc/rfc6184
+RFC 3711: The Secure Real-time Transport Protocol, IETF, https://www.rfc-editor.org/rfc/rfc3711
+RFC 3828: The Lightweight User Datagram Protocol (UDP-Lite), IETF, https://www.rfc-editor.org/rfc/rfc3828
+RFC 8445: Interactive Connectivity Establishment (ICE), IETF, https://www.rfc-editor.org/rfc/rfc8445
+RFC 8489: Session Traversal Utilities for NAT (STUN), IETF, https://www.rfc-editor.org/rfc/rfc8489
+RFC 9000: QUIC, A UDP-Based Multiplexed and Secure Transport, IETF, https://www.rfc-editor.org/rfc/rfc9000
+RFC 9725: WebRTC-HTTP Ingestion Protocol (WHIP), IETF, https://www.rfc-editor.org/rfc/rfc9725
+WebRTC-HTTP Egress Protocol (WHEP), Internet-Draft, IETF WISH, https://datatracker.ietf.org/doc/draft-ietf-wish-whep/
+Media over QUIC Transport, Internet-Draft, IETF MoQ, https://datatracker.ietf.org/doc/draft-ietf-moq-transport/
+RFC 8216: HTTP Live Streaming, R. Pantos and W. May, https://www.rfc-editor.org/rfc/rfc8216
+HTTP Live Streaming 2nd Edition, Internet-Draft, R. Pantos, https://datatracker.ietf.org/doc/draft-pantos-hls-rfc8216bis/
+HLS Authoring Specification for Apple Devices, Apple, https://developer.apple.com/documentation/http-live-streaming/hls-authoring-specification-for-apple-devices
+ISO/IEC 23009-1: Dynamic Adaptive Streaming over HTTP (DASH), ISO, https://www.iso.org/standard/89027.html
+Guidelines: The DASH Timing Model, DASH-IF, https://dashif.org/Guidelines-TimingModel/Timing-Model.pdf
+Low-Latency Modes for DASH, DASH-IF, https://dashif.org/docs/DASH-IF-IOP-CR-Low-Latency-Live-Community-Review.pdf
+SRT: Latency, Haivision, https://doc.haivision.com/SRT/1.5.4/Haivision/latency
+SRT: RTT Multiplier, Haivision, https://doc.haivision.com/SRT/1.5.3/Haivision/rtt-multiplier

@@ -1,0 +1,11 @@
+---
+title: From raw data to a file or a network
+---
+flowchart LR
+  V[Raw frames]:::hw --> VE[Video encoder]:::user --> VP[Video packets]:::kernel --> M[Multiplexer]:::good
+  A[Raw samples]:::hw --> AE[Audio encoder]:::user --> AP[Audio packets]:::kernel --> M
+  S[Subtitles, metadata]:::hw --> M
+  M --> F[File or network stream]:::net
+  F --> D[Demultiplexer]:::good
+  D --> DV[Video decoder]:::user
+  D --> DA[Audio decoder]:::user

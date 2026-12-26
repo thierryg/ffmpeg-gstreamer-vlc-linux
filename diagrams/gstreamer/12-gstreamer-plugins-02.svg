@@ -1,0 +1,86 @@
+<svg width="492pt" height="99pt"
+ viewBox="0.00 0.00 492.20 99.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 95.6)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="69,-63 0,-63 0,-25 69,-25 69,-63"/>
+<text text-anchor="middle" x="34.5" y="-51.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Application</text>
+<text text-anchor="middle" x="34.5" y="-41.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">thread:</text>
+<text text-anchor="middle" x="34.5" y="-31.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">g_object_set</text>
+</g>
+<!-- P -->
+<g id="node2" class="node">
+<title>P</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="204,-58 130,-58 130,-30 204,-30 204,-58"/>
+<text text-anchor="middle" x="167" y="-46.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Settings: gain,</text>
+<text text-anchor="middle" x="167" y="-36.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">threshold</text>
+</g>
+<!-- A&#45;&gt;P -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;P</title>
+<path fill="none" stroke="#44576a" d="M69.11,-44C85.51,-44 105.43,-44 122.93,-44"/>
+<polygon fill="#44576a" stroke="#44576a" points="123.26,-46.28 129.76,-44 123.26,-41.73 123.26,-46.28"/>
+<text text-anchor="middle" x="99.5" y="-55.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> lock, write, </text>
+<text text-anchor="middle" x="99.5" y="-46.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> unlock </text>
+</g>
+<!-- S -->
+<g id="node3" class="node">
+<title>S</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="353,-63 273,-63 273,-25 353,-25 353,-63"/>
+<text text-anchor="middle" x="313" y="-51.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Streaming</text>
+<text text-anchor="middle" x="313" y="-41.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">thread: work on</text>
+<text text-anchor="middle" x="313" y="-31.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">the frame</text>
+</g>
+<!-- P&#45;&gt;S -->
+<g id="edge2" class="edge">
+<title>P&#45;&gt;S</title>
+<path fill="none" stroke="#44576a" d="M204.34,-44C223.13,-44 246.25,-44 266.24,-44"/>
+<polygon fill="#44576a" stroke="#44576a" points="266.4,-46.28 272.9,-44 266.39,-41.73 266.4,-46.28"/>
+<text text-anchor="middle" x="238.5" y="-55.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> lock, copy, </text>
+<text text-anchor="middle" x="238.5" y="-46.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> unlock </text>
+</g>
+<!-- R -->
+<g id="node4" class="node">
+<title>R</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="485,-87 414,-87 414,-65 485,-65 485,-87"/>
+<text text-anchor="middle" x="449.5" y="-73.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Result: mean</text>
+</g>
+<!-- S&#45;&gt;R -->
+<g id="edge3" class="edge">
+<title>S&#45;&gt;R</title>
+<path fill="none" stroke="#44576a" d="M353.14,-51.42C369.27,-54.67 388.1,-58.72 405,-63 405.82,-63.21 406.64,-63.42 407.47,-63.64"/>
+<polygon fill="#44576a" stroke="#44576a" points="407.04,-65.88 413.91,-65.37 408.23,-61.48 407.04,-65.88"/>
+<text text-anchor="middle" x="383.5" y="-74.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> lock, write, </text>
+<text text-anchor="middle" x="383.5" y="-65.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> unlock </text>
+</g>
+<!-- B -->
+<g id="node5" class="node">
+<title>B</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="476.5,-22 422.5,-22 422.5,0 476.5,0 476.5,-22"/>
+<text text-anchor="middle" x="449.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Bus</text>
+</g>
+<!-- S&#45;&gt;B -->
+<g id="edge5" class="edge">
+<title>S&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M353.03,-34.22C356.06,-33.47 359.08,-32.72 362,-32 379.72,-27.63 399.51,-22.82 415.68,-18.91"/>
+<polygon fill="#44576a" stroke="#44576a" points="416.59,-21.03 422.37,-17.29 415.52,-16.61 416.59,-21.03"/>
+<text text-anchor="middle" x="383.5" y="-43.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> message </text>
+<text text-anchor="middle" x="383.5" y="-34.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> luma&#45;black </text>
+</g>
+<!-- R&#45;&gt;A -->
+<g id="edge4" class="edge">
+<title>R&#45;&gt;A</title>
+<path fill="none" stroke="#44576a" d="M413.85,-79.47C410.86,-79.69 407.88,-79.87 405,-80 385.91,-80.88 381.1,-80.5 362,-80 235.65,-76.67 200.28,-96.99 78,-65 77.19,-64.79 76.38,-64.56 75.57,-64.32"/>
+<polygon fill="#44576a" stroke="#44576a" points="76.25,-62.15 69.36,-62.21 74.79,-66.46 76.25,-62.15"/>
+<text text-anchor="middle" x="238.5" y="-85.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> g_object_get </text>
+</g>
+<!-- B&#45;&gt;A -->
+<g id="edge6" class="edge">
+<title>B&#45;&gt;A</title>
+<path fill="none" stroke="#44576a" d="M422.36,-10.39C367.78,-9.47 237.84,-9.1 130,-23 112.05,-25.31 92.47,-29.4 75.82,-33.35"/>
+<polygon fill="#44576a" stroke="#44576a" points="75.14,-31.18 69.35,-34.92 76.21,-35.6 75.14,-31.18"/>
+</g>
+</g>
+</svg>

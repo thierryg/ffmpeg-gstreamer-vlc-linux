@@ -1,0 +1,116 @@
+<svg width="272pt" height="458pt"
+ viewBox="0.00 0.00 271.77 458.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 454.6)">
+<title>G</title>
+<!-- __p1 -->
+<g id="node1" class="node">
+<title>__p1</title>
+<ellipse fill="#1b2733" stroke="black" cx="143.57" cy="-446" rx="5" ry="5"/>
+</g>
+<!-- Collect -->
+<g id="node2" class="node">
+<title>Collect</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M163.24,-400C163.24,-400 123.91,-400 123.91,-400 120.24,-400 116.57,-396.33 116.57,-392.67 116.57,-392.67 116.57,-385.33 116.57,-385.33 116.57,-381.67 120.24,-378 123.91,-378 123.91,-378 163.24,-378 163.24,-378 166.91,-378 170.57,-381.67 170.57,-385.33 170.57,-385.33 170.57,-392.67 170.57,-392.67 170.57,-396.33 166.91,-400 163.24,-400"/>
+<text text-anchor="middle" x="143.57" y="-386.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Collect</text>
+</g>
+<!-- __p1&#45;&gt;Collect -->
+<g id="edge1" class="edge">
+<title>__p1&#45;&gt;Collect</title>
+<path fill="none" stroke="#44576a" d="M143.57,-440.68C143.57,-433.55 143.57,-418.94 143.57,-407.23"/>
+<polygon fill="#44576a" stroke="#44576a" points="145.85,-406.9 143.57,-400.4 141.3,-406.9 145.85,-406.9"/>
+<text text-anchor="middle" x="204.07" y="-418.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">user runs mmdiag comprehensive</text>
+</g>
+<!-- Review -->
+<g id="node3" class="node">
+<title>Review</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M110.24,-337C110.24,-337 70.91,-337 70.91,-337 67.24,-337 63.57,-333.33 63.57,-329.67 63.57,-329.67 63.57,-322.33 63.57,-322.33 63.57,-318.67 67.24,-315 70.91,-315 70.91,-315 110.24,-315 110.24,-315 113.91,-315 117.57,-318.67 117.57,-322.33 117.57,-322.33 117.57,-329.67 117.57,-329.67 117.57,-333.33 113.91,-337 110.24,-337"/>
+<text text-anchor="middle" x="90.57" y="-323.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Review</text>
+</g>
+<!-- Collect&#45;&gt;Review -->
+<g id="edge2" class="edge">
+<title>Collect&#45;&gt;Review</title>
+<path fill="none" stroke="#44576a" d="M116.55,-379.87C107.82,-375.89 99,-370.14 93.57,-362 90.07,-356.75 88.91,-350.02 88.77,-343.87"/>
+<polygon fill="#44576a" stroke="#44576a" points="91.05,-343.61 88.99,-337.04 86.51,-343.46 91.05,-343.61"/>
+<text text-anchor="middle" x="131.57" y="-355.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">user reads the report</text>
+</g>
+<!-- Send -->
+<g id="node4" class="node">
+<title>Send</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M72.24,-274C72.24,-274 32.91,-274 32.91,-274 29.24,-274 25.57,-270.33 25.57,-266.67 25.57,-266.67 25.57,-259.33 25.57,-259.33 25.57,-255.67 29.24,-252 32.91,-252 32.91,-252 72.24,-252 72.24,-252 75.91,-252 79.57,-255.67 79.57,-259.33 79.57,-259.33 79.57,-266.67 79.57,-266.67 79.57,-270.33 75.91,-274 72.24,-274"/>
+<text text-anchor="middle" x="52.57" y="-260.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Send</text>
+</g>
+<!-- Review&#45;&gt;Send -->
+<g id="edge3" class="edge">
+<title>Review&#45;&gt;Send</title>
+<path fill="none" stroke="#44576a" d="M84.3,-314.93C78.39,-305.45 69.45,-291.1 62.57,-280.04"/>
+<polygon fill="#44576a" stroke="#44576a" points="64.35,-278.61 58.98,-274.29 60.49,-281.01 64.35,-278.61"/>
+<text text-anchor="middle" x="116.57" y="-292.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">nothing private remains</text>
+</g>
+<!-- Compare -->
+<g id="node5" class="node">
+<title>Compare</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M59.74,-211C59.74,-211 19.41,-211 19.41,-211 15.74,-211 12.07,-207.33 12.07,-203.67 12.07,-203.67 12.07,-196.33 12.07,-196.33 12.07,-192.67 15.74,-189 19.41,-189 19.41,-189 59.74,-189 59.74,-189 63.41,-189 67.07,-192.67 67.07,-196.33 67.07,-196.33 67.07,-203.67 67.07,-203.67 67.07,-207.33 63.41,-211 59.74,-211"/>
+<text text-anchor="middle" x="39.57" y="-197.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Compare</text>
+</g>
+<!-- Send&#45;&gt;Compare -->
+<g id="edge4" class="edge">
+<title>Send&#45;&gt;Compare</title>
+<path fill="none" stroke="#44576a" d="M44.62,-252C41.45,-247.4 38.19,-241.71 36.57,-236 34.93,-230.18 35.01,-223.62 35.72,-217.76"/>
+<polygon fill="#44576a" stroke="#44576a" points="37.97,-218.08 36.79,-211.29 33.49,-217.33 37.97,-218.08"/>
+<text text-anchor="middle" x="103.07" y="-229.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">with a report of a machine that works</text>
+</g>
+<!-- Hypothesis -->
+<g id="node6" class="node">
+<title>Hypothesis</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M63.24,-148C63.24,-148 15.91,-148 15.91,-148 12.24,-148 8.57,-144.33 8.57,-140.67 8.57,-140.67 8.57,-133.33 8.57,-133.33 8.57,-129.67 12.24,-126 15.91,-126 15.91,-126 63.24,-126 63.24,-126 66.91,-126 70.57,-129.67 70.57,-133.33 70.57,-133.33 70.57,-140.67 70.57,-140.67 70.57,-144.33 66.91,-148 63.24,-148"/>
+<text text-anchor="middle" x="39.57" y="-134.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Hypothesis</text>
+</g>
+<!-- Compare&#45;&gt;Hypothesis -->
+<g id="edge5" class="edge">
+<title>Compare&#45;&gt;Hypothesis</title>
+<path fill="none" stroke="#44576a" d="M39.57,-188.93C39.57,-179.71 39.57,-165.89 39.57,-154.97"/>
+<polygon fill="#44576a" stroke="#44576a" points="41.85,-154.79 39.57,-148.29 37.3,-154.79 41.85,-154.79"/>
+<text text-anchor="middle" x="65.07" y="-166.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">first difference</text>
+</g>
+<!-- Verify -->
+<g id="node7" class="node">
+<title>Verify</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M138.24,-85C138.24,-85 98.91,-85 98.91,-85 95.24,-85 91.57,-81.33 91.57,-77.67 91.57,-77.67 91.57,-70.33 91.57,-70.33 91.57,-66.67 95.24,-63 98.91,-63 98.91,-63 138.24,-63 138.24,-63 141.91,-63 145.57,-66.67 145.57,-70.33 145.57,-70.33 145.57,-77.67 145.57,-77.67 145.57,-81.33 141.91,-85 138.24,-85"/>
+<text text-anchor="middle" x="118.57" y="-71.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Verify</text>
+</g>
+<!-- Hypothesis&#45;&gt;Verify -->
+<g id="edge6" class="edge">
+<title>Hypothesis&#45;&gt;Verify</title>
+<path fill="none" stroke="#44576a" d="M17.07,-125.88C5.5,-119.27 -4.78,-110.18 2.57,-101 12.74,-88.31 54.34,-81.39 84.83,-77.95"/>
+<polygon fill="#44576a" stroke="#44576a" points="85.32,-80.18 91.54,-77.22 84.83,-75.66 85.32,-80.18"/>
+<text text-anchor="middle" x="47.57" y="-103.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">recommended command</text>
+</g>
+<!-- Verify&#45;&gt;Hypothesis -->
+<g id="edge7" class="edge">
+<title>Verify&#45;&gt;Hypothesis</title>
+<path fill="none" stroke="#44576a" d="M114.25,-85.01C110.51,-92.69 104.46,-103.1 96.57,-110 90.63,-115.2 83.46,-119.55 76.25,-123.1"/>
+<polygon fill="#44576a" stroke="#44576a" points="75.15,-121.1 70.21,-125.9 77.07,-125.23 75.15,-121.1"/>
+<text text-anchor="middle" x="117.57" y="-103.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">refuted</text>
+</g>
+<!-- Fixed -->
+<g id="node8" class="node">
+<title>Fixed</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M176.24,-22C176.24,-22 136.91,-22 136.91,-22 133.24,-22 129.57,-18.33 129.57,-14.67 129.57,-14.67 129.57,-7.33 129.57,-7.33 129.57,-3.67 133.24,0 136.91,0 136.91,0 176.24,0 176.24,0 179.91,0 183.57,-3.67 183.57,-7.33 183.57,-7.33 183.57,-14.67 183.57,-14.67 183.57,-18.33 179.91,-22 176.24,-22"/>
+<text text-anchor="middle" x="156.57" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Fixed</text>
+</g>
+<!-- Verify&#45;&gt;Fixed -->
+<g id="edge8" class="edge">
+<title>Verify&#45;&gt;Fixed</title>
+<path fill="none" stroke="#44576a" d="M121.97,-62.77C124.6,-55.55 128.62,-45.82 133.57,-38 135.94,-34.26 138.85,-30.52 141.79,-27.1"/>
+<polygon fill="#44576a" stroke="#44576a" points="143.7,-28.37 146.36,-22.01 140.32,-25.32 143.7,-28.37"/>
+<text text-anchor="middle" x="151.57" y="-40.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">confirmed</text>
+</g>
+<!-- Fixed&#45;&gt;Collect -->
+<g id="edge9" class="edge">
+<title>Fixed&#45;&gt;Collect</title>
+<path fill="none" stroke="#44576a" d="M167.77,-22.04C178.98,-33.26 194.57,-52.54 194.57,-73 194.57,-327 194.57,-327 194.57,-327 194.57,-346.38 179.24,-362.84 165.39,-373.77"/>
+<polygon fill="#44576a" stroke="#44576a" points="163.82,-372.1 159.99,-377.82 166.56,-375.74 163.82,-372.1"/>
+<text text-anchor="middle" x="220.57" y="-198.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">new reference</text>
+</g>
+</g>
+</svg>

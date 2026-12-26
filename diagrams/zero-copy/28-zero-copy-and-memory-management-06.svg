@@ -1,0 +1,90 @@
+<svg width="281pt" height="269pt"
+ viewBox="0.00 0.00 281.20 269.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 265.6)">
+<title>G</title>
+<!-- __p1 -->
+<g id="node1" class="node">
+<title>__p1</title>
+<ellipse fill="#1b2733" stroke="black" cx="148" cy="-257" rx="5" ry="5"/>
+</g>
+<!-- Free -->
+<g id="node2" class="node">
+<title>Free</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M167.67,-211C167.67,-211 128.33,-211 128.33,-211 124.67,-211 121,-207.33 121,-203.67 121,-203.67 121,-196.33 121,-196.33 121,-192.67 124.67,-189 128.33,-189 128.33,-189 167.67,-189 167.67,-189 171.33,-189 175,-192.67 175,-196.33 175,-196.33 175,-203.67 175,-203.67 175,-207.33 171.33,-211 167.67,-211"/>
+<text text-anchor="middle" x="148" y="-197.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Free</text>
+</g>
+<!-- __p1&#45;&gt;Free -->
+<g id="edge1" class="edge">
+<title>__p1&#45;&gt;Free</title>
+<path fill="none" stroke="#44576a" d="M148,-251.68C148,-244.55 148,-229.94 148,-218.23"/>
+<polygon fill="#44576a" stroke="#44576a" points="150.28,-217.9 148,-211.4 145.73,-217.9 150.28,-217.9"/>
+<text text-anchor="middle" x="179.5" y="-229.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">allocate N buffers</text>
+</g>
+<!-- Writing -->
+<g id="node3" class="node">
+<title>Writing</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M46.67,-148C46.67,-148 7.33,-148 7.33,-148 3.67,-148 0,-144.33 0,-140.67 0,-140.67 0,-133.33 0,-133.33 0,-129.67 3.67,-126 7.33,-126 7.33,-126 46.67,-126 46.67,-126 50.33,-126 54,-129.67 54,-133.33 54,-133.33 54,-140.67 54,-140.67 54,-144.33 50.33,-148 46.67,-148"/>
+<text text-anchor="middle" x="27" y="-134.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Writing</text>
+</g>
+<!-- Free&#45;&gt;Writing -->
+<g id="edge2" class="edge">
+<title>Free&#45;&gt;Writing</title>
+<path fill="none" stroke="#44576a" d="M120.95,-196.94C89.27,-193.91 39.64,-187.02 28,-173 23.84,-167.99 22.98,-161.03 23.4,-154.64"/>
+<polygon fill="#44576a" stroke="#44576a" points="25.68,-154.79 24.25,-148.05 21.16,-154.21 25.68,-154.79"/>
+<text text-anchor="middle" x="81.5" y="-166.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">acquire, given to the producer</text>
+</g>
+<!-- __p2 -->
+<g id="node6" class="node">
+<title>__p2</title>
+<ellipse fill="#1b2733" stroke="black" cx="138" cy="-137" rx="4.5" ry="4.5"/>
+<ellipse fill="none" stroke="black" cx="138" cy="-137" rx="8.5" ry="8.5"/>
+</g>
+<!-- Free&#45;&gt;__p2 -->
+<g id="edge7" class="edge">
+<title>Free&#45;&gt;__p2</title>
+<path fill="none" stroke="#44576a" d="M146.35,-188.93C144.71,-178.93 142.18,-163.53 140.34,-152.27"/>
+<polygon fill="#44576a" stroke="#44576a" points="142.54,-151.63 139.24,-145.58 138.05,-152.36 142.54,-151.63"/>
+<text text-anchor="middle" x="152" y="-166.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">stop</text>
+</g>
+<!-- Filled -->
+<g id="node4" class="node">
+<title>Filled</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M69.67,-85C69.67,-85 30.33,-85 30.33,-85 26.67,-85 23,-81.33 23,-77.67 23,-77.67 23,-70.33 23,-70.33 23,-66.67 26.67,-63 30.33,-63 30.33,-63 69.67,-63 69.67,-63 73.33,-63 77,-66.67 77,-70.33 77,-70.33 77,-77.67 77,-77.67 77,-81.33 73.33,-85 69.67,-85"/>
+<text text-anchor="middle" x="50" y="-71.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Filled</text>
+</g>
+<!-- Writing&#45;&gt;Filled -->
+<g id="edge3" class="edge">
+<title>Writing&#45;&gt;Filled</title>
+<path fill="none" stroke="#44576a" d="M30.8,-125.93C34.31,-116.62 39.58,-102.63 43.72,-91.66"/>
+<polygon fill="#44576a" stroke="#44576a" points="45.95,-92.18 46.12,-85.29 41.7,-90.57 45.95,-92.18"/>
+<text text-anchor="middle" x="89" y="-103.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">decoder or camera finished</text>
+</g>
+<!-- Reading -->
+<g id="node5" class="node">
+<title>Reading</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M142.67,-22C142.67,-22 103.33,-22 103.33,-22 99.67,-22 96,-18.33 96,-14.67 96,-14.67 96,-7.33 96,-7.33 96,-3.67 99.67,0 103.33,0 103.33,0 142.67,0 142.67,0 146.33,0 150,-3.67 150,-7.33 150,-7.33 150,-14.67 150,-14.67 150,-18.33 146.33,-22 142.67,-22"/>
+<text text-anchor="middle" x="123" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Reading</text>
+</g>
+<!-- Filled&#45;&gt;Reading -->
+<g id="edge4" class="edge">
+<title>Filled&#45;&gt;Reading</title>
+<path fill="none" stroke="#44576a" d="M54.24,-62.75C57.8,-55.14 63.51,-44.93 71,-38 76.44,-32.96 83.05,-28.67 89.7,-25.12"/>
+<polygon fill="#44576a" stroke="#44576a" points="91,-27.01 95.78,-22.06 88.95,-22.94 91,-27.01"/>
+<text text-anchor="middle" x="121" y="-40.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">consumers take a reference</text>
+</g>
+<!-- Reading&#45;&gt;Free -->
+<g id="edge6" class="edge">
+<title>Reading&#45;&gt;Free</title>
+<path fill="none" stroke="#44576a" d="M150.12,-19.06C159.68,-22.99 169.43,-28.98 175,-38 206.59,-89.11 188.92,-116.68 168,-173 166.66,-176.6 164.64,-180.11 162.39,-183.33"/>
+<polygon fill="#44576a" stroke="#44576a" points="160.36,-182.23 158.18,-188.76 163.96,-185.02 160.36,-182.23"/>
+<text text-anchor="middle" x="233" y="-103.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">last reference released</text>
+</g>
+<!-- Reading&#45;&gt;Reading -->
+<g id="edge5" class="edge">
+<title>Reading&#45;&gt;Reading</title>
+<path fill="none" stroke="#44576a" d="M150,-16.25C166.44,-17.47 182,-15.72 182,-11 182,-6.95 170.51,-5.08 156.85,-5.41"/>
+<polygon fill="#44576a" stroke="#44576a" points="156.38,-3.16 150,-5.75 156.61,-7.7 156.38,-3.16"/>
+<text text-anchor="middle" x="214.5" y="-9.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">another reference</text>
+</g>
+</g>
+</svg>

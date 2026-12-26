@@ -1,0 +1,56 @@
+AAC: Advanced Audio Coding, a family of lossy audio codecs (LC, HE, xHE); a block has 1024 samples.
+ABR: Adaptive bitrate; the player selects a version of the stream according to the network. Also "average bitrate" in encoders.
+ALSA: Advanced Linux Sound Architecture, the sound subsystem of the kernel and its library alsa-lib.
+Annex B: Packaging of H.264 or HEVC with start codes, used in MPEG-TS and raw streams.
+AV1: Royalty-free video codec of the Alliance for Open Media, published in 2018.
+B-frame: Picture predicted from the past and from the future; it improves compression and adds latency.
+Bit depth: Number of bits per sample: 8, 10, or 12 for video; 16 or 24 for audio.
+Bitstream filter: Operation on compressed packets without decoding.
+CABAC: Arithmetic entropy coding of H.264 and HEVC; difficult to parallelize.
+CBR: Constant bitrate.
+Chroma subsampling: Storage of the color with fewer samples than the brightness: 4:2:2, 4:2:0.
+Clock drift: Slow difference between two clocks that have the same nominal frequency.
+CMAF: Common Media Application Format, fragmented MP4 shared by HLS and DASH.
+Codec: Coder and decoder; the method that compresses a stream.
+Container: File or transport format that carries several streams with their time stamps.
+CRF: Constant rate factor, a rate control that aims at a constant visual quality.
+DTS: Decoding time stamp. Also the name of an audio codec family.
+Dither: Noise added before a reduction of the bit depth, to avoid distortion or banding.
+DRM: Direct Rendering Manager, the graphics subsystem of the kernel. Also digital rights management.
+Elementary stream: One coded stream without container.
+FourCC: Code of four characters that names a codec or a pixel format.
+GOP: Group of pictures, from one key frame to the next.
+HDR: High dynamic range; needs a PQ or HLG transfer function and usually 10 bits.
+IDR: Key frame after which no picture refers to the past before it.
+Jitter: Variation of the delay between packets or frames.
+Key frame: Picture that can be decoded alone.
+Latency: Time between an event and its restitution.
+Level: Limit of size, rate, and bitrate in a codec standard.
+libcamera: User-space library for complex cameras and their image algorithms.
+LUFS: Loudness units relative to full scale, the unit of perceived loudness.
+Macroblock: Square block of 16 x 16 pixels, the unit of H.264; larger units in later codecs are the CTU and the superblock.
+Media Controller: Kernel interface that shows a camera or codec as a graph of entities.
+Motion vector: Displacement of a block between two pictures.
+Multiplexer (muxer): Component that joins streams in a container; the demultiplexer (demuxer) separates them.
+NV12: 4:2:0 format with one luma plane and one interleaved chroma plane.
+PipeWire: Service that routes audio and video between applications and devices.
+Pixel format: Subsampling, depth, planes, and order of the bytes of a picture.
+Priming samples: Extra samples at the start of an encoded audio stream, removed by the player.
+Profile: Set of coding tools that a decoder must support.
+PSNR: Peak signal-to-noise ratio, a mathematical quality metric in dB.
+PTS: Presentation time stamp.
+QP: Quantizer parameter; a high value removes more details.
+Remux: Change of container without a new encoding.
+Residual: Difference between a block and its prediction.
+SPS, PPS: Parameter sets of H.264 and HEVC, needed before the first picture.
+SSIM: Structural similarity, a quality metric between 0 and 1.
+Stride: Distance in bytes between two rows of a picture in memory; also linesize, pitch, bytesperline.
+Time base: Unit of a time stamp, written as a fraction of a second.
+Tone mapping: Reduction of the brightness range of an HDR picture for an SDR screen.
+Transcoding: Decoding and encoding again.
+V4L2: Video4Linux2, the kernel interface of cameras, capture cards, and SoC codecs.
+VBV: Video buffering verifier, the model of the decoder buffer that limits bitrate peaks.
+VFR: Variable frame rate.
+VMAF: Video quality metric of Netflix, trained on human scores, from 0 to 100.
+WirePlumber: Session manager of PipeWire; it decides the links and the default devices.
+YCbCr: Color representation with one luma and two chroma components; often called YUV.

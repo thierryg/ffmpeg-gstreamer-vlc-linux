@@ -1,0 +1,58 @@
+4:2:0
+AAC = \bAAC\b
+ALSA = \bALSA\b
+Annex B
+AV1 = \bAV1\b
+B-frames = [Bb]-frames?
+bandwidth of raw video = [Rr]aw video
+bitstream filter = [Bb]itstream filters?
+CMAF = \bCMAF\b
+color range = [Cc]olor range|color_range
+colorimetry
+container = [Cc]ontainers?\b
+CRF = \bCRF\b
+dither = [Dd]ither\b
+drift = \bdrifts?\b
+DTS (time stamp) = \bDTS\b
+FFV1 = \bFFV1\b
+FLAC = \bFLAC\b
+frame rate!variable = [Vv]ariable frame rate
+GOP = \bGOP\b
+H.264 = H\.264
+HDR = \bHDR\b
+HEVC = \bHEVC\b
+interlacing = [Ii]nterlac
+libcamera
+license = [Ll]icenses?\b
+loudness = [Ll]oudness
+LUFS = \bLUFS\b
+Matroska
+MP4 = \bMP4\b
+MP4!moov box = \bmoov\b
+MPEG-TS
+NV12 = \bNV12\b
+Opus = \bOpus\b
+patents = [Pp]atents?
+PipeWire = \bPipeWire\b
+portal (XDG) = [Pp]ortal
+priming samples
+ProRes
+PSNR = \bPSNR\b
+PTS = \bPTS\b
+rate control = [Rr]ate control
+remuxing = [Rr]emux
+sandbox = [Ss]andbox|bubblewrap|bwrap
+SSIM = \bSSIM\b
+stride = \b[Ss]tride\b
+time base = [Tt]ime bases?
+tone mapping = [Tt]one mapping|tonemap
+transcoding = [Tt]ranscoding
+V4L2 = \bV4L2\b
+VMAF = \bVMAF\b
+Wayland = \bWayland\b
+WirePlumber
+x264 = \bx264\b
+x265 = \bx265\b
+YCbCr
+demuxer see demultiplexer
+YUV see YCbCr

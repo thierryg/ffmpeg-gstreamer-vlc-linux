@@ -1,0 +1,84 @@
+<svg width="492pt" height="113pt"
+ viewBox="0.00 0.00 492.20 113.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 109.6)">
+<title>G</title>
+<!-- R -->
+<g id="node1" class="node">
+<title>R</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="63,-64 0,-64 0,-42 63,-42 63,-64"/>
+<text text-anchor="middle" x="31.5" y="-50.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">tests/run.sh</text>
+</g>
+<!-- C -->
+<g id="node2" class="node">
+<title>C</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="234,-106 109,-106 109,-84 234,-84 234,-106"/>
+<text text-anchor="middle" x="171.5" y="-92.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Container: tools, compilers</text>
+</g>
+<!-- R&#45;&gt;C -->
+<g id="edge1" class="edge">
+<title>R&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M60.98,-64.01C70.18,-67.4 80.46,-71.02 90,-74 99.19,-76.87 109.04,-79.67 118.6,-82.24"/>
+<polygon fill="#44576a" stroke="#44576a" points="118.29,-84.51 125.15,-83.98 119.46,-80.11 118.29,-84.51"/>
+</g>
+<!-- G -->
+<g id="node3" class="node">
+<title>G</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="252,-64 91,-64 91,-42 252,-42 252,-64"/>
+<text text-anchor="middle" x="171.5" y="-50.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Container with the GPUs of the host</text>
+</g>
+<!-- R&#45;&gt;G -->
+<g id="edge2" class="edge">
+<title>R&#45;&gt;G</title>
+<path fill="none" stroke="#44576a" d="M63.13,-53C69.57,-53 76.67,-53 84.05,-53"/>
+<polygon fill="#44576a" stroke="#44576a" points="84.41,-55.28 90.91,-53 84.41,-50.73 84.41,-55.28"/>
+</g>
+<!-- V -->
+<g id="node4" class="node">
+<title>V</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="253,-22 90,-22 90,0 253,0 253,-22"/>
+<text text-anchor="middle" x="171.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Virtual machine inside the container</text>
+</g>
+<!-- R&#45;&gt;V -->
+<g id="edge3" class="edge">
+<title>R&#45;&gt;V</title>
+<path fill="none" stroke="#44576a" d="M60.98,-41.99C70.18,-38.6 80.46,-34.98 90,-32 99.19,-29.13 109.04,-26.33 118.6,-23.76"/>
+<polygon fill="#44576a" stroke="#44576a" points="119.46,-25.89 125.15,-22.02 118.29,-21.49 119.46,-25.89"/>
+</g>
+<!-- C1 -->
+<g id="node5" class="node">
+<title>C1</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="457,-106 308,-106 308,-84 457,-84 457,-106"/>
+<text text-anchor="middle" x="382.5" y="-92.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Commands, programs, protocols</text>
+</g>
+<!-- C&#45;&gt;C1 -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;C1</title>
+<path fill="none" stroke="#44576a" d="M234.08,-95C255.12,-95 278.97,-95 301.26,-95"/>
+<polygon fill="#44576a" stroke="#44576a" points="301.31,-97.28 307.81,-95 301.31,-92.73 301.31,-97.28"/>
+</g>
+<!-- G1 -->
+<g id="node6" class="node">
+<title>G1</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="465,-64 300,-64 300,-42 465,-42 465,-64"/>
+<text text-anchor="middle" x="382.5" y="-50.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">VA&#45;API, Quick Sync, NVENC, Vulkan</text>
+</g>
+<!-- G&#45;&gt;G1 -->
+<g id="edge5" class="edge">
+<title>G&#45;&gt;G1</title>
+<path fill="none" stroke="#44576a" d="M252.11,-53C265.49,-53 279.46,-53 293.05,-53"/>
+<polygon fill="#44576a" stroke="#44576a" points="293.18,-55.28 299.68,-53 293.18,-50.73 293.18,-55.28"/>
+</g>
+<!-- V1 -->
+<g id="node7" class="node">
+<title>V1</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="485,-22 280,-22 280,0 485,0 485,-22"/>
+<text text-anchor="middle" x="382.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Virtual cameras and sound cards, ftrace, eBPF</text>
+</g>
+<!-- V&#45;&gt;V1 -->
+<g id="edge6" class="edge">
+<title>V&#45;&gt;V1</title>
+<path fill="none" stroke="#44576a" d="M253.01,-11C259.56,-11 266.25,-11 272.96,-11"/>
+<polygon fill="#44576a" stroke="#44576a" points="273.17,-13.28 279.67,-11 273.17,-8.73 273.17,-13.28"/>
+</g>
+</g>
+</svg>

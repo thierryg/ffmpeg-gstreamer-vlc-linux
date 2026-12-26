@@ -1,0 +1,147 @@
+<svg width="599pt" height="107pt"
+ viewBox="0.00 0.00 599.20 107.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 103.6)">
+<title>G</title>
+<!-- V -->
+<g id="node1" class="node">
+<title>V</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="68.5,-100 3.5,-100 3.5,-78 68.5,-78 68.5,-100"/>
+<text text-anchor="middle" x="36" y="-86.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Raw frames</text>
+</g>
+<!-- VE -->
+<g id="node2" class="node">
+<title>VE</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="166,-100 89,-100 89,-78 166,-78 166,-100"/>
+<text text-anchor="middle" x="127.5" y="-86.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Video encoder</text>
+</g>
+<!-- V&#45;&gt;VE -->
+<g id="edge1" class="edge">
+<title>V&#45;&gt;VE</title>
+<path fill="none" stroke="#44576a" d="M68.55,-89C72.95,-89 77.53,-89 82.11,-89"/>
+<polygon fill="#44576a" stroke="#44576a" points="82.29,-91.28 88.79,-89 82.29,-86.73 82.29,-91.28"/>
+</g>
+<!-- VP -->
+<g id="node3" class="node">
+<title>VP</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="257,-100 183,-100 183,-78 257,-78 257,-100"/>
+<text text-anchor="middle" x="220" y="-86.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Video packets</text>
+</g>
+<!-- VE&#45;&gt;VP -->
+<g id="edge2" class="edge">
+<title>VE&#45;&gt;VP</title>
+<path fill="none" stroke="#44576a" d="M166.09,-89C169.47,-89 172.9,-89 176.31,-89"/>
+<polygon fill="#44576a" stroke="#44576a" points="176.33,-91.28 182.83,-89 176.33,-86.73 176.33,-91.28"/>
+</g>
+<!-- M -->
+<g id="node4" class="node">
+<title>M</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="336,-64 274,-64 274,-42 336,-42 336,-64"/>
+<text text-anchor="middle" x="305" y="-50.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Multiplexer</text>
+</g>
+<!-- VP&#45;&gt;M -->
+<g id="edge3" class="edge">
+<title>VP&#45;&gt;M</title>
+<path fill="none" stroke="#44576a" d="M246.81,-77.81C254.85,-74.32 263.81,-70.43 272.21,-66.79"/>
+<polygon fill="#44576a" stroke="#44576a" points="273.44,-68.74 278.49,-64.06 271.63,-64.56 273.44,-68.74"/>
+</g>
+<!-- F -->
+<g id="node9" class="node">
+<title>F</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="407,-72 353,-72 353,-34 407,-34 407,-72"/>
+<text text-anchor="middle" x="380" y="-60.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">File or</text>
+<text text-anchor="middle" x="380" y="-50.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">network</text>
+<text text-anchor="middle" x="380" y="-40.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">stream</text>
+</g>
+<!-- M&#45;&gt;F -->
+<g id="edge8" class="edge">
+<title>M&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M336.11,-53C339.38,-53 342.71,-53 346.01,-53"/>
+<polygon fill="#44576a" stroke="#44576a" points="346.19,-55.28 352.69,-53 346.19,-50.73 346.19,-55.28"/>
+</g>
+<!-- A -->
+<g id="node5" class="node">
+<title>A</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="72,-64 0,-64 0,-42 72,-42 72,-64"/>
+<text text-anchor="middle" x="36" y="-50.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Raw samples</text>
+</g>
+<!-- AE -->
+<g id="node6" class="node">
+<title>AE</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="166,-64 89,-64 89,-42 166,-42 166,-64"/>
+<text text-anchor="middle" x="127.5" y="-50.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Audio encoder</text>
+</g>
+<!-- A&#45;&gt;AE -->
+<g id="edge4" class="edge">
+<title>A&#45;&gt;AE</title>
+<path fill="none" stroke="#44576a" d="M72.12,-53C75.46,-53 78.88,-53 82.29,-53"/>
+<polygon fill="#44576a" stroke="#44576a" points="82.33,-55.28 88.83,-53 82.33,-50.73 82.33,-55.28"/>
+</g>
+<!-- AP -->
+<g id="node7" class="node">
+<title>AP</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="257,-64 183,-64 183,-42 257,-42 257,-64"/>
+<text text-anchor="middle" x="220" y="-50.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Audio packets</text>
+</g>
+<!-- AE&#45;&gt;AP -->
+<g id="edge5" class="edge">
+<title>AE&#45;&gt;AP</title>
+<path fill="none" stroke="#44576a" d="M166.09,-53C169.47,-53 172.9,-53 176.31,-53"/>
+<polygon fill="#44576a" stroke="#44576a" points="176.33,-55.28 182.83,-53 176.33,-50.73 176.33,-55.28"/>
+</g>
+<!-- AP&#45;&gt;M -->
+<g id="edge6" class="edge">
+<title>AP&#45;&gt;M</title>
+<path fill="none" stroke="#44576a" d="M257.16,-53C260.48,-53 263.85,-53 267.18,-53"/>
+<polygon fill="#44576a" stroke="#44576a" points="267.42,-55.28 273.92,-53 267.42,-50.73 267.42,-55.28"/>
+</g>
+<!-- S -->
+<g id="node8" class="node">
+<title>S</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="247.5,-28 192.5,-28 192.5,0 247.5,0 247.5,-28"/>
+<text text-anchor="middle" x="220" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Subtitles,</text>
+<text text-anchor="middle" x="220" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">metadata</text>
+</g>
+<!-- S&#45;&gt;M -->
+<g id="edge7" class="edge">
+<title>S&#45;&gt;M</title>
+<path fill="none" stroke="#44576a" d="M247.72,-26.55C256.27,-30.57 265.78,-35.04 274.51,-39.14"/>
+<polygon fill="#44576a" stroke="#44576a" points="273.56,-41.21 280.41,-41.92 275.5,-37.09 273.56,-41.21"/>
+</g>
+<!-- D -->
+<g id="node10" class="node">
+<title>D</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="498,-64 424,-64 424,-42 498,-42 498,-64"/>
+<text text-anchor="middle" x="461" y="-50.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Demultiplexer</text>
+</g>
+<!-- F&#45;&gt;D -->
+<g id="edge9" class="edge">
+<title>F&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M407.31,-53C410.53,-53 413.89,-53 417.29,-53"/>
+<polygon fill="#44576a" stroke="#44576a" points="417.32,-55.28 423.82,-53 417.32,-50.73 417.32,-55.28"/>
+</g>
+<!-- DV -->
+<g id="node11" class="node">
+<title>DV</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="592,-82 515,-82 515,-60 592,-60 592,-82"/>
+<text text-anchor="middle" x="553.5" y="-68.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Video decoder</text>
+</g>
+<!-- D&#45;&gt;DV -->
+<g id="edge10" class="edge">
+<title>D&#45;&gt;DV</title>
+<path fill="none" stroke="#44576a" d="M498.03,-60.17C501.39,-60.83 504.83,-61.52 508.25,-62.2"/>
+<polygon fill="#44576a" stroke="#44576a" points="508,-64.47 514.82,-63.5 508.88,-60.01 508,-64.47"/>
+</g>
+<!-- DA -->
+<g id="node12" class="node">
+<title>DA</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="592,-46 515,-46 515,-24 592,-24 592,-46"/>
+<text text-anchor="middle" x="553.5" y="-32.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Audio decoder</text>
+</g>
+<!-- D&#45;&gt;DA -->
+<g id="edge11" class="edge">
+<title>D&#45;&gt;DA</title>
+<path fill="none" stroke="#44576a" d="M498.03,-45.83C501.39,-45.17 504.83,-44.48 508.25,-43.8"/>
+<polygon fill="#44576a" stroke="#44576a" points="508.88,-45.99 514.82,-42.5 508,-41.53 508.88,-45.99"/>
+</g>
+</g>
+</svg>

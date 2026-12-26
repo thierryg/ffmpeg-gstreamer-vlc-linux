@@ -1,0 +1,13 @@
+---
+title: Deadlock with one writer and two FIFOs
+---
+sequenceDiagram
+  participant W as One ffmpeg writer
+  participant V as v.fifo
+  participant A as a.fifo
+  participant R as Reader
+  R->>V: opens v.fifo, waits for the header
+  W->>V: opens v.fifo
+  W->>A: opens a.fifo, waits for a reader
+  Note over W,R: the writer waits for the reader of a.fifo
+  Note over W,R: the reader waits for the first bytes of v.fifo

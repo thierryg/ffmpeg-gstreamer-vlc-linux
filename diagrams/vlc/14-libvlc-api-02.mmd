@@ -1,0 +1,13 @@
+---
+title: Threads of LibVLC and the deadlock to avoid
+---
+sequenceDiagram
+  participant A as Application thread
+  participant L as LibVLC input thread
+  A->>L: libvlc_media_player_play()
+  L-->>A: returns immediately
+  L->>L: opens, decodes
+  L->>A: event callback, executed in the LibVLC thread
+  Note over A,L: allowed: copy data, signal a condition, write to a queue
+  A->>L: libvlc_media_player_stop(), from the application thread
+  L-->>A: returns after the end of the threads

@@ -1,0 +1,14 @@
+[    3.783340] usb 1-1: new full-speed USB device number 2 using xhci_hcd
+[    3.920271] usb 1-1: New USB device found, idVendor=46f4, idProduct=0002, bcdDevice= 0.00
+[    3.920277] usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[    3.920279] usb 1-1: Product: QEMU USB Audio
+[    3.920280] usb 1-1: Manufacturer: QEMU
+[    3.920281] usb 1-1: SerialNumber: 1-0000:00:0a.0-1
+[   29.278860] usb 1-1: USB disconnect, device number 2
+[   29.337674] test_firmware: interface ready
+[   29.339438] test_firmware: loading 'missing-codec.bin'
+[   29.341397] misc test_firmware: firmware: failed to load missing-codec.bin (-2)
+[   29.343307] misc test_firmware: firmware: failed to load missing-codec.bin (-2)
+[   29.345164] misc test_firmware: firmware: failed to load missing-codec.bin (-2)
+[   29.345169] misc test_firmware: Direct firmware load for missing-codec.bin failed with error -2
+[   29.345171] test_firmware: load of 'missing-codec.bin' failed: -2

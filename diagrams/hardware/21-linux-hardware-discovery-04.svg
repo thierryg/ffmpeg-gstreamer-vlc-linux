@@ -1,0 +1,137 @@
+<svg width="550pt" height="257pt"
+ viewBox="0.00 0.00 549.70 257.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 253.6)">
+<title>G</title>
+<!-- Q -->
+<g id="node1" class="node">
+<title>Q</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="265.5,-250 213.5,-228 265.5,-206 317.5,-228 265.5,-250"/>
+<text text-anchor="middle" x="265.5" y="-230.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Can the bus</text>
+<text text-anchor="middle" x="265.5" y="-220.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">enumerate?</text>
+</g>
+<!-- E -->
+<g id="node2" class="node">
+<title>E</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="256,-176 161,-176 161,-154 256,-154 256,-176"/>
+<text text-anchor="middle" x="208.5" y="-162.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Self&#45;describing bus</text>
+</g>
+<!-- Q&#45;&gt;E -->
+<g id="edge1" class="edge">
+<title>Q&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M251.41,-211.92C242.62,-202.51 231.35,-190.45 222.56,-181.05"/>
+<polygon fill="#44576a" stroke="#44576a" points="224.07,-179.33 217.97,-176.13 220.75,-182.44 224.07,-179.33"/>
+<text text-anchor="middle" x="246" y="-190.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- F -->
+<g id="node3" class="node">
+<title>F</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="421.5,-179 331.5,-179 331.5,-151 421.5,-151 421.5,-179"/>
+<text text-anchor="middle" x="376.5" y="-167.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Description by the</text>
+<text text-anchor="middle" x="376.5" y="-157.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">firmware</text>
+</g>
+<!-- Q&#45;&gt;F -->
+<g id="edge2" class="edge">
+<title>Q&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M287.17,-215.09C304.06,-205.81 327.71,-192.81 346.44,-182.52"/>
+<polygon fill="#44576a" stroke="#44576a" points="347.98,-184.27 352.58,-179.15 345.79,-180.28 347.98,-184.27"/>
+<text text-anchor="middle" x="341.5" y="-190.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- P -->
+<g id="node4" class="node">
+<title>P</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="97,-132 0,-132 0,-104 97,-104 97,-132"/>
+<text text-anchor="middle" x="48.5" y="-120.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">PCI and PCIe:</text>
+<text text-anchor="middle" x="48.5" y="-110.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">configuration space</text>
+</g>
+<!-- E&#45;&gt;P -->
+<g id="edge3" class="edge">
+<title>E&#45;&gt;P</title>
+<path fill="none" stroke="#44576a" d="M172.59,-153.9C151.62,-148 124.77,-140.45 101.42,-133.88"/>
+<polygon fill="#44576a" stroke="#44576a" points="101.8,-131.63 94.93,-132.06 100.57,-136.01 101.8,-131.63"/>
+</g>
+<!-- U -->
+<g id="node5" class="node">
+<title>U</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="196,-129 111,-129 111,-107 196,-107 196,-129"/>
+<text text-anchor="middle" x="153.5" y="-115.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">USB: descriptors</text>
+</g>
+<!-- E&#45;&gt;U -->
+<g id="edge4" class="edge">
+<title>E&#45;&gt;U</title>
+<path fill="none" stroke="#44576a" d="M196.02,-153.79C188.71,-147.81 179.35,-140.15 171.27,-133.54"/>
+<polygon fill="#44576a" stroke="#44576a" points="172.4,-131.53 165.93,-129.17 169.52,-135.05 172.4,-131.53"/>
+</g>
+<!-- SW -->
+<g id="node6" class="node">
+<title>SW</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="315,-132 210,-132 210,-104 315,-104 315,-132"/>
+<text text-anchor="middle" x="262.5" y="-120.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">SoundWire: device ID</text>
+<text text-anchor="middle" x="262.5" y="-110.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">registers</text>
+</g>
+<!-- E&#45;&gt;SW -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;SW</title>
+<path fill="none" stroke="#44576a" d="M220.75,-153.79C226.9,-148.66 234.52,-142.31 241.57,-136.44"/>
+<polygon fill="#44576a" stroke="#44576a" points="243.27,-137.99 246.8,-132.08 240.35,-134.49 243.27,-137.99"/>
+</g>
+<!-- A -->
+<g id="node7" class="node">
+<title>A</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="424,-132 329,-132 329,-104 424,-104 424,-132"/>
+<text text-anchor="middle" x="376.5" y="-120.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">ACPI tables, on PC</text>
+<text text-anchor="middle" x="376.5" y="-110.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">and servers</text>
+</g>
+<!-- F&#45;&gt;A -->
+<g id="edge6" class="edge">
+<title>F&#45;&gt;A</title>
+<path fill="none" stroke="#44576a" d="M376.5,-150.74C376.5,-146.96 376.5,-142.75 376.5,-138.66"/>
+<polygon fill="#44576a" stroke="#44576a" points="378.78,-138.51 376.5,-132.01 374.23,-138.51 378.78,-138.51"/>
+</g>
+<!-- D -->
+<g id="node8" class="node">
+<title>D</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="542.5,-132 438.5,-132 438.5,-104 542.5,-104 542.5,-132"/>
+<text text-anchor="middle" x="490.5" y="-120.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Device Tree, on ARM</text>
+<text text-anchor="middle" x="490.5" y="-110.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">and RISC&#45;V boards</text>
+</g>
+<!-- F&#45;&gt;D -->
+<g id="edge7" class="edge">
+<title>F&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M409.47,-150.98C422.48,-145.85 437.52,-139.91 451.09,-134.56"/>
+<polygon fill="#44576a" stroke="#44576a" points="451.99,-136.65 457.21,-132.14 450.32,-132.41 451.99,-136.65"/>
+</g>
+<!-- PD -->
+<g id="node9" class="node">
+<title>PD</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="476,-85 389,-85 389,-57 476,-57 476,-85"/>
+<text text-anchor="middle" x="432.5" y="-73.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Platform, I2C and</text>
+<text text-anchor="middle" x="432.5" y="-63.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">SPI devices</text>
+</g>
+<!-- A&#45;&gt;PD -->
+<g id="edge8" class="edge">
+<title>A&#45;&gt;PD</title>
+<path fill="none" stroke="#44576a" d="M392.7,-103.98C398.34,-99.45 404.76,-94.29 410.77,-89.46"/>
+<polygon fill="#44576a" stroke="#44576a" points="412.5,-90.99 416.14,-85.14 409.65,-87.44 412.5,-90.99"/>
+</g>
+<!-- D&#45;&gt;PD -->
+<g id="edge9" class="edge">
+<title>D&#45;&gt;PD</title>
+<path fill="none" stroke="#44576a" d="M473.72,-103.98C467.76,-99.36 460.96,-94.08 454.62,-89.17"/>
+<polygon fill="#44576a" stroke="#44576a" points="455.97,-87.33 449.44,-85.14 453.18,-90.92 455.97,-87.33"/>
+</g>
+<!-- X -->
+<g id="node10" class="node">
+<title>X</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="473,-38 392,-38 392,0 473,0 473,-38"/>
+<text text-anchor="middle" x="432.5" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Sensors, audio</text>
+<text text-anchor="middle" x="432.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">codecs, ISP, I2S</text>
+<text text-anchor="middle" x="432.5" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">controllers</text>
+</g>
+<!-- PD&#45;&gt;X -->
+<g id="edge10" class="edge">
+<title>PD&#45;&gt;X</title>
+<path fill="none" stroke="#44576a" d="M432.5,-56.86C432.5,-53.23 432.5,-49.16 432.5,-45.09"/>
+<polygon fill="#44576a" stroke="#44576a" points="434.78,-44.81 432.5,-38.31 430.23,-44.81 434.78,-44.81"/>
+</g>
+</g>
+</svg>

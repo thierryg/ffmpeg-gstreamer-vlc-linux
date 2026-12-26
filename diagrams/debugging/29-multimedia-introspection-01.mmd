@@ -1,0 +1,14 @@
+---
+title: From a question to a command
+---
+flowchart TB
+  Q[Something does not work]:::bad --> A{"Does the kernel see the hardware?"}
+  A -->|check| A1["lsusb -t, lspci -nnk, dmesg"]:::hw
+  A --> B{"Does a driver own it?"}
+  B -->|check| B1["lspci -k, lsmod, journalctl -k"]:::kernel
+  B --> C{"Can this user open the node?"}
+  C -->|check| C1["ls -l, getfacl, fuser"]:::sec
+  C --> D{"What can the device do?"}
+  D -->|check| D1["v4l2-ctl, aplay, vainfo"]:::kernel
+  D --> E{"Does the framework expose it?"}
+  E -->|check| E1["gst-inspect-1.0, ffmpeg -encoders, vlc --list"]:::user

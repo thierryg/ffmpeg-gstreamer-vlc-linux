@@ -1,0 +1,13 @@
+---
+title: Ways to use a C library from another language
+---
+flowchart TB
+  L[Your language]:::user
+  L --> P["Subprocess: ffmpeg, gst-launch-1.0, cvlc"]:::good
+  L --> F["Dynamic FFI: ctypes, koffi, JNA, LuaJIT"]:::kernel
+  L --> C["Compiled binding: cgo, bindgen, N-API, JNI, Cython"]:::kernel
+  L --> G["GObject introspection: PyGObject, GJS, GirCore"]:::sec
+  P --> LIB[C libraries]:::hw
+  F --> LIB
+  C --> LIB
+  G --> LIB

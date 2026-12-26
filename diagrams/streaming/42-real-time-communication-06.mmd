@@ -1,0 +1,11 @@
+---
+title: Three temporal layers: any layer can be removed from the top
+---
+flowchart LR
+  F0["T0 frame 0"]:::good --> F4["T0 frame 4"]:::good
+  F0 --> F2["T1 frame 2"]:::net
+  F0 --> F1["T2 frame 1"]:::user
+  F2 --> F3["T2 frame 3"]:::user
+  F4 --> F6["T1 frame 6"]:::net
+  F4 --> F5["T2 frame 5"]:::user
+  F6 --> F7["T2 frame 7"]:::user

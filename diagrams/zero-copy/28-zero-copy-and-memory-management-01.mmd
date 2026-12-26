@@ -1,0 +1,16 @@
+---
+title: Memory of a machine with two GPUs
+---
+flowchart LR
+  subgraph S[System RAM, 30 to 80 GB/s]
+    A[Application pages, cached]:::user
+    B[Integrated GPU surfaces, tiled]:::kernel
+  end
+  C[CPU caches]:::hw <--> A
+  I[Integrated GPU and codec]:::good <--> B
+  A <-->|copy, conversion of the tiling| B
+  subgraph V[Video RAM, 50 to 1000 GB/s]
+    D[CUDA and Vulkan memory]:::sec
+  end
+  N[Discrete GPU and codec]:::good <--> D
+  A <-->|PCIe copy, 4 to 25 GB/s| D

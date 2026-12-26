@@ -1,0 +1,96 @@
+<svg width="508pt" height="198pt"
+ viewBox="0.00 0.00 508.45 198.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 194.6)">
+<title>G</title>
+<!-- __p1 -->
+<g id="node1" class="node">
+<title>__p1</title>
+<ellipse fill="#1b2733" stroke="black" cx="366.25" cy="-186" rx="5" ry="5"/>
+</g>
+<!-- Startup -->
+<g id="node2" class="node">
+<title>Startup</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M385.91,-148C385.91,-148 346.58,-148 346.58,-148 342.91,-148 339.25,-144.33 339.25,-140.67 339.25,-140.67 339.25,-133.33 339.25,-133.33 339.25,-129.67 342.91,-126 346.58,-126 346.58,-126 385.91,-126 385.91,-126 389.58,-126 393.25,-129.67 393.25,-133.33 393.25,-133.33 393.25,-140.67 393.25,-140.67 393.25,-144.33 389.58,-148 385.91,-148"/>
+<text text-anchor="middle" x="366.25" y="-134.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Startup</text>
+</g>
+<!-- __p1&#45;&gt;Startup -->
+<g id="edge1" class="edge">
+<title>__p1&#45;&gt;Startup</title>
+<path fill="none" stroke="#44576a" d="M366.25,-180.99C366.25,-175.26 366.25,-164.38 366.25,-155"/>
+<polygon fill="#44576a" stroke="#44576a" points="368.52,-154.72 366.25,-148.22 363.97,-154.72 368.52,-154.72"/>
+</g>
+<!-- Playing -->
+<g id="node3" class="node">
+<title>Playing</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M294.91,-85C294.91,-85 255.58,-85 255.58,-85 251.91,-85 248.25,-81.33 248.25,-77.67 248.25,-77.67 248.25,-70.33 248.25,-70.33 248.25,-66.67 251.91,-63 255.58,-63 255.58,-63 294.91,-63 294.91,-63 298.58,-63 302.25,-66.67 302.25,-70.33 302.25,-70.33 302.25,-77.67 302.25,-77.67 302.25,-81.33 298.58,-85 294.91,-85"/>
+<text text-anchor="middle" x="275.25" y="-71.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Playing</text>
+</g>
+<!-- Startup&#45;&gt;Playing -->
+<g id="edge2" class="edge">
+<title>Startup&#45;&gt;Playing</title>
+<path fill="none" stroke="#44576a" d="M351.22,-125.93C336.07,-115.77 312.58,-100.03 295.73,-88.73"/>
+<polygon fill="#44576a" stroke="#44576a" points="296.96,-86.82 290.29,-85.09 294.43,-90.6 296.96,-86.82"/>
+<text text-anchor="middle" x="373.75" y="-103.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">buffer above the start level</text>
+</g>
+<!-- Higher -->
+<g id="node4" class="node">
+<title>Higher</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M101.91,-22C101.91,-22 62.58,-22 62.58,-22 58.91,-22 55.25,-18.33 55.25,-14.67 55.25,-14.67 55.25,-7.33 55.25,-7.33 55.25,-3.67 58.91,0 62.58,0 62.58,0 101.91,0 101.91,0 105.58,0 109.25,-3.67 109.25,-7.33 109.25,-7.33 109.25,-14.67 109.25,-14.67 109.25,-18.33 105.58,-22 101.91,-22"/>
+<text text-anchor="middle" x="82.25" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Higher</text>
+</g>
+<!-- Playing&#45;&gt;Higher -->
+<g id="edge3" class="edge">
+<title>Playing&#45;&gt;Higher</title>
+<path fill="none" stroke="#44576a" d="M247.77,-72.41C182.12,-70.73 20.42,-64.8 4.25,-47 -11.32,-29.86 21.04,-20.62 48.71,-16.01"/>
+<polygon fill="#44576a" stroke="#44576a" points="49.17,-18.24 55.24,-14.98 48.47,-13.74 49.17,-18.24"/>
+<text text-anchor="middle" x="60.75" y="-40.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">throughput and buffer are good</text>
+</g>
+<!-- Lower -->
+<g id="node5" class="node">
+<title>Lower</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M331.91,-22C331.91,-22 292.58,-22 292.58,-22 288.91,-22 285.25,-18.33 285.25,-14.67 285.25,-14.67 285.25,-7.33 285.25,-7.33 285.25,-3.67 288.91,0 292.58,0 292.58,0 331.91,0 331.91,0 335.58,0 339.25,-3.67 339.25,-7.33 339.25,-7.33 339.25,-14.67 339.25,-14.67 339.25,-18.33 335.58,-22 331.91,-22"/>
+<text text-anchor="middle" x="312.25" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Lower</text>
+</g>
+<!-- Playing&#45;&gt;Lower -->
+<g id="edge5" class="edge">
+<title>Playing&#45;&gt;Lower</title>
+<path fill="none" stroke="#44576a" d="M253.98,-62.85C243.24,-56.3 233.73,-47.28 240.25,-38 248.99,-25.55 264.31,-19.03 278.57,-15.64"/>
+<polygon fill="#44576a" stroke="#44576a" points="279.13,-17.84 285.03,-14.29 278.2,-13.39 279.13,-17.84"/>
+<text text-anchor="middle" x="267.75" y="-40.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">throughput falls</text>
+</g>
+<!-- Stalled -->
+<g id="node6" class="node">
+<title>Stalled</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M463.91,-22C463.91,-22 424.58,-22 424.58,-22 420.91,-22 417.25,-18.33 417.25,-14.67 417.25,-14.67 417.25,-7.33 417.25,-7.33 417.25,-3.67 420.91,0 424.58,0 424.58,0 463.91,0 463.91,0 467.58,0 471.25,-3.67 471.25,-7.33 471.25,-7.33 471.25,-14.67 471.25,-14.67 471.25,-18.33 467.58,-22 463.91,-22"/>
+<text text-anchor="middle" x="444.25" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Stalled</text>
+</g>
+<!-- Playing&#45;&gt;Stalled -->
+<g id="edge7" class="edge">
+<title>Playing&#45;&gt;Stalled</title>
+<path fill="none" stroke="#44576a" d="M302.6,-65.53C319.62,-60.68 341.88,-53.99 361.25,-47 379.82,-40.3 400.25,-31.7 416.2,-24.7"/>
+<polygon fill="#44576a" stroke="#44576a" points="417.28,-26.71 422.3,-22 415.44,-22.55 417.28,-26.71"/>
+<text text-anchor="middle" x="408.25" y="-40.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">buffer empty</text>
+</g>
+<!-- Higher&#45;&gt;Playing -->
+<g id="edge4" class="edge">
+<title>Higher&#45;&gt;Playing</title>
+<path fill="none" stroke="#44576a" d="M108.97,-22.02C128.79,-29.31 156.55,-39.23 181.25,-47 201.1,-53.25 223.55,-59.49 241.54,-64.29"/>
+<polygon fill="#44576a" stroke="#44576a" points="241.08,-66.52 247.95,-65.99 242.25,-62.12 241.08,-66.52"/>
+<text text-anchor="middle" x="205.75" y="-40.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">next segment</text>
+</g>
+<!-- Lower&#45;&gt;Playing -->
+<g id="edge6" class="edge">
+<title>Lower&#45;&gt;Playing</title>
+<path fill="none" stroke="#44576a" d="M309.58,-22.28C307.44,-29.52 303.99,-39.27 299.25,-47 296.93,-50.78 294.01,-54.49 291.01,-57.88"/>
+<polygon fill="#44576a" stroke="#44576a" points="289.1,-56.6 286.31,-62.9 292.42,-59.71 289.1,-56.6"/>
+<text text-anchor="middle" x="328.75" y="-40.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">next segment</text>
+</g>
+<!-- Stalled&#45;&gt;Startup -->
+<g id="edge8" class="edge">
+<title>Stalled&#45;&gt;Startup</title>
+<path fill="none" stroke="#44576a" d="M445.71,-22.15C447.9,-41.47 449.83,-83.93 429.25,-110 421.95,-119.24 410.81,-125.22 399.92,-129.09"/>
+<polygon fill="#44576a" stroke="#44576a" points="399.06,-126.97 393.57,-131.13 400.45,-131.31 399.06,-126.97"/>
+<text text-anchor="middle" x="473.25" y="-72.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">lowest rendition</text>
+</g>
+</g>
+</svg>

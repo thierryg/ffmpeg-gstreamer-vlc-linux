@@ -1,0 +1,21 @@
+---
+title: Life of a capture with libcamera
+---
+sequenceDiagram
+  participant A as Application
+  participant C as Camera
+  participant H as Pipeline handler
+  A->>C: acquire: exclusive use
+  A->>C: generateConfiguration with a role
+  A->>C: validate
+  C-->>A: Valid, Adjusted, or Invalid
+  A->>C: configure
+  C->>H: links, formats of all the pads
+  A->>C: allocate buffers, create requests
+  A->>C: start, queueRequest
+  loop each frame
+    H-->>A: requestCompleted: buffer, metadata, sequence
+    A->>C: reuse and queueRequest
+  end
+  A->>C: stop: pending requests are cancelled
+  A->>C: free the buffers, release

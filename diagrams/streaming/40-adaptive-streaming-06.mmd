@@ -1,0 +1,19 @@
+---
+title: LL-HLS with blocking reload and preload hint
+---
+sequenceDiagram
+  participant E as Encoder
+  participant O as Origin
+  participant P as Player
+  P->>O: GET live.m3u8
+  O-->>P: parts 2.0 to 2.3, PRELOAD-HINT part2.4
+  par the part that does not exist yet
+    P->>O: GET part2.4.mp4
+  and the next playlist
+    P->>O: GET live.m3u8?_HLS_msn=2&_HLS_part=4
+  end
+  Note over O: both requests wait
+  E->>O: part 2.4 is ready
+  O-->>P: part2.4.mp4
+  O-->>P: playlist with part 2.4, hint part2.5
+  P->>P: decode at once

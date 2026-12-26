@@ -1,0 +1,41 @@
+GStreamer = \bGStreamer\b
+GStreamer!registry = \b[Rr]egistry\b
+GStreamer!blacklist = [Bb]lacklist
+GStreamer!rank = GST_PLUGIN_FEATURE_RANK
+GStreamer!autoplugging = [Aa]utoplugg
+GStreamer!log categories = GST_DEBUG=
+GStreamer!DOT graphs = GST_DEBUG_DUMP_DOT_DIR
+GStreamer!tracers = GST_TRACERS
+GStreamer!states = GST_STATE_|READY_PAUSED
+gst-launch-1.0
+gst-inspect-1.0
+gst-discoverer-1.0
+gst-device-monitor-1.0
+gst-stats-1.0
+caps negotiation = not-negotiated|[Nn]egotiation
+caps features = memory:(VAMemory|DMABuf|CUDAMemory|GLMemory)
+pad!request = [Rr]equest pad
+pad!probe = [Pp]ad probe|GST_PAD_PROBE
+pad!dynamic = pad-added
+preroll = [Pp]reroll
+appsrc
+appsink
+decodebin3
+playbin3
+uridecodebin3
+encodebin2
+compositor = \bcompositor\b
+webrtcbin
+splitmuxsink
+GstBufferPool
+GstVideoFilter
+GstBaseTransform
+GstDiscoverer
+GstDeviceMonitor
+running time = [Rr]unning time
+queue (GStreamer) = \bmultiqueue\b|\bqueue2\b
+va plug-in = \bvah26[45](enc|dec)\b|\bvapostproc\b
+nvcodec = \bnvcodec\b|\bnvh26[45](enc|dec)\b
+gst-plugins-rs
+Graphviz
+colorimetry = [Cc]olorimetry

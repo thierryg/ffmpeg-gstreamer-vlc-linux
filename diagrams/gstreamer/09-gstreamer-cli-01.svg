@@ -1,0 +1,104 @@
+<svg width="350pt" height="280pt"
+ viewBox="0.00 0.00 349.97 279.97" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 276.37)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="131.48,-246.64 100.74,-272.9 39.26,-272.9 8.52,-246.64 39.26,-220.38 100.74,-220.38 131.48,-246.64"/>
+<text text-anchor="middle" x="70" y="-254.44" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Complete: review,</text>
+<text text-anchor="middle" x="70" y="-244.44" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">documentation,</text>
+<text text-anchor="middle" x="70" y="-234.44" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">tests, maintainer?</text>
+</g>
+<!-- BAD -->
+<g id="node2" class="node">
+<title>BAD</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="80,-132.26 0,-132.26 0,-110.26 80,-110.26 80,-132.26"/>
+<text text-anchor="middle" x="40" y="-119.06" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">gst&#45;plugins&#45;bad</text>
+</g>
+<!-- A&#45;&gt;BAD -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;BAD</title>
+<path fill="none" stroke="#44576a" d="M63.86,-220.37C57.94,-196.05 49.17,-159.96 44.07,-139"/>
+<polygon fill="#44576a" stroke="#44576a" points="46.24,-138.29 42.49,-132.51 41.82,-139.36 46.24,-138.29"/>
+<text text-anchor="middle" x="69" y="-205.11" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- B -->
+<g id="node3" class="node">
+<title>B</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="221.3,-167.38 186.65,-193.64 117.35,-193.64 82.7,-167.38 117.35,-141.13 186.65,-141.13 221.3,-167.38"/>
+<text text-anchor="middle" x="152" y="-175.18" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">License or patents a</text>
+<text text-anchor="middle" x="152" y="-165.18" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">problem for</text>
+<text text-anchor="middle" x="152" y="-155.18" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">distributors?</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M96.85,-220.34C104.35,-213.27 112.58,-205.52 120.33,-198.22"/>
+<polygon fill="#44576a" stroke="#44576a" points="121.92,-199.85 125.09,-193.74 118.8,-196.54 121.92,-199.85"/>
+<text text-anchor="middle" x="122.5" y="-205.11" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- GOOD -->
+<g id="node7" class="node">
+<title>GOOD</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="147,-22 61,-22 61,0 147,0 147,-22"/>
+<text text-anchor="middle" x="104" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">gst&#45;plugins&#45;good</text>
+</g>
+<!-- BAD&#45;&gt;GOOD -->
+<g id="edge7" class="edge">
+<title>BAD&#45;&gt;GOOD</title>
+<path fill="none" stroke="#44576a" stroke-dasharray="5,2" d="M37.06,-110.24C33.39,-95.68 28.87,-68.29 40,-49 46.06,-38.49 56.37,-30.7 66.96,-25.05"/>
+<polygon fill="#44576a" stroke="#44576a" points="68.04,-27.06 72.85,-22.13 66.02,-22.98 68.04,-27.06"/>
+<text text-anchor="middle" x="72" y="-77.73" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> work completed: </text>
+<text text-anchor="middle" x="72" y="-68.73" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> promotion </text>
+</g>
+<!-- UGLY -->
+<g id="node4" class="node">
+<title>UGLY</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="193,-86.13 111,-86.13 111,-64.13 193,-64.13 193,-86.13"/>
+<text text-anchor="middle" x="152" y="-72.93" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">gst&#45;plugins&#45;ugly</text>
+</g>
+<!-- B&#45;&gt;UGLY -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;UGLY</title>
+<path fill="none" stroke="#44576a" d="M152,-141.24C152,-125.79 152,-106.41 152,-92.83"/>
+<polygon fill="#44576a" stroke="#44576a" points="154.28,-92.8 152,-86.3 149.73,-92.8 154.28,-92.8"/>
+<text text-anchor="middle" x="160.5" y="-119.36" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- C -->
+<g id="node5" class="node">
+<title>C</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="342.54,-75.13 308.77,-101.38 241.23,-101.38 207.46,-75.13 241.23,-48.87 308.77,-48.87 342.54,-75.13"/>
+<text text-anchor="middle" x="275" y="-82.93" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Reference example</text>
+<text text-anchor="middle" x="275" y="-72.93" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">for a type of</text>
+<text text-anchor="middle" x="275" y="-62.93" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">element?</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge4" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M186.26,-141.24C201.46,-130.09 219.44,-116.89 235.23,-105.31"/>
+<polygon fill="#44576a" stroke="#44576a" points="236.6,-107.13 240.49,-101.45 233.91,-103.46 236.6,-107.13"/>
+<text text-anchor="middle" x="235" y="-119.36" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- BASE -->
+<g id="node6" class="node">
+<title>BASE</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="317.5,-22 232.5,-22 232.5,0 317.5,0 317.5,-22"/>
+<text text-anchor="middle" x="275" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">gst&#45;plugins&#45;base</text>
+</g>
+<!-- C&#45;&gt;BASE -->
+<g id="edge5" class="edge">
+<title>C&#45;&gt;BASE</title>
+<path fill="none" stroke="#44576a" d="M275,-48.86C275,-42.1 275,-34.96 275,-28.78"/>
+<polygon fill="#44576a" stroke="#44576a" points="277.28,-28.55 275,-22.05 272.73,-28.55 277.28,-28.55"/>
+<text text-anchor="middle" x="283.5" y="-33.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- C&#45;&gt;GOOD -->
+<g id="edge6" class="edge">
+<title>C&#45;&gt;GOOD</title>
+<path fill="none" stroke="#44576a" d="M229.62,-57.64C200.77,-47.16 164.03,-33.81 137.75,-24.26"/>
+<polygon fill="#44576a" stroke="#44576a" points="138.53,-22.12 131.64,-22.04 136.97,-26.4 138.53,-22.12"/>
+<text text-anchor="middle" x="186" y="-33.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+</g>
+</svg>

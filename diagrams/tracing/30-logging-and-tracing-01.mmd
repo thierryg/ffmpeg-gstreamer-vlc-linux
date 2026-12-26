@@ -1,0 +1,20 @@
+---
+title: Where the information comes from
+---
+flowchart TB
+  subgraph APP[Application]
+    M["av_log, GST_DEBUG, msg_Dbg"]:::user
+    F["functions of libav*, gst, vlc"]:::user
+  end
+  subgraph KER[Kernel]
+    S["system calls"]:::kernel
+    T["tracepoints: vb2, sched, irq, dma_fence"]:::kernel
+    P["printk"]:::kernel
+  end
+  M --> L["log files, journal"]:::good
+  P --> L
+  F -->|"uprobes, ltrace, gdb"| X["traces"]:::sec
+  S -->|"strace, perf trace"| X
+  T -->|"ftrace, trace-cmd, perf, bpftrace"| X
+  L --> C["one time axis"]:::good
+  X --> C

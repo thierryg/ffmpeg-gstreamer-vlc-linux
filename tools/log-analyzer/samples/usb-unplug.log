@@ -1,0 +1,37 @@
+Setting pipeline to PAUSED ...
+Pipeline is PREROLLING ...
+0:00:00.465540378   437 0x7fa21c000b70 WARN                    alsa confmisc.c:165:snd_config_get_card: alsalib error: Cannot get card index for Audio:{AES0 0x02 AES1 0x82 AES2 0x00 AES3 0x02}
+Redistribute latency...
+Pipeline is PREROLLED ...
+Setting pipeline to PLAYING ...
+Redistribute latency...
+New clock: GstAudioSinkClock
+0:00:03.930450979   437 0x7fa2180024a0 WARN                    alsa gstalsasink.c:1141:gst_alsasink_write:<alsasink0> error: Error outputting to audio device. The device has been disconnected.
+ERROR: from element /GstPipeline:pipeline0/GstAlsaSink:alsasink0: Error outputting to audio device. The device has been disconnected.
+Additional debug info:
+../ext/alsa/gstalsasink.c(1141): gst_alsasink_write (): /GstPipeline:pipeline0/GstAlsaSink:alsasink0
+0:00:03.932150493   437 0x7fa2180024a0 WARN                    alsa gstalsasink.c:1141:gst_alsasink_write:<alsasink0> error: Error outputting to audio device. The device has been disconnected.
+Execution ended after 0:00:03.433717720
+ERROR: from element /GstPipeline:pipeline0/GstAlsaSink:alsasink0: Error outputting to audio device. The device has been disconnected.
+Setting pipeline to NULL ...
+Additional debug info:
+../ext/alsa/gstalsasink.c(1141): gst_alsasink_write (): /GstPipeline:pipeline0/GstAlsaSink:alsasink0
+0:00:03.934256226   437 0x55ea4f4403a0 WARN                    alsa pcm_hw.c:645:snd_pcm_hw_delay: alsalib error: SNDRV_PCM_IOCTL_DELAY failed (-19): No such device
+0:00:03.934404635   437 0x7fa2180024a0 WARN                    alsa gstalsasink.c:1141:gst_alsasink_write:<alsasink0> error: Error outputting to audio device. The device has been disconnected.
+ERROR: from element /GstPipeline:pipeline0/GstAlsaSink:alsasink0: Error outputting to audio device. The device has been disconnected.
+Additional debug info:
+../ext/alsa/gstalsasink.c(1141): gst_alsasink_write (): /GstPipeline:pipeline0/GstAlsaSink:alsasink0
+0:00:03.936575134   437 0x55ea4f4403a0 WARN                    alsa pcm_hw.c:645:snd_pcm_hw_delay: alsalib error: SNDRV_PCM_IOCTL_DELAY failed (-19): No such device
+0:00:03.937380480   437 0x55ea4f4403a0 WARN                    alsa pcm_hw.c:815:snd_pcm_hw_pause: alsalib error: SNDRV_PCM_IOCTL_PAUSE failed (-19): No such device
+0:00:03.937978477   437 0x55ea4f4403a0 WARN                    alsa gstalsasink.c:1198:gst_alsasink_pause:<alsasink0> Error -19 (No such device) calling snd_pcm_pause (alsa->handle, 1)
+0:00:03.939935106   437 0x55ea4f4403a0 ERROR                   alsa gstalsasink.c:1210:gst_alsasink_pause:<alsasink0> alsa-pause: pcm pause error: No such device
+0:00:03.940857501   437 0x55ea4f4403a0 WARN                    alsa pcm_hw.c:745:snd_pcm_hw_drop: alsalib error: SNDRV_PCM_IOCTL_DROP failed (-19): No such device
+0:00:03.941451482   437 0x55ea4f4403a0 WARN                    alsa gstalsasink.c:1254:gst_alsasink_stop:<alsasink0> Error -19 (No such device) calling snd_pcm_drop (alsa->handle)
+0:00:03.942063470   437 0x55ea4f4403a0 ERROR                   alsa gstalsasink.c:1265:gst_alsasink_stop:<alsasink0> alsa-stop: pcm drop error: No such device
+0:00:03.942747544   437 0x55ea4f4403a0 WARN                    alsa pcm_hw.c:645:snd_pcm_hw_delay: alsalib error: SNDRV_PCM_IOCTL_DELAY failed (-19): No such device
+0:00:03.943696486   437 0x55ea4f4403a0 WARN                    alsa pcm_hw.c:745:snd_pcm_hw_drop: alsalib error: SNDRV_PCM_IOCTL_DROP failed (-19): No such device
+0:00:03.944729516   437 0x55ea4f4403a0 WARN                    alsa gstalsasink.c:1254:gst_alsasink_stop:<alsasink0> Error -19 (No such device) calling snd_pcm_drop (alsa->handle)
+0:00:03.945841894   437 0x55ea4f4403a0 ERROR                   alsa gstalsasink.c:1265:gst_alsasink_stop:<alsasink0> alsa-stop: pcm drop error: No such device
+0:00:03.947669946   437 0x55ea4f4403a0 WARN                    alsa pcm_hw.c:745:snd_pcm_hw_drop: alsalib error: SNDRV_PCM_IOCTL_DROP failed (-19): No such device
+0:00:03.948796122   437 0x55ea4f4403a0 WARN                    alsa pcm_hw.c:518:snd_pcm_hw_hw_free: alsalib error: SNDRV_PCM_IOCTL_HW_FREE failed (-19): No such device
+Freeing pipeline ...

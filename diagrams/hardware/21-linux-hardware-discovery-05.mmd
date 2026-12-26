@@ -1,0 +1,14 @@
+---
+title: Descriptors of a USB webcam with a microphone
+---
+flowchart TB
+  D["Device 046d:082d, USB 2.0, 480 Mbit/s"]:::hw --> C[Configuration 1, 500 mA]:::hw
+  C --> I0["Interface 0: video control, class 0e/01"]:::kernel
+  C --> I1["Interface 1: video streaming, class 0e/02"]:::kernel
+  C --> I2["Interface 2: audio control, class 01/01"]:::sec
+  C --> I3["Interface 3: audio streaming, class 01/02"]:::sec
+  I0 --> E3["Endpoint 0x83, interrupt: buttons, events"]:::user
+  I1 --> A0[Alternate 0: no bandwidth reserved]:::user
+  I1 --> AN["Alternates 1 to N: isochronous endpoint 0x81, growing packets"]:::good
+  I3 --> B0[Alternate 0: silent]:::user
+  I3 --> BN["Alternates 1 to 3: endpoint 0x82, 16, 24, 32 kHz"]:::good

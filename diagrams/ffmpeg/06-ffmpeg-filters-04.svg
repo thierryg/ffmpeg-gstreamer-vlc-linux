@@ -1,0 +1,84 @@
+<svg width="522pt" height="29pt"
+ viewBox="0.00 0.00 522.20 29.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 25.6)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="54,-22 0,-22 0,0 54,0 54,-22"/>
+<text text-anchor="middle" x="27" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">trim, crop</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="133,-22 71,-22 71,0 133,0 133,-22"/>
+<text text-anchor="middle" x="102" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">deinterlace</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M54.35,-11C57.64,-11 61.04,-11 64.45,-11"/>
+<polygon fill="#44576a" stroke="#44576a" points="64.47,-13.28 70.97,-11 64.47,-8.73 64.47,-13.28"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="211,-22 150,-22 150,0 211,0 211,-22"/>
+<text text-anchor="middle" x="180.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">downscale</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M133.23,-11C136.59,-11 140.04,-11 143.46,-11"/>
+<polygon fill="#44576a" stroke="#44576a" points="143.48,-13.28 149.98,-11 143.48,-8.73 143.48,-13.28"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="302,-22 228,-22 228,0 302,0 302,-22"/>
+<text text-anchor="middle" x="265" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">denoise, color</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M211.28,-11C214.46,-11 217.74,-11 221.03,-11"/>
+<polygon fill="#44576a" stroke="#44576a" points="221.28,-13.28 227.78,-11 221.28,-8.73 221.28,-13.28"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="373,-22 319,-22 319,0 373,0 373,-22"/>
+<text text-anchor="middle" x="346" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">text, logo</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M302.26,-11C305.54,-11 308.84,-11 312.09,-11"/>
+<polygon fill="#44576a" stroke="#44576a" points="312.13,-13.28 318.63,-11 312.13,-8.73 312.13,-13.28"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="444,-22 390,-22 390,0 444,0 444,-22"/>
+<text text-anchor="middle" x="417" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">format</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M373.09,-11C376.43,-11 379.9,-11 383.33,-11"/>
+<polygon fill="#44576a" stroke="#44576a" points="383.38,-13.28 389.88,-11 383.38,-8.73 383.38,-13.28"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="515,-22 461,-22 461,0 515,0 515,-22"/>
+<text text-anchor="middle" x="488" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">encoder</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#44576a" d="M444.09,-11C447.43,-11 450.9,-11 454.33,-11"/>
+<polygon fill="#44576a" stroke="#44576a" points="454.38,-13.28 460.88,-11 454.38,-8.73 454.38,-13.28"/>
+</g>
+</g>
+</svg>

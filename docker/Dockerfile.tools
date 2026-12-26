@@ -1,0 +1,9 @@
+# Additional programs for the tests of chapters 19 and 42 (companion tools, SIP and WebRTC).
+#   docker build -t multimedia-lab-tools -f docker/Dockerfile.tools docker
+#   IMAGE=multimedia-lab-tools tests/run.sh tests/companion.vm.sh tests/rtc-sip.vm.sh tests/rtc-loss.vm.sh
+FROM multimedia-lab
+RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+      sip-tester baresip-core coturn tcpdump tshark sngrep python3-aiortc \
+      aubio-tools sndfile-programs rubberband-cli ecasound fluidsynth timgm6mb-soundfont midicsv \
+      libmpv-dev libminiaudio-dev python3-opencv stress-ng v4l2loopback-dkms v4l2loopback-utils usbip \
+ && rm -rf /var/lib/apt/lists/*

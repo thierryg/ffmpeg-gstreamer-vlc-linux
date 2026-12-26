@@ -1,0 +1,21 @@
+---
+title: Add and remove a branch
+---
+sequenceDiagram
+  participant A as Application
+  participant T as tee
+  participant B as Recording branch
+  participant F as MP4 file
+  Note over A,F: start
+  A->>B: create queue, encoder, muxer, filesink
+  A->>B: sync_state_with_parent
+  A->>T: request pad, link
+  T->>B: frames
+  Note over A,F: stop
+  A->>T: IDLE probe on the tee pad
+  T-->>A: nothing crosses the pad now
+  A->>T: unlink
+  A->>B: event EOS
+  B->>F: end of the encoder, index moov
+  B-->>A: message GstBinForwarded, EOS
+  A->>B: state NULL, remove, release the pad

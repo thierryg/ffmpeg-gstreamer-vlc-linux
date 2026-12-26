@@ -1,0 +1,89 @@
+<svg width="520pt" height="177pt"
+ viewBox="0.00 0.00 520.20 177.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 173.6)">
+<title>G</title>
+<g id="clust1" class="cluster">
+<title>cluster_1</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M103,-74C103,-74 493,-74 493,-74 499,-74 505,-80 505,-86 505,-86 505,-127 505,-127 505,-133 499,-139 493,-139 493,-139 103,-139 103,-139 97,-139 91,-133 91,-127 91,-127 91,-86 91,-86 91,-80 97,-74 103,-74"/>
+<text text-anchor="middle" x="155" y="-127.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">System RAM, 30 to 80 GB/s</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_2</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M367,-8C367,-8 487,-8 487,-8 493,-8 499,-14 499,-20 499,-20 499,-54 499,-54 499,-60 493,-66 487,-66 487,-66 367,-66 367,-66 361,-66 355,-60 355,-54 355,-54 355,-20 355,-20 355,-14 361,-8 367,-8"/>
+<text text-anchor="middle" x="421.5" y="-54.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">Video RAM, 50 to 1000 GB/s</text>
+</g>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="225,-108 100,-108 100,-86 225,-86 225,-108"/>
+<text text-anchor="middle" x="162.5" y="-94.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Application pages, cached</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="496,-112 358,-112 358,-90 496,-90 496,-112"/>
+<text text-anchor="middle" x="427" y="-98.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Integrated GPU surfaces, tiled</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge3" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M231.69,-98.04C268.27,-98.6 313.43,-99.28 351,-99.86"/>
+<polygon fill="#44576a" stroke="#44576a" points="231.58,-95.76 225.04,-97.94 231.51,-100.31 231.58,-95.76"/>
+<polygon fill="#44576a" stroke="#44576a" points="351.39,-102.14 357.92,-99.96 351.46,-97.59 351.39,-102.14"/>
+<text text-anchor="middle" x="291.5" y="-101.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> copy, conversion of the tiling </text>
+</g>
+<!-- D -->
+<g id="node5" class="node">
+<title>D</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="490,-39 364,-39 364,-17 490,-17 490,-39"/>
+<text text-anchor="middle" x="427" y="-25.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">CUDA and Vulkan memory</text>
+</g>
+<!-- A&#45;&gt;D -->
+<g id="edge5" class="edge">
+<title>A&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M211.86,-84.29C258.95,-71.91 330.14,-53.2 377.34,-40.79"/>
+<polygon fill="#44576a" stroke="#44576a" points="211.09,-82.14 205.38,-85.99 212.25,-86.54 211.09,-82.14"/>
+<polygon fill="#44576a" stroke="#44576a" points="378.12,-42.94 383.83,-39.08 376.97,-38.54 378.12,-42.94"/>
+<text text-anchor="middle" x="291.5" y="-79.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> PCIe copy, 4 to 25 GB/s </text>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="68,-108 0,-108 0,-86 68,-86 68,-108"/>
+<text text-anchor="middle" x="34" y="-94.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">CPU caches</text>
+</g>
+<!-- C&#45;&gt;A -->
+<g id="edge1" class="edge">
+<title>C&#45;&gt;A</title>
+<path fill="none" stroke="#44576a" d="M74.74,-97C80.55,-97 86.68,-97 92.87,-97"/>
+<polygon fill="#44576a" stroke="#44576a" points="74.74,-94.73 68.24,-97 74.74,-99.28 74.74,-94.73"/>
+<polygon fill="#44576a" stroke="#44576a" points="93.1,-99.28 99.6,-97 93.1,-94.73 93.1,-99.28"/>
+</g>
+<!-- I -->
+<g id="node4" class="node">
+<title>I</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="225,-170 100,-170 100,-148 225,-148 225,-170"/>
+<text text-anchor="middle" x="162.5" y="-156.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Integrated GPU and codec</text>
+</g>
+<!-- I&#45;&gt;B -->
+<g id="edge2" class="edge">
+<title>I&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M219.92,-146.53C264.21,-136.75 325.56,-123.19 369.8,-113.42"/>
+<polygon fill="#44576a" stroke="#44576a" points="219.35,-144.33 213.49,-147.95 220.33,-148.77 219.35,-144.33"/>
+<polygon fill="#44576a" stroke="#44576a" points="370.34,-115.63 376.19,-112 369.36,-111.19 370.34,-115.63"/>
+</g>
+<!-- N -->
+<g id="node6" class="node">
+<title>N</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="221,-39 104,-39 104,-17 221,-17 221,-39"/>
+<text text-anchor="middle" x="162.5" y="-25.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Discrete GPU and codec</text>
+</g>
+<!-- N&#45;&gt;D -->
+<g id="edge4" class="edge">
+<title>N&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M227.66,-28C266.88,-28 317.04,-28 357.1,-28"/>
+<polygon fill="#44576a" stroke="#44576a" points="227.61,-25.73 221.11,-28 227.61,-30.28 227.61,-25.73"/>
+<polygon fill="#44576a" stroke="#44576a" points="357.45,-30.28 363.95,-28 357.45,-25.73 357.45,-30.28"/>
+</g>
+</g>
+</svg>

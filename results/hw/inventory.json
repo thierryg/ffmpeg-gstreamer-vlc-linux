@@ -1,0 +1,2560 @@
+{
+ "kernel": "6.8.0-149-generic",
+ "machine": "x86_64",
+ "device_tree": null,
+ "pci": [
+  {
+   "address": "0000:00:00.0",
+   "id": "8086:a707",
+   "subsystem": "1028:0c02",
+   "class": "0x0600",
+   "driver": "igen6_edac",
+   "link": "- x-",
+   "iommu_group": "1",
+   "numa_node": "-1",
+   "irqs": 0,
+   "power": "active",
+   "bars": []
+  },
+  {
+   "address": "0000:00:02.0",
+   "id": "8086:a7a0",
+   "subsystem": "1028:0c02",
+   "class": "VGA controller",
+   "driver": "i915",
+   "link": "Unknown x0",
+   "iommu_group": "0",
+   "numa_node": "-1",
+   "irqs": 1,
+   "power": "active",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 16777216,
+     "type": "mem"
+    },
+    {
+     "bar": 2,
+     "bytes": 268435456,
+     "type": "mem64-prefetch"
+    },
+    {
+     "bar": 4,
+     "bytes": 64,
+     "type": "io"
+    }
+   ]
+  },
+  {
+   "address": "0000:00:04.0",
+   "id": "8086:a71d",
+   "subsystem": "1028:0c02",
+   "class": "0x1180",
+   "driver": "proc_thermal_pci",
+   "link": "- x-",
+   "iommu_group": "2",
+   "numa_node": "-1",
+   "irqs": 1,
+   "power": "active",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 131072,
+     "type": "mem"
+    }
+   ]
+  },
+  {
+   "address": "0000:00:06.0",
+   "id": "8086:a74d",
+   "subsystem": "1028:0c02",
+   "class": "0x0604",
+   "driver": "pcieport",
+   "link": "16.0 GT/s PCIe x4",
+   "iommu_group": "3",
+   "numa_node": "-1",
+   "irqs": 1,
+   "power": "active",
+   "bars": []
+  },
+  {
+   "address": "0000:00:06.2",
+   "id": "8086:a73d",
+   "subsystem": "1028:0c02",
+   "class": "0x0604",
+   "driver": "pcieport",
+   "link": "2.5 GT/s PCIe x4",
+   "iommu_group": "4",
+   "numa_node": "-1",
+   "irqs": 1,
+   "power": "active",
+   "bars": []
+  },
+  {
+   "address": "0000:00:07.0",
+   "id": "8086:a76e",
+   "subsystem": "1028:0c02",
+   "class": "0x0604",
+   "driver": "pcieport",
+   "link": "2.5 GT/s PCIe x0",
+   "iommu_group": "5",
+   "numa_node": "-1",
+   "irqs": 1,
+   "power": "active",
+   "bars": []
+  },
+  {
+   "address": "0000:00:07.1",
+   "id": "8086:a73f",
+   "subsystem": "1028:0c02",
+   "class": "0x0604",
+   "driver": "pcieport",
+   "link": "2.5 GT/s PCIe x0",
+   "iommu_group": "6",
+   "numa_node": "-1",
+   "irqs": 1,
+   "power": "active",
+   "bars": []
+  },
+  {
+   "address": "0000:00:08.0",
+   "id": "8086:a74f",
+   "subsystem": "1028:0c02",
+   "class": "0x0880",
+   "driver": null,
+   "link": "- x-",
+   "iommu_group": "7",
+   "numa_node": "-1",
+   "irqs": 1,
+   "power": "active",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 4096,
+     "type": "mem"
+    }
+   ]
+  },
+  {
+   "address": "0000:00:0a.0",
+   "id": "8086:a77d",
+   "subsystem": "1028:0c02",
+   "class": "0x1180",
+   "driver": "intel_vsec",
+   "link": "Unknown x0",
+   "iommu_group": "8",
+   "numa_node": "-1",
+   "irqs": 0,
+   "power": "active",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 32768,
+     "type": "mem"
+    }
+   ]
+  },
+  {
+   "address": "0000:00:0d.0",
+   "id": "8086:a71e",
+   "subsystem": "1028:0c02",
+   "class": "USB controller",
+   "driver": "xhci_hcd",
+   "link": "- x-",
+   "iommu_group": "9",
+   "numa_node": "-1",
+   "irqs": 8,
+   "power": "active",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 65536,
+     "type": "mem"
+    }
+   ]
+  },
+  {
+   "address": "0000:00:0d.2",
+   "id": "8086:a73e",
+   "subsystem": "1028:0c02",
+   "class": "USB controller",
+   "driver": "thunderbolt",
+   "link": "- x-",
+   "iommu_group": "9",
+   "numa_node": "-1",
+   "irqs": 16,
+   "power": "active",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 262144,
+     "type": "mem"
+    },
+    {
+     "bar": 2,
+     "bytes": 4096,
+     "type": "mem"
+    }
+   ]
+  },
+  {
+   "address": "0000:00:12.0",
+   "id": "8086:51fc",
+   "subsystem": "1028:0c02",
+   "class": "0x0700",
+   "driver": "intel_ish_ipc",
+   "link": "- x-",
+   "iommu_group": "10",
+   "numa_node": "-1",
+   "irqs": 1,
+   "power": "active",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 65536,
+     "type": "mem"
+    }
+   ]
+  },
+  {
+   "address": "0000:00:14.0",
+   "id": "8086:51ed",
+   "subsystem": "1028:0c02",
+   "class": "USB controller",
+   "driver": "xhci_hcd",
+   "link": "- x-",
+   "iommu_group": "11",
+   "numa_node": "-1",
+   "irqs": 8,
+   "power": "active",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 65536,
+     "type": "mem"
+    }
+   ]
+  },
+  {
+   "address": "0000:00:14.2",
+   "id": "8086:51ef",
+   "subsystem": "1028:0c02",
+   "class": "0x0500",
+   "driver": null,
+   "link": "- x-",
+   "iommu_group": "11",
+   "numa_node": "-1",
+   "irqs": 0,
+   "power": "active",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 16384,
+     "type": "mem"
+    },
+    {
+     "bar": 2,
+     "bytes": 4096,
+     "type": "mem"
+    }
+   ]
+  },
+  {
+   "address": "0000:00:14.3",
+   "id": "8086:51f1",
+   "subsystem": "8086:4090",
+   "class": "network",
+   "driver": "iwlwifi",
+   "link": "Unknown x0",
+   "iommu_group": "12",
+   "numa_node": "-1",
+   "irqs": 16,
+   "power": "active",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 16384,
+     "type": "mem"
+    }
+   ]
+  },
+  {
+   "address": "0000:00:15.0",
+   "id": "8086:51e8",
+   "subsystem": "1028:0c02",
+   "class": "0x0c80",
+   "driver": "intel-lpss",
+   "link": "- x-",
+   "iommu_group": "13",
+   "numa_node": "-1",
+   "irqs": 1,
+   "power": "suspended",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 4096,
+     "type": "mem"
+    }
+   ]
+  },
+  {
+   "address": "0000:00:15.1",
+   "id": "8086:51e9",
+   "subsystem": "1028:0c02",
+   "class": "0x0c80",
+   "driver": "intel-lpss",
+   "link": "- x-",
+   "iommu_group": "13",
+   "numa_node": "-1",
+   "irqs": 1,
+   "power": "suspended",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 4096,
+     "type": "mem"
+    }
+   ]
+  },
+  {
+   "address": "0000:00:16.0",
+   "id": "8086:51e0",
+   "subsystem": "1028:0c02",
+   "class": "0x0780",
+   "driver": "mei_me",
+   "link": "- x-",
+   "iommu_group": "14",
+   "numa_node": "-1",
+   "irqs": 1,
+   "power": "suspended",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 4096,
+     "type": "mem"
+    }
+   ]
+  },
+  {
+   "address": "0000:00:1f.0",
+   "id": "8086:519d",
+   "subsystem": "1028:0c02",
+   "class": "0x0601",
+   "driver": null,
+   "link": "- x-",
+   "iommu_group": "15",
+   "numa_node": "-1",
+   "irqs": 0,
+   "power": "active",
+   "bars": []
+  },
+  {
+   "address": "0000:00:1f.3",
+   "id": "8086:51ca",
+   "subsystem": "1028:0c02",
+   "class": "HDA audio",
+   "driver": "snd_hda_intel",
+   "link": "- x-",
+   "iommu_group": "15",
+   "numa_node": "-1",
+   "irqs": 1,
+   "power": "suspended",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 16384,
+     "type": "mem"
+    },
+    {
+     "bar": 4,
+     "bytes": 1048576,
+     "type": "mem"
+    }
+   ]
+  },
+  {
+   "address": "0000:00:1f.4",
+   "id": "8086:51a3",
+   "subsystem": "1028:0c02",
+   "class": "0x0c05",
+   "driver": "i801_smbus",
+   "link": "- x-",
+   "iommu_group": "15",
+   "numa_node": "-1",
+   "irqs": 1,
+   "power": "suspended",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 256,
+     "type": "mem"
+    },
+    {
+     "bar": 4,
+     "bytes": 32,
+     "type": "io"
+    }
+   ]
+  },
+  {
+   "address": "0000:00:1f.5",
+   "id": "8086:51a4",
+   "subsystem": "1028:0c02",
+   "class": "0x0c80",
+   "driver": "intel-spi",
+   "link": "- x-",
+   "iommu_group": "15",
+   "numa_node": "-1",
+   "irqs": 0,
+   "power": "active",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 4096,
+     "type": "mem"
+    }
+   ]
+  },
+  {
+   "address": "0000:00:1f.6",
+   "id": "8086:0dc5",
+   "subsystem": "1028:0c02",
+   "class": "ethernet",
+   "driver": "e1000e",
+   "link": "- x-",
+   "iommu_group": "15",
+   "numa_node": "-1",
+   "irqs": 1,
+   "power": "active",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 131072,
+     "type": "mem"
+    }
+   ]
+  },
+  {
+   "address": "0000:01:00.0",
+   "id": "1344:5416",
+   "subsystem": "1344:1100",
+   "class": "NVMe",
+   "driver": "nvme",
+   "link": "16.0 GT/s PCIe x4",
+   "iommu_group": "16",
+   "numa_node": "-1",
+   "irqs": 17,
+   "power": "active",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 16384,
+     "type": "mem"
+    }
+   ]
+  },
+  {
+   "address": "0000:02:00.0",
+   "id": "10de:25bb",
+   "subsystem": "1028:0c02",
+   "class": "3D controller",
+   "driver": "nvidia",
+   "link": "2.5 GT/s PCIe x4",
+   "iommu_group": "17",
+   "numa_node": "-1",
+   "irqs": 1,
+   "power": "active",
+   "bars": [
+    {
+     "bar": 0,
+     "bytes": 16777216,
+     "type": "mem"
+    },
+    {
+     "bar": 1,
+     "bytes": 4294967296,
+     "type": "mem64-prefetch"
+    },
+    {
+     "bar": 3,
+     "bytes": 33554432,
+     "type": "mem64-prefetch"
+    },
+    {
+     "bar": 5,
+     "bytes": 128,
+     "type": "io"
+    }
+   ]
+  }
+ ],
+ "usb": [
+  {
+   "port": "2-2",
+   "id": "2109:0817",
+   "product": "USB3.0 Hub",
+   "speed_mbit": "5000",
+   "usb": "3.10",
+   "max_power": "0mA",
+   "serial": null,
+   "autosuspend": "auto",
+   "interfaces": [
+    {
+     "name": "2-2:1.0",
+     "class": "hub",
+     "subclass": "00",
+     "driver": "hub",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "81",
+       "type": "Interrupt",
+       "max_packet": "0002",
+       "interval": "16ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "2-2.1",
+   "id": "05e3:0626",
+   "product": "USB3.1 Hub",
+   "speed_mbit": "5000",
+   "usb": "3.20",
+   "max_power": "0mA",
+   "serial": null,
+   "autosuspend": "auto",
+   "interfaces": [
+    {
+     "name": "2-2.1:1.0",
+     "class": "hub",
+     "subclass": "00",
+     "driver": "hub",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "81",
+       "type": "Interrupt",
+       "max_packet": "0002",
+       "interval": "16ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "2-2.1.2",
+   "id": "2109:0817",
+   "product": "USB3.0 Hub",
+   "speed_mbit": "5000",
+   "usb": "3.20",
+   "max_power": "0mA",
+   "serial": "(hidden)",
+   "autosuspend": "auto",
+   "interfaces": [
+    {
+     "name": "2-2.1.2:1.0",
+     "class": "hub",
+     "subclass": "00",
+     "driver": "hub",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "81",
+       "type": "Interrupt",
+       "max_packet": "0002",
+       "interval": "16ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "2-2.1.2.3",
+   "id": "05e3:0626",
+   "product": "USB3.1 Hub",
+   "speed_mbit": "5000",
+   "usb": "3.20",
+   "max_power": "0mA",
+   "serial": null,
+   "autosuspend": "auto",
+   "interfaces": [
+    {
+     "name": "2-2.1.2.3:1.0",
+     "class": "hub",
+     "subclass": "00",
+     "driver": "hub",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "81",
+       "type": "Interrupt",
+       "max_packet": "0002",
+       "interval": "16ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "2-2.1.2.4",
+   "id": "2109:0817",
+   "product": "USB3.0 Hub",
+   "speed_mbit": "5000",
+   "usb": "3.20",
+   "max_power": "0mA",
+   "serial": "(hidden)",
+   "autosuspend": "auto",
+   "interfaces": [
+    {
+     "name": "2-2.1.2.4:1.0",
+     "class": "hub",
+     "subclass": "00",
+     "driver": "hub",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "81",
+       "type": "Interrupt",
+       "max_packet": "0002",
+       "interval": "16ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "2-2.1.2.4.4",
+   "id": "152d:0581",
+   "product": "USB Storage Device",
+   "speed_mbit": "5000",
+   "usb": "3.20",
+   "max_power": "0mA",
+   "serial": "(hidden)",
+   "autosuspend": "on",
+   "interfaces": [
+    {
+     "name": "2-2.1.2.4.4:1.0",
+     "class": "storage",
+     "subclass": "06",
+     "driver": "uas",
+     "active_alt_setting": "1",
+     "endpoints": [
+      {
+       "address": "01",
+       "type": "Bulk",
+       "max_packet": "0400",
+       "interval": "0ms"
+      },
+      {
+       "address": "04",
+       "type": "Bulk",
+       "max_packet": "0400",
+       "interval": "0ms"
+      },
+      {
+       "address": "82",
+       "type": "Bulk",
+       "max_packet": "0400",
+       "interval": "0ms"
+      },
+      {
+       "address": "83",
+       "type": "Bulk",
+       "max_packet": "0400",
+       "interval": "0ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "2-2.2",
+   "id": "058f:8468",
+   "product": "Mass Storage Device",
+   "speed_mbit": "5000",
+   "usb": "3.20",
+   "max_power": "800mA",
+   "serial": "(hidden)",
+   "autosuspend": "on",
+   "interfaces": [
+    {
+     "name": "2-2.2:1.0",
+     "class": "storage",
+     "subclass": "06",
+     "driver": "usb-storage",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "01",
+       "type": "Bulk",
+       "max_packet": "0400",
+       "interval": "0ms"
+      },
+      {
+       "address": "82",
+       "type": "Bulk",
+       "max_packet": "0400",
+       "interval": "0ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "2-2.3",
+   "id": "0bda:8153",
+   "product": "USB 10/100/1000 LAN",
+   "speed_mbit": "5000",
+   "usb": "3.00",
+   "max_power": "288mA",
+   "serial": "(hidden)",
+   "autosuspend": "on",
+   "interfaces": [
+    {
+     "name": "2-2.3:1.0",
+     "class": "vendor",
+     "subclass": "ff",
+     "driver": "r8152",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "02",
+       "type": "Bulk",
+       "max_packet": "0400",
+       "interval": "0ms"
+      },
+      {
+       "address": "81",
+       "type": "Bulk",
+       "max_packet": "0400",
+       "interval": "0ms"
+      },
+      {
+       "address": "83",
+       "type": "Interrupt",
+       "max_packet": "0002",
+       "interval": "16ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "3-10",
+   "id": "8087:0033",
+   "product": null,
+   "speed_mbit": "12",
+   "usb": "2.01",
+   "max_power": "100mA",
+   "serial": null,
+   "autosuspend": "auto",
+   "interfaces": [
+    {
+     "name": "3-10:1.0",
+     "class": "wireless",
+     "subclass": "01",
+     "driver": "btusb",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "02",
+       "type": "Bulk",
+       "max_packet": "0040",
+       "interval": "0ms"
+      },
+      {
+       "address": "81",
+       "type": "Interrupt",
+       "max_packet": "0040",
+       "interval": "1ms"
+      },
+      {
+       "address": "82",
+       "type": "Bulk",
+       "max_packet": "0040",
+       "interval": "0ms"
+      }
+     ]
+    },
+    {
+     "name": "3-10:1.1",
+     "class": "wireless",
+     "subclass": "01",
+     "driver": "btusb",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "03",
+       "type": "Isoc",
+       "max_packet": "0000",
+       "interval": "1ms"
+      },
+      {
+       "address": "83",
+       "type": "Isoc",
+       "max_packet": "0000",
+       "interval": "1ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "3-2",
+   "id": "2109:2817",
+   "product": "USB2.0 Hub",
+   "speed_mbit": "480",
+   "usb": "2.10",
+   "max_power": "0mA",
+   "serial": null,
+   "autosuspend": "auto",
+   "interfaces": [
+    {
+     "name": "3-2:1.0",
+     "class": "hub",
+     "subclass": "00",
+     "driver": "hub",
+     "active_alt_setting": "1",
+     "endpoints": [
+      {
+       "address": "81",
+       "type": "Interrupt",
+       "max_packet": "0001",
+       "interval": "256ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "3-2.1",
+   "id": "05e3:0610",
+   "product": "USB2.1 Hub",
+   "speed_mbit": "480",
+   "usb": "2.10",
+   "max_power": "100mA",
+   "serial": null,
+   "autosuspend": "auto",
+   "interfaces": [
+    {
+     "name": "3-2.1:1.0",
+     "class": "hub",
+     "subclass": "00",
+     "driver": "hub",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "81",
+       "type": "Interrupt",
+       "max_packet": "0001",
+       "interval": "256ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "3-2.1.1",
+   "id": "1a40:0101",
+   "product": "USB2.0 HUB",
+   "speed_mbit": "480",
+   "usb": "2.00",
+   "max_power": "100mA",
+   "serial": null,
+   "autosuspend": "auto",
+   "interfaces": [
+    {
+     "name": "3-2.1.1:1.0",
+     "class": "hub",
+     "subclass": "00",
+     "driver": "hub",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "81",
+       "type": "Interrupt",
+       "max_packet": "0001",
+       "interval": "256ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "3-2.1.1.2",
+   "id": "05ac:024f",
+   "product": "USB Keyboard",
+   "speed_mbit": "1.5",
+   "usb": "1.10",
+   "max_power": "202mA",
+   "serial": "(hidden)",
+   "autosuspend": "on",
+   "interfaces": [
+    {
+     "name": "3-2.1.1.2:1.0",
+     "class": "HID",
+     "subclass": "01",
+     "driver": "usbhid",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "81",
+       "type": "Interrupt",
+       "max_packet": "0008",
+       "interval": "1ms"
+      }
+     ]
+    },
+    {
+     "name": "3-2.1.1.2:1.1",
+     "class": "HID",
+     "subclass": "01",
+     "driver": "usbhid",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "82",
+       "type": "Interrupt",
+       "max_packet": "0008",
+       "interval": "1ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "3-2.1.1.3",
+   "id": "0461:574a",
+   "product": "HP 125 USB Optical Mouse",
+   "speed_mbit": "1.5",
+   "usb": "2.00",
+   "max_power": "100mA",
+   "serial": null,
+   "autosuspend": "on",
+   "interfaces": [
+    {
+     "name": "3-2.1.1.3:1.0",
+     "class": "HID",
+     "subclass": "01",
+     "driver": "usbhid",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "81",
+       "type": "Interrupt",
+       "max_packet": "0008",
+       "interval": "10ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "3-2.1.1.4",
+   "id": "0b0e:245e",
+   "product": "Jabra Link 370",
+   "speed_mbit": "12",
+   "usb": "2.00",
+   "max_power": "100mA",
+   "serial": "(hidden)",
+   "autosuspend": "on",
+   "interfaces": [
+    {
+     "name": "3-2.1.1.4:1.0",
+     "class": "audio",
+     "subclass": "01",
+     "driver": "snd-usb-audio",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "85",
+       "type": "Interrupt",
+       "max_packet": "0002",
+       "interval": "10ms"
+      }
+     ]
+    },
+    {
+     "name": "3-2.1.1.4:1.1",
+     "class": "audio",
+     "subclass": "02",
+     "driver": "snd-usb-audio",
+     "active_alt_setting": "1",
+     "endpoints": [
+      {
+       "address": "03",
+       "type": "Isoc",
+       "max_packet": "00c0",
+       "interval": "1ms"
+      }
+     ]
+    },
+    {
+     "name": "3-2.1.1.4:1.2",
+     "class": "audio",
+     "subclass": "02",
+     "driver": "snd-usb-audio",
+     "active_alt_setting": "0",
+     "endpoints": []
+    },
+    {
+     "name": "3-2.1.1.4:1.3",
+     "class": "HID",
+     "subclass": "00",
+     "driver": "usbhid",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "81",
+       "type": "Interrupt",
+       "max_packet": "0040",
+       "interval": "1ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "3-2.1.2",
+   "id": "2109:2817",
+   "product": "USB2.0 Hub",
+   "speed_mbit": "480",
+   "usb": "2.10",
+   "max_power": "0mA",
+   "serial": "(hidden)",
+   "autosuspend": "auto",
+   "interfaces": [
+    {
+     "name": "3-2.1.2:1.0",
+     "class": "hub",
+     "subclass": "00",
+     "driver": "hub",
+     "active_alt_setting": "1",
+     "endpoints": [
+      {
+       "address": "81",
+       "type": "Interrupt",
+       "max_packet": "0001",
+       "interval": "256ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "3-2.1.2.3",
+   "id": "05e3:0610",
+   "product": "USB2.1 Hub",
+   "speed_mbit": "480",
+   "usb": "2.10",
+   "max_power": "100mA",
+   "serial": null,
+   "autosuspend": "auto",
+   "interfaces": [
+    {
+     "name": "3-2.1.2.3:1.0",
+     "class": "hub",
+     "subclass": "00",
+     "driver": "hub",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "81",
+       "type": "Interrupt",
+       "max_packet": "0001",
+       "interval": "256ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "3-2.1.2.4",
+   "id": "2109:2817",
+   "product": "USB2.0 Hub",
+   "speed_mbit": "480",
+   "usb": "2.10",
+   "max_power": "0mA",
+   "serial": "(hidden)",
+   "autosuspend": "auto",
+   "interfaces": [
+    {
+     "name": "3-2.1.2.4:1.0",
+     "class": "hub",
+     "subclass": "00",
+     "driver": "hub",
+     "active_alt_setting": "1",
+     "endpoints": [
+      {
+       "address": "81",
+       "type": "Interrupt",
+       "max_packet": "0001",
+       "interval": "256ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "3-2.1.2.4.5",
+   "id": "2109:8817",
+   "product": "USB Billboard Device",
+   "speed_mbit": "480",
+   "usb": "2.01",
+   "max_power": "100mA",
+   "serial": "(hidden)",
+   "autosuspend": "on",
+   "interfaces": [
+    {
+     "name": "3-2.1.2.4.5:1.0",
+     "class": null,
+     "subclass": "00",
+     "driver": null,
+     "active_alt_setting": "0",
+     "endpoints": []
+    }
+   ]
+  },
+  {
+   "port": "3-2.1.2.5",
+   "id": "2109:8817",
+   "product": "USB Billboard Device",
+   "speed_mbit": "480",
+   "usb": "2.01",
+   "max_power": "100mA",
+   "serial": "(hidden)",
+   "autosuspend": "on",
+   "interfaces": [
+    {
+     "name": "3-2.1.2.5:1.0",
+     "class": null,
+     "subclass": "00",
+     "driver": null,
+     "active_alt_setting": "0",
+     "endpoints": []
+    }
+   ]
+  },
+  {
+   "port": "3-2.1.3",
+   "id": "0b0e:0306",
+   "product": "Jabra EVOLVE LINK",
+   "speed_mbit": "12",
+   "usb": "2.00",
+   "max_power": "500mA",
+   "serial": "(hidden)",
+   "autosuspend": "on",
+   "interfaces": [
+    {
+     "name": "3-2.1.3:1.0",
+     "class": "audio",
+     "subclass": "01",
+     "driver": "snd-usb-audio",
+     "active_alt_setting": "0",
+     "endpoints": []
+    },
+    {
+     "name": "3-2.1.3:1.1",
+     "class": "audio",
+     "subclass": "02",
+     "driver": "snd-usb-audio",
+     "active_alt_setting": "0",
+     "endpoints": []
+    },
+    {
+     "name": "3-2.1.3:1.2",
+     "class": "audio",
+     "subclass": "02",
+     "driver": "snd-usb-audio",
+     "active_alt_setting": "1",
+     "endpoints": [
+      {
+       "address": "04",
+       "type": "Isoc",
+       "max_packet": "00c0",
+       "interval": "1ms"
+      }
+     ]
+    },
+    {
+     "name": "3-2.1.3:1.3",
+     "class": "HID",
+     "subclass": "00",
+     "driver": "usbhid",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "81",
+       "type": "Interrupt",
+       "max_packet": "0024",
+       "interval": "1ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "3-2.4",
+   "id": "046d:082d",
+   "product": "HD Pro Webcam C920",
+   "speed_mbit": "480",
+   "usb": "2.00",
+   "max_power": "500mA",
+   "serial": "(hidden)",
+   "autosuspend": "auto",
+   "interfaces": [
+    {
+     "name": "3-2.4:1.0",
+     "class": "video",
+     "subclass": "01",
+     "driver": "uvcvideo",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "83",
+       "type": "Interrupt",
+       "max_packet": "0040",
+       "interval": "16ms"
+      }
+     ]
+    },
+    {
+     "name": "3-2.4:1.1",
+     "class": "video",
+     "subclass": "02",
+     "driver": "uvcvideo",
+     "active_alt_setting": "0",
+     "endpoints": []
+    },
+    {
+     "name": "3-2.4:1.2",
+     "class": "audio",
+     "subclass": "01",
+     "driver": "snd-usb-audio",
+     "active_alt_setting": "0",
+     "endpoints": []
+    },
+    {
+     "name": "3-2.4:1.3",
+     "class": "audio",
+     "subclass": "02",
+     "driver": "snd-usb-audio",
+     "active_alt_setting": "0",
+     "endpoints": []
+    }
+   ]
+  },
+  {
+   "port": "3-2.5",
+   "id": "2109:8817",
+   "product": "USB Billboard Device",
+   "speed_mbit": "480",
+   "usb": "2.01",
+   "max_power": "100mA",
+   "serial": "(hidden)",
+   "autosuspend": "on",
+   "interfaces": [
+    {
+     "name": "3-2.5:1.0",
+     "class": null,
+     "subclass": "00",
+     "driver": null,
+     "active_alt_setting": "0",
+     "endpoints": []
+    }
+   ]
+  },
+  {
+   "port": "3-3",
+   "id": "1050:0407",
+   "product": "YubiKey OTP+FIDO+CCID",
+   "speed_mbit": "12",
+   "usb": "2.00",
+   "max_power": "30mA",
+   "serial": null,
+   "autosuspend": "on",
+   "interfaces": [
+    {
+     "name": "3-3:1.0",
+     "class": "HID",
+     "subclass": "01",
+     "driver": "usbhid",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "81",
+       "type": "Interrupt",
+       "max_packet": "0008",
+       "interval": "10ms"
+      }
+     ]
+    },
+    {
+     "name": "3-3:1.1",
+     "class": "HID",
+     "subclass": "00",
+     "driver": "usbhid",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "04",
+       "type": "Interrupt",
+       "max_packet": "0040",
+       "interval": "2ms"
+      },
+      {
+       "address": "84",
+       "type": "Interrupt",
+       "max_packet": "0040",
+       "interval": "2ms"
+      }
+     ]
+    },
+    {
+     "name": "3-3:1.2",
+     "class": null,
+     "subclass": "00",
+     "driver": "usbfs",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "02",
+       "type": "Bulk",
+       "max_packet": "0040",
+       "interval": "0ms"
+      },
+      {
+       "address": "82",
+       "type": "Bulk",
+       "max_packet": "0040",
+       "interval": "0ms"
+      },
+      {
+       "address": "83",
+       "type": "Interrupt",
+       "max_packet": "0008",
+       "interval": "32ms"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "3-6",
+   "id": "0c45:6d22",
+   "product": "Integrated_Webcam_FHD",
+   "speed_mbit": "480",
+   "usb": "2.01",
+   "max_power": "500mA",
+   "serial": "(hidden)",
+   "autosuspend": "auto",
+   "interfaces": [
+    {
+     "name": "3-6:1.0",
+     "class": "video",
+     "subclass": "01",
+     "driver": "uvcvideo",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "83",
+       "type": "Interrupt",
+       "max_packet": "0040",
+       "interval": "4ms"
+      }
+     ]
+    },
+    {
+     "name": "3-6:1.1",
+     "class": "video",
+     "subclass": "02",
+     "driver": "uvcvideo",
+     "active_alt_setting": "0",
+     "endpoints": []
+    },
+    {
+     "name": "3-6:1.2",
+     "class": null,
+     "subclass": "01",
+     "driver": null,
+     "active_alt_setting": "0",
+     "endpoints": []
+    }
+   ]
+  },
+  {
+   "port": "3-8",
+   "id": "0a5c:5842",
+   "product": "58200",
+   "speed_mbit": "480",
+   "usb": "2.00",
+   "max_power": "100mA",
+   "serial": "(hidden)",
+   "autosuspend": "auto",
+   "interfaces": [
+    {
+     "name": "3-8:1.0",
+     "class": null,
+     "subclass": "00",
+     "driver": null,
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "01",
+       "type": "Bulk",
+       "max_packet": "0200",
+       "interval": "0ms"
+      },
+      {
+       "address": "81",
+       "type": "Bulk",
+       "max_packet": "0200",
+       "interval": "0ms"
+      },
+      {
+       "address": "85",
+       "type": "Interrupt",
+       "max_packet": "0040",
+       "interval": "125us"
+      }
+     ]
+    },
+    {
+     "name": "3-8:1.1",
+     "class": null,
+     "subclass": "00",
+     "driver": "usbfs",
+     "active_alt_setting": "0",
+     "endpoints": [
+      {
+       "address": "02",
+       "type": "Bulk",
+       "max_packet": "0200",
+       "interval": "0ms"
+      },
+      {
+       "address": "82",
+       "type": "Bulk",
+       "max_packet": "0200",
+       "interval": "0ms"
+      },
+      {
+       "address": "86",
+       "type": "Interrupt",
+       "max_packet": "0040",
+       "interval": "125us"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "port": "usb1",
+   "id": "1d6b:0002",
+   "product": "xHCI Host Controller",
+   "speed_mbit": "480",
+   "usb": "2.00",
+   "max_power": "0mA",
+   "serial": "(hidden)",
+   "autosuspend": "auto",
+   "interfaces": []
+  },
+  {
+   "port": "usb2",
+   "id": "1d6b:0003",
+   "product": "xHCI Host Controller",
+   "speed_mbit": "20000",
+   "usb": "3.10",
+   "max_power": "0mA",
+   "serial": "(hidden)",
+   "autosuspend": "auto",
+   "interfaces": []
+  },
+  {
+   "port": "usb3",
+   "id": "1d6b:0002",
+   "product": "xHCI Host Controller",
+   "speed_mbit": "480",
+   "usb": "2.00",
+   "max_power": "0mA",
+   "serial": "(hidden)",
+   "autosuspend": "auto",
+   "interfaces": []
+  },
+  {
+   "port": "usb4",
+   "id": "1d6b:0003",
+   "product": "xHCI Host Controller",
+   "speed_mbit": "10000",
+   "usb": "3.10",
+   "max_power": "0mA",
+   "serial": "(hidden)",
+   "autosuspend": "auto",
+   "interfaces": []
+  }
+ ],
+ "platform": [
+  "ACPI0003:00",
+  "ACPI000C:00",
+  "ACPI000E:00",
+  "Fixed MDIO bus.0",
+  "HID-SENSOR-200001.1.auto",
+  "HID-SENSOR-2000e1.2.auto",
+  "HID-SENSOR-2000e1.3.auto",
+  "HID-SENSOR-2000e1.4.auto",
+  "INT33A1:00",
+  "INTC1055:00",
+  "INTC1078:00",
+  "INTC10A0:00",
+  "INTC10A1:00",
+  "INTC10A1:01",
+  "INTC10A1:02",
+  "INTC10A1:03",
+  "INTC10A1:04",
+  "INTC10A1:05",
+  "INTC10A1:06",
+  "INTC10A3:00",
+  "PNP0103:00",
+  "PNP0C09:00",
+  "PNP0C0A:00",
+  "PNP0C0C:00",
+  "PNP0C0D:00",
+  "PNP0C0E:00",
+  "PNP0C14:00",
+  "PNP0C14:01",
+  "PNP0C14:02",
+  "PNP0C14:03",
+  "PNP0C14:04",
+  "PNP0C14:05",
+  "PNP0C14:06",
+  "PNP0C14:07",
+  "PNP0C14:08",
+  "STM0176:00",
+  "USBC000:00",
+  "acpi-cpufreq",
+  "alarmtimer.0.auto",
+  "coretemp.0",
+  "dcdbas",
+  "dell-laptop",
+  "dell-smbios.0",
+  "efivars.0",
+  "i2c_designware.0",
+  "i2c_designware.1",
+  "i8042",
+  "iTCO_wdt",
+  "idma64.0",
+  "idma64.1",
+  "intel_rapl_msr.0",
+  "kgdboc",
+  "microcode",
+  "pcspkr",
+  "reg-dummy",
+  "regulatory.0",
+  "rtc-efi.0",
+  "serial8250",
+  "snd-soc-dummy"
+ ],
+ "i2c": [
+  "i2c-VEN_0488:00 VEN_0488:00"
+ ],
+ "nodes": [
+  {
+   "class": "sound",
+   "name": "card0",
+   "node": null,
+   "label": "PCH",
+   "driver": "snd_hda_intel",
+   "path": [
+    {
+     "name": "card0",
+     "bus": "sound",
+     "driver": null
+    },
+    {
+     "name": "0000:00:1f.3",
+     "bus": "pci",
+     "driver": "snd_hda_intel"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "sound",
+   "name": "card1",
+   "node": null,
+   "label": "LINK",
+   "driver": "snd-usb-audio",
+   "path": [
+    {
+     "name": "card1",
+     "bus": "sound",
+     "driver": null
+    },
+    {
+     "name": "3-2.1.3:1.0",
+     "bus": "usb",
+     "driver": "snd-usb-audio"
+    },
+    {
+     "name": "3-2.1.3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2.1",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "usb3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "0000:00:14.0",
+     "bus": "pci",
+     "driver": "xhci_hcd"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "sound",
+   "name": "card2",
+   "node": null,
+   "label": "J370",
+   "driver": "snd-usb-audio",
+   "path": [
+    {
+     "name": "card2",
+     "bus": "sound",
+     "driver": null
+    },
+    {
+     "name": "3-2.1.1.4:1.0",
+     "bus": "usb",
+     "driver": "snd-usb-audio"
+    },
+    {
+     "name": "3-2.1.1.4",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2.1.1",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2.1",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "usb3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "0000:00:14.0",
+     "bus": "pci",
+     "driver": "xhci_hcd"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "sound",
+   "name": "card3",
+   "node": null,
+   "label": "C920",
+   "driver": "snd-usb-audio",
+   "path": [
+    {
+     "name": "card3",
+     "bus": "sound",
+     "driver": null
+    },
+    {
+     "name": "3-2.4:1.2",
+     "bus": "usb",
+     "driver": "snd-usb-audio"
+    },
+    {
+     "name": "3-2.4",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "usb3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "0000:00:14.0",
+     "bus": "pci",
+     "driver": "xhci_hcd"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "video4linux",
+   "name": "video0",
+   "node": "video0",
+   "label": "Virtual Camera",
+   "driver": null,
+   "path": [
+    {
+     "name": "video0",
+     "bus": "video4linux",
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "video4linux",
+   "name": "video1",
+   "node": "video1",
+   "label": "Integrated_Webcam_FHD: Integrat",
+   "driver": "uvcvideo",
+   "path": [
+    {
+     "name": "video1",
+     "bus": "video4linux",
+     "driver": null
+    },
+    {
+     "name": "3-6:1.0",
+     "bus": "usb",
+     "driver": "uvcvideo"
+    },
+    {
+     "name": "3-6",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "usb3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "0000:00:14.0",
+     "bus": "pci",
+     "driver": "xhci_hcd"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "video4linux",
+   "name": "video2",
+   "node": "video2",
+   "label": "Integrated_Webcam_FHD: Integrat",
+   "driver": "uvcvideo",
+   "path": [
+    {
+     "name": "video2",
+     "bus": "video4linux",
+     "driver": null
+    },
+    {
+     "name": "3-6:1.0",
+     "bus": "usb",
+     "driver": "uvcvideo"
+    },
+    {
+     "name": "3-6",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "usb3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "0000:00:14.0",
+     "bus": "pci",
+     "driver": "xhci_hcd"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "video4linux",
+   "name": "video3",
+   "node": "video3",
+   "label": "HD Pro Webcam C920",
+   "driver": "uvcvideo",
+   "path": [
+    {
+     "name": "video3",
+     "bus": "video4linux",
+     "driver": null
+    },
+    {
+     "name": "3-2.4:1.0",
+     "bus": "usb",
+     "driver": "uvcvideo"
+    },
+    {
+     "name": "3-2.4",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "usb3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "0000:00:14.0",
+     "bus": "pci",
+     "driver": "xhci_hcd"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "video4linux",
+   "name": "video4",
+   "node": "video4",
+   "label": "HD Pro Webcam C920",
+   "driver": "uvcvideo",
+   "path": [
+    {
+     "name": "video4",
+     "bus": "video4linux",
+     "driver": null
+    },
+    {
+     "name": "3-2.4:1.0",
+     "bus": "usb",
+     "driver": "uvcvideo"
+    },
+    {
+     "name": "3-2.4",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "usb3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "0000:00:14.0",
+     "bus": "pci",
+     "driver": "xhci_hcd"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "media",
+   "name": "media0",
+   "node": "media0",
+   "label": null,
+   "driver": "uvcvideo",
+   "path": [
+    {
+     "name": "media0",
+     "bus": "media",
+     "driver": null
+    },
+    {
+     "name": "3-6:1.0",
+     "bus": "usb",
+     "driver": "uvcvideo"
+    },
+    {
+     "name": "3-6",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "usb3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "0000:00:14.0",
+     "bus": "pci",
+     "driver": "xhci_hcd"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "media",
+   "name": "media1",
+   "node": "media1",
+   "label": null,
+   "driver": "uvcvideo",
+   "path": [
+    {
+     "name": "media1",
+     "bus": "media",
+     "driver": null
+    },
+    {
+     "name": "3-2.4:1.0",
+     "bus": "usb",
+     "driver": "uvcvideo"
+    },
+    {
+     "name": "3-2.4",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "usb3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "0000:00:14.0",
+     "bus": "pci",
+     "driver": "xhci_hcd"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "drm",
+   "name": "card0",
+   "node": "dri/card0",
+   "label": null,
+   "driver": "nvidia",
+   "path": [
+    {
+     "name": "card0",
+     "bus": "drm",
+     "driver": null
+    },
+    {
+     "name": "0000:02:00.0",
+     "bus": "pci",
+     "driver": "nvidia"
+    },
+    {
+     "name": "0000:00:06.2",
+     "bus": "pci",
+     "driver": "pcieport"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "drm",
+   "name": "card1",
+   "node": "dri/card1",
+   "label": null,
+   "driver": "i915",
+   "path": [
+    {
+     "name": "card1",
+     "bus": "drm",
+     "driver": null
+    },
+    {
+     "name": "0000:00:02.0",
+     "bus": "pci",
+     "driver": "i915"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "drm",
+   "name": "renderD128",
+   "node": "dri/renderD128",
+   "label": null,
+   "driver": "i915",
+   "path": [
+    {
+     "name": "renderD128",
+     "bus": "drm",
+     "driver": null
+    },
+    {
+     "name": "0000:00:02.0",
+     "bus": "pci",
+     "driver": "i915"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "drm",
+   "name": "renderD129",
+   "node": "dri/renderD129",
+   "label": null,
+   "driver": "nvidia",
+   "path": [
+    {
+     "name": "renderD129",
+     "bus": "drm",
+     "driver": null
+    },
+    {
+     "name": "0000:02:00.0",
+     "bus": "pci",
+     "driver": "nvidia"
+    },
+    {
+     "name": "0000:00:06.2",
+     "bus": "pci",
+     "driver": "pcieport"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "hidraw",
+   "name": "hidraw0",
+   "node": "hidraw0",
+   "label": null,
+   "driver": "hid-multitouch",
+   "path": [
+    {
+     "name": "hidraw0",
+     "bus": "hidraw",
+     "driver": null
+    },
+    {
+     "name": "0018:0488:104B.0001",
+     "bus": "hid",
+     "driver": "hid-multitouch"
+    },
+    {
+     "name": "i2c-VEN_0488:00",
+     "bus": "i2c",
+     "driver": "i2c_hid_acpi"
+    },
+    {
+     "name": "i2c-2",
+     "bus": "i2c",
+     "driver": null
+    },
+    {
+     "name": "i2c_designware.1",
+     "bus": "platform",
+     "driver": "i2c_designware"
+    },
+    {
+     "name": "0000:00:15.1",
+     "bus": "pci",
+     "driver": "intel-lpss"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "hidraw",
+   "name": "hidraw1",
+   "node": "hidraw1",
+   "label": null,
+   "driver": "hid-sensor-hub",
+   "path": [
+    {
+     "name": "hidraw1",
+     "bus": "hidraw",
+     "driver": null
+    },
+    {
+     "name": "001F:8087:0AC2.0002",
+     "bus": "hid",
+     "driver": "hid-sensor-hub"
+    },
+    {
+     "name": "{33AECD58-B679-4E54-9BD9-A04D34F0C226}",
+     "bus": "ishtp",
+     "driver": "ish-hid"
+    },
+    {
+     "name": "0000:00:12.0",
+     "bus": "pci",
+     "driver": "intel_ish_ipc"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "hidraw",
+   "name": "hidraw2",
+   "node": "hidraw2",
+   "label": null,
+   "driver": "hid-generic",
+   "path": [
+    {
+     "name": "hidraw2",
+     "bus": "hidraw",
+     "driver": null
+    },
+    {
+     "name": "0003:1050:0407.0021",
+     "bus": "hid",
+     "driver": "hid-generic"
+    },
+    {
+     "name": "3-3:1.0",
+     "bus": "usb",
+     "driver": "usbhid"
+    },
+    {
+     "name": "3-3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "usb3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "0000:00:14.0",
+     "bus": "pci",
+     "driver": "xhci_hcd"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "hidraw",
+   "name": "hidraw3",
+   "node": "hidraw3",
+   "label": null,
+   "driver": "hid-generic",
+   "path": [
+    {
+     "name": "hidraw3",
+     "bus": "hidraw",
+     "driver": null
+    },
+    {
+     "name": "0003:1050:0407.000E",
+     "bus": "hid",
+     "driver": "hid-generic"
+    },
+    {
+     "name": "3-3:1.1",
+     "bus": "usb",
+     "driver": "usbhid"
+    },
+    {
+     "name": "3-3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "usb3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "0000:00:14.0",
+     "bus": "pci",
+     "driver": "xhci_hcd"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "hidraw",
+   "name": "hidraw4",
+   "node": "hidraw4",
+   "label": null,
+   "driver": "apple",
+   "path": [
+    {
+     "name": "hidraw4",
+     "bus": "hidraw",
+     "driver": null
+    },
+    {
+     "name": "0003:05AC:024F.0017",
+     "bus": "hid",
+     "driver": "apple"
+    },
+    {
+     "name": "3-2.1.1.2:1.0",
+     "bus": "usb",
+     "driver": "usbhid"
+    },
+    {
+     "name": "3-2.1.1.2",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2.1.1",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2.1",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "usb3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "0000:00:14.0",
+     "bus": "pci",
+     "driver": "xhci_hcd"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "hidraw",
+   "name": "hidraw5",
+   "node": "hidraw5",
+   "label": null,
+   "driver": "apple",
+   "path": [
+    {
+     "name": "hidraw5",
+     "bus": "hidraw",
+     "driver": null
+    },
+    {
+     "name": "0003:05AC:024F.0018",
+     "bus": "hid",
+     "driver": "apple"
+    },
+    {
+     "name": "3-2.1.1.2:1.1",
+     "bus": "usb",
+     "driver": "usbhid"
+    },
+    {
+     "name": "3-2.1.1.2",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2.1.1",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2.1",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "usb3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "0000:00:14.0",
+     "bus": "pci",
+     "driver": "xhci_hcd"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "hidraw",
+   "name": "hidraw6",
+   "node": "hidraw6",
+   "label": null,
+   "driver": "jabra",
+   "path": [
+    {
+     "name": "hidraw6",
+     "bus": "hidraw",
+     "driver": null
+    },
+    {
+     "name": "0003:0B0E:0306.0019",
+     "bus": "hid",
+     "driver": "jabra"
+    },
+    {
+     "name": "3-2.1.3:1.3",
+     "bus": "usb",
+     "driver": "usbhid"
+    },
+    {
+     "name": "3-2.1.3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2.1",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "usb3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "0000:00:14.0",
+     "bus": "pci",
+     "driver": "xhci_hcd"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "hidraw",
+   "name": "hidraw7",
+   "node": "hidraw7",
+   "label": null,
+   "driver": "hid-generic",
+   "path": [
+    {
+     "name": "hidraw7",
+     "bus": "hidraw",
+     "driver": null
+    },
+    {
+     "name": "0003:0461:574A.001A",
+     "bus": "hid",
+     "driver": "hid-generic"
+    },
+    {
+     "name": "3-2.1.1.3:1.0",
+     "bus": "usb",
+     "driver": "usbhid"
+    },
+    {
+     "name": "3-2.1.1.3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2.1.1",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2.1",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "usb3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "0000:00:14.0",
+     "bus": "pci",
+     "driver": "xhci_hcd"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  },
+  {
+   "class": "hidraw",
+   "name": "hidraw8",
+   "node": "hidraw8",
+   "label": null,
+   "driver": "jabra",
+   "path": [
+    {
+     "name": "hidraw8",
+     "bus": "hidraw",
+     "driver": null
+    },
+    {
+     "name": "0003:0B0E:245E.001B",
+     "bus": "hid",
+     "driver": "jabra"
+    },
+    {
+     "name": "3-2.1.1.4:1.3",
+     "bus": "usb",
+     "driver": "usbhid"
+    },
+    {
+     "name": "3-2.1.1.4",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2.1.1",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2.1",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "3-2",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "usb3",
+     "bus": "usb",
+     "driver": "usb"
+    },
+    {
+     "name": "0000:00:14.0",
+     "bus": "pci",
+     "driver": "xhci_hcd"
+    },
+    {
+     "name": "pci0000:00",
+     "bus": null,
+     "driver": null
+    }
+   ]
+  }
+ ]
+}

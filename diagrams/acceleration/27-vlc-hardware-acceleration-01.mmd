@@ -1,0 +1,10 @@
+---
+title: Hardware decoding in VLC 3
+---
+flowchart LR
+  B[Compressed frames]:::hw --> AV["avcodec: FFmpeg hwaccel"]:::user
+  AV --> HW["hw decoder module: vaapi, vaapi_drm, vdpau_avcodec"]:::kernel
+  HW --> S["GPU surface, chroma VAOP or VAO0"]:::good
+  S --> GL["gl output + glconv_vaapi: no copy"]:::good
+  S --> CP["SW chroma filter: copy to I420"]:::bad
+  CP --> F["CPU filters, x11, encoder x264"]:::user

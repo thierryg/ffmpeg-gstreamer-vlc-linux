@@ -1,0 +1,8 @@
+{
+  "name": "cookbook-media",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "optionalDependencies": { "node-gtk": "^4.1.1" }
+}

@@ -1,0 +1,25 @@
+--- capture, then the driver reports a disconnection
+[info] Input #0, video4linux2,v4l2, from '/dev/video0':
+[info]   Duration: N/A, start: 6.964288, bitrate: 13824 kb/s
+[info]   Stream #0:0: Video: rawvideo (I420 / 0x30323449), yuv420p, 640x360, 13824 kb/s, 5 fps, 5 tbr, 1000k tbn
+[info] Stream mapping:
+[info]   Stream #0:0 -> #0:0 (rawvideo (native) -> wrapped_avframe (native))
+[info] Output #0, null, to 'pipe:':
+[info]   Metadata:
+[info]     encoder         : Lavf61.7.103
+[info]   Stream #0:0: Video: wrapped_avframe, yuv420p(progressive), 640x360, q=2-31, 200 kb/s, 5 fps, 5 tbn
+[info]       Metadata:
+[info]         encoder         : Lavc61.19.101 wrapped_avframe
+[video4linux2,v4l2 @ 0x5605aeec5040] [error] ioctl(VIDIOC_DQBUF): No such device
+[in#0/video4linux2,v4l2 @ 0x5605aeec4e40] [error] Error during demuxing: No such device
+[out#0/null @ 0x5605aeec7680] [info] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+[info] frame=    1 fps=0.0 q=-0.0 Lsize=N/A time=00:00:00.20 bitrate=N/A speed=1.61x    
+[error] ioctl(VIDIOC_QBUF): No such device
+[video4linux2,v4l2 @ 0x5605aeec5040] [warning] Some buffers are still owned by the caller on close.
+--- the sound programs are stopped for 0.3 s
+Playing raw data '/dev/zero' : Signed 16 bit Little Endian, Rate 48000 Hz, Stereo
+Recording WAVE '/dev/null' : Signed 16 bit Little Endian, Rate 48000 Hz, Stereo
+overrun!!! (at least 296.578 ms long)
+underrun!!! (at least 297.852 ms long)
+Aborted by signal Terminated...
+Aborted by signal Terminated...

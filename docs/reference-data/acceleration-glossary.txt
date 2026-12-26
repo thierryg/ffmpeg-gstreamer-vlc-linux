@@ -1,0 +1,27 @@
+Bit-exact: said of a decoder whose output is identical, bit by bit, to the output defined by the standard.
+CMA: Contiguous Memory Allocator; reserved physical memory for devices that cannot use scattered pages.
+Coherency: property of a system where the CPU caches and the devices see the same data without explicit operations.
+DMA-BUF: kernel object that represents memory shared between devices, seen by processes as a file descriptor.
+DRM PRIME: conversion between GEM handles and DMA-BUF file descriptors.
+Entry point: in VA-API, an operation available for a profile, such as VLD (decode) or EncSlice (encode).
+fdinfo: text in /proc/PID/fdinfo where DRM drivers publish the engine time and the memory of each client.
+Fence: object signaled when a piece of hardware work is finished.
+Fixed-function: circuit that performs one task, such as HEVC decoding, and cannot be programmed for another one.
+GBM: Generic Buffer Management, library that allocates buffers for rendering and display.
+GEM: Graphics Execution Manager, the buffer manager of DRM drivers.
+HuC: firmware of Intel GPUs, required by the rate control of the low-power encoders.
+IOMMU: unit that translates and checks the addresses used by devices.
+M2M: memory-to-memory; V4L2 device that reads from memory and writes to memory, such as a codec or a scaler.
+Modifier: 64-bit number that describes the tiling and compression of a DRM buffer.
+NVDEC: decoding engine of NVIDIA GPUs.
+NVENC: encoding engine of NVIDIA GPUs.
+Quick Sync: name of the codec engines of Intel GPUs, used through VPL or VA-API.
+Render node: device file /dev/dri/renderD* that gives access to computing and codecs without display rights.
+SFC: Scaler and Format Converter, unit attached to the codec engines of Intel GPUs.
+Stateless codec: codec whose driver receives parsed parameters with each picture; the application keeps the state.
+Stateful codec: codec whose firmware parses the stream and keeps the reference pictures.
+Tiling: storage of pixels by small blocks, to make access to neighboring pixels faster.
+udmabuf: driver that turns the pages of a memfd into a DMA-BUF.
+VCN: Video Core Next, codec block of recent AMD GPUs.
+VMAF: perceptual quality score from 0 to 100, published by Netflix.
+Zero-copy: processing in which the CPU never copies the pixels.

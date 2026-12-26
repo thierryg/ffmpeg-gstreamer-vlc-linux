@@ -1,0 +1,13 @@
+---
+title: A report in the support process
+---
+stateDiagram-v2
+  [*] --> Collect: user runs mmdiag comprehensive
+  Collect --> Review: user reads the report
+  Review --> Send: nothing private remains
+  Send --> Compare: with a report of a machine that works
+  Compare --> Hypothesis: first difference
+  Hypothesis --> Verify: recommended command
+  Verify --> Hypothesis: refuted
+  Verify --> Fixed: confirmed
+  Fixed --> Collect: new reference

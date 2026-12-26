@@ -1,0 +1,195 @@
+{
+  "title": "The Linux Multimedia Encyclopedia",
+  "subtitle": "FFmpeg, GStreamer and VLC: command line, APIs and programming, with hardware discovery, acceleration, tracing and diagnostics",
+  "author": "Thierry Gayet",
+  "edition": "1.0",
+  "keywords": "Linux, multimedia, FFmpeg, GStreamer, VLC, LibVLC, V4L2, ALSA, PipeWire, VA-API, NVENC, DMA-BUF, zero-copy, tracing, diagnostics",
+  "notice": [
+    "The programs, pipelines, and laboratories of the repository were compiled and run in a container, in a disposable virtual machine with virtual cameras and sound cards, and on two real GPUs: an Intel Iris Xe (Raptor Lake-P) and an NVIDIA RTX A500 with driver 580. Versions: kernel 6.12, FFmpeg 7.1 and 9.1, GStreamer 1.26, VLC 3.0, PipeWire 1.4. Each chapter says what was not tested, in particular AMD GPUs and embedded boards.",
+    "Outputs come from real runs and are shortened; serial numbers, addresses, and names have been replaced. Performance figures were measured on a shared laptop: use them to compare, not as absolute values. Versions evolve: check the options with the installed tools.",
+    "Product names are trademarks of their respective owners. The information is provided without warranty. Respect copyright, privacy, and license conditions when you capture, convert, or publish media."
+  ],
+  "diagrams": {
+    "01-introduction": "foundations",
+    "02-media-fundamentals": "foundations",
+    "03-codecs-and-containers": "foundations",
+    "04-linux-multimedia-stack": "foundations",
+    "05-ffmpeg-cli": "ffmpeg",
+    "06-ffmpeg-filters": "ffmpeg",
+    "07-ffmpeg-api": "ffmpeg",
+    "08-ffmpeg-programming": "ffmpeg",
+    "09-gstreamer-cli": "gstreamer",
+    "10-gstreamer-api": "gstreamer",
+    "11-gstreamer-applications": "gstreamer",
+    "12-gstreamer-plugins": "gstreamer",
+    "13-vlc-cli": "vlc",
+    "14-libvlc-api": "vlc",
+    "15-vlc-programming": "vlc",
+    "16-language-bindings": "foundations",
+    "17-streaming-protocols": "streaming",
+    "18-interoperability": "foundations",
+    "19-companion-tools": "foundations",
+    "20-quality-security-deployment": "performance",
+    "21-linux-hardware-discovery": "hardware",
+    "22-audio-device-enumeration": "audio-devices",
+    "23-video-device-enumeration": "video-devices",
+    "24-hardware-acceleration-discovery": "gpu",
+    "25-ffmpeg-hardware-acceleration": "acceleration",
+    "26-gstreamer-hardware-acceleration": "acceleration",
+    "27-vlc-hardware-acceleration": "acceleration",
+    "28-zero-copy-and-memory-management": "zero-copy",
+    "29-multimedia-introspection": "debugging",
+    "30-logging-and-tracing": "tracing",
+    "31-pipeline-visualization": "debugging",
+    "32-performance-benchmarking": "performance",
+    "33-device-hotplug": "hardware",
+    "34-hardware-compatibility": "acceleration",
+    "35-automated-diagnostics": "debugging",
+    "36-log-analysis": "debugging",
+    "37-application-debugging": "debugging",
+    "38-troubleshooting": "debugging",
+    "a-format-reference": "foundations",
+    "39-transport-protocols": "streaming",
+    "40-adaptive-streaming": "streaming",
+    "41-low-latency-streaming": "streaming",
+    "48-training-curriculum": "foundations",
+    "42-real-time-communication": "streaming"
+  },
+  "parts": [
+    {
+      "title": "Foundations",
+      "intro": "What digital media is, and the Linux software that carries it from a device to a screen or a network.",
+      "chapters": [
+        "01-introduction",
+        "02-media-fundamentals",
+        "03-codecs-and-containers",
+        "04-linux-multimedia-stack"
+      ]
+    },
+    {
+      "title": "FFmpeg",
+      "intro": "The command line, filters, the libav* libraries, and complete programs.",
+      "chapters": [
+        "05-ffmpeg-cli",
+        "06-ffmpeg-filters",
+        "07-ffmpeg-api",
+        "08-ffmpeg-programming"
+      ]
+    },
+    {
+      "title": "GStreamer",
+      "intro": "Pipelines from the shell, the object model, applications, and plug-ins.",
+      "chapters": [
+        "09-gstreamer-cli",
+        "10-gstreamer-api",
+        "11-gstreamer-applications",
+        "12-gstreamer-plugins"
+      ]
+    },
+    {
+      "title": "VLC and LibVLC",
+      "intro": "The player as a tool, the LibVLC API, and modules inside VLC.",
+      "chapters": [
+        "13-vlc-cli",
+        "14-libvlc-api",
+        "15-vlc-programming"
+      ]
+    },
+    {
+      "title": "Integration",
+      "intro": "Language bindings, network protocols, combined use of the frameworks, companion tools, quality, security.",
+      "chapters": [
+        "16-language-bindings",
+        "17-streaming-protocols",
+        "18-interoperability",
+        "19-companion-tools",
+        "20-quality-security-deployment"
+      ]
+    },
+    {
+      "title": "Hardware Discovery",
+      "intro": "How Linux finds devices, and how to enumerate audio and video hardware from the shell and from code.",
+      "chapters": [
+        "21-linux-hardware-discovery",
+        "22-audio-device-enumeration",
+        "23-video-device-enumeration"
+      ]
+    },
+    {
+      "title": "Hardware Acceleration",
+      "intro": "Detect codec engines, use them from each framework, prove that they are used, and avoid copies.",
+      "chapters": [
+        "24-hardware-acceleration-discovery",
+        "25-ffmpeg-hardware-acceleration",
+        "26-gstreamer-hardware-acceleration",
+        "27-vlc-hardware-acceleration",
+        "28-zero-copy-and-memory-management"
+      ]
+    },
+    {
+      "title": "Observability",
+      "intro": "Introspection, logs, traces, graphs, and measurements.",
+      "chapters": [
+        "29-multimedia-introspection",
+        "30-logging-and-tracing",
+        "31-pipeline-visualization",
+        "32-performance-benchmarking"
+      ]
+    },
+    {
+      "title": "Operations",
+      "intro": "Hotplug, compatibility, automated diagnostics, log analysis, application debugging, troubleshooting.",
+      "chapters": [
+        "33-device-hotplug",
+        "34-hardware-compatibility",
+        "35-automated-diagnostics",
+        "36-log-analysis",
+        "37-application-debugging",
+        "38-troubleshooting"
+      ]
+    },
+    {
+      "title": "Streaming in Depth",
+      "intro": "Transport protocols with code, HLS and DASH in detail, low latency measured and reduced, conferencing with SIP and WebRTC.",
+      "chapters": [
+        "39-transport-protocols",
+        "40-adaptive-streaming",
+        "41-low-latency-streaming",
+        "42-real-time-communication",
+        "43-low-latency-protocols"
+      ]
+    },
+    {
+      "title": "Six Languages, One Task",
+      "chapters": [
+        "44-cookbook-media",
+        "45-cookbook-devices",
+        "46-cookbook-network"
+      ],
+      "intro": "The same tasks in C, C++23, Go, Rust, Python 3, and Node.js: theory, practice, code, and comparison."
+    },
+    {
+      "title": "Practice",
+      "intro": "Laboratories and the training curriculum.",
+      "chapters": [
+        "47-laboratories",
+        "48-training-curriculum"
+      ]
+    },
+    {
+      "title": "Appendices",
+      "intro": "Every format with its codecs and conversions, command and API quick references, glossary, bibliography. The index follows.",
+      "chapters": [
+        "a-format-reference",
+        "b-command-reference",
+        "c-api-reference",
+        "d-gpu-setup",
+        "e-rfc-reference",
+        "f-repositories",
+        "g-glossary",
+        "h-bibliography"
+      ],
+      "appendix": true
+    }
+  ]
+}

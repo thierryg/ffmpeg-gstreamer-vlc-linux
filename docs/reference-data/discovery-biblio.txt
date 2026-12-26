@@ -1,0 +1,15 @@
+Linux kernel: driver model and sysfs rules, kernel.org, https://docs.kernel.org/admin-guide/sysfs-rules.html
+Linux kernel: Media subsystem userspace API (V4L2, Media Controller), kernel.org, https://docs.kernel.org/userspace-api/media/index.html
+Linux kernel: vimc driver, kernel.org, https://docs.kernel.org/admin-guide/media/vimc.html
+Linux kernel: vivid driver, kernel.org, https://docs.kernel.org/admin-guide/media/vivid.html
+Linux kernel: usbmon, kernel.org, https://docs.kernel.org/usb/usbmon.html
+Linux kernel: Advanced Linux Sound Architecture, kernel.org, https://docs.kernel.org/sound/index.html
+ALSA library API reference, ALSA project, https://www.alsa-project.org/alsa-doc/alsa-lib/
+PipeWire documentation and API, PipeWire project, https://docs.pipewire.org/
+WirePlumber documentation, PipeWire project, https://pipewire.pages.freedesktop.org/wireplumber/
+libcamera documentation and API, libcamera project, https://libcamera.org/docs.html
+udev manual page, systemd project, https://www.freedesktop.org/software/systemd/man/latest/udev.html
+libudev reference, systemd project, https://www.freedesktop.org/software/systemd/man/latest/libudev.html
+USB Video Class and USB Audio Class specifications, USB Implementers Forum, https://www.usb.org/documents
+Devicetree Specification, devicetree.org, https://www.devicetree.org/specifications/
+python-vlc and LibVLC API reference, VideoLAN, https://videolan.videolan.me/vlc/group__libvlc.html

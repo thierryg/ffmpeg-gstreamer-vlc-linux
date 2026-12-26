@@ -1,0 +1,8 @@
+---
+title: Three independent parts of an NVIDIA GPU
+---
+flowchart LR
+  P[Packets]:::net --> D[NVDEC engine]:::good --> M[Video memory: NV12, P010]:::kernel
+  M --> C[CUDA cores: filters, AI]:::sec --> M
+  M --> E[NVENC engine]:::good --> O[Packets]:::net
+  M -.->|cuvidMapVideoFrame, then a PCIe copy| H[System memory]:::bad

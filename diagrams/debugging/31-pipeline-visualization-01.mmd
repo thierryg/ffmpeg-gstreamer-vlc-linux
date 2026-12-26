@@ -1,0 +1,12 @@
+---
+title: From the raw description to the picture
+---
+flowchart LR
+  G["GStreamer: DOT files"]:::user --> V["mmviz.py"]:::good
+  F["FFmpeg: JSON graph"]:::user --> V
+  P["PipeWire: pw-dump"]:::user --> V
+  M["media-ctl --print-dot"]:::kernel --> V
+  H["mmdiag report, sysfs"]:::hw --> V
+  N["text: from -> to"]:::net --> V
+  V --> D["DOT"]:::sec --> E["Graphviz"]:::sec --> S["SVG and PNG"]:::good
+  V --> R["raw input, kept"]:::sec

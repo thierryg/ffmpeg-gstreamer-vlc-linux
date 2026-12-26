@@ -1,0 +1,17 @@
+---
+title: A live player follows the playlist
+---
+sequenceDiagram
+  participant E as Encoder
+  participant O as Origin
+  participant P as Player
+  E->>O: segments 100, 101, 102
+  P->>O: GET live.m3u8
+  O-->>P: MEDIA-SEQUENCE 100: 100, 101, 102
+  P->>O: GET segment 100: three segments behind the edge
+  O-->>P: 4 seconds of media
+  E->>O: segment 103, removes 100
+  P->>O: GET live.m3u8 after one target duration
+  O-->>P: MEDIA-SEQUENCE 101: 101, 102, 103
+  P->>O: GET segment 101
+  Note over P: nothing new: retry after half a target duration

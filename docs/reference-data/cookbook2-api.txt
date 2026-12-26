@@ -1,0 +1,8 @@
+| Function | Library | Role |
+|---|---|---|
+| `memfd_create`, `fcntl(F_ADD_SEALS)` | libc | Anonymous shared memory with a protected size |
+| `sendmsg`, `recvmsg`, `CMSG_*` | libc | Transfer of descriptors with `SCM_RIGHTS` |
+| `wait4` | libc | CPU time and peak memory of one child |
+| `napi_create_external_buffer` | Node-API | Buffer of Node.js on memory of C |
+| `av_log_set_callback`, `av_log_format_line2` | libavutil | Receive the messages of FFmpeg |
+| `gst_debug_add_log_function` | GStreamer | Receive the messages of GStreamer |

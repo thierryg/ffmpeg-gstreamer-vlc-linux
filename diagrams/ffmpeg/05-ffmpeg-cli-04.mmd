@@ -1,0 +1,9 @@
+---
+title: Which rate control
+---
+flowchart TB
+  Q{{What is fixed?}} -->|The quality, file storage| C[CRF / CQ]:::good
+  Q -->|A maximum for streaming| V[CRF + maxrate + bufsize]:::good
+  Q -->|The size of the file| P[Two passes, average bitrate]:::good
+  Q -->|The channel: broadcast, SDI modem| B[CBR]:::user
+  Q -->|Scientific comparison only| K[Constant QP]:::bad

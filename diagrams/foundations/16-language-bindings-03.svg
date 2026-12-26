@@ -1,0 +1,53 @@
+<svg width="430pt" height="45pt"
+ viewBox="0.00 0.00 430.20 45.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 41.6)">
+<title>G</title>
+<!-- T -->
+<g id="node1" class="node">
+<title>T</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="89,-33 0,-33 0,-5 89,-5 89,-33"/>
+<text text-anchor="middle" x="44.5" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Streaming or VLC</text>
+<text text-anchor="middle" x="44.5" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">thread</text>
+</g>
+<!-- CB -->
+<g id="node2" class="node">
+<title>CB</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="201,-33 106,-33 106,-5 201,-5 201,-33"/>
+<text text-anchor="middle" x="153.5" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">C callback: copy, or</text>
+<text text-anchor="middle" x="153.5" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">take a reference</text>
+</g>
+<!-- T&#45;&gt;CB -->
+<g id="edge1" class="edge">
+<title>T&#45;&gt;CB</title>
+<path fill="none" stroke="#44576a" d="M89.02,-19C92.41,-19 95.85,-19 99.28,-19"/>
+<polygon fill="#44576a" stroke="#44576a" points="99.38,-21.28 105.88,-19 99.38,-16.73 99.38,-21.28"/>
+</g>
+<!-- Q -->
+<g id="node3" class="node">
+<title>Q</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="316,-38 218,-38 218,0 316,0 316,-38"/>
+<text text-anchor="middle" x="267" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Queue: channel,</text>
+<text text-anchor="middle" x="267" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">asyncio, N&#45;API</text>
+<text text-anchor="middle" x="267" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">thread&#45;safe function</text>
+</g>
+<!-- CB&#45;&gt;Q -->
+<g id="edge2" class="edge">
+<title>CB&#45;&gt;Q</title>
+<path fill="none" stroke="#44576a" d="M201.14,-19C204.4,-19 207.7,-19 211,-19"/>
+<polygon fill="#44576a" stroke="#44576a" points="211.25,-21.28 217.75,-19 211.25,-16.73 211.25,-21.28"/>
+</g>
+<!-- E -->
+<g id="node4" class="node">
+<title>E</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="423,-33 333,-33 333,-5 423,-5 423,-33"/>
+<text text-anchor="middle" x="378" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Event loop or</text>
+<text text-anchor="middle" x="378" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">application thread</text>
+</g>
+<!-- Q&#45;&gt;E -->
+<g id="edge3" class="edge">
+<title>Q&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M316.13,-19C319.53,-19 322.97,-19 326.39,-19"/>
+<polygon fill="#44576a" stroke="#44576a" points="326.43,-21.28 332.93,-19 326.43,-16.73 326.43,-21.28"/>
+</g>
+</g>
+</svg>

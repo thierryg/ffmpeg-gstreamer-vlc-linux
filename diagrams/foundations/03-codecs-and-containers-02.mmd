@@ -1,0 +1,12 @@
+---
+title: Hybrid video encoder
+---
+flowchart TB
+  I[Input picture, split in blocks]:::hw --> R[Residual = block - prediction]:::user
+  R --> T[Transform and quantization]:::user
+  T --> E[Entropy coding: CAVLC, CABAC]:::user --> B[Bitstream]:::net
+  T --> IT[Inverse quantization and transform]:::kernel
+  IT --> LF[Loop filters: deblocking, SAO, CDEF]:::kernel --> DP[Decoded picture buffer]:::kernel
+  DP --> ME[Motion estimation and compensation]:::user --> R
+  DP --> IP[Intra prediction]:::user --> R
+  RC[Rate control]:::sec --> T

@@ -1,0 +1,16 @@
+---
+title: SRT session, caller and listener
+---
+sequenceDiagram
+  participant C as Caller
+  participant L as Listener
+  C->>L: handshake induction
+  L->>C: induction: SYN cookie, version 5
+  C->>L: conclusion: cookie, latency 120, key material
+  L->>C: conclusion: negotiated latency = maximum of both
+  C->>L: data 1, 2, 4, each with a time stamp
+  L->>C: NAK: 3 is missing
+  C->>L: data 3, retransmitted
+  L->>L: deliver 1, 2, 3, 4 at time stamp + latency
+  L->>C: ACK every 10 ms
+  C->>L: ACKACK: measures the RTT

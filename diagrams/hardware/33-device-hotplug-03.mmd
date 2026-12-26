@@ -1,0 +1,20 @@
+---
+title: USB camera insertion
+---
+sequenceDiagram
+  participant U as USB core
+  participant V as uvcvideo
+  participant D as udevd
+  participant L as libcamera
+  participant W as WirePlumber
+  participant A as Application
+  U->>V: probe of the video control interface
+  V-->>D: add media0, add video0, add video1
+  D->>D: v4l_id reads the capabilities
+  D->>D: links by-id and by-path, ACL
+  D-->>L: add media0 and video0
+  L->>L: match a pipeline handler
+  L-->>A: cameraAdded, for a direct libcamera program
+  D-->>W: add video0
+  W->>W: hide the duplicate of V4L2 or libcamera
+  W-->>A: registry: node Video/Source

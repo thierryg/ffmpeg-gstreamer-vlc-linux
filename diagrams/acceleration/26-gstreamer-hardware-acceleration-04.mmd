@@ -1,0 +1,8 @@
+---
+title: Three paths from the camera to the encoder
+---
+flowchart LR
+  C["Camera, uvcvideo or ISP"]:::hw
+  C -->|io-mode=mmap| M[System memory]:::bad -->|copy to the GPU| E1[vah264enc]:::hw
+  C -->|io-mode=dmabuf| D["DMA-BUF of the driver"]:::good -->|import| P[vapostproc]:::hw -->|VAMemory| E2[vah264enc]:::hw
+  C -->|MJPEG| J[vajpegdec]:::hw -->|VAMemory| E3[vah264enc]:::hw

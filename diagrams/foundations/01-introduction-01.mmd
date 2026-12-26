@@ -1,0 +1,42 @@
+---
+title: Where the three frameworks sit
+---
+flowchart TB
+  subgraph A[Applications]
+    P[Players and editors]:::user
+    S[Streaming servers]:::user
+    C[Conferencing, robotics, broadcast]:::user
+  end
+  subgraph F[Frameworks]
+    V[LibVLC: a complete player]:::user
+    G[GStreamer: a graph of elements]:::user
+    L[FFmpeg: codecs, formats, filters]:::user
+  end
+  subgraph M[Media services and driver APIs]
+    PW[PipeWire, libcamera, alsa-lib]:::user
+    HW[VA-API, NVENC, Vulkan Video]:::user
+  end
+  subgraph K[Kernel]
+    KA[ALSA]:::kernel
+    KV[V4L2 and Media Controller]:::kernel
+    KD[DRM/KMS]:::kernel
+  end
+  H[Sound cards, cameras, GPUs, displays]:::hw
+  P --> V
+  P --> L
+  S --> G
+  S --> L
+  C --> G
+  V --> L
+  G --> L
+  V --> HW
+  G --> PW
+  G --> HW
+  L --> HW
+  PW --> KA
+  PW --> KV
+  HW --> KD
+  HW --> KV
+  KA --> H
+  KV --> H
+  KD --> H

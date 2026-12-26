@@ -1,0 +1,12 @@
+---
+title: The video is processed in software
+---
+flowchart TB
+  A{"Is there a render node?"} -->|no| A1["15: driver of the GPU"]:::bad
+  A -->|yes| B{"vainfo or nvidia-smi answers?"}
+  B -->|no| B1["16, 17: library, permission"]:::bad
+  B -->|yes| C{"Is the profile in the list?"}
+  C -->|no| C1["33: change the format, or accept software"]:::bad
+  C -->|yes| D{"Does a synthetic encode work?"}
+  D -->|no| D1["18: versions, sessions"]:::bad
+  D -->|yes| E["19, 20, 21: choice made by the framework"]:::good

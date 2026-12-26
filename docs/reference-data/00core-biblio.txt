@@ -1,0 +1,24 @@
+FFmpeg documentation, FFmpeg project, https://ffmpeg.org/documentation.html
+FFmpeg API reference (Doxygen), FFmpeg project, https://ffmpeg.org/doxygen/trunk/
+FFmpeg Changelog and doc/APIchanges, FFmpeg project, https://github.com/FFmpeg/FFmpeg
+GStreamer documentation, GStreamer project, https://gstreamer.freedesktop.org/documentation/
+GStreamer release notes, GStreamer project, https://gstreamer.freedesktop.org/releases/
+VLC documentation, VideoLAN, https://docs.videolan.me/
+LibVLC API reference, VideoLAN, https://videolan.videolan.me/vlc-3.0/
+Linux media subsystem documentation, kernel.org, https://docs.kernel.org/userspace-api/media/index.html
+Linux sound subsystem documentation, kernel.org, https://docs.kernel.org/sound/index.html
+Linux GPU driver developer's guide, kernel.org, https://docs.kernel.org/gpu/index.html
+Buffer sharing and synchronization (dma-buf), kernel.org, https://docs.kernel.org/driver-api/dma-buf.html
+PipeWire documentation, PipeWire project, https://docs.pipewire.org/
+ALSA library API, ALSA project, https://www.alsa-project.org/alsa-doc/alsa-lib/
+libcamera documentation, libcamera project, https://libcamera.org/docs.html
+VA-API (libva) reference, Intel, https://intel.github.io/libva/
+Advanced video coding for generic audiovisual services (H.264), ITU-T, https://www.itu.int/rec/T-REC-H.264
+High efficiency video coding (H.265), ITU-T, https://www.itu.int/rec/T-REC-H.265
+AV1 bitstream and decoding process specification, Alliance for Open Media, https://aomediacodec.github.io/av1-spec/
+RFC 6716: Definition of the Opus audio codec, IETF, https://www.rfc-editor.org/rfc/rfc6716
+RFC 9639: Free Lossless Audio Codec (FLAC), IETF, https://www.rfc-editor.org/rfc/rfc9639
+RFC 9559: Matroska media container format, IETF, https://www.rfc-editor.org/rfc/rfc9559
+EBU R 128: Loudness normalisation, EBU, https://tech.ebu.ch/loudness
+BT.1359: Relative timing of sound and vision for broadcasting, ITU-R, https://www.itu.int/rec/R-REC-BT.1359
+VMAF, Netflix, https://github.com/Netflix/vmaf

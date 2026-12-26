@@ -1,0 +1,12 @@
+---
+title: A USB sound card is removed during playback, as two logs see it
+---
+sequenceDiagram
+  participant U as USB core
+  participant S as snd-usb-audio
+  participant G as GStreamer alsasink
+  U->>S: device removed
+  S->>G: write returns ENODEV
+  G->>G: "The device has been disconnected"
+  G->>G: snd_pcm_drop fails with -19
+  U->>U: "USB disconnect" printed in the kernel log

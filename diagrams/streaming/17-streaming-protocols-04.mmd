@@ -1,0 +1,14 @@
+---
+title: SRT handshake and retransmission
+---
+sequenceDiagram
+  participant C as Caller
+  participant L as Listener
+  C->>L: HSv5 induction
+  L-->>C: cookie
+  C->>L: conclusion: latency, stream ID, encryption
+  L-->>C: conclusion: the larger latency is used
+  C->>L: data 1, 2, 4
+  L-->>C: NAK 3
+  C->>L: data 3, again
+  Note over L: delivers 1 2 3 4 at time of sending + latency

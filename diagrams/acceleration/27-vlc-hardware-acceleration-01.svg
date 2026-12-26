@@ -1,0 +1,99 @@
+<svg width="514pt" height="97pt"
+ viewBox="0.00 0.00 514.20 97.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 93.6)">
+<title>G</title>
+<!-- B -->
+<g id="node1" class="node">
+<title>B</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="69,-59 0,-59 0,-31 69,-31 69,-59"/>
+<text text-anchor="middle" x="34.5" y="-47.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Compressed</text>
+<text text-anchor="middle" x="34.5" y="-37.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">frames</text>
+</g>
+<!-- AV -->
+<g id="node2" class="node">
+<title>AV</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="140,-64 86,-64 86,-26 140,-26 140,-64"/>
+<text text-anchor="middle" x="113" y="-52.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">avcodec:</text>
+<text text-anchor="middle" x="113" y="-42.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">FFmpeg</text>
+<text text-anchor="middle" x="113" y="-32.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">hwaccel</text>
+</g>
+<!-- B&#45;&gt;AV -->
+<g id="edge1" class="edge">
+<title>B&#45;&gt;AV</title>
+<path fill="none" stroke="#44576a" d="M69.28,-45C72.6,-45 75.98,-45 79.29,-45"/>
+<polygon fill="#44576a" stroke="#44576a" points="79.49,-47.28 85.99,-45 79.49,-42.73 79.49,-47.28"/>
+</g>
+<!-- HW -->
+<g id="node3" class="node">
+<title>HW</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="239,-74 157,-74 157,-16 239,-16 239,-74"/>
+<text text-anchor="middle" x="198" y="-62.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">hw decoder</text>
+<text text-anchor="middle" x="198" y="-52.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">module:</text>
+<text text-anchor="middle" x="198" y="-42.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">vaapi,</text>
+<text text-anchor="middle" x="198" y="-32.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">vaapi_drm,</text>
+<text text-anchor="middle" x="198" y="-22.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">vdpau_avcodec</text>
+</g>
+<!-- AV&#45;&gt;HW -->
+<g id="edge2" class="edge">
+<title>AV&#45;&gt;HW</title>
+<path fill="none" stroke="#44576a" d="M140.26,-45C143.5,-45 146.89,-45 150.32,-45"/>
+<polygon fill="#44576a" stroke="#44576a" points="150.46,-47.28 156.96,-45 150.46,-42.73 150.46,-47.28"/>
+</g>
+<!-- S -->
+<g id="node4" class="node">
+<title>S</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="330,-64 256,-64 256,-26 330,-26 330,-64"/>
+<text text-anchor="middle" x="293" y="-52.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GPU surface,</text>
+<text text-anchor="middle" x="293" y="-42.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">chroma VAOP</text>
+<text text-anchor="middle" x="293" y="-32.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">or VAO0</text>
+</g>
+<!-- HW&#45;&gt;S -->
+<g id="edge3" class="edge">
+<title>HW&#45;&gt;S</title>
+<path fill="none" stroke="#44576a" d="M239.25,-45C242.51,-45 245.82,-45 249.1,-45"/>
+<polygon fill="#44576a" stroke="#44576a" points="249.29,-47.28 255.79,-45 249.29,-42.73 249.29,-47.28"/>
+</g>
+<!-- GL -->
+<g id="node5" class="node">
+<title>GL</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="421,-90 347,-90 347,-52 421,-52 421,-90"/>
+<text text-anchor="middle" x="384" y="-78.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">gl output +</text>
+<text text-anchor="middle" x="384" y="-68.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">glconv_vaapi:</text>
+<text text-anchor="middle" x="384" y="-58.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">no copy</text>
+</g>
+<!-- S&#45;&gt;GL -->
+<g id="edge4" class="edge">
+<title>S&#45;&gt;GL</title>
+<path fill="none" stroke="#44576a" d="M330.2,-55.58C333.54,-56.55 336.95,-57.55 340.34,-58.54"/>
+<polygon fill="#44576a" stroke="#44576a" points="339.96,-60.8 346.83,-60.43 341.23,-56.43 339.96,-60.8"/>
+</g>
+<!-- CP -->
+<g id="node6" class="node">
+<title>CP</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="416,-38 352,-38 352,0 416,0 416,-38"/>
+<text text-anchor="middle" x="384" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">SW chroma</text>
+<text text-anchor="middle" x="384" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">filter: copy</text>
+<text text-anchor="middle" x="384" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">to I420</text>
+</g>
+<!-- S&#45;&gt;CP -->
+<g id="edge5" class="edge">
+<title>S&#45;&gt;CP</title>
+<path fill="none" stroke="#44576a" d="M330.2,-34.42C335.28,-32.94 340.5,-31.42 345.6,-29.93"/>
+<polygon fill="#44576a" stroke="#44576a" points="346.36,-32.07 351.97,-28.07 345.09,-27.71 346.36,-32.07"/>
+</g>
+<!-- F -->
+<g id="node7" class="node">
+<title>F</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="507,-38 438,-38 438,0 507,0 507,-38"/>
+<text text-anchor="middle" x="472.5" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">CPU filters,</text>
+<text text-anchor="middle" x="472.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">x11, encoder</text>
+<text text-anchor="middle" x="472.5" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">x264</text>
+</g>
+<!-- CP&#45;&gt;F -->
+<g id="edge6" class="edge">
+<title>CP&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M416.23,-19C421.09,-19 426.16,-19 431.19,-19"/>
+<polygon fill="#44576a" stroke="#44576a" points="431.48,-21.28 437.98,-19 431.48,-16.73 431.48,-21.28"/>
+</g>
+</g>
+</svg>

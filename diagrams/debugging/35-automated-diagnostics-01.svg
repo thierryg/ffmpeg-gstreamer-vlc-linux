@@ -1,0 +1,179 @@
+<svg width="451pt" height="290pt"
+ viewBox="0.00 0.00 451.20 290.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 286.6)">
+<title>G</title>
+<g id="clust1" class="cluster">
+<title>cluster_1</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M47,-191C47,-191 335,-191 335,-191 341,-191 347,-197 347,-203 347,-203 347,-263 347,-263 347,-269 341,-275 335,-275 335,-275 47,-275 47,-275 41,-275 35,-269 35,-263 35,-263 35,-203 35,-203 35,-197 41,-191 47,-191"/>
+<text text-anchor="middle" x="78.5" y="-263.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">Observed system</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_2</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M20,-74C20,-74 120,-74 120,-74 126,-74 132,-80 132,-86 132,-86 132,-168 132,-168 132,-174 126,-180 120,-180 120,-180 20,-180 20,-180 14,-180 8,-174 8,-168 8,-168 8,-86 8,-86 8,-80 14,-74 20,-74"/>
+<text text-anchor="middle" x="70" y="-168.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">Discovery and capabilities</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_3</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M160,-119C160,-119 424,-119 424,-119 430,-119 436,-125 436,-131 436,-131 436,-171 436,-171 436,-177 430,-183 424,-183 424,-183 160,-183 160,-183 154,-183 148,-177 148,-171 148,-171 148,-131 148,-131 148,-125 154,-119 160,-119"/>
+<text text-anchor="middle" x="201" y="-171.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">Observation over time</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_4</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M34,-8C34,-8 302,-8 302,-8 308,-8 314,-14 314,-20 314,-20 314,-54 314,-54 314,-60 308,-66 302,-66 302,-66 34,-66 34,-66 28,-66 22,-60 22,-54 22,-54 22,-20 22,-20 22,-14 28,-8 34,-8"/>
+<text text-anchor="middle" x="57.5" y="-54.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">Interpretation</text>
+</g>
+<!-- HW -->
+<g id="node1" class="node">
+<title>HW</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="146,-238 44,-238 44,-210 146,-210 146,-238"/>
+<text text-anchor="middle" x="95" y="-226.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Hardware: PCI, USB,</text>
+<text text-anchor="middle" x="95" y="-216.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">sensors</text>
+</g>
+<!-- D1 -->
+<g id="node4" class="node">
+<title>D1</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="109,-153 17,-153 17,-131 109,-131 109,-153"/>
+<text text-anchor="middle" x="63" y="-139.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">mmdiag: inventory</text>
+</g>
+<!-- HW&#45;&gt;D1 -->
+<g id="edge1" class="edge">
+<title>HW&#45;&gt;D1</title>
+<path fill="none" stroke="#44576a" d="M89.72,-209.79C84.24,-196.09 75.65,-174.63 69.7,-159.75"/>
+<polygon fill="#44576a" stroke="#44576a" points="71.7,-158.61 67.17,-153.42 67.47,-160.3 71.7,-158.61"/>
+</g>
+<!-- KE -->
+<g id="node2" class="node">
+<title>KE</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="238,-238 160,-238 160,-210 238,-210 238,-238"/>
+<text text-anchor="middle" x="199" y="-226.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Kernel: drivers,</text>
+<text text-anchor="middle" x="199" y="-216.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">nodes, log</text>
+</g>
+<!-- KE&#45;&gt;D1 -->
+<g id="edge2" class="edge">
+<title>KE&#45;&gt;D1</title>
+<path fill="none" stroke="#44576a" d="M183.28,-209.88C174.78,-203.37 163.82,-195.87 153,-191 139.24,-184.81 133.75,-189.22 120,-183 105.56,-176.46 90.95,-166.13 80.14,-157.6"/>
+<polygon fill="#44576a" stroke="#44576a" points="81.34,-155.65 74.86,-153.34 78.49,-159.19 81.34,-155.65"/>
+</g>
+<!-- O1 -->
+<g id="node6" class="node">
+<title>O1</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="332.5,-156 257.5,-156 257.5,-128 332.5,-128 332.5,-156"/>
+<text text-anchor="middle" x="295" y="-144.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Logs:</text>
+<text text-anchor="middle" x="295" y="-134.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">collect&#45;logs.sh</text>
+</g>
+<!-- KE&#45;&gt;O1 -->
+<g id="edge5" class="edge">
+<title>KE&#45;&gt;O1</title>
+<path fill="none" stroke="#44576a" d="M216.21,-209.93C226.2,-202.23 238.95,-192.23 250,-183 258.47,-175.92 267.62,-167.88 275.43,-160.86"/>
+<polygon fill="#44576a" stroke="#44576a" points="277.3,-162.24 280.61,-156.2 274.26,-158.86 277.3,-162.24"/>
+</g>
+<!-- O2 -->
+<g id="node7" class="node">
+<title>O2</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="243,-156 157,-156 157,-128 243,-128 243,-156"/>
+<text text-anchor="middle" x="200" y="-144.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Traces: bpftrace,</text>
+<text text-anchor="middle" x="200" y="-134.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">trace&#45;cmd, strace</text>
+</g>
+<!-- KE&#45;&gt;O2 -->
+<g id="edge7" class="edge">
+<title>KE&#45;&gt;O2</title>
+<path fill="none" stroke="#44576a" d="M199.17,-209.79C199.32,-197.05 199.57,-177.6 199.75,-162.97"/>
+<polygon fill="#44576a" stroke="#44576a" points="202.03,-162.76 199.83,-156.23 197.48,-162.7 202.03,-162.76"/>
+</g>
+<!-- SW -->
+<g id="node3" class="node">
+<title>SW</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="338,-248 252,-248 252,-200 338,-200 338,-248"/>
+<text text-anchor="middle" x="295" y="-236.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Software: ALSA,</text>
+<text text-anchor="middle" x="295" y="-226.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">PipeWire, V4L2,</text>
+<text text-anchor="middle" x="295" y="-216.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">VA&#45;API, FFmpeg,</text>
+<text text-anchor="middle" x="295" y="-206.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GStreamer, VLC</text>
+</g>
+<!-- D2 -->
+<g id="node5" class="node">
+<title>D2</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="122.5,-111 21.5,-111 21.5,-83 122.5,-83 122.5,-111"/>
+<text text-anchor="middle" x="72" y="-99.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">mmdiag: capabilities</text>
+<text text-anchor="middle" x="72" y="-89.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">and tests</text>
+</g>
+<!-- SW&#45;&gt;D2 -->
+<g id="edge3" class="edge">
+<title>SW&#45;&gt;D2</title>
+<path fill="none" stroke="#44576a" d="M263.91,-199.87C257.89,-196.35 251.45,-193.17 245,-191 223.87,-183.89 163.24,-195.82 145,-183 119.45,-165.04 137.86,-141.3 116,-119 114.52,-117.49 112.91,-116.07 111.2,-114.75"/>
+<polygon fill="#44576a" stroke="#44576a" points="112.5,-112.88 105.86,-111.04 109.91,-116.62 112.5,-112.88"/>
+</g>
+<!-- SW&#45;&gt;O1 -->
+<g id="edge6" class="edge">
+<title>SW&#45;&gt;O1</title>
+<path fill="none" stroke="#44576a" d="M295,-199.86C295,-188.09 295,-173.94 295,-162.69"/>
+<polygon fill="#44576a" stroke="#44576a" points="297.28,-162.62 295,-156.12 292.73,-162.62 297.28,-162.62"/>
+</g>
+<!-- O3 -->
+<g id="node8" class="node">
+<title>O3</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="427,-156 347,-156 347,-128 427,-128 427,-156"/>
+<text text-anchor="middle" x="387" y="-144.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Metrics: pw&#45;top,</text>
+<text text-anchor="middle" x="387" y="-134.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">progress, nstat</text>
+</g>
+<!-- SW&#45;&gt;O3 -->
+<g id="edge8" class="edge">
+<title>SW&#45;&gt;O3</title>
+<path fill="none" stroke="#44576a" d="M321.61,-199.86C336.04,-187.31 353.59,-172.06 366.87,-160.51"/>
+<polygon fill="#44576a" stroke="#44576a" points="368.5,-162.1 371.91,-156.12 365.52,-158.67 368.5,-162.1"/>
+</g>
+<!-- D1&#45;&gt;D2 -->
+<g id="edge4" class="edge">
+<title>D1&#45;&gt;D2</title>
+<path fill="none" stroke="#44576a" d="M65.18,-130.59C66,-126.65 66.97,-122.02 67.92,-117.52"/>
+<polygon fill="#44576a" stroke="#44576a" points="70.16,-117.92 69.26,-111.09 65.7,-116.98 70.16,-117.92"/>
+</g>
+<!-- V1 -->
+<g id="node9" class="node">
+<title>V1</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="113,-39 31,-39 31,-17 113,-17 113,-39"/>
+<text text-anchor="middle" x="72" y="-25.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Report: mmdiag</text>
+</g>
+<!-- D2&#45;&gt;V1 -->
+<g id="edge9" class="edge">
+<title>D2&#45;&gt;V1</title>
+<path fill="none" stroke="#44576a" d="M72,-82.76C72,-72.15 72,-57.2 72,-45.75"/>
+<polygon fill="#44576a" stroke="#44576a" points="74.28,-45.65 72,-39.15 69.73,-45.65 74.28,-45.65"/>
+</g>
+<!-- V3 -->
+<g id="node11" class="node">
+<title>V3</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="204.5,-39 127.5,-39 127.5,-17 204.5,-17 204.5,-39"/>
+<text text-anchor="middle" x="166" y="-25.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Graphs: mmviz</text>
+</g>
+<!-- D2&#45;&gt;V3 -->
+<g id="edge13" class="edge">
+<title>D2&#45;&gt;V3</title>
+<path fill="none" stroke="#44576a" d="M94.34,-82.8C102.55,-77.75 111.83,-71.81 120,-66 129.96,-58.92 140.62,-50.41 149.17,-43.33"/>
+<polygon fill="#44576a" stroke="#44576a" points="150.66,-45.05 154.2,-39.14 147.75,-41.56 150.66,-45.05"/>
+</g>
+<!-- V2 -->
+<g id="node10" class="node">
+<title>V2</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="305,-39 219,-39 219,-17 305,-17 305,-39"/>
+<text text-anchor="middle" x="262" y="-25.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Time line: mmlog</text>
+</g>
+<!-- O1&#45;&gt;V2 -->
+<g id="edge10" class="edge">
+<title>O1&#45;&gt;V2</title>
+<path fill="none" stroke="#44576a" d="M291.08,-127.71C285.05,-107.23 273.49,-67.99 266.9,-45.65"/>
+<polygon fill="#44576a" stroke="#44576a" points="269.05,-44.89 265.03,-39.29 264.69,-46.17 269.05,-44.89"/>
+</g>
+<!-- O2&#45;&gt;V2 -->
+<g id="edge11" class="edge">
+<title>O2&#45;&gt;V2</title>
+<path fill="none" stroke="#44576a" d="M207.36,-127.71C218.79,-107.06 240.79,-67.31 253.1,-45.07"/>
+<polygon fill="#44576a" stroke="#44576a" points="255.14,-46.08 256.3,-39.29 251.16,-43.88 255.14,-46.08"/>
+</g>
+<!-- O3&#45;&gt;V2 -->
+<g id="edge12" class="edge">
+<title>O3&#45;&gt;V2</title>
+<path fill="none" stroke="#44576a" d="M372.17,-127.71C348.62,-106.61 302.85,-65.6 278.37,-43.67"/>
+<polygon fill="#44576a" stroke="#44576a" points="279.85,-41.94 273.49,-39.29 276.81,-45.33 279.85,-41.94"/>
+</g>
+</g>
+</svg>

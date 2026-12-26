@@ -1,0 +1,16 @@
+---
+title: State machine of a decoder (an encoder is identical with the types exchanged)
+---
+stateDiagram-v2
+  [*] --> Open: avcodec_open2
+  Open --> Working: send_packet returns 0
+  Working --> Working: receive_frame returns 0
+  Working --> Open: receive_frame returns EAGAIN, needs input
+  Working --> Full: send_packet returns EAGAIN
+  Full --> Working: receive_frame returns 0
+  Open --> Draining: send_packet(NULL)
+  Working --> Draining: send_packet(NULL)
+  Draining --> Draining: receive_frame returns 0
+  Draining --> Ended: receive_frame returns EOF
+  Ended --> Open: avcodec_flush_buffers
+  Ended --> [*]: avcodec_free_context

@@ -1,0 +1,32 @@
+{
+ "session": "20261226-120128-457",
+ "start_epoch": 1798286488.3040843,
+ "start_uptime": 333584.94,
+ "exit_code": 234,
+ "command": [
+  "ffmpeg",
+  "-nostdin",
+  "-loglevel",
+  "level+warning",
+  "-vaapi_device",
+  "/dev/dri/renderD190",
+  "-f",
+  "lavfi",
+  "-i",
+  "testsrc2=d=1",
+  "-vf",
+  "format=nv12,hwupload",
+  "-c:v",
+  "h264_vaapi",
+  "-f",
+  "null",
+  "-"
+ ],
+ "kernel": "6.8.0-149-generic",
+ "env": {
+  "GST_DEBUG_NO_COLOR": "1",
+  "GST_DEBUG_DUMP_DOT_DIR": "/tmp/w/results/LAB-DBG-15/run/dot",
+  "GST_DEBUG": "2",
+  "GST_DEBUG_FILE": "/tmp/w/results/LAB-DBG-15/run/gst.log"
+ }
+}

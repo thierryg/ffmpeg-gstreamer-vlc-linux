@@ -1,0 +1,95 @@
+<svg width="632pt" height="52pt"
+ viewBox="0.00 0.00 632.20 52.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 48.6)">
+<title>G</title>
+<!-- I -->
+<g id="node1" class="node">
+<title>I</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="54,-24 0,-24 0,-2 54,-2 54,-24"/>
+<text text-anchor="middle" x="27" y="-10.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Input file</text>
+</g>
+<!-- D -->
+<g id="node2" class="node">
+<title>D</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="127,-24 73,-24 73,-2 127,-2 127,-24"/>
+<text text-anchor="middle" x="100" y="-10.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Demuxer</text>
+</g>
+<!-- I&#45;&gt;D -->
+<g id="edge1" class="edge">
+<title>I&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M54.03,-13C57.99,-13 62.11,-13 66.19,-13"/>
+<polygon fill="#44576a" stroke="#44576a" points="66.47,-15.28 72.97,-13 66.47,-10.73 66.47,-15.28"/>
+</g>
+<!-- DE -->
+<g id="node3" class="node">
+<title>DE</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="231,-44 177,-44 177,-22 231,-22 231,-44"/>
+<text text-anchor="middle" x="204" y="-30.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Decoder</text>
+</g>
+<!-- D&#45;&gt;DE -->
+<g id="edge2" class="edge">
+<title>D&#45;&gt;DE</title>
+<path fill="none" stroke="#44576a" d="M127,-18.1C140.09,-20.66 156.09,-23.8 170.03,-26.54"/>
+<polygon fill="#44576a" stroke="#44576a" points="169.87,-28.82 176.69,-27.84 170.75,-24.36 169.87,-28.82"/>
+<text text-anchor="middle" x="152" y="-27.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> packets </text>
+</g>
+<!-- M -->
+<g id="node6" class="node">
+<title>M</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="548,-24 494,-24 494,-2 548,-2 548,-24"/>
+<text text-anchor="middle" x="521" y="-10.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Muxer</text>
+</g>
+<!-- D&#45;&gt;M -->
+<g id="edge6" class="edge">
+<title>D&#45;&gt;M</title>
+<path fill="none" stroke="#44576a" d="M127.3,-7.79C147.83,-4.17 177.12,0 203,0 203,0 203,0 418,0 441.26,0 467.26,-3.37 487.19,-6.67"/>
+<polygon fill="#44576a" stroke="#44576a" points="486.91,-8.93 493.7,-7.79 487.68,-4.45 486.91,-8.93"/>
+<text text-anchor="middle" x="310.5" y="-2.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> packets, &#45;c copy </text>
+</g>
+<!-- F -->
+<g id="node4" class="node">
+<title>F</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="342,-45 279,-45 279,-23 342,-23 342,-45"/>
+<text text-anchor="middle" x="310.5" y="-31.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Filter graph</text>
+</g>
+<!-- DE&#45;&gt;F -->
+<g id="edge3" class="edge">
+<title>DE&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M231.1,-33.25C243.57,-33.37 258.71,-33.51 272.36,-33.64"/>
+<polygon fill="#44576a" stroke="#44576a" points="272.39,-35.92 278.91,-33.71 272.44,-31.37 272.39,-35.92"/>
+<text text-anchor="middle" x="255" y="-35.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> frames </text>
+</g>
+<!-- EN -->
+<g id="node5" class="node">
+<title>EN</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="444,-44 390,-44 390,-22 444,-22 444,-44"/>
+<text text-anchor="middle" x="417" y="-30.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Encoder</text>
+</g>
+<!-- F&#45;&gt;EN -->
+<g id="edge4" class="edge">
+<title>F&#45;&gt;EN</title>
+<path fill="none" stroke="#44576a" d="M342.01,-33.71C354.93,-33.58 370.02,-33.44 383.19,-33.31"/>
+<polygon fill="#44576a" stroke="#44576a" points="383.4,-35.59 389.88,-33.25 383.36,-31.04 383.4,-35.59"/>
+<text text-anchor="middle" x="366" y="-35.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> frames </text>
+</g>
+<!-- EN&#45;&gt;M -->
+<g id="edge5" class="edge">
+<title>EN&#45;&gt;M</title>
+<path fill="none" stroke="#44576a" d="M444,-27.9C457.09,-25.34 473.09,-22.2 487.03,-19.46"/>
+<polygon fill="#44576a" stroke="#44576a" points="487.75,-21.64 493.69,-18.16 486.87,-17.18 487.75,-21.64"/>
+<text text-anchor="middle" x="469" y="-27.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> packets </text>
+</g>
+<!-- O -->
+<g id="node7" class="node">
+<title>O</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="625,-24 567,-24 567,-2 625,-2 625,-24"/>
+<text text-anchor="middle" x="596" y="-10.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Output file</text>
+</g>
+<!-- M&#45;&gt;O -->
+<g id="edge7" class="edge">
+<title>M&#45;&gt;O</title>
+<path fill="none" stroke="#44576a" d="M548.35,-13C552.23,-13 556.26,-13 560.27,-13"/>
+<polygon fill="#44576a" stroke="#44576a" points="560.46,-15.28 566.96,-13 560.46,-10.73 560.46,-15.28"/>
+</g>
+</g>
+</svg>

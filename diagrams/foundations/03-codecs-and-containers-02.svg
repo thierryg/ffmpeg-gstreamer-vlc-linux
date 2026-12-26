@@ -1,0 +1,144 @@
+<svg width="493pt" height="323pt"
+ viewBox="0.00 0.00 493.20 323.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 319.6)">
+<title>G</title>
+<!-- I -->
+<g id="node1" class="node">
+<title>I</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="425.5,-316 299.5,-316 299.5,-294 425.5,-294 425.5,-316"/>
+<text text-anchor="middle" x="362.5" y="-302.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Input picture, split in blocks</text>
+</g>
+<!-- R -->
+<g id="node2" class="node">
+<title>R</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="429,-267 296,-267 296,-245 429,-245 429,-267"/>
+<text text-anchor="middle" x="362.5" y="-253.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Residual = block &#45; prediction</text>
+</g>
+<!-- I&#45;&gt;R -->
+<g id="edge1" class="edge">
+<title>I&#45;&gt;R</title>
+<path fill="none" stroke="#44576a" d="M362.5,-293.57C362.5,-287.77 362.5,-280.41 362.5,-273.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="364.78,-273.58 362.5,-267.08 360.23,-273.58 364.78,-273.58"/>
+</g>
+<!-- T -->
+<g id="node3" class="node">
+<title>T</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="309.5,-218 181.5,-218 181.5,-196 309.5,-196 309.5,-218"/>
+<text text-anchor="middle" x="245.5" y="-204.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Transform and quantization</text>
+</g>
+<!-- R&#45;&gt;T -->
+<g id="edge2" class="edge">
+<title>R&#45;&gt;T</title>
+<path fill="none" stroke="#44576a" d="M337.4,-244.92C319.66,-237.79 295.77,-228.19 276.79,-220.57"/>
+<polygon fill="#44576a" stroke="#44576a" points="277.44,-218.38 270.56,-218.07 275.74,-222.6 277.44,-218.38"/>
+</g>
+<!-- E -->
+<g id="node4" class="node">
+<title>E</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="149,-169 0,-169 0,-147 149,-147 149,-169"/>
+<text text-anchor="middle" x="74.5" y="-155.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Entropy coding: CAVLC, CABAC</text>
+</g>
+<!-- T&#45;&gt;E -->
+<g id="edge3" class="edge">
+<title>T&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M208.82,-195.92C182.11,-188.58 145.84,-178.61 117.72,-170.88"/>
+<polygon fill="#44576a" stroke="#44576a" points="117.99,-168.6 111.12,-169.07 116.79,-172.98 117.99,-168.6"/>
+</g>
+<!-- IT -->
+<g id="node6" class="node">
+<title>IT</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="326.5,-169 168.5,-169 168.5,-147 326.5,-147 326.5,-169"/>
+<text text-anchor="middle" x="247.5" y="-155.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Inverse quantization and transform</text>
+</g>
+<!-- T&#45;&gt;IT -->
+<g id="edge5" class="edge">
+<title>T&#45;&gt;IT</title>
+<path fill="none" stroke="#44576a" d="M245.94,-195.57C246.19,-189.77 246.5,-182.41 246.78,-175.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="249.07,-175.67 247.07,-169.08 244.52,-175.48 249.07,-175.67"/>
+</g>
+<!-- B -->
+<g id="node5" class="node">
+<title>B</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="102,-120 47,-120 47,-98 102,-98 102,-120"/>
+<text text-anchor="middle" x="74.5" y="-106.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Bitstream</text>
+</g>
+<!-- E&#45;&gt;B -->
+<g id="edge4" class="edge">
+<title>E&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M74.5,-146.57C74.5,-140.77 74.5,-133.41 74.5,-126.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="76.78,-126.58 74.5,-120.08 72.23,-126.58 76.78,-126.58"/>
+</g>
+<!-- LF -->
+<g id="node7" class="node">
+<title>LF</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="329.5,-120 165.5,-120 165.5,-98 329.5,-98 329.5,-120"/>
+<text text-anchor="middle" x="247.5" y="-106.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Loop filters: deblocking, SAO, CDEF</text>
+</g>
+<!-- IT&#45;&gt;LF -->
+<g id="edge6" class="edge">
+<title>IT&#45;&gt;LF</title>
+<path fill="none" stroke="#44576a" d="M247.5,-146.57C247.5,-140.77 247.5,-133.41 247.5,-126.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="249.78,-126.58 247.5,-120.08 245.23,-126.58 249.78,-126.58"/>
+</g>
+<!-- DP -->
+<g id="node8" class="node">
+<title>DP</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="315.5,-71 205.5,-71 205.5,-49 315.5,-49 315.5,-71"/>
+<text text-anchor="middle" x="260.5" y="-57.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Decoded picture buffer</text>
+</g>
+<!-- LF&#45;&gt;DP -->
+<g id="edge7" class="edge">
+<title>LF&#45;&gt;DP</title>
+<path fill="none" stroke="#44576a" d="M250.39,-97.57C252.02,-91.65 254.11,-84.1 255.96,-77.4"/>
+<polygon fill="#44576a" stroke="#44576a" points="258.17,-77.95 257.71,-71.08 253.79,-76.74 258.17,-77.95"/>
+</g>
+<!-- ME -->
+<g id="node9" class="node">
+<title>ME</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="486,-22 319,-22 319,0 486,0 486,-22"/>
+<text text-anchor="middle" x="402.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Motion estimation and compensation</text>
+</g>
+<!-- DP&#45;&gt;ME -->
+<g id="edge8" class="edge">
+<title>DP&#45;&gt;ME</title>
+<path fill="none" stroke="#44576a" d="M290.96,-48.92C312.86,-41.67 342.5,-31.86 365.72,-24.17"/>
+<polygon fill="#44576a" stroke="#44576a" points="366.63,-26.27 372.09,-22.07 365.2,-21.95 366.63,-26.27"/>
+</g>
+<!-- IP -->
+<g id="node10" class="node">
+<title>IP</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="299,-22 222,-22 222,0 299,0 299,-22"/>
+<text text-anchor="middle" x="260.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Intra prediction</text>
+</g>
+<!-- DP&#45;&gt;IP -->
+<g id="edge10" class="edge">
+<title>DP&#45;&gt;IP</title>
+<path fill="none" stroke="#44576a" d="M260.5,-48.57C260.5,-42.77 260.5,-35.41 260.5,-28.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="262.78,-28.58 260.5,-22.08 258.23,-28.58 262.78,-28.58"/>
+</g>
+<!-- ME&#45;&gt;R -->
+<g id="edge9" class="edge">
+<title>ME&#45;&gt;R</title>
+<path fill="none" stroke="#44576a" d="M402.5,-22.09C402.5,-39.58 402.5,-76.67 402.5,-108 402.5,-159 402.5,-159 402.5,-159 402.5,-189.17 385.46,-220.86 373.62,-239.23"/>
+<polygon fill="#44576a" stroke="#44576a" points="371.54,-238.25 369.84,-244.93 375.33,-240.77 371.54,-238.25"/>
+</g>
+<!-- IP&#45;&gt;R -->
+<g id="edge11" class="edge">
+<title>IP&#45;&gt;R</title>
+<path fill="none" stroke="#44576a" d="M284.2,-22.1C313.77,-36.49 360.5,-65.88 360.5,-108 360.5,-159 360.5,-159 360.5,-159 360.5,-186.79 361.35,-219.1 361.94,-238.25"/>
+<polygon fill="#44576a" stroke="#44576a" points="359.67,-238.49 362.15,-244.91 364.22,-238.34 359.67,-238.49"/>
+</g>
+<!-- RC -->
+<g id="node11" class="node">
+<title>RC</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="275.5,-267 209.5,-267 209.5,-245 275.5,-245 275.5,-267"/>
+<text text-anchor="middle" x="242.5" y="-253.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Rate control</text>
+</g>
+<!-- RC&#45;&gt;T -->
+<g id="edge12" class="edge">
+<title>RC&#45;&gt;T</title>
+<path fill="none" stroke="#44576a" d="M243.17,-244.57C243.54,-238.77 244.01,-231.41 244.43,-224.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="246.71,-224.71 244.86,-218.08 242.17,-224.42 246.71,-224.71"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+| Function | Purpose |
+|---|---|
+| `snd_card_next`, `snd_card_get_name`, `snd_card_get_longname` | Iterate over the ALSA cards and read their names |
+| `snd_ctl_open`, `snd_ctl_card_info`, `snd_ctl_pcm_next_device`, `snd_ctl_pcm_info` | List PCM devices without opening a stream |
+| `snd_device_name_hint`, `snd_device_name_get_hint`, `snd_device_name_free_hint` | List the names of the ALSA configuration |
+| `snd_pcm_hw_params_any`, `snd_pcm_hw_params_test_format`, `_rate`, `_channels` | Query the capabilities of a PCM |
+| `snd_pcm_avail_delay`, `snd_pcm_recover`, `snd_pcm_state` | Diagnose an audio stream |
+| `snd_ctl_subscribe_events`, `snd_ctl_wait`, `snd_ctl_read` | Follow jacks, volumes, and the end of a card |
+| `pw_context_connect`, `pw_core_get_registry`, `pw_registry_add_listener` | Follow the objects of PipeWire |
+| `pw_registry_bind`, `pw_node_enum_params`, `spa_format_parse` | Read the details and formats of an object |
+| `pw_core_sync` | Know that all the earlier answers have arrived |
+| `pw_stream_new_simple`, `pw_stream_connect`, `pw_stream_get_time_n` | Open a stream and read its delay |
+| `VIDIOC_QUERYCAP`, `VIDIOC_ENUM_FMT`, `VIDIOC_ENUM_FRAMESIZES`, `VIDIOC_ENUM_FRAMEINTERVALS` | Role and formats of a V4L2 node |
+| `VIDIOC_QUERY_EXT_CTRL`, `VIDIOC_QUERYMENU` | Controls of a V4L2 node |
+| `MEDIA_IOC_DEVICE_INFO`, `MEDIA_IOC_G_TOPOLOGY` | Graph of the Media Controller |
+| `libcamera::CameraManager::cameras`, `cameraAdded`, `cameraRemoved` | List and follow the cameras |
+| `Camera::acquire`, `generateConfiguration`, `configure`, `createRequest`, `queueRequest` | Capture with libcamera |
+| `drmGetDevices2`, `drmModeGetResources`, `drmModeGetConnectorCurrent` | DRM devices, nodes, and screens |
+| `udev_enumerate_scan_devices`, `udev_monitor_new_from_netlink`, `udev_device_get_property_value` | Discovery and hotplug with libudev |
+| `gst_device_monitor_new`, `gst_device_monitor_set_show_all_devices`, `gst_device_create_element` | Devices of all the GStreamer providers |
+| `gst_pad_add_probe`, `gst_query_new_latency`, `gst_debug_add_log_function` | Statistics, latency, and log inside a GStreamer application |
+| `av_log_set_callback`, `av_log_format_line2`, `AVCodecContext.get_format` | Log and hardware status inside an FFmpeg application |
+| `libvlc_log_set`, `libvlc_log_get_context`, `libvlc_media_get_stats` | Log and counters inside a LibVLC application |

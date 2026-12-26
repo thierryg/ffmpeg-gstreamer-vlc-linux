@@ -1,0 +1,9 @@
+---
+title: Threads of a player
+---
+flowchart LR
+  R[Reader thread]:::good -->|video packets, max 2 s| V[Video decoder]:::user
+  R -->|audio packets, max 2 s| A[Audio decoder]:::user
+  V -->|3 frames| D[Display at PTS]:::hw
+  A -->|100 ms| S[Sound card: master clock]:::hw
+  S -.->|current time| D

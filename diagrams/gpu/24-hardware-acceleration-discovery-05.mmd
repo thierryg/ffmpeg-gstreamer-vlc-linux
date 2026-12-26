@@ -1,0 +1,24 @@
+---
+title: Life of a VA-API operation
+---
+sequenceDiagram
+  participant A as Application
+  participant V as libva and driver
+  participant K as Kernel
+  participant H as Video engine
+  A->>V: vaInitialize()
+  A->>V: vaCreateConfig(profile, entry point)
+  A->>V: vaCreateSurfaces(n), vaCreateContext(config, surfaces)
+  loop each picture
+    A->>V: vaCreateBuffer(picture parameters), vaCreateBuffer(slices)
+    A->>V: vaBeginPicture(target surface)
+    A->>V: vaRenderPicture(buffers)
+    A->>V: vaEndPicture()
+    V->>K: submit a batch
+    K->>H: run
+    A->>V: vaSyncSurface(target)
+    H-->>K: fence signaled
+    V-->>A: the surface is ready
+    A->>V: vaMapBuffer() or vaExportSurfaceHandle()
+  end
+  A->>V: vaDestroyContext, vaDestroySurfaces, vaDestroyConfig, vaTerminate

@@ -1,0 +1,18 @@
+VLC user documentation, VideoLAN, https://docs.videolan.me/vlc-user/
+VLC source code, VideoLAN, https://code.videolan.org/videolan/vlc
+LibVLC documentation, VideoLAN, https://videolan.videolan.me/vlc/group__libvlc.html
+LibVLCSharp, VideoLAN, https://code.videolan.org/videolan/LibVLCSharp
+RFC 3550: RTP, IETF, https://www.rfc-editor.org/rfc/rfc3550
+RFC 7826: RTSP 2.0, IETF, https://www.rfc-editor.org/rfc/rfc7826
+RFC 8866: SDP, IETF, https://www.rfc-editor.org/rfc/rfc8866
+RFC 9725: WebRTC-HTTP Ingestion Protocol (WHIP), IETF, https://www.rfc-editor.org/rfc/rfc9725
+SRT protocol and library, Haivision, https://github.com/Haivision/srt
+librist, VideoLAN, https://code.videolan.org/rist/librist
+Enhanced RTMP, Veovera Software Organization, https://github.com/veovera/enhanced-rtmp
+MediaMTX, bluenviron, https://github.com/bluenviron/mediamtx
+GStreamer RTSP server, GStreamer project, https://gstreamer.freedesktop.org/documentation/gst-rtsp-server/
+gstreamer-rs, GStreamer project, https://gitlab.freedesktop.org/gstreamer/gstreamer-rs
+PyAV documentation, PyAV project, https://pyav.basswood-io.com/
+go-astiav, asticode, https://github.com/asticode/go-astiav
+rust-ffmpeg (ffmpeg-next), zmwangx, https://github.com/zmwangx/rust-ffmpeg
+v4l2loopback, v4l2loopback project, https://github.com/v4l2loopback/v4l2loopback

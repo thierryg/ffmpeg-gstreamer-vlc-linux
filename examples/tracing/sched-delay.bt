@@ -1,0 +1,17 @@
+#!/usr/bin/env bpftrace
+// sched-delay.bt NAME: how long the threads of a program wait for a CPU after they are woken up.
+// A value above one audio period, or above one frame, explains an xrun or a late frame.
+tracepoint:sched:sched_wakeup, tracepoint:sched:sched_wakeup_new { @w[args.pid] = nsecs; }
+
+tracepoint:sched:sched_switch /@w[args.next_pid]/ {
+    if (strncmp(args.next_comm, str($1), 6) == 0) {
+        $d = (nsecs - @w[args.next_pid]) / 1000;
+        @delay_us[args.next_comm] = hist($d);
+        if ($d > 2000) {
+            printf("%s waited %d us; %s was running\n", args.next_comm, $d, args.prev_comm);
+        }
+    }
+    delete(@w, args.next_pid);
+}
+
+END { clear(@w); }

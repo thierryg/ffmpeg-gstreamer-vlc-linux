@@ -1,0 +1,148 @@
+<svg width="423pt" height="219pt"
+ viewBox="0.00 0.00 423.20 219.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 215.6)">
+<title>G</title>
+<!-- HW -->
+<g id="node1" class="node">
+<title>HW</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="143,-22 58,-22 58,0 143,0 143,-22"/>
+<text text-anchor="middle" x="100.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Sound hardware</text>
+</g>
+<!-- K -->
+<g id="node2" class="node">
+<title>K</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="135,-67 66,-67 66,-39 135,-39 135,-67"/>
+<text text-anchor="middle" x="100.5" y="-55.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">ALSA kernel:</text>
+<text text-anchor="middle" x="100.5" y="-45.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">/dev/snd</text>
+</g>
+<!-- HW&#45;&gt;K -->
+<g id="edge1" class="edge">
+<title>HW&#45;&gt;K</title>
+<path fill="none" stroke="#44576a" d="M100.5,-22.09C100.5,-25.2 100.5,-28.72 100.5,-32.24"/>
+<polygon fill="#44576a" stroke="#44576a" points="98.23,-32.38 100.5,-38.88 102.78,-32.38 98.23,-32.38"/>
+</g>
+<!-- AL -->
+<g id="node3" class="node">
+<title>AL</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="84.5,-117 14.5,-117 14.5,-89 84.5,-89 84.5,-117"/>
+<text text-anchor="middle" x="49.5" y="-105.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">alsa&#45;lib: hw,</text>
+<text text-anchor="middle" x="49.5" y="-95.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">plughw, dmix</text>
+</g>
+<!-- K&#45;&gt;AL -->
+<g id="edge2" class="edge">
+<title>K&#45;&gt;AL</title>
+<path fill="none" stroke="#44576a" d="M86.56,-67.12C80.94,-72.41 74.37,-78.59 68.33,-84.28"/>
+<polygon fill="#44576a" stroke="#44576a" points="66.59,-82.79 63.42,-88.9 69.71,-86.1 66.59,-82.79"/>
+</g>
+<!-- PW -->
+<g id="node4" class="node">
+<title>PW</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="229.5,-122 123.5,-122 123.5,-84 229.5,-84 229.5,-122"/>
+<text text-anchor="middle" x="176.5" y="-110.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">PipeWire and</text>
+<text text-anchor="middle" x="176.5" y="-100.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">WirePlumber: devices</text>
+<text text-anchor="middle" x="176.5" y="-90.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">and nodes</text>
+</g>
+<!-- K&#45;&gt;PW -->
+<g id="edge3" class="edge">
+<title>K&#45;&gt;PW</title>
+<path fill="none" stroke="#44576a" d="M121.27,-67.12C127.65,-71.15 134.86,-75.7 141.92,-80.16"/>
+<polygon fill="#44576a" stroke="#44576a" points="141.07,-82.31 147.78,-83.86 143.5,-78.47 141.07,-82.31"/>
+</g>
+<!-- APP1 -->
+<g id="node8" class="node">
+<title>APP1</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="91,-212 0,-212 0,-184 91,-184 91,-212"/>
+<text text-anchor="middle" x="45.5" y="-200.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">aplay, direct ALSA</text>
+<text text-anchor="middle" x="45.5" y="-190.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">programs</text>
+</g>
+<!-- AL&#45;&gt;APP1 -->
+<g id="edge7" class="edge">
+<title>AL&#45;&gt;APP1</title>
+<path fill="none" stroke="#44576a" d="M44.35,-117.07C42.07,-123.55 39.64,-131.57 38.5,-139 36.61,-151.3 37.08,-154.64 38.5,-167 38.9,-170.43 39.54,-174.04 40.27,-177.52"/>
+<polygon fill="#44576a" stroke="#44576a" points="38.09,-178.16 41.77,-183.97 42.52,-177.13 38.09,-178.16"/>
+</g>
+<!-- PP -->
+<g id="node5" class="node">
+<title>PP</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="221.5,-167 131.5,-167 131.5,-139 221.5,-139 221.5,-167"/>
+<text text-anchor="middle" x="176.5" y="-155.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">pipewire&#45;pulse:</text>
+<text text-anchor="middle" x="176.5" y="-145.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">sources and sinks</text>
+</g>
+<!-- PW&#45;&gt;PP -->
+<g id="edge4" class="edge">
+<title>PW&#45;&gt;PP</title>
+<path fill="none" stroke="#44576a" d="M176.5,-122.15C176.5,-125.43 176.5,-128.86 176.5,-132.18"/>
+<polygon fill="#44576a" stroke="#44576a" points="174.23,-132.26 176.5,-138.76 178.78,-132.26 174.23,-132.26"/>
+</g>
+<!-- PJ -->
+<g id="node6" class="node">
+<title>PJ</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="319,-167 236,-167 236,-139 319,-139 319,-167"/>
+<text text-anchor="middle" x="277.5" y="-155.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">pipewire&#45;jack:</text>
+<text text-anchor="middle" x="277.5" y="-145.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">clients and ports</text>
+</g>
+<!-- PW&#45;&gt;PJ -->
+<g id="edge5" class="edge">
+<title>PW&#45;&gt;PJ</title>
+<path fill="none" stroke="#44576a" d="M214.4,-122.01C224.13,-126.64 234.53,-131.58 244.03,-136.09"/>
+<polygon fill="#44576a" stroke="#44576a" points="243.27,-138.25 250.12,-138.99 245.22,-134.14 243.27,-138.25"/>
+</g>
+<!-- PA -->
+<g id="node7" class="node">
+<title>PA</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="117.5,-167 45.5,-167 45.5,-139 117.5,-139 117.5,-167"/>
+<text text-anchor="middle" x="81.5" y="-155.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">ALSA plug&#45;in:</text>
+<text text-anchor="middle" x="81.5" y="-145.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">default</text>
+</g>
+<!-- PW&#45;&gt;PA -->
+<g id="edge6" class="edge">
+<title>PW&#45;&gt;PA</title>
+<path fill="none" stroke="#44576a" d="M140.86,-122.01C131.79,-126.59 122.1,-131.49 113.24,-135.96"/>
+<polygon fill="#44576a" stroke="#44576a" points="112.03,-134.02 107.26,-138.99 114.08,-138.08 112.03,-134.02"/>
+</g>
+<!-- APP2 -->
+<g id="node9" class="node">
+<title>APP2</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="416,-167 333,-167 333,-139 416,-139 416,-167"/>
+<text text-anchor="middle" x="374.5" y="-155.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Native PipeWire</text>
+<text text-anchor="middle" x="374.5" y="-145.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">programs</text>
+</g>
+<!-- PW&#45;&gt;APP2 -->
+<g id="edge8" class="edge">
+<title>PW&#45;&gt;APP2</title>
+<path fill="none" stroke="#44576a" d="M229.72,-115.94C258.44,-122.5 294.48,-130.93 326.5,-139 326.63,-139.03 326.76,-139.07 326.89,-139.1"/>
+<polygon fill="#44576a" stroke="#44576a" points="326.04,-141.23 332.9,-140.64 327.16,-136.82 326.04,-141.23"/>
+</g>
+<!-- APP3 -->
+<g id="node10" class="node">
+<title>APP3</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="227,-209 126,-209 126,-187 227,-187 227,-209"/>
+<text text-anchor="middle" x="176.5" y="-195.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Browsers, VLC, pactl</text>
+</g>
+<!-- PP&#45;&gt;APP3 -->
+<g id="edge9" class="edge">
+<title>PP&#45;&gt;APP3</title>
+<path fill="none" stroke="#44576a" d="M176.5,-167.14C176.5,-171.28 176.5,-175.93 176.5,-180.29"/>
+<polygon fill="#44576a" stroke="#44576a" points="174.23,-180.31 176.5,-186.81 178.78,-180.31 174.23,-180.31"/>
+</g>
+<!-- APP4 -->
+<g id="node11" class="node">
+<title>APP4</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="313,-212 242,-212 242,-184 313,-184 313,-212"/>
+<text text-anchor="middle" x="277.5" y="-200.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Ardour, audio</text>
+<text text-anchor="middle" x="277.5" y="-190.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">workstations</text>
+</g>
+<!-- PJ&#45;&gt;APP4 -->
+<g id="edge10" class="edge">
+<title>PJ&#45;&gt;APP4</title>
+<path fill="none" stroke="#44576a" d="M277.5,-167.14C277.5,-170.39 277.5,-173.94 277.5,-177.42"/>
+<polygon fill="#44576a" stroke="#44576a" points="275.23,-177.45 277.5,-183.95 279.78,-177.45 275.23,-177.45"/>
+</g>
+<!-- PA&#45;&gt;APP1 -->
+<g id="edge11" class="edge">
+<title>PA&#45;&gt;APP1</title>
+<path fill="none" stroke="#44576a" d="M70.5,-167.14C67.43,-170.8 64.04,-174.86 60.77,-178.76"/>
+<polygon fill="#44576a" stroke="#44576a" points="58.86,-177.5 56.43,-183.95 62.35,-180.42 58.86,-177.5"/>
+</g>
+</g>
+</svg>

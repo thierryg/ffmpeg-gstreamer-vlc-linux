@@ -1,0 +1,142 @@
+<svg width="426pt" height="286pt"
+ viewBox="0.00 0.00 426.20 286.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 282.6)">
+<title>G</title>
+<!-- AVFormatContext -->
+<g id="node1" class="node">
+<title>AVFormatContext</title>
+<polygon fill="#e3eefb" stroke="transparent" points="118,-259 118,-279 213,-279 213,-259 118,-259"/>
+<polygon fill="none" stroke="#2f6db3" points="118,-259 118,-279 213,-279 213,-259 118,-259"/>
+<text text-anchor="start" x="127" y="-267.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">AVFormatContext</text>
+<polygon fill="white" stroke="transparent" points="118,-213 118,-259 213,-259 213,-213 118,-213"/>
+<polygon fill="none" stroke="#2f6db3" points="118,-213 118,-259 213,-259 213,-213 118,-213"/>
+<text text-anchor="start" x="123" y="-247.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">AVStream** streams</text>
+<text text-anchor="start" x="123" y="-238.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">AVIOContext* pb</text>
+<text text-anchor="start" x="123" y="-229.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">int64 duration</text>
+<text text-anchor="start" x="123" y="-220.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">AVDictionary* metadata</text>
+</g>
+<!-- AVStream -->
+<g id="node2" class="node">
+<title>AVStream</title>
+<polygon fill="#e3eefb" stroke="transparent" points="0,-148 0,-168 124,-168 124,-148 0,-148"/>
+<polygon fill="none" stroke="#2f6db3" points="0,-148 0,-168 124,-168 124,-148 0,-148"/>
+<text text-anchor="start" x="40" y="-156.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">AVStream</text>
+<polygon fill="white" stroke="transparent" points="0,-102 0,-148 124,-148 124,-102 0,-102"/>
+<polygon fill="none" stroke="#2f6db3" points="0,-102 0,-148 124,-148 124,-102 0,-102"/>
+<text text-anchor="start" x="5" y="-136.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">int index</text>
+<text text-anchor="start" x="5" y="-127.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">AVRational time_base</text>
+<text text-anchor="start" x="5" y="-118.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">AVCodecParameters* codecpar</text>
+<text text-anchor="start" x="5" y="-109.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">int disposition</text>
+</g>
+<!-- AVFormatContext&#45;&gt;AVStream -->
+<g id="edge1" class="edge">
+<title>AVFormatContext&#45;&gt;AVStream</title>
+<path fill="none" stroke="#44576a" d="M129.25,-207.17C117.27,-194.49 104.03,-180.47 92.49,-168.26"/>
+<polygon fill="#44576a" stroke="#44576a" points="129.3,-207.22 133.86,-208.27 134.65,-212.89 130.09,-211.84 129.3,-207.22"/>
+<text text-anchor="middle" x="126.5" y="-188.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">owns</text>
+</g>
+<!-- AVPacket -->
+<g id="node5" class="node">
+<title>AVPacket</title>
+<polygon fill="#e3eefb" stroke="transparent" points="153,-148 153,-168 233,-168 233,-148 153,-148"/>
+<polygon fill="none" stroke="#2f6db3" points="153,-148 153,-168 233,-168 233,-148 153,-148"/>
+<text text-anchor="start" x="171.5" y="-156.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">AVPacket</text>
+<polygon fill="white" stroke="transparent" points="153,-102 153,-148 233,-148 233,-102 153,-102"/>
+<polygon fill="none" stroke="#2f6db3" points="153,-102 153,-148 233,-148 233,-102 153,-102"/>
+<text text-anchor="start" x="158" y="-136.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">AVBufferRef* buf</text>
+<text text-anchor="start" x="158" y="-127.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">uint8* data</text>
+<text text-anchor="start" x="158" y="-118.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">pts, dts, duration</text>
+<text text-anchor="start" x="158" y="-109.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">flags, stream_index</text>
+</g>
+<!-- AVFormatContext&#45;&gt;AVPacket -->
+<g id="edge4" class="edge">
+<title>AVFormatContext&#45;&gt;AVPacket</title>
+<path fill="none" stroke="#44576a" stroke-dasharray="5,2" d="M173.25,-212.89C176.33,-200.91 179.85,-187.18 183.07,-174.68"/>
+<polygon fill="#44576a" stroke="#44576a" points="184.71,-168.26 185.93,-175.28 183.9,-171.41 183.1,-174.56 183.1,-174.56 183.1,-174.56 183.9,-171.41 180.26,-173.83 184.71,-168.26 184.71,-168.26"/>
+<text text-anchor="middle" x="185.5" y="-188.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">fills</text>
+</g>
+<!-- AVCodecParameters -->
+<g id="node3" class="node">
+<title>AVCodecParameters</title>
+<polygon fill="#e3eefb" stroke="transparent" points="113,-36.5 113,-56.5 214,-56.5 214,-36.5 113,-36.5"/>
+<polygon fill="none" stroke="#2f6db3" points="113,-36.5 113,-56.5 214,-56.5 214,-36.5 113,-36.5"/>
+<text text-anchor="start" x="118" y="-45.3" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">AVCodecParameters</text>
+<polygon fill="white" stroke="transparent" points="113,0.5 113,-36.5 214,-36.5 214,0.5 113,0.5"/>
+<polygon fill="none" stroke="#2f6db3" points="113,0.5 113,-36.5 214,-36.5 214,0.5 113,0.5"/>
+<text text-anchor="start" x="118" y="-25.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">codec_id, format</text>
+<text text-anchor="start" x="118" y="-16.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">extradata</text>
+<text text-anchor="start" x="118" y="-7.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">width, height, ch_layout</text>
+</g>
+<!-- AVStream&#45;&gt;AVCodecParameters -->
+<g id="edge2" class="edge">
+<title>AVStream&#45;&gt;AVCodecParameters</title>
+<path fill="none" stroke="#44576a" d="M98.73,-95.99C111.14,-83.16 124.75,-69.08 136.24,-57.19"/>
+<polygon fill="#44576a" stroke="#44576a" points="98.55,-96.19 97.71,-100.8 93.13,-101.79 93.97,-97.18 98.55,-96.19"/>
+<text text-anchor="middle" x="128.5" y="-77.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">owns</text>
+</g>
+<!-- AVCodecContext -->
+<g id="node4" class="node">
+<title>AVCodecContext</title>
+<polygon fill="#e3eefb" stroke="transparent" points="262,-254 262,-274 352,-274 352,-254 262,-254"/>
+<polygon fill="none" stroke="#2f6db3" points="262,-254 262,-274 352,-274 352,-254 262,-254"/>
+<text text-anchor="start" x="270" y="-262.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">AVCodecContext</text>
+<polygon fill="white" stroke="transparent" points="262,-217 262,-254 352,-254 352,-217 262,-217"/>
+<polygon fill="none" stroke="#2f6db3" points="262,-217 262,-254 352,-254 352,-217 262,-217"/>
+<text text-anchor="start" x="267" y="-242.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">const AVCodec* codec</text>
+<text text-anchor="start" x="267" y="-233.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">AVRational time_base</text>
+<text text-anchor="start" x="267" y="-224.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">void* priv_data</text>
+</g>
+<!-- AVCodecContext&#45;&gt;AVCodecParameters -->
+<g id="edge3" class="edge">
+<title>AVCodecContext&#45;&gt;AVCodecParameters</title>
+<path fill="none" stroke="#44576a" stroke-dasharray="5,2" d="M304.44,-217.3C300,-174.86 289.63,-96.39 272,-75 258.82,-59 239.06,-48.55 219.96,-41.75"/>
+<polygon fill="#44576a" stroke="#44576a" points="213.52,-39.58 220.62,-38.88 216.6,-40.62 219.68,-41.65 219.68,-41.65 219.68,-41.65 216.6,-40.62 218.75,-44.43 213.52,-39.58 213.52,-39.58"/>
+<text text-anchor="middle" x="308.5" y="-133.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">copies</text>
+</g>
+<!-- AVFrame -->
+<g id="node6" class="node">
+<title>AVFrame</title>
+<polygon fill="#e3eefb" stroke="transparent" points="343,-148 343,-168 419,-168 419,-148 343,-148"/>
+<polygon fill="none" stroke="#2f6db3" points="343,-148 343,-168 419,-168 419,-148 343,-148"/>
+<text text-anchor="start" x="361" y="-156.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">AVFrame</text>
+<polygon fill="white" stroke="transparent" points="343,-102 343,-148 419,-148 419,-102 343,-102"/>
+<polygon fill="none" stroke="#2f6db3" points="343,-102 343,-148 419,-148 419,-102 343,-102"/>
+<text text-anchor="start" x="348" y="-136.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">AVBufferRef* buf[]</text>
+<text text-anchor="start" x="348" y="-127.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">uint8* data[]</text>
+<text text-anchor="start" x="348" y="-118.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">int linesize[]</text>
+<text text-anchor="start" x="348" y="-109.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">pts, format</text>
+</g>
+<!-- AVCodecContext&#45;&gt;AVFrame -->
+<g id="edge5" class="edge">
+<title>AVCodecContext&#45;&gt;AVFrame</title>
+<path fill="none" stroke="#44576a" stroke-dasharray="5,2" d="M325.67,-217.49C334.67,-204.24 345.6,-188.14 355.36,-173.77"/>
+<polygon fill="#44576a" stroke="#44576a" points="359.18,-168.14 357.95,-175.16 357.35,-170.83 355.53,-173.52 355.53,-173.52 355.53,-173.52 357.35,-170.83 353.11,-171.88 359.18,-168.14 359.18,-168.14"/>
+<text text-anchor="middle" x="351.5" y="-188.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">fills</text>
+</g>
+<!-- AVBufferRef -->
+<g id="node7" class="node">
+<title>AVBufferRef</title>
+<polygon fill="#e3eefb" stroke="transparent" points="294,-32.5 294,-52.5 362,-52.5 362,-32.5 294,-32.5"/>
+<polygon fill="none" stroke="#2f6db3" points="294,-32.5 294,-52.5 362,-52.5 362,-32.5 294,-32.5"/>
+<text text-anchor="start" x="300.5" y="-41.3" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">AVBufferRef</text>
+<polygon fill="white" stroke="transparent" points="294,-4.5 294,-32.5 362,-32.5 362,-4.5 294,-4.5"/>
+<polygon fill="none" stroke="#2f6db3" points="294,-4.5 294,-32.5 362,-32.5 362,-4.5 294,-4.5"/>
+<text text-anchor="start" x="299" y="-21.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">AVBuffer* buffer</text>
+<text text-anchor="start" x="299" y="-12.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">data, size</text>
+</g>
+<!-- AVPacket&#45;&gt;AVBufferRef -->
+<g id="edge6" class="edge">
+<title>AVPacket&#45;&gt;AVBufferRef</title>
+<path fill="none" stroke="#44576a" d="M239.35,-98.12C258.8,-83.07 280.85,-66 298.09,-52.65"/>
+<polygon fill="none" stroke="#44576a" points="239.31,-98.15 237.81,-102.6 233.14,-102.93 234.63,-98.49 239.31,-98.15"/>
+<text text-anchor="middle" x="287.5" y="-77.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">references</text>
+</g>
+<!-- AVFrame&#45;&gt;AVBufferRef -->
+<g id="edge7" class="edge">
+<title>AVFrame&#45;&gt;AVBufferRef</title>
+<path fill="none" stroke="#44576a" d="M361,-94.58C353.86,-80.5 346.05,-65.09 339.82,-52.81"/>
+<polygon fill="none" stroke="#44576a" points="361.14,-94.84 365.22,-97.14 364.67,-101.79 360.58,-99.49 361.14,-94.84"/>
+<text text-anchor="middle" x="373.5" y="-77.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">references</text>
+</g>
+</g>
+</svg>

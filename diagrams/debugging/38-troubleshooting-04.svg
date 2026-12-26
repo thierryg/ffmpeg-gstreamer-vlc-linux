@@ -1,0 +1,116 @@
+<svg width="496pt" height="206pt"
+ viewBox="0.00 0.00 496.38 206.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 202.6)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="153.5,-199 28.78,-188 153.5,-177 278.22,-188 153.5,-199"/>
+<text text-anchor="middle" x="153.5" y="-185.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Is the interval regular at the source?</text>
+</g>
+<!-- A1 -->
+<g id="node2" class="node">
+<title>A1</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="185,-140 84,-140 84,-118 185,-118 185,-140"/>
+<text text-anchor="middle" x="134.5" y="-126.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">12, 14: camera, USB</text>
+</g>
+<!-- A&#45;&gt;A1 -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;A1</title>
+<path fill="none" stroke="#44576a" d="M150.19,-177.07C147.39,-168.67 143.32,-156.47 140.03,-146.59"/>
+<polygon fill="#44576a" stroke="#44576a" points="142.11,-145.65 137.9,-140.2 137.8,-147.08 142.11,-145.65"/>
+<text text-anchor="middle" x="152.5" y="-156.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- B -->
+<g id="node3" class="node">
+<title>B</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="285.5,-140 204.52,-129 285.5,-118 366.48,-129 285.5,-140"/>
+<text text-anchor="middle" x="285.5" y="-126.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Is the speed below 1x?</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M172.98,-178.59C196.51,-168.43 236.11,-151.33 261.51,-140.36"/>
+<polygon fill="#44576a" stroke="#44576a" points="262.57,-142.38 267.64,-137.71 260.77,-138.2 262.57,-142.38"/>
+<text text-anchor="middle" x="236" y="-156.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- C -->
+<g id="node4" class="node">
+<title>C</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="143.5,-81 37.4,-70 143.5,-59 249.6,-70 143.5,-81"/>
+<text text-anchor="middle" x="143.5" y="-67.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">memcpy or sws_scale in perf?</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M266.64,-120.43C241.67,-110.41 197.53,-92.69 169.43,-81.41"/>
+<polygon fill="#44576a" stroke="#44576a" points="170.23,-79.28 163.35,-78.97 168.53,-83.5 170.23,-79.28"/>
+<text text-anchor="middle" x="232" y="-97.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- D -->
+<g id="node7" class="node">
+<title>D</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="379.5,-81 269.65,-70 379.5,-59 489.35,-70 379.5,-81"/>
+<text text-anchor="middle" x="379.5" y="-67.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Does the delay grow with time?</text>
+</g>
+<!-- B&#45;&gt;D -->
+<g id="edge6" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M299.37,-119.59C315.25,-109.96 341.38,-94.11 359.47,-83.15"/>
+<polygon fill="#44576a" stroke="#44576a" points="360.89,-84.95 365.26,-79.63 358.53,-81.06 360.89,-84.95"/>
+<text text-anchor="middle" x="345.5" y="-97.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- C1 -->
+<g id="node5" class="node">
+<title>C1</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="119,-22 0,-22 0,0 119,0 119,-22"/>
+<text text-anchor="middle" x="59.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">22, 23, 25: hidden copies</text>
+</g>
+<!-- C&#45;&gt;C1 -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;C1</title>
+<path fill="none" stroke="#44576a" d="M130.38,-60.09C116.9,-50.95 95.73,-36.58 80.03,-25.93"/>
+<polygon fill="#44576a" stroke="#44576a" points="81.17,-23.96 74.52,-22.19 78.62,-27.72 81.17,-23.96"/>
+<text text-anchor="middle" x="116" y="-38.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- C2 -->
+<g id="node6" class="node">
+<title>C2</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="270,-22 139,-22 139,0 270,0 270,-22"/>
+<text text-anchor="middle" x="204.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">26: codec or preset too slow</text>
+</g>
+<!-- C&#45;&gt;C2 -->
+<g id="edge5" class="edge">
+<title>C&#45;&gt;C2</title>
+<path fill="none" stroke="#44576a" d="M153.3,-59.84C162.88,-50.89 177.62,-37.12 188.83,-26.65"/>
+<polygon fill="#44576a" stroke="#44576a" points="190.5,-28.2 193.7,-22.1 187.39,-24.87 190.5,-28.2"/>
+<text text-anchor="middle" x="185.5" y="-38.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- D1 -->
+<g id="node8" class="node">
+<title>D1</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="369,-22 312,-22 312,0 369,0 369,-22"/>
+<text text-anchor="middle" x="340.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">27: clocks</text>
+</g>
+<!-- D&#45;&gt;D1 -->
+<g id="edge7" class="edge">
+<title>D&#45;&gt;D1</title>
+<path fill="none" stroke="#44576a" d="M373.06,-59.59C367.13,-50.92 358.21,-37.89 351.21,-27.65"/>
+<polygon fill="#44576a" stroke="#44576a" points="352.89,-26.08 347.34,-22 349.14,-28.65 352.89,-26.08"/>
+<text text-anchor="middle" x="371" y="-38.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- D2 -->
+<g id="node9" class="node">
+<title>D2</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="448,-22 389,-22 389,0 448,0 448,-22"/>
+<text text-anchor="middle" x="418.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">28: buffers</text>
+</g>
+<!-- D&#45;&gt;D2 -->
+<g id="edge8" class="edge">
+<title>D&#45;&gt;D2</title>
+<path fill="none" stroke="#44576a" d="M385.94,-59.59C391.87,-50.92 400.79,-37.89 407.79,-27.65"/>
+<polygon fill="#44576a" stroke="#44576a" points="409.86,-28.65 411.66,-22 406.11,-26.08 409.86,-28.65"/>
+<text text-anchor="middle" x="407.5" y="-38.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+</g>
+</svg>

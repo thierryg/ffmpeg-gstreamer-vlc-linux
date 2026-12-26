@@ -1,0 +1,460 @@
+<!DOCTYPE html><html lang='en'><meta charset='utf-8'><title>Multimedia diagnostic report</title><style>body{font:14px/1.45 sans-serif;max-width:1100px;margin:2em auto;padding:0 1em;color:#1b2733}
+h1,h2{color:#12344f}table{border-collapse:collapse;margin:.6em 0;font-size:12.5px}td,th{border:1px solid #c9d4de;
+padding:3px 7px;text-align:left;vertical-align:top}th{background:#12344f;color:#fff}.error td:first-child{background:#fce6e4}
+.warning td:first-child{background:#fdf1dc}svg{max-width:100%;height:auto}</style><h1>Multimedia diagnostic report</h1><p>Mode: comprehensive</p>
+<h2>1. System overview</h2>
+<table><tr class='Item'><th>Item</th><th>Value</th></tr>
+<tr class='distribution'><td>distribution</td><td>Debian GNU/Linux 13 (trixie)</td></tr>
+<tr class='kernel'><td>kernel</td><td>6.8.0-149-generic</td></tr>
+<tr class='architecture'><td>architecture</td><td>x86_64</td></tr>
+<tr class='hostname'><td>hostname</td><td>HOST</td></tr>
+<tr class='session'><td>session</td><td>-</td></tr>
+<tr class='cpu'><td>cpu</td><td>13th Gen Intel(R) Core(TM) i7-1360P</td></tr>
+<tr class='cpus'><td>cpus</td><td>16</td></tr>
+<tr class='simd'><td>simd</td><td>sse2, ssse3, sse4_1, sse4_2, avx, avx2, avx_vnni</td></tr>
+<tr class='ram mib'><td>ram mib</td><td>39766</td></tr>
+<tr class='available mib'><td>available mib</td><td>12219</td></tr>
+<tr class='groups'><td>groups</td><td>110, audio, USER, render, video</td></tr>
+</table>
+<h2>2. Hardware inventory</h2>
+<table><tr class='Address'><th>Address</th><th>Kind</th><th>Class</th><th>Id</th><th>Name</th><th>Driver</th><th>Iommu group</th></tr>
+<tr class='0000:00:02.0'><td>0000:00:02.0</td><td>display</td><td>0300</td><td>8086:a7a0</td><td>Intel Corporation Raptor Lake-P [Iris Xe Graphics] (rev 04)</td><td>i915</td><td>0</td></tr>
+<tr class='0000:00:1f.3'><td>0000:00:1f.3</td><td>multimedia</td><td>0403</td><td>8086:51ca</td><td>Intel Corporation Raptor Lake-P/U/H cAVS (rev 01)</td><td>snd_hda_intel</td><td>15</td></tr>
+<tr class='0000:02:00.0'><td>0000:02:00.0</td><td>display</td><td>0302</td><td>10de:25bb</td><td>NVIDIA Corporation GA107GLM [RTX A500 Laptop GPU] (rev a1)</td><td>nvidia</td><td>17</td></tr>
+</table>
+<table><tr class='Path'><th>Path</th><th>Interface</th><th>Class</th><th>Driver</th><th>Id</th><th>Name</th><th>Speed mbps</th><th>Serial</th></tr>
+<tr class='3-2.1.1.4'><td>3-2.1.1.4</td><td>3-2.1.1.4:1.0</td><td>audio</td><td>snd-usb-audio</td><td>0b0e:245e</td><td>Jabra Link 370</td><td>12</td><td>SERIAL</td></tr>
+<tr class='3-2.1.1.4'><td>3-2.1.1.4</td><td>3-2.1.1.4:1.1</td><td>audio</td><td>snd-usb-audio</td><td>0b0e:245e</td><td>Jabra Link 370</td><td>12</td><td>SERIAL</td></tr>
+<tr class='3-2.1.1.4'><td>3-2.1.1.4</td><td>3-2.1.1.4:1.2</td><td>audio</td><td>snd-usb-audio</td><td>0b0e:245e</td><td>Jabra Link 370</td><td>12</td><td>SERIAL</td></tr>
+<tr class='3-2.1.3'><td>3-2.1.3</td><td>3-2.1.3:1.0</td><td>audio</td><td>snd-usb-audio</td><td>0b0e:0306</td><td>Jabra EVOLVE LINK</td><td>12</td><td>SERIAL</td></tr>
+<tr class='3-2.1.3'><td>3-2.1.3</td><td>3-2.1.3:1.1</td><td>audio</td><td>snd-usb-audio</td><td>0b0e:0306</td><td>Jabra EVOLVE LINK</td><td>12</td><td>SERIAL</td></tr>
+<tr class='3-2.1.3'><td>3-2.1.3</td><td>3-2.1.3:1.2</td><td>audio</td><td>snd-usb-audio</td><td>0b0e:0306</td><td>Jabra EVOLVE LINK</td><td>12</td><td>SERIAL</td></tr>
+<tr class='3-2.4'><td>3-2.4</td><td>3-2.4:1.0</td><td>video</td><td>uvcvideo</td><td>046d:082d</td><td>HD Pro Webcam C920</td><td>480</td><td>SERIAL</td></tr>
+<tr class='3-2.4'><td>3-2.4</td><td>3-2.4:1.1</td><td>video</td><td>uvcvideo</td><td>046d:082d</td><td>HD Pro Webcam C920</td><td>480</td><td>SERIAL</td></tr>
+<tr class='3-2.4'><td>3-2.4</td><td>3-2.4:1.2</td><td>audio</td><td>snd-usb-audio</td><td>046d:082d</td><td>HD Pro Webcam C920</td><td>480</td><td>SERIAL</td></tr>
+<tr class='3-2.4'><td>3-2.4</td><td>3-2.4:1.3</td><td>audio</td><td>snd-usb-audio</td><td>046d:082d</td><td>HD Pro Webcam C920</td><td>480</td><td>SERIAL</td></tr>
+<tr class='3-6'><td>3-6</td><td>3-6:1.0</td><td>video</td><td>uvcvideo</td><td>0c45:6d22</td><td>Integrated_Webcam_FHD</td><td>480</td><td>SERIAL</td></tr>
+<tr class='3-6'><td>3-6</td><td>3-6:1.1</td><td>video</td><td>uvcvideo</td><td>0c45:6d22</td><td>Integrated_Webcam_FHD</td><td>480</td><td>SERIAL</td></tr>
+</table>
+<h2>3. Driver inventory</h2>
+<table><tr class='Driver'><th>Driver</th><th>Devices</th></tr>
+<tr class='(none or virtual)'><td>(none or virtual)</td><td>/dev/video0</td></tr>
+<tr class='i915'><td>i915</td><td>/dev/dri/renderD128, 0000:00:02.0</td></tr>
+<tr class='nvidia'><td>nvidia</td><td>/dev/dri/renderD129, 0000:02:00.0</td></tr>
+<tr class='snd-usb-audio'><td>snd-usb-audio</td><td>3-2.1.1.4:1.0, 3-2.1.1.4:1.1, 3-2.1.1.4:1.2, 3-2.1.3:1.0, 3-2.1.3:1.1, 3-2.1.3:1.2, 3-2.4:1.2, 3-2.4:1.3</td></tr>
+<tr class='snd_hda_intel'><td>snd_hda_intel</td><td>0000:00:1f.3</td></tr>
+<tr class='uvcvideo'><td>uvcvideo</td><td>/dev/video1, /dev/video2, /dev/video3, /dev/video4, 3-2.4:1.0, 3-2.4:1.1, 3-6:1.0, 3-6:1.1</td></tr>
+</table>
+<h2>4. Audio device inventory</h2>
+<p>Sound server: none. Streams now running in ALSA: 0.</p>
+<table><tr class='Card'><th>Card</th><th>Id</th><th>Driver</th><th>Playback</th><th>Capture</th></tr>
+<tr class='0'><td>0</td><td>PCH</td><td>snd_hda_intel</td><td>pcmC0D0p, pcmC0D3p, pcmC0D7p, pcmC0D8p, pcmC0D9p</td><td>pcmC0D0c</td></tr>
+<tr class='1'><td>1</td><td>LINK</td><td>snd-usb-audio</td><td>pcmC1D0p</td><td>pcmC1D0c</td></tr>
+<tr class='2'><td>2</td><td>J370</td><td>snd-usb-audio</td><td>pcmC2D0p</td><td>pcmC2D0c</td></tr>
+<tr class='3'><td>3</td><td>C920</td><td>snd-usb-audio</td><td>-</td><td>pcmC3D0c</td></tr>
+</table>
+<p>None.</p>
+<h2>5. Video device inventory</h2>
+<table><tr class='Node'><th>Node</th><th>Name</th><th>Driver</th><th>Index</th><th>Accessible</th></tr>
+<tr class='/dev/video0'><td>/dev/video0</td><td>Virtual Camera</td><td>-</td><td>0</td><td>no</td></tr>
+<tr class='/dev/video1'><td>/dev/video1</td><td>Integrated_Webcam_FHD: Integrat</td><td>uvcvideo</td><td>0</td><td>no</td></tr>
+<tr class='/dev/video2'><td>/dev/video2</td><td>Integrated_Webcam_FHD: Integrat</td><td>uvcvideo</td><td>1</td><td>no</td></tr>
+<tr class='/dev/video3'><td>/dev/video3</td><td>HD Pro Webcam C920</td><td>uvcvideo</td><td>0</td><td>no</td></tr>
+<tr class='/dev/video4'><td>/dev/video4</td><td>HD Pro Webcam C920</td><td>uvcvideo</td><td>1</td><td>no</td></tr>
+</table>
+<table><tr class='Node'><th>Node</th><th>Model</th><th>Driver</th></tr>
+<tr class='/dev/media0'><td>/dev/media0</td><td>Integrated_Webcam_FHD: Integrat</td><td>uvcvideo</td></tr>
+<tr class='/dev/media1'><td>/dev/media1</td><td>HD Pro Webcam C920</td><td>uvcvideo</td></tr>
+</table>
+<h2>6. GPU capabilities</h2>
+<table><tr class='Node'><th>Node</th><th>Driver</th><th>Id</th><th>Pci</th><th>Accessible</th></tr>
+<tr class='/dev/dri/renderD128'><td>/dev/dri/renderD128</td><td>i915</td><td>8086:a7a0</td><td>0000:00:02.0</td><td>yes</td></tr>
+<tr class='/dev/dri/renderD129'><td>/dev/dri/renderD129</td><td>nvidia</td><td>10de:25bb</td><td>0000:02:00.0</td><td>yes</td></tr>
+</table>
+<table><tr class='Name'><th>Name</th><th>Driver</th><th>Memory</th><th>Uuid</th></tr>
+<tr class='NVIDIA RTX A500 Laptop GPU'><td>NVIDIA RTX A500 Laptop GPU</td><td>580.196.07</td><td>4096 MiB</td><td>UUID</td></tr>
+</table>
+<table><tr class='Name'><th>Name</th><th>Driver</th></tr>
+<tr class='Intel(R) Iris(R) Xe Graphics (RPL-P)'><td>Intel(R) Iris(R) Xe Graphics (RPL-P)</td><td>Intel open-source Mesa driver</td></tr>
+<tr class='llvmpipe (LLVM 19.1.7, 256 bits)'><td>llvmpipe (LLVM 19.1.7, 256 bits)</td><td>llvmpipe</td></tr>
+</table>
+<h2>7. Hardware acceleration capabilities</h2>
+<table><tr class='Node'><th>Node</th><th>Driver</th><th>State</th><th>Decode</th><th>Encode</th></tr>
+<tr class='/dev/dri/renderD128'><td>/dev/dri/renderD128</td><td>Intel iHD driver for Intel(R) Gen Graphics - 25.2.3 ()</td><td>initialized</td><td>AV1Profile0, H264ConstrainedBaseline, H264High, H264Main, HEVCMain, HEVCMain10, HEVCMain12, HEVCMain422_10, HEVCMain422_12, HEVCMain444, HEVCMain444_10, HEVCMain444_12, HEVCSccMain, HEVCSccMain10, HEVCSccMain444, HEVCSccMain444_10, JPEGBaseline, MPEG2Main, MPEG2Simple, VC1Advanced, VC1Main, VC1Simple, VP8Version0_3, VP9Profile0, VP9Profile1, VP9Profile2, VP9Profile3</td><td>H264ConstrainedBaseline, H264High, H264Main, HEVCMain, HEVCMain10, HEVCMain12, HEVCMain422_10, HEVCMain422_12, HEVCMain444, HEVCMain444_10, HEVCSccMain, HEVCSccMain10, HEVCSccMain444, HEVCSccMain444_10, MPEG2Main, MPEG2Simple, VP9Profile0, VP9Profile1, VP9Profile2, VP9Profile3</td></tr>
+<tr class='/dev/dri/renderD129'><td>/dev/dri/renderD129</td><td>-</td><td>failed</td><td>-</td><td>-</td></tr>
+</table>
+<p>Tests executed:</p>
+<table><tr class='Device'><th>Device</th><th>Api</th><th>Codec</th><th>Operation</th><th>Status</th><th>Reason</th></tr>
+<tr class='/dev/dri/renderD128'><td>/dev/dri/renderD128</td><td>VA-API</td><td>h264</td><td>encode</td><td>tested</td><td>-</td></tr>
+<tr class='/dev/dri/renderD128'><td>/dev/dri/renderD128</td><td>VA-API</td><td>hevc</td><td>encode</td><td>tested</td><td>-</td></tr>
+<tr class='/dev/dri/renderD128'><td>/dev/dri/renderD128</td><td>VA-API</td><td>av1</td><td>encode</td><td>failed</td><td>[av1_vaapi] No usable encoding entrypoint found for profile VAProfileAV1Profile0 (32).</td></tr>
+<tr class='/dev/dri/renderD128'><td>/dev/dri/renderD128</td><td>VA-API</td><td>vp9</td><td>encode</td><td>tested</td><td>-</td></tr>
+<tr class='/dev/dri/renderD129'><td>/dev/dri/renderD129</td><td>VA-API</td><td>all</td><td>encode</td><td>failed</td><td>[AVHWDeviceContext] Failed to initialise VAAPI connection: -1 (unknown libva error).</td></tr>
+<tr class='/dev/nvidia0'><td>/dev/nvidia0</td><td>NVENC</td><td>h264</td><td>encode</td><td>tested</td><td>-</td></tr>
+<tr class='/dev/nvidia0'><td>/dev/nvidia0</td><td>NVENC</td><td>hevc</td><td>encode</td><td>tested</td><td>-</td></tr>
+<tr class='/dev/nvidia0'><td>/dev/nvidia0</td><td>NVENC</td><td>av1</td><td>encode</td><td>failed</td><td>[av1_nvenc] No capable devices found</td></tr>
+</table>
+<h2>8. Codec compatibility</h2>
+<p>*exposed*: announced by the driver. *tested*: executed in this run.</p>
+<table><tr class='Device'><th>Device</th><th>Api</th><th>Codec</th><th>Decode</th><th>Encode</th></tr>
+<tr class='/dev/dri/renderD128'><td>/dev/dri/renderD128</td><td>VA-API</td><td>av1</td><td>exposed</td><td>-</td></tr>
+<tr class='/dev/dri/renderD128'><td>/dev/dri/renderD128</td><td>VA-API</td><td>h264</td><td>exposed</td><td>tested</td></tr>
+<tr class='/dev/dri/renderD128'><td>/dev/dri/renderD128</td><td>VA-API</td><td>hevc</td><td>exposed</td><td>tested</td></tr>
+<tr class='/dev/dri/renderD128'><td>/dev/dri/renderD128</td><td>VA-API</td><td>jpeg</td><td>exposed</td><td>-</td></tr>
+<tr class='/dev/dri/renderD128'><td>/dev/dri/renderD128</td><td>VA-API</td><td>mpeg2</td><td>exposed</td><td>exposed</td></tr>
+<tr class='/dev/dri/renderD128'><td>/dev/dri/renderD128</td><td>VA-API</td><td>vc1</td><td>exposed</td><td>-</td></tr>
+<tr class='/dev/dri/renderD128'><td>/dev/dri/renderD128</td><td>VA-API</td><td>vp8</td><td>exposed</td><td>-</td></tr>
+<tr class='/dev/dri/renderD128'><td>/dev/dri/renderD128</td><td>VA-API</td><td>vp9</td><td>exposed</td><td>tested</td></tr>
+<tr class='/dev/nvidia0'><td>/dev/nvidia0</td><td>NVENC</td><td>h264</td><td>-</td><td>tested</td></tr>
+<tr class='/dev/nvidia0'><td>/dev/nvidia0</td><td>NVENC</td><td>hevc</td><td>-</td><td>tested</td></tr>
+</table>
+<h2>9. GStreamer capabilities</h2>
+<table><tr class='Item'><th>Item</th><th>Value</th></tr>
+<tr class='version'><td>version</td><td>1.26.2</td></tr>
+<tr class='plugins'><td>plugins</td><td>279</td></tr>
+<tr class='features'><td>features</td><td>1432</td></tr>
+<tr class='hw elements'><td>hw elements</td><td>nvautogpuh264enc, nvautogpuh265enc, nvav1dec, nvh264dec, nvh264enc, nvh265dec, nvh265enc, nvjpegdec, nvmpeg2videodec, nvmpeg4videodec, nvmpegvideodec, nvvp8dec, nvvp9dec, qsvh264dec, qsvh264enc, qsvh265dec, qsvh265enc, qsvjpegdec, qsvjpegenc, qsvvp9dec, qsvvp9enc, vaav1dec, vah264dec, vah264enc, vah264lpenc, vah265dec, vah265enc, vah265lpenc, vajpegdec, vajpegenc, vampeg2dec, vapostproc, vavp8alphadecodebin, vavp8dec, vavp9alphadecodebin, vavp9dec, vavp9lpenc</td></tr>
+<tr class='missing common'><td>missing common</td><td>-</td></tr>
+</table>
+<h2>10. FFmpeg capabilities</h2>
+<table><tr class='Item'><th>Item</th><th>Value</th></tr>
+<tr class='version'><td>version</td><td>7.1.6-0+deb13u1</td></tr>
+<tr class='hwaccels'><td>hwaccels</td><td>vdpau, cuda, vaapi, qsv, drm, opencl, vulkan</td></tr>
+<tr class='encoders'><td>encoders</td><td>225</td></tr>
+<tr class='hw encoders'><td>hw encoders</td><td>av1_nvenc, av1_qsv, av1_vaapi, h263_v4l2m2m, h264_nvenc, h264_qsv, h264_v4l2m2m, h264_vaapi, h264_vulkan, hevc_nvenc, hevc_qsv, hevc_v4l2m2m, hevc_vaapi, hevc_vulkan, mjpeg_qsv, mjpeg_vaapi, mpeg2_qsv, mpeg2_vaapi, mpeg4_v4l2m2m, vp8_v4l2m2m, vp8_vaapi, vp9_vaapi, vp9_qsv</td></tr>
+<tr class='decoders'><td>decoders</td><td>537</td></tr>
+<tr class='hw decoders'><td>hw decoders</td><td>av1_cuvid, av1_qsv, h263_v4l2m2m, h264_v4l2m2m, h264_qsv, h264_cuvid, hevc_qsv, hevc_v4l2m2m, hevc_cuvid, mjpeg_cuvid, mjpeg_qsv, mpeg1_v4l2m2m, mpeg1_cuvid, mpeg2_v4l2m2m, mpeg2_qsv, mpeg2_cuvid, mpeg4_v4l2m2m, mpeg4_cuvid, vc1_qsv, vc1_v4l2m2m, vc1_cuvid, vp8_v4l2m2m, vp8_cuvid, vp8_qsv, vp9_v4l2m2m, vp9_cuvid, vp9_qsv, vvc_qsv</td></tr>
+<tr class='filters'><td>filters</td><td>555</td></tr>
+</table>
+<h2>11. VLC capabilities</h2>
+<table><tr class='Item'><th>Item</th><th>Value</th></tr>
+<tr class='version'><td>version</td><td>3.0.24</td></tr>
+<tr class='modules'><td>modules</td><td>504</td></tr>
+<tr class='hw modules'><td>hw modules</td><td>glconv_vaapi_drm, glconv_vaapi_wl, glconv_vaapi_x11, glconv_vdpau, vaapi, vaapi_drm, vaapi_filters, vdpau_adjust, vdpau_avcodec, vdpau_chroma, vdpau_deinterlace, vdpau_display, vdpau_sharpen</td></tr>
+</table>
+<h2>12. Missing dependencies</h2>
+<table><tr class='Command'><th>Command</th><th>Package</th></tr>
+<tr class='tcpdump'><td>tcpdump</td><td>tcpdump</td></tr>
+<tr class='tshark'><td>tshark</td><td>tshark</td></tr>
+</table>
+<p>Libraries found: alsa 1.2.14, libpipewire-0.3 1.4.2, libpulse 17.0, libcamera 0.4.0, libdrm 2.4.124, libva 1.22.0, vpl 2.14, vulkan 1.4.309, libavcodec 61.19.101, gstreamer-1.0 1.26.2, libvlc 3.0.24, x264 0.164.3108, x265 4.1, SvtAv1Enc 2.3.0, dav1d 1.5.1, opus 1.5.2, srt 1.5.4.</p>
+<h2>13. Detected problems</h2>
+<p>Hypotheses are starting points, not proofs.</p>
+<table><tr class='Severity'><th>Severity</th><th>Area</th><th>Evidence</th><th>Hypothesis</th></tr>
+<tr class='error'><td>error</td><td>permission</td><td>video node /dev/video0 is not accessible for this user</td><td>user not in the render or video group, or no active seat (ACL)</td></tr>
+<tr class='error'><td>error</td><td>permission</td><td>video node /dev/video1 is not accessible for this user</td><td>user not in the render or video group, or no active seat (ACL)</td></tr>
+<tr class='error'><td>error</td><td>permission</td><td>video node /dev/video2 is not accessible for this user</td><td>user not in the render or video group, or no active seat (ACL)</td></tr>
+<tr class='error'><td>error</td><td>permission</td><td>video node /dev/video3 is not accessible for this user</td><td>user not in the render or video group, or no active seat (ACL)</td></tr>
+<tr class='error'><td>error</td><td>permission</td><td>video node /dev/video4 is not accessible for this user</td><td>user not in the render or video group, or no active seat (ACL)</td></tr>
+<tr class='warning'><td>warning</td><td>audio</td><td>ALSA cards exist but no sound server answers</td><td>PipeWire is not running in this session, or the report runs in another session</td></tr>
+<tr class='warning'><td>warning</td><td>acceleration</td><td>VA-API does not initialize on /dev/dri/renderD129</td><td>media driver missing, wrong LIBVA_DRIVER_NAME, or GPU without VA-API driver</td></tr>
+<tr class='info'><td>info</td><td>bandwidth</td><td>camera HD Pro Webcam C920 is connected at 480 Mbit/s</td><td>raw formats are limited in size and rate; HD needs a compressed format</td></tr>
+<tr class='info'><td>info</td><td>bandwidth</td><td>camera Integrated_Webcam_FHD is connected at 480 Mbit/s</td><td>raw formats are limited in size and rate; HD needs a compressed format</td></tr>
+<tr class='info'><td>info</td><td>acceleration</td><td>VA-API av1 encode failed on /dev/dri/renderD128: [av1_vaapi] No usable encoding entrypoint found for profile VAProfileAV1Profile0 (32).</td><td>codec absent from this GPU, or driver and library versions do not match</td></tr>
+<tr class='info'><td>info</td><td>acceleration</td><td>VA-API all encode failed on /dev/dri/renderD129: [AVHWDeviceContext] Failed to initialise VAAPI connection: -1 (unknown libva error).</td><td>codec absent from this GPU, or driver and library versions do not match</td></tr>
+<tr class='info'><td>info</td><td>acceleration</td><td>NVENC av1 encode failed on /dev/nvidia0: [av1_nvenc] No capable devices found</td><td>codec absent from this GPU, or driver and library versions do not match</td></tr>
+<tr class='info'><td>info</td><td>permission</td><td>&#x27;dmesg --level=err,warn&#x27; was refused</td><td>this information needs more privileges</td></tr>
+</table>
+<h2>14. Potential bottlenecks</h2>
+<table><tr class='Severity'><th>Severity</th><th>Evidence</th><th>Hypothesis</th></tr>
+<tr class='info'><td>info</td><td>camera HD Pro Webcam C920 is connected at 480 Mbit/s</td><td>raw formats are limited in size and rate; HD needs a compressed format</td></tr>
+<tr class='info'><td>info</td><td>camera Integrated_Webcam_FHD is connected at 480 Mbit/s</td><td>raw formats are limited in size and rate; HD needs a compressed format</td></tr>
+</table>
+<h2>15. Recommended diagnostic commands</h2>
+<table><tr class='Command'><th>Command</th><th>Needs root</th><th>Because</th></tr>
+<tr class='getfacl /dev/video0'><td>getfacl /dev/video0</td><td>no</td><td>video node /dev/video0 is not accessible for this user</td></tr>
+<tr class='id'><td>id</td><td>no</td><td>video node /dev/video0 is not accessible for this user</td></tr>
+<tr class='getfacl /dev/video1'><td>getfacl /dev/video1</td><td>no</td><td>video node /dev/video1 is not accessible for this user</td></tr>
+<tr class='id'><td>id</td><td>no</td><td>video node /dev/video1 is not accessible for this user</td></tr>
+<tr class='getfacl /dev/video2'><td>getfacl /dev/video2</td><td>no</td><td>video node /dev/video2 is not accessible for this user</td></tr>
+<tr class='id'><td>id</td><td>no</td><td>video node /dev/video2 is not accessible for this user</td></tr>
+<tr class='getfacl /dev/video3'><td>getfacl /dev/video3</td><td>no</td><td>video node /dev/video3 is not accessible for this user</td></tr>
+<tr class='id'><td>id</td><td>no</td><td>video node /dev/video3 is not accessible for this user</td></tr>
+<tr class='getfacl /dev/video4'><td>getfacl /dev/video4</td><td>no</td><td>video node /dev/video4 is not accessible for this user</td></tr>
+<tr class='id'><td>id</td><td>no</td><td>video node /dev/video4 is not accessible for this user</td></tr>
+<tr class='systemctl --user status pipewire wireplumber pipewire-pulse'><td>systemctl --user status pipewire wireplumber pipewire-pulse</td><td>no</td><td>ALSA cards exist but no sound server answers</td></tr>
+<tr class='vainfo --display drm --device /dev/dri/renderD129'><td>vainfo --display drm --device /dev/dri/renderD129</td><td>no</td><td>VA-API does not initialize on /dev/dri/renderD129</td></tr>
+<tr class='lsusb -t'><td>lsusb -t</td><td>no</td><td>camera HD Pro Webcam C920 is connected at 480 Mbit/s</td></tr>
+<tr class='v4l2-ctl --list-formats-ext'><td>v4l2-ctl --list-formats-ext</td><td>no</td><td>camera HD Pro Webcam C920 is connected at 480 Mbit/s</td></tr>
+<tr class='lsusb -t'><td>lsusb -t</td><td>no</td><td>camera Integrated_Webcam_FHD is connected at 480 Mbit/s</td></tr>
+<tr class='v4l2-ctl --list-formats-ext'><td>v4l2-ctl --list-formats-ext</td><td>no</td><td>camera Integrated_Webcam_FHD is connected at 480 Mbit/s</td></tr>
+<tr class='sudo dmesg --level=err,warn'><td>sudo dmesg --level=err,warn</td><td>yes</td><td>&#x27;dmesg --level=err,warn&#x27; was refused</td></tr>
+</table>
+<h2>16. Graphs</h2>
+<svg width="710pt" height="530pt"
+ viewBox="0.00 0.00 710.00 530.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 526)">
+<title>hardware</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-526 706,-526 706,4 -4,4"/>
+<!-- 0000:00:02.0 -->
+<g id="node1" class="node">
+<title>0000:00:02.0</title>
+<path fill="#e8e9ec" stroke="black" d="M247,-36C247,-36 28,-36 28,-36 22,-36 16,-30 16,-24 16,-24 16,-12 16,-12 16,-6 22,0 28,0 28,0 247,0 247,0 253,0 259,-6 259,-12 259,-12 259,-24 259,-24 259,-30 253,-36 247,-36"/>
+<text text-anchor="middle" x="137.5" y="-15.5" font-family="Liberation Sans" font-size="10.00">Intel Corporation Raptor Lake&#45;P [Iris Xe [8086:a7a0]</text>
+</g>
+<!-- drv i915 -->
+<g id="node2" class="node">
+<title>drv i915</title>
+<path fill="#e3eefb" stroke="black" d="M407.5,-36C407.5,-36 377.5,-36 377.5,-36 371.5,-36 365.5,-30 365.5,-24 365.5,-24 365.5,-12 365.5,-12 365.5,-6 371.5,0 377.5,0 377.5,0 407.5,0 407.5,0 413.5,0 419.5,-6 419.5,-12 419.5,-12 419.5,-24 419.5,-24 419.5,-30 413.5,-36 407.5,-36"/>
+<text text-anchor="middle" x="392.5" y="-15.5" font-family="Liberation Sans" font-size="10.00">i915</text>
+</g>
+<!-- 0000:00:02.0&#45;&gt;drv i915 -->
+<g id="edge1" class="edge">
+<title>0000:00:02.0&#45;&gt;drv i915</title>
+<path fill="none" stroke="#44576a" d="M259.07,-18C294.04,-18 329.61,-18 355.07,-18"/>
+<polygon fill="#44576a" stroke="#44576a" points="355.33,-21.5 365.33,-18 355.33,-14.5 355.33,-21.5"/>
+</g>
+<!-- /dev/dri/renderD128 -->
+<g id="node3" class="node">
+<title>/dev/dri/renderD128</title>
+<path fill="#dff3f4" stroke="black" d="M645,-36C645,-36 567,-36 567,-36 561,-36 555,-30 555,-24 555,-24 555,-12 555,-12 555,-6 561,0 567,0 567,0 645,0 645,0 651,0 657,-6 657,-12 657,-12 657,-24 657,-24 657,-30 651,-36 645,-36"/>
+<text text-anchor="middle" x="606" y="-15.5" font-family="Liberation Sans" font-size="10.00">/dev/dri/renderD128</text>
+</g>
+<!-- drv i915&#45;&gt;/dev/dri/renderD128 -->
+<g id="edge2" class="edge">
+<title>drv i915&#45;&gt;/dev/dri/renderD128</title>
+<path fill="none" stroke="#44576a" d="M419.86,-18C450.89,-18 503.42,-18 544.62,-18"/>
+<polygon fill="#44576a" stroke="#44576a" points="544.83,-21.5 554.83,-18 544.83,-14.5 544.83,-21.5"/>
+</g>
+<!-- 0000:00:1f.3 -->
+<g id="node4" class="node">
+<title>0000:00:1f.3</title>
+<path fill="#e8e9ec" stroke="black" d="M254,-90C254,-90 21,-90 21,-90 15,-90 9,-84 9,-78 9,-78 9,-66 9,-66 9,-60 15,-54 21,-54 21,-54 254,-54 254,-54 260,-54 266,-60 266,-66 266,-66 266,-78 266,-78 266,-84 260,-90 254,-90"/>
+<text text-anchor="middle" x="137.5" y="-69.5" font-family="Liberation Sans" font-size="10.00">Intel Corporation Raptor Lake&#45;P/U/H cAVS [8086:51ca]</text>
+</g>
+<!-- drv snd_hda_intel -->
+<g id="node5" class="node">
+<title>drv snd_hda_intel</title>
+<path fill="#e3eefb" stroke="black" d="M419,-90C419,-90 366,-90 366,-90 360,-90 354,-84 354,-78 354,-78 354,-66 354,-66 354,-60 360,-54 366,-54 366,-54 419,-54 419,-54 425,-54 431,-60 431,-66 431,-66 431,-78 431,-78 431,-84 425,-90 419,-90"/>
+<text text-anchor="middle" x="392.5" y="-69.5" font-family="Liberation Sans" font-size="10.00">snd_hda_intel</text>
+</g>
+<!-- 0000:00:1f.3&#45;&gt;drv snd_hda_intel -->
+<g id="edge3" class="edge">
+<title>0000:00:1f.3&#45;&gt;drv snd_hda_intel</title>
+<path fill="none" stroke="#44576a" d="M266.11,-72C293.78,-72 321.38,-72 343.61,-72"/>
+<polygon fill="#44576a" stroke="#44576a" points="343.75,-75.5 353.75,-72 343.75,-68.5 343.75,-75.5"/>
+</g>
+<!-- card0 -->
+<g id="node21" class="node">
+<title>card0</title>
+<path fill="#dff3f4" stroke="black" d="M643.5,-90C643.5,-90 568.5,-90 568.5,-90 562.5,-90 556.5,-84 556.5,-78 556.5,-78 556.5,-66 556.5,-66 556.5,-60 562.5,-54 568.5,-54 568.5,-54 643.5,-54 643.5,-54 649.5,-54 655.5,-60 655.5,-66 655.5,-66 655.5,-78 655.5,-78 655.5,-84 649.5,-90 643.5,-90"/>
+<text text-anchor="middle" x="606" y="-69.5" font-family="Liberation Sans" font-size="10.00">ALSA card 0: PCH</text>
+</g>
+<!-- drv snd_hda_intel&#45;&gt;card0 -->
+<g id="edge16" class="edge">
+<title>drv snd_hda_intel&#45;&gt;card0</title>
+<path fill="none" stroke="#44576a" d="M431.31,-72C463.24,-72 509.5,-72 546.26,-72"/>
+<polygon fill="#44576a" stroke="#44576a" points="546.35,-75.5 556.35,-72 546.35,-68.5 546.35,-75.5"/>
+</g>
+<!-- 0000:02:00.0 -->
+<g id="node6" class="node">
+<title>0000:02:00.0</title>
+<path fill="#e8e9ec" stroke="black" d="M263,-144C263,-144 12,-144 12,-144 6,-144 0,-138 0,-132 0,-132 0,-120 0,-120 0,-114 6,-108 12,-108 12,-108 263,-108 263,-108 269,-108 275,-114 275,-120 275,-120 275,-132 275,-132 275,-138 269,-144 263,-144"/>
+<text text-anchor="middle" x="137.5" y="-123.5" font-family="Liberation Sans" font-size="10.00">NVIDIA Corporation GA107GLM [RTX A500 La [10de:25bb]</text>
+</g>
+<!-- drv nvidia -->
+<g id="node7" class="node">
+<title>drv nvidia</title>
+<path fill="#e3eefb" stroke="black" d="M407.5,-144C407.5,-144 377.5,-144 377.5,-144 371.5,-144 365.5,-138 365.5,-132 365.5,-132 365.5,-120 365.5,-120 365.5,-114 371.5,-108 377.5,-108 377.5,-108 407.5,-108 407.5,-108 413.5,-108 419.5,-114 419.5,-120 419.5,-120 419.5,-132 419.5,-132 419.5,-138 413.5,-144 407.5,-144"/>
+<text text-anchor="middle" x="392.5" y="-123.5" font-family="Liberation Sans" font-size="10.00">nvidia</text>
+</g>
+<!-- 0000:02:00.0&#45;&gt;drv nvidia -->
+<g id="edge4" class="edge">
+<title>0000:02:00.0&#45;&gt;drv nvidia</title>
+<path fill="none" stroke="#44576a" d="M275.37,-126C304.85,-126 333.58,-126 355.08,-126"/>
+<polygon fill="#44576a" stroke="#44576a" points="355.33,-129.5 365.33,-126 355.33,-122.5 355.33,-129.5"/>
+</g>
+<!-- /dev/dri/renderD129 -->
+<g id="node8" class="node">
+<title>/dev/dri/renderD129</title>
+<path fill="#dff3f4" stroke="black" d="M645,-144C645,-144 567,-144 567,-144 561,-144 555,-138 555,-132 555,-132 555,-120 555,-120 555,-114 561,-108 567,-108 567,-108 645,-108 645,-108 651,-108 657,-114 657,-120 657,-120 657,-132 657,-132 657,-138 651,-144 645,-144"/>
+<text text-anchor="middle" x="606" y="-123.5" font-family="Liberation Sans" font-size="10.00">/dev/dri/renderD129</text>
+</g>
+<!-- drv nvidia&#45;&gt;/dev/dri/renderD129 -->
+<g id="edge5" class="edge">
+<title>drv nvidia&#45;&gt;/dev/dri/renderD129</title>
+<path fill="none" stroke="#44576a" d="M419.86,-126C450.89,-126 503.42,-126 544.62,-126"/>
+<polygon fill="#44576a" stroke="#44576a" points="544.83,-129.5 554.83,-126 544.83,-122.5 544.83,-129.5"/>
+</g>
+<!-- usb 3&#45;2.1.1.4 -->
+<g id="node9" class="node">
+<title>usb 3&#45;2.1.1.4</title>
+<path fill="#e8e9ec" stroke="black" d="M202.5,-468C202.5,-468 72.5,-468 72.5,-468 66.5,-468 60.5,-462 60.5,-456 60.5,-456 60.5,-444 60.5,-444 60.5,-438 66.5,-432 72.5,-432 72.5,-432 202.5,-432 202.5,-432 208.5,-432 214.5,-438 214.5,-444 214.5,-444 214.5,-456 214.5,-456 214.5,-462 208.5,-468 202.5,-468"/>
+<text text-anchor="middle" x="137.5" y="-447.5" font-family="Liberation Sans" font-size="10.00">USB Jabra Link 370 (12 Mbit/s)</text>
+</g>
+<!-- drv snd&#45;usb&#45;audio -->
+<g id="node10" class="node">
+<title>drv snd&#45;usb&#45;audio</title>
+<path fill="#e3eefb" stroke="black" d="M419,-441C419,-441 366,-441 366,-441 360,-441 354,-435 354,-429 354,-429 354,-417 354,-417 354,-411 360,-405 366,-405 366,-405 419,-405 419,-405 425,-405 431,-411 431,-417 431,-417 431,-429 431,-429 431,-435 425,-441 419,-441"/>
+<text text-anchor="middle" x="392.5" y="-420.5" font-family="Liberation Sans" font-size="10.00">snd&#45;usb&#45;audio</text>
+</g>
+<!-- usb 3&#45;2.1.1.4&#45;&gt;drv snd&#45;usb&#45;audio -->
+<g id="edge6" class="edge">
+<title>usb 3&#45;2.1.1.4&#45;&gt;drv snd&#45;usb&#45;audio</title>
+<path fill="none" stroke="#44576a" d="M214.75,-441.86C256.6,-437.4 307.2,-432 343.52,-428.12"/>
+<polygon fill="#44576a" stroke="#44576a" points="344.27,-431.56 353.84,-427.02 343.52,-424.6 344.27,-431.56"/>
+</g>
+<!-- card1 -->
+<g id="node22" class="node">
+<title>card1</title>
+<path fill="#dff3f4" stroke="black" d="M644,-522C644,-522 568,-522 568,-522 562,-522 556,-516 556,-510 556,-510 556,-498 556,-498 556,-492 562,-486 568,-486 568,-486 644,-486 644,-486 650,-486 656,-492 656,-498 656,-498 656,-510 656,-510 656,-516 650,-522 644,-522"/>
+<text text-anchor="middle" x="606" y="-501.5" font-family="Liberation Sans" font-size="10.00">ALSA card 1: LINK</text>
+</g>
+<!-- drv snd&#45;usb&#45;audio&#45;&gt;card1 -->
+<g id="edge17" class="edge">
+<title>drv snd&#45;usb&#45;audio&#45;&gt;card1</title>
+<path fill="none" stroke="#44576a" d="M428.58,-441.02C451.39,-452.3 482,-466.6 510,-477 521.43,-481.24 533.84,-485.21 545.8,-488.73"/>
+<polygon fill="#44576a" stroke="#44576a" points="545.13,-492.18 555.71,-491.58 547.06,-485.45 545.13,-492.18"/>
+</g>
+<!-- card2 -->
+<g id="node23" class="node">
+<title>card2</title>
+<path fill="#dff3f4" stroke="black" d="M643,-468C643,-468 569,-468 569,-468 563,-468 557,-462 557,-456 557,-456 557,-444 557,-444 557,-438 563,-432 569,-432 569,-432 643,-432 643,-432 649,-432 655,-438 655,-444 655,-444 655,-456 655,-456 655,-462 649,-468 643,-468"/>
+<text text-anchor="middle" x="606" y="-447.5" font-family="Liberation Sans" font-size="10.00">ALSA card 2: J370</text>
+</g>
+<!-- drv snd&#45;usb&#45;audio&#45;&gt;card2 -->
+<g id="edge18" class="edge">
+<title>drv snd&#45;usb&#45;audio&#45;&gt;card2</title>
+<path fill="none" stroke="#44576a" d="M431.31,-427.83C463.35,-431.92 509.82,-437.85 546.63,-442.55"/>
+<polygon fill="#44576a" stroke="#44576a" points="546.37,-446.04 556.74,-443.84 547.26,-439.1 546.37,-446.04"/>
+</g>
+<!-- card3 -->
+<g id="node24" class="node">
+<title>card3</title>
+<path fill="#dff3f4" stroke="black" d="M644.5,-414C644.5,-414 567.5,-414 567.5,-414 561.5,-414 555.5,-408 555.5,-402 555.5,-402 555.5,-390 555.5,-390 555.5,-384 561.5,-378 567.5,-378 567.5,-378 644.5,-378 644.5,-378 650.5,-378 656.5,-384 656.5,-390 656.5,-390 656.5,-402 656.5,-402 656.5,-408 650.5,-414 644.5,-414"/>
+<text text-anchor="middle" x="606" y="-393.5" font-family="Liberation Sans" font-size="10.00">ALSA card 3: C920</text>
+</g>
+<!-- drv snd&#45;usb&#45;audio&#45;&gt;card3 -->
+<g id="edge19" class="edge">
+<title>drv snd&#45;usb&#45;audio&#45;&gt;card3</title>
+<path fill="none" stroke="#44576a" d="M431.31,-418.17C462.92,-414.14 508.56,-408.31 545.13,-403.64"/>
+<polygon fill="#44576a" stroke="#44576a" points="545.7,-407.1 555.18,-402.36 544.82,-400.15 545.7,-407.1"/>
+</g>
+<!-- usb 3&#45;2.1.3 -->
+<g id="node11" class="node">
+<title>usb 3&#45;2.1.3</title>
+<path fill="#e8e9ec" stroke="black" d="M216.5,-414C216.5,-414 58.5,-414 58.5,-414 52.5,-414 46.5,-408 46.5,-402 46.5,-402 46.5,-390 46.5,-390 46.5,-384 52.5,-378 58.5,-378 58.5,-378 216.5,-378 216.5,-378 222.5,-378 228.5,-384 228.5,-390 228.5,-390 228.5,-402 228.5,-402 228.5,-408 222.5,-414 216.5,-414"/>
+<text text-anchor="middle" x="137.5" y="-393.5" font-family="Liberation Sans" font-size="10.00">USB Jabra EVOLVE LINK (12 Mbit/s)</text>
+</g>
+<!-- usb 3&#45;2.1.3&#45;&gt;drv snd&#45;usb&#45;audio -->
+<g id="edge7" class="edge">
+<title>usb 3&#45;2.1.3&#45;&gt;drv snd&#45;usb&#45;audio</title>
+<path fill="none" stroke="#44576a" d="M228.77,-405.63C267.57,-409.77 311.33,-414.44 343.7,-417.9"/>
+<polygon fill="#44576a" stroke="#44576a" points="343.47,-421.39 353.78,-418.97 344.21,-414.43 343.47,-421.39"/>
+</g>
+<!-- usb 3&#45;2.4 -->
+<g id="node12" class="node">
+<title>usb 3&#45;2.4</title>
+<path fill="#e8e9ec" stroke="black" d="M223.5,-360C223.5,-360 51.5,-360 51.5,-360 45.5,-360 39.5,-354 39.5,-348 39.5,-348 39.5,-336 39.5,-336 39.5,-330 45.5,-324 51.5,-324 51.5,-324 223.5,-324 223.5,-324 229.5,-324 235.5,-330 235.5,-336 235.5,-336 235.5,-348 235.5,-348 235.5,-354 229.5,-360 223.5,-360"/>
+<text text-anchor="middle" x="137.5" y="-339.5" font-family="Liberation Sans" font-size="10.00">USB HD Pro Webcam C920 (480 Mbit/s)</text>
+</g>
+<!-- usb 3&#45;2.4&#45;&gt;drv snd&#45;usb&#45;audio -->
+<g id="edge9" class="edge">
+<title>usb 3&#45;2.4&#45;&gt;drv snd&#45;usb&#45;audio</title>
+<path fill="none" stroke="#44576a" d="M235.81,-358.28C249.11,-361.36 262.48,-364.93 275,-369 300.41,-377.27 327.57,-389.64 349.27,-400.45"/>
+<polygon fill="#44576a" stroke="#44576a" points="347.71,-403.58 358.21,-404.97 350.86,-397.33 347.71,-403.58"/>
+</g>
+<!-- drv uvcvideo -->
+<g id="node13" class="node">
+<title>drv uvcvideo</title>
+<path fill="#e3eefb" stroke="black" d="M408.5,-306C408.5,-306 376.5,-306 376.5,-306 370.5,-306 364.5,-300 364.5,-294 364.5,-294 364.5,-282 364.5,-282 364.5,-276 370.5,-270 376.5,-270 376.5,-270 408.5,-270 408.5,-270 414.5,-270 420.5,-276 420.5,-282 420.5,-282 420.5,-294 420.5,-294 420.5,-300 414.5,-306 408.5,-306"/>
+<text text-anchor="middle" x="392.5" y="-285.5" font-family="Liberation Sans" font-size="10.00">uvcvideo</text>
+</g>
+<!-- usb 3&#45;2.4&#45;&gt;drv uvcvideo -->
+<g id="edge8" class="edge">
+<title>usb 3&#45;2.4&#45;&gt;drv uvcvideo</title>
+<path fill="none" stroke="#44576a" d="M231.83,-323.96C246.3,-321.04 261.06,-317.99 275,-315 301.58,-309.29 331.45,-302.36 354.29,-296.95"/>
+<polygon fill="#44576a" stroke="#44576a" points="355.33,-300.3 364.25,-294.58 353.71,-293.49 355.33,-300.3"/>
+</g>
+<!-- /dev/video1 -->
+<g id="node17" class="node">
+<title>/dev/video1</title>
+<path fill="#dff3f4" stroke="black" d="M690,-360C690,-360 522,-360 522,-360 516,-360 510,-354 510,-348 510,-348 510,-336 510,-336 510,-330 516,-324 522,-324 522,-324 690,-324 690,-324 696,-324 702,-330 702,-336 702,-336 702,-348 702,-348 702,-354 696,-360 690,-360"/>
+<text text-anchor="middle" x="606" y="-339.5" font-family="Liberation Sans" font-size="10.00">/dev/video1 Integrated_Webcam_FHD: I</text>
+</g>
+<!-- drv uvcvideo&#45;&gt;/dev/video1 -->
+<g id="edge12" class="edge">
+<title>drv uvcvideo&#45;&gt;/dev/video1</title>
+<path fill="none" stroke="#44576a" d="M420.72,-294.95C446.94,-301.64 487.91,-312.1 524.57,-321.46"/>
+<polygon fill="#44576a" stroke="#44576a" points="523.72,-324.86 534.28,-323.94 525.46,-318.08 523.72,-324.86"/>
+</g>
+<!-- /dev/video2 -->
+<g id="node18" class="node">
+<title>/dev/video2</title>
+<path fill="#dff3f4" stroke="black" d="M690,-306C690,-306 522,-306 522,-306 516,-306 510,-300 510,-294 510,-294 510,-282 510,-282 510,-276 516,-270 522,-270 522,-270 690,-270 690,-270 696,-270 702,-276 702,-282 702,-282 702,-294 702,-294 702,-300 696,-306 690,-306"/>
+<text text-anchor="middle" x="606" y="-285.5" font-family="Liberation Sans" font-size="10.00">/dev/video2 Integrated_Webcam_FHD: I</text>
+</g>
+<!-- drv uvcvideo&#45;&gt;/dev/video2 -->
+<g id="edge13" class="edge">
+<title>drv uvcvideo&#45;&gt;/dev/video2</title>
+<path fill="none" stroke="#44576a" d="M420.72,-288C441.08,-288 470.33,-288 499.56,-288"/>
+<polygon fill="#44576a" stroke="#44576a" points="499.88,-291.5 509.88,-288 499.88,-284.5 499.88,-291.5"/>
+</g>
+<!-- /dev/video3 -->
+<g id="node19" class="node">
+<title>/dev/video3</title>
+<path fill="#dff3f4" stroke="black" d="M679,-252C679,-252 533,-252 533,-252 527,-252 521,-246 521,-240 521,-240 521,-228 521,-228 521,-222 527,-216 533,-216 533,-216 679,-216 679,-216 685,-216 691,-222 691,-228 691,-228 691,-240 691,-240 691,-246 685,-252 679,-252"/>
+<text text-anchor="middle" x="606" y="-231.5" font-family="Liberation Sans" font-size="10.00">/dev/video3 HD Pro Webcam C920</text>
+</g>
+<!-- drv uvcvideo&#45;&gt;/dev/video3 -->
+<g id="edge14" class="edge">
+<title>drv uvcvideo&#45;&gt;/dev/video3</title>
+<path fill="none" stroke="#44576a" d="M420.72,-281.05C446.94,-274.36 487.91,-263.9 524.57,-254.54"/>
+<polygon fill="#44576a" stroke="#44576a" points="525.46,-257.92 534.28,-252.06 523.72,-251.14 525.46,-257.92"/>
+</g>
+<!-- /dev/video4 -->
+<g id="node20" class="node">
+<title>/dev/video4</title>
+<path fill="#dff3f4" stroke="black" d="M679,-198C679,-198 533,-198 533,-198 527,-198 521,-192 521,-186 521,-186 521,-174 521,-174 521,-168 527,-162 533,-162 533,-162 679,-162 679,-162 685,-162 691,-168 691,-174 691,-174 691,-186 691,-186 691,-192 685,-198 679,-198"/>
+<text text-anchor="middle" x="606" y="-177.5" font-family="Liberation Sans" font-size="10.00">/dev/video4 HD Pro Webcam C920</text>
+</g>
+<!-- drv uvcvideo&#45;&gt;/dev/video4 -->
+<g id="edge15" class="edge">
+<title>drv uvcvideo&#45;&gt;/dev/video4</title>
+<path fill="none" stroke="#44576a" d="M414.91,-269.83C437.32,-251.63 474.15,-223.97 510,-207 514.03,-205.09 518.22,-203.29 522.51,-201.6"/>
+<polygon fill="#44576a" stroke="#44576a" points="523.84,-204.84 531.99,-198.06 521.39,-198.28 523.84,-204.84"/>
+</g>
+<!-- usb 3&#45;6 -->
+<g id="node14" class="node">
+<title>usb 3&#45;6</title>
+<path fill="#e8e9ec" stroke="black" d="M230,-306C230,-306 45,-306 45,-306 39,-306 33,-300 33,-294 33,-294 33,-282 33,-282 33,-276 39,-270 45,-270 45,-270 230,-270 230,-270 236,-270 242,-276 242,-282 242,-282 242,-294 242,-294 242,-300 236,-306 230,-306"/>
+<text text-anchor="middle" x="137.5" y="-285.5" font-family="Liberation Sans" font-size="10.00">USB Integrated_Webcam_FHD (480 Mbit/s)</text>
+</g>
+<!-- usb 3&#45;6&#45;&gt;drv uvcvideo -->
+<g id="edge10" class="edge">
+<title>usb 3&#45;6&#45;&gt;drv uvcvideo</title>
+<path fill="none" stroke="#44576a" d="M242.13,-288C281.76,-288 324.47,-288 354.03,-288"/>
+<polygon fill="#44576a" stroke="#44576a" points="354.3,-291.5 364.3,-288 354.3,-284.5 354.3,-291.5"/>
+</g>
+<!-- /dev/video0 -->
+<g id="node15" class="node">
+<title>/dev/video0</title>
+<path fill="#dff3f4" stroke="black" d="M448,-522C448,-522 337,-522 337,-522 331,-522 325,-516 325,-510 325,-510 325,-498 325,-498 325,-492 331,-486 337,-486 337,-486 448,-486 448,-486 454,-486 460,-492 460,-498 460,-498 460,-510 460,-510 460,-516 454,-522 448,-522"/>
+<text text-anchor="middle" x="392.5" y="-501.5" font-family="Liberation Sans" font-size="10.00">/dev/video0 Virtual Camera</text>
+</g>
+<!-- drv virtual -->
+<g id="node16" class="node">
+<title>drv virtual</title>
+<path fill="#e3eefb" stroke="black" d="M152.5,-522C152.5,-522 122.5,-522 122.5,-522 116.5,-522 110.5,-516 110.5,-510 110.5,-510 110.5,-498 110.5,-498 110.5,-492 116.5,-486 122.5,-486 122.5,-486 152.5,-486 152.5,-486 158.5,-486 164.5,-492 164.5,-498 164.5,-498 164.5,-510 164.5,-510 164.5,-516 158.5,-522 152.5,-522"/>
+<text text-anchor="middle" x="137.5" y="-501.5" font-family="Liberation Sans" font-size="10.00">virtual</text>
+</g>
+<!-- drv virtual&#45;&gt;/dev/video0 -->
+<g id="edge11" class="edge">
+<title>drv virtual&#45;&gt;/dev/video0</title>
+<path fill="none" stroke="#44576a" d="M164.62,-504C199.78,-504 263.79,-504 314.88,-504"/>
+<polygon fill="#44576a" stroke="#44576a" points="314.92,-507.5 324.92,-504 314.92,-500.5 314.92,-507.5"/>
+</g>
+</g>
+</svg>
+
+<h2>17. Raw data</h2>
+<p>See the JSON file of this report. Commands with problems:</p>
+<table><tr class='Argv'><th>Argv</th><th>Status</th><th>Error</th></tr>
+<tr class='pw-dump'><td>pw-dump</td><td>error</td><td>can&#x27;t connect: Host is down</td></tr>
+<tr class='pactl, info'><td>pactl, info</td><td>error</td><td>Connection failure: Connection refused pa_context_connect() failed: Connection refused</td></tr>
+<tr class='pactl, list, short, sources'><td>pactl, list, short, sources</td><td>error</td><td>Connection failure: Connection refused pa_context_connect() failed: Connection refused</td></tr>
+<tr class='pactl, list, short, sinks'><td>pactl, list, short, sinks</td><td>error</td><td>Connection failure: Connection refused pa_context_connect() failed: Connection refused</td></tr>
+<tr class='jack_lsp'><td>jack_lsp</td><td>error</td><td>Cannot connect to server socket err = No such file or directory Cannot connect to server request channel jack server is not running or cannot be started JackShmReadWritePtr::~JackShmReadWritePtr - Ini</td></tr>
+<tr class='vainfo, --display, drm, --device, /dev/dri/renderD129'><td>vainfo, --display, drm, --device, /dev/dri/renderD129</td><td>error</td><td>libva info: VA-API version 1.22.0 libva info: Trying to open /usr/lib/x86_64-linux-gnu/dri/nvidia_drv_video.so libva info: va_openDriver() returns -1 vaInitialize failed with error code -1 (unknown li</td></tr>
+<tr class='dmesg, --level=err,warn'><td>dmesg, --level=err,warn</td><td>denied</td><td>dmesg: read kernel buffer failed: Operation not permitted</td></tr>
+</table></html>

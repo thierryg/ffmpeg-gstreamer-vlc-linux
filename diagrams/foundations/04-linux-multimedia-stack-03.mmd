@@ -1,0 +1,10 @@
+---
+title: Two kinds of cameras
+---
+flowchart LR
+  subgraph U[USB Video Class camera]
+    U1[Sensor + ISP + encoder in the camera]:::hw --> U2[uvcvideo]:::kernel --> U3["/dev/video0: YUYV, MJPEG"]:::good
+  end
+  subgraph M[MIPI CSI-2 camera]
+    M1[Raw sensor]:::hw --> M2[CSI-2 receiver]:::kernel --> M3[ISP]:::kernel --> M4[several /dev/video nodes]:::kernel --> M5[libcamera: exposure, white balance]:::user --> M6[Finished image]:::good
+  end

@@ -1,0 +1,14 @@
+---
+title: From the source to the player
+---
+flowchart LR
+  S[Source]:::hw --> E["Encoders: one for each rendition"]:::user
+  E --> P["Packager: CMAF segments"]:::good
+  P --> M["Manifests: .m3u8, .mpd"]:::good
+  P --> K["Encryption, keys"]:::sec
+  K --> O[Origin server]:::kernel
+  M --> O
+  O --> C["CDN caches"]:::net
+  C --> J["Player: chooses the bit rate"]:::user
+  J --> D["Decoder and screen"]:::hw
+  L["License server"]:::sec --> J

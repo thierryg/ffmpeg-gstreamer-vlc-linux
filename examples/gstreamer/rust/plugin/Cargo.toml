@@ -1,0 +1,20 @@
+[package]
+name = "gst-plugin-timebar"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+description = "Draws a progress bar whose length follows the running time"
+repository = "https://example.org/timebar"
+
+[lib]
+name = "gsttimebar"
+crate-type = ["cdylib"]
+
+[dependencies]
+gst = { workspace = true }
+gst-base = { workspace = true }
+gst-video = { workspace = true }
+
+[build-dependencies]
+gst-plugin-version-helper = "0.8"

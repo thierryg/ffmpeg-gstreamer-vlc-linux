@@ -1,0 +1,113 @@
+<svg width="417pt" height="243pt"
+ viewBox="0.00 0.00 417.20 243.38" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 239.78)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="251.41,-210.05 223.96,-236.31 169.04,-236.31 141.59,-210.05 169.04,-183.8 223.96,-183.8 251.41,-210.05"/>
+<text text-anchor="middle" x="196.5" y="-217.85" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Is the codec</text>
+<text text-anchor="middle" x="196.5" y="-207.85" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">accepted by the</text>
+<text text-anchor="middle" x="196.5" y="-197.85" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">target?</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="199.24,-138.96 167.87,-156.89 105.13,-156.89 73.76,-138.96 105.13,-121.04 167.87,-121.04 199.24,-138.96"/>
+<text text-anchor="middle" x="136.5" y="-141.76" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Only the container</text>
+<text text-anchor="middle" x="136.5" y="-131.76" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">is wrong?</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M174.5,-183.72C168.32,-176.6 161.64,-168.92 155.64,-162"/>
+<polygon fill="#44576a" stroke="#44576a" points="157.18,-160.31 151.2,-156.89 153.75,-163.29 157.18,-160.31"/>
+<text text-anchor="middle" x="175.5" y="-168.53" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> Yes </text>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="301.68,-138.96 279.59,-156.89 235.41,-156.89 213.32,-138.96 235.41,-121.04 279.59,-121.04 301.68,-138.96"/>
+<text text-anchor="middle" x="257.5" y="-141.76" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Is the source</text>
+<text text-anchor="middle" x="257.5" y="-131.76" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">lossless?</text>
+</g>
+<!-- A&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>A&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M218.87,-183.72C225.15,-176.6 231.94,-168.92 238.04,-162"/>
+<polygon fill="#44576a" stroke="#44576a" points="239.96,-163.27 242.55,-156.89 236.55,-160.26 239.96,-163.27"/>
+<text text-anchor="middle" x="241.5" y="-168.53" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> No </text>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="85,-85 0,-85 0,-57 85,-57 85,-85"/>
+<text text-anchor="middle" x="42.5" y="-73.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Remux: copy,</text>
+<text text-anchor="middle" x="42.5" y="-63.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">seconds, no loss</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M112.29,-120.98C98.27,-111.14 80.68,-98.79 66.66,-88.95"/>
+<polygon fill="#44576a" stroke="#44576a" points="67.91,-87.05 61.29,-85.18 65.3,-90.78 67.91,-87.05"/>
+<text text-anchor="middle" x="107.5" y="-101.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> Yes </text>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="184,-85 99,-85 99,-57 184,-57 184,-85"/>
+<text text-anchor="middle" x="141.5" y="-73.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Bitstream filter or</text>
+<text text-anchor="middle" x="141.5" y="-63.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">parser</text>
+</g>
+<!-- B&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M137.79,-120.98C138.46,-112.09 139.29,-101.17 139.99,-91.89"/>
+<polygon fill="#44576a" stroke="#44576a" points="142.28,-91.84 140.5,-85.18 137.74,-91.49 142.28,-91.84"/>
+<text text-anchor="middle" x="172.5" y="-105.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> Packaging of the </text>
+<text text-anchor="middle" x="172.5" y="-96.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> stream </text>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="297,-85 202,-85 202,-57 297,-57 297,-85"/>
+<text text-anchor="middle" x="249.5" y="-73.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Encode one time to</text>
+<text text-anchor="middle" x="249.5" y="-63.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">the target</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M255.44,-120.98C254.36,-112.09 253.04,-101.17 251.91,-91.89"/>
+<polygon fill="#44576a" stroke="#44576a" points="254.14,-91.36 251.1,-85.18 249.62,-91.91 254.14,-91.36"/>
+<text text-anchor="middle" x="262.5" y="-101.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> Yes </text>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="410,-85 311,-85 311,-57 410,-57 410,-85"/>
+<text text-anchor="middle" x="360.5" y="-73.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Transcode: accept a</text>
+<text text-anchor="middle" x="360.5" y="-63.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">second loss</text>
+</g>
+<!-- E&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>E&#45;&gt;G</title>
+<path fill="none" stroke="#44576a" d="M281.65,-122.5C297.43,-112.39 318.04,-99.19 334.23,-88.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="335.73,-90.57 339.98,-85.14 333.28,-86.73 335.73,-90.57"/>
+<text text-anchor="middle" x="331.5" y="-101.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> No </text>
+</g>
+<!-- H -->
+<g id="node8" class="node">
+<title>H</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="409,-38 312,-38 312,0 409,0 409,-38"/>
+<text text-anchor="middle" x="360.5" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Use a higher bitrate</text>
+<text text-anchor="middle" x="360.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">than the source</text>
+<text text-anchor="middle" x="360.5" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">codec needs</text>
+</g>
+<!-- G&#45;&gt;H -->
+<g id="edge7" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#44576a" d="M360.5,-56.86C360.5,-53.23 360.5,-49.16 360.5,-45.09"/>
+<polygon fill="#44576a" stroke="#44576a" points="362.78,-44.81 360.5,-38.31 358.23,-44.81 362.78,-44.81"/>
+</g>
+</g>
+</svg>

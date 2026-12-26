@@ -1,0 +1,74 @@
+<svg width="540pt" height="73pt"
+ viewBox="0.00 0.00 540.20 73.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 69.6)">
+<title>G</title>
+<!-- R -->
+<g id="node1" class="node">
+<title>R</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="76,-46 0,-46 0,-24 76,-24 76,-46"/>
+<text text-anchor="middle" x="38" y="-32.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Reader thread</text>
+</g>
+<!-- V -->
+<g id="node2" class="node">
+<title>V</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="313,-66 236,-66 236,-44 313,-44 313,-66"/>
+<text text-anchor="middle" x="274.5" y="-52.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Video decoder</text>
+</g>
+<!-- R&#45;&gt;V -->
+<g id="edge1" class="edge">
+<title>R&#45;&gt;V</title>
+<path fill="none" stroke="#44576a" d="M76.16,-38.17C117.68,-41.71 184.86,-47.44 229.11,-51.21"/>
+<polygon fill="#44576a" stroke="#44576a" points="229.07,-53.49 235.74,-51.78 229.46,-48.96 229.07,-53.49"/>
+<text text-anchor="middle" x="113" y="-54.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> video packets, </text>
+<text text-anchor="middle" x="113" y="-45.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> max 2 s </text>
+</g>
+<!-- A -->
+<g id="node3" class="node">
+<title>A</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="227,-26 150,-26 150,-4 227,-4 227,-26"/>
+<text text-anchor="middle" x="188.5" y="-12.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Audio decoder</text>
+</g>
+<!-- R&#45;&gt;A -->
+<g id="edge2" class="edge">
+<title>R&#45;&gt;A</title>
+<path fill="none" stroke="#44576a" d="M68.89,-23.99C74.19,-22.4 79.71,-20.97 85,-20 103.88,-16.53 125.03,-15.09 143.19,-14.59"/>
+<polygon fill="#44576a" stroke="#44576a" points="143.29,-16.87 149.74,-14.45 143.19,-12.32 143.29,-16.87"/>
+<text text-anchor="middle" x="113" y="-31.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> audio packets, </text>
+<text text-anchor="middle" x="113" y="-22.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> max 2 s </text>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="533,-46 456,-46 456,-24 533,-24 533,-46"/>
+<text text-anchor="middle" x="494.5" y="-32.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Display at PTS</text>
+</g>
+<!-- V&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>V&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M313.47,-51.52C351.3,-48.05 409.33,-42.72 449.23,-39.06"/>
+<polygon fill="#44576a" stroke="#44576a" points="449.7,-41.3 455.96,-38.44 449.28,-36.77 449.7,-41.3"/>
+<text text-anchor="middle" x="356" y="-52.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> 3 frames </text>
+</g>
+<!-- S -->
+<g id="node5" class="node">
+<title>S</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="390,-28 322,-28 322,0 390,0 390,-28"/>
+<text text-anchor="middle" x="356" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Sound card:</text>
+<text text-anchor="middle" x="356" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">master clock</text>
+</g>
+<!-- A&#45;&gt;S -->
+<g id="edge4" class="edge">
+<title>A&#45;&gt;S</title>
+<path fill="none" stroke="#44576a" d="M227.05,-14.77C253.34,-14.61 288.41,-14.4 315.18,-14.24"/>
+<polygon fill="#44576a" stroke="#44576a" points="315.31,-16.51 321.8,-14.2 315.29,-11.97 315.31,-16.51"/>
+<text text-anchor="middle" x="274.5" y="-17.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> 100 ms </text>
+</g>
+<!-- S&#45;&gt;D -->
+<g id="edge5" class="edge">
+<title>S&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" stroke-dasharray="5,2" d="M390.04,-19.08C407.91,-21.83 430.2,-25.26 449.52,-28.23"/>
+<polygon fill="#44576a" stroke="#44576a" points="449.17,-30.48 455.94,-29.22 449.86,-25.98 449.17,-30.48"/>
+<text text-anchor="middle" x="423" y="-29.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> current time </text>
+</g>
+</g>
+</svg>

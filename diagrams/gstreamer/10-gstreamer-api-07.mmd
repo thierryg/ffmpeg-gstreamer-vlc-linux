@@ -1,0 +1,9 @@
+---
+title: appsrc and appsink
+---
+flowchart LR
+  A[Your thread: produces frames]:::user -->|gst_app_src_push_buffer| S["appsrc: queue, max-buffers"]:::kernel
+  S --> E[encoder]:::hw --> D[...]:::hw --> K["appsink: queue, max-buffers, drop"]:::kernel
+  K -->|gst_app_sink_try_pull_sample| B[Your thread: uses frames]:::user
+  S -.->|need-data, enough-data| A
+  K -.->|new-sample| B

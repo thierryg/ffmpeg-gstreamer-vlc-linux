@@ -1,0 +1,112 @@
+<svg width="453pt" height="277pt"
+ viewBox="0.00 0.00 453.20 277.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 273.6)">
+<title>G</title>
+<g id="clust1" class="cluster">
+<title>cluster_1</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M20,-57C20,-57 202,-57 202,-57 208,-57 214,-63 214,-69 214,-69 214,-250 214,-250 214,-256 208,-262 202,-262 202,-262 20,-262 20,-262 14,-262 8,-256 8,-250 8,-250 8,-69 8,-69 8,-63 14,-57 20,-57"/>
+<text text-anchor="middle" x="86" y="-250.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">Stateful: firmware inside the codec</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_2</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M234,-8C234,-8 426,-8 426,-8 432,-8 438,-14 438,-20 438,-20 438,-250 438,-250 438,-256 432,-262 426,-262 426,-262 234,-262 234,-262 228,-262 222,-256 222,-250 222,-250 222,-20 222,-20 222,-14 228,-8 234,-8"/>
+<text text-anchor="middle" x="315" y="-250.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">Stateless: the CPU does the bookkeeping</text>
+</g>
+<!-- A1 -->
+<g id="node1" class="node">
+<title>A1</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="138.5,-235 83.5,-235 83.5,-213 138.5,-213 138.5,-235"/>
+<text text-anchor="middle" x="111" y="-221.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Bitstream</text>
+</g>
+<!-- B1 -->
+<g id="node2" class="node">
+<title>B1</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="152.5,-186 69.5,-186 69.5,-164 152.5,-164 152.5,-186"/>
+<text text-anchor="middle" x="111" y="-172.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Queue OUTPUT</text>
+</g>
+<!-- A1&#45;&gt;B1 -->
+<g id="edge1" class="edge">
+<title>A1&#45;&gt;B1</title>
+<path fill="none" stroke="#44576a" d="M111,-212.57C111,-206.77 111,-199.41 111,-192.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="113.28,-192.58 111,-186.08 108.73,-192.58 113.28,-192.58"/>
+</g>
+<!-- F1 -->
+<g id="node3" class="node">
+<title>F1</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="205,-137 17,-137 17,-115 205,-115 205,-137"/>
+<text text-anchor="middle" x="111" y="-123.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Firmware: parsing, references, rate control</text>
+</g>
+<!-- B1&#45;&gt;F1 -->
+<g id="edge2" class="edge">
+<title>B1&#45;&gt;F1</title>
+<path fill="none" stroke="#44576a" d="M111,-163.57C111,-157.77 111,-150.41 111,-143.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="113.28,-143.58 111,-137.08 108.73,-143.58 113.28,-143.58"/>
+</g>
+<!-- C1 -->
+<g id="node4" class="node">
+<title>C1</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="172,-88 50,-88 50,-66 172,-66 172,-88"/>
+<text text-anchor="middle" x="111" y="-74.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Queue CAPTURE: frames</text>
+</g>
+<!-- F1&#45;&gt;C1 -->
+<g id="edge3" class="edge">
+<title>F1&#45;&gt;C1</title>
+<path fill="none" stroke="#44576a" d="M111,-114.57C111,-108.77 111,-101.41 111,-94.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="113.28,-94.58 111,-88.08 108.73,-94.58 113.28,-94.58"/>
+</g>
+<!-- A2 -->
+<g id="node5" class="node">
+<title>A2</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="357.5,-235 302.5,-235 302.5,-213 357.5,-213 357.5,-235"/>
+<text text-anchor="middle" x="330" y="-221.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Bitstream</text>
+</g>
+<!-- P2 -->
+<g id="node6" class="node">
+<title>P2</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="429,-186 231,-186 231,-164 429,-164 429,-186"/>
+<text text-anchor="middle" x="330" y="-172.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Parser in user space: libavcodec, GStreamer</text>
+</g>
+<!-- A2&#45;&gt;P2 -->
+<g id="edge4" class="edge">
+<title>A2&#45;&gt;P2</title>
+<path fill="none" stroke="#44576a" d="M330,-212.57C330,-206.77 330,-199.41 330,-192.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="332.28,-192.58 330,-186.08 327.73,-192.58 332.28,-192.58"/>
+</g>
+<!-- R2 -->
+<g id="node7" class="node">
+<title>R2</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="400,-137 260,-137 260,-115 400,-115 400,-137"/>
+<text text-anchor="middle" x="330" y="-123.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Media request: slice + controls</text>
+</g>
+<!-- P2&#45;&gt;R2 -->
+<g id="edge5" class="edge">
+<title>P2&#45;&gt;R2</title>
+<path fill="none" stroke="#44576a" d="M330,-163.57C330,-157.77 330,-150.41 330,-143.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="332.28,-143.58 330,-137.08 327.73,-143.58 332.28,-143.58"/>
+</g>
+<!-- H2 -->
+<g id="node8" class="node">
+<title>H2</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="367,-88 293,-88 293,-66 367,-66 367,-88"/>
+<text text-anchor="middle" x="330" y="-74.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Codec engine</text>
+</g>
+<!-- R2&#45;&gt;H2 -->
+<g id="edge6" class="edge">
+<title>R2&#45;&gt;H2</title>
+<path fill="none" stroke="#44576a" d="M330,-114.57C330,-108.77 330,-101.41 330,-94.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="332.28,-94.58 330,-88.08 327.73,-94.58 332.28,-94.58"/>
+</g>
+<!-- C2 -->
+<g id="node9" class="node">
+<title>C2</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="391,-39 269,-39 269,-17 391,-17 391,-39"/>
+<text text-anchor="middle" x="330" y="-25.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Queue CAPTURE: frames</text>
+</g>
+<!-- H2&#45;&gt;C2 -->
+<g id="edge7" class="edge">
+<title>H2&#45;&gt;C2</title>
+<path fill="none" stroke="#44576a" d="M330,-65.57C330,-59.77 330,-52.41 330,-45.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="332.28,-45.58 330,-39.08 327.73,-45.58 332.28,-45.58"/>
+</g>
+</g>
+</svg>

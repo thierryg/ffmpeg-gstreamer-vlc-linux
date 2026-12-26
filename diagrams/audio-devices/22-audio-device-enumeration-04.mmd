@@ -1,0 +1,13 @@
+---
+title: Why a microphone is not in the list
+---
+flowchart TB
+  S{"arecord -l shows it?"}:::user
+  S -->|no| K["Kernel level: lsusb, dmesg, Chapter 21"]:::bad
+  S -->|yes| D{Device in wpctl status?}:::user
+  D -->|no| R[Reserved by another server, or no permission: WirePlumber log]:::bad
+  D -->|yes| P{Profile with an input?}:::user
+  P -->|no| C[wpctl set-profile]:::good
+  P -->|yes| T{Route available?}:::user
+  T -->|no| J[Jack detected as unplugged: alsa controls, UCM]:::bad
+  T -->|yes| M[Muted, or volume at 0: wpctl get-volume]:::good

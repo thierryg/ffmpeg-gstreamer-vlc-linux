@@ -1,0 +1,47 @@
+---
+title: Linux multimedia stack, from application to hardware
+---
+flowchart TB
+  APP[Application, FFmpeg, GStreamer, VLC]:::user
+  subgraph US[User-space services and libraries]
+    PW[PipeWire and WirePlumber]:::user
+    AL[alsa-lib]:::user
+    LC[libcamera]:::user
+    LV[libva, NVENC, libvpl]:::user
+    ME[Mesa: OpenGL, Vulkan]:::user
+    WL[Wayland compositor or X server]:::user
+  end
+  subgraph KS[Kernel subsystems]
+    KA[ALSA: PCM, control]:::kernel
+    KV[V4L2: capture, M2M codecs]:::kernel
+    KM[Media Controller]:::kernel
+    KD[DRM: render nodes, KMS]:::kernel
+    DB[DMA-BUF: shared buffers]:::good
+  end
+  subgraph HW[Hardware]
+    HA[Audio codec, USB audio]:::hw
+    HC[Camera, ISP, capture card]:::hw
+    HG[GPU: 3D, codec engines]:::hw
+    HD[Display engine]:::hw
+  end
+  APP --> PW
+  APP --> AL
+  APP --> LC
+  APP --> LV
+  APP --> ME
+  APP --> WL
+  PW --> KA
+  PW --> KV
+  AL --> KA
+  LC --> KM
+  LC --> KV
+  LV --> KD
+  ME --> KD
+  WL --> KD
+  KA --> HA
+  KV --> HC
+  KM --> HC
+  KD --> HG
+  KD --> HD
+  KV --- DB
+  DB --- KD

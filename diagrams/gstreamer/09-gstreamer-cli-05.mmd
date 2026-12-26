@@ -1,0 +1,12 @@
+---
+title: Autoplugging in decodebin3
+---
+flowchart TB
+  A[Bytes from a source]:::hw --> B["typefind: video/x-matroska"]:::user
+  B --> C["Factories: class Demuxer, caps accepted, highest rank"]:::user
+  C --> D["matroskademux: pad video/x-h264"]:::user
+  D --> E["Parser: h264parse"]:::user
+  E --> F{"Decoders for this profile, by rank"}:::net
+  F -->|"257"| G["vah264dec, nvh264dec"]:::good
+  F -->|"256"| H[avdec_h264]:::kernel
+  G -->|refuses the caps or does not open| H

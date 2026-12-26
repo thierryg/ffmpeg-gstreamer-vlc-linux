@@ -1,0 +1,91 @@
+<svg width="627pt" height="71pt"
+ viewBox="0.00 0.00 627.20 71.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 67.6)">
+<title>G</title>
+<!-- P -->
+<g id="node1" class="node">
+<title>P</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="71,-28 0,-28 0,0 71,0 71,-28"/>
+<text text-anchor="middle" x="35.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Buffer pool</text>
+<text text-anchor="middle" x="35.5" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">of GStreamer</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="153,-64 90,-64 90,-26 153,-26 153,-64"/>
+<text text-anchor="middle" x="121.5" y="-52.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstBuffer,</text>
+<text text-anchor="middle" x="121.5" y="-42.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">mapped for</text>
+<text text-anchor="middle" x="121.5" y="-32.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">reading</text>
+</g>
+<!-- P&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>P&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M71.15,-26.79C75.34,-28.33 79.63,-29.92 83.85,-31.47"/>
+<polygon fill="#44576a" stroke="#44576a" points="83.07,-33.61 89.96,-33.73 84.65,-29.34 83.07,-33.61"/>
+</g>
+<!-- H -->
+<g id="node3" class="node">
+<title>H</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="252,-59 172,-59 172,-31 252,-31 252,-59"/>
+<text text-anchor="middle" x="212" y="-47.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">struct held:</text>
+<text text-anchor="middle" x="212" y="-37.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstVideoFrame</text>
+</g>
+<!-- B&#45;&gt;H -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;H</title>
+<path fill="none" stroke="#44576a" d="M153.45,-45C157.28,-45 161.26,-45 165.26,-45"/>
+<polygon fill="#44576a" stroke="#44576a" points="165.47,-47.28 171.97,-45 165.47,-42.73 165.47,-47.28"/>
+</g>
+<!-- R -->
+<g id="node4" class="node">
+<title>R</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="376,-64 310,-64 310,-26 376,-26 376,-64"/>
+<text text-anchor="middle" x="343" y="-52.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">AVBufferRef</text>
+<text text-anchor="middle" x="343" y="-42.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">with a free</text>
+<text text-anchor="middle" x="343" y="-32.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">callback</text>
+</g>
+<!-- H&#45;&gt;R -->
+<g id="edge3" class="edge">
+<title>H&#45;&gt;R</title>
+<path fill="none" stroke="#44576a" d="M252.05,-45C268.15,-45 286.75,-45 302.86,-45"/>
+<polygon fill="#44576a" stroke="#44576a" points="303.09,-47.28 309.59,-45 303.09,-42.73 303.09,-47.28"/>
+</g>
+<!-- F -->
+<g id="node5" class="node">
+<title>F</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="474,-64 395,-64 395,-26 474,-26 474,-64"/>
+<text text-anchor="middle" x="434.5" y="-52.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">AVFrame given</text>
+<text text-anchor="middle" x="434.5" y="-42.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">to the</text>
+<text text-anchor="middle" x="434.5" y="-32.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">encoder</text>
+</g>
+<!-- R&#45;&gt;F -->
+<g id="edge4" class="edge">
+<title>R&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M376.06,-45C380.07,-45 384.24,-45 388.41,-45"/>
+<polygon fill="#44576a" stroke="#44576a" points="388.44,-47.28 394.94,-45 388.44,-42.73 388.44,-47.28"/>
+</g>
+<!-- X -->
+<g id="node6" class="node">
+<title>X</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="620,-31 541,-31 541,-3 620,-3 620,-31"/>
+<text text-anchor="middle" x="580.5" y="-19.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">release_held():</text>
+<text text-anchor="middle" x="580.5" y="-9.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">unmap, unref</text>
+</g>
+<!-- F&#45;&gt;X -->
+<g id="edge5" class="edge">
+<title>F&#45;&gt;X</title>
+<path fill="none" stroke="#44576a" d="M474.09,-37.5C492.65,-33.89 515.02,-29.54 534.37,-25.78"/>
+<polygon fill="#44576a" stroke="#44576a" points="534.86,-28 540.8,-24.52 533.99,-23.53 534.86,-28"/>
+<text text-anchor="middle" x="507.5" y="-46.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> last unref by </text>
+<text text-anchor="middle" x="507.5" y="-37.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> x264 </text>
+</g>
+<!-- X&#45;&gt;P -->
+<g id="edge6" class="edge">
+<title>X&#45;&gt;P</title>
+<path fill="none" stroke="#44576a" d="M540.78,-11.6C511.84,-8.03 471.27,-4 435.5,-4 120.5,-4 120.5,-4 120.5,-4 106.49,-4 91.26,-5.39 77.66,-7.13"/>
+<polygon fill="#44576a" stroke="#44576a" points="77.27,-4.89 71.13,-8.01 77.87,-9.4 77.27,-4.89"/>
+<text text-anchor="middle" x="281" y="-15.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> returns to </text>
+<text text-anchor="middle" x="281" y="-6.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> the pool </text>
+</g>
+</g>
+</svg>

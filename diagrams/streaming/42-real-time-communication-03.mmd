@@ -1,0 +1,20 @@
+---
+title: A SIP call
+---
+sequenceDiagram
+  participant A as Alice
+  participant P as SIP proxy
+  participant B as Bob
+  A->>P: REGISTER (contact address)
+  P-->>A: 200 OK
+  A->>P: INVITE with the SDP offer
+  P->>B: INVITE
+  B-->>P: 180 Ringing
+  P-->>A: 180 Ringing
+  B-->>P: 200 OK with the SDP answer
+  P-->>A: 200 OK
+  A->>B: ACK
+  A->>B: RTP audio
+  B->>A: RTP audio
+  B->>A: BYE
+  A-->>B: 200 OK

@@ -1,0 +1,19 @@
+---
+title: Dependencies between the modules
+---
+flowchart LR
+  A[Foundations 1-4]:::good --> B[FFmpeg 5-8]:::user
+  A --> C[GStreamer 9-12]:::user
+  A --> D[VLC 13-15]:::user
+  B --> E[Integration 16-20]:::user
+  C --> E
+  D --> E
+  A --> F[Discovery 21-23]:::hw
+  F --> G[Acceleration 24-28]:::hw
+  B --> G
+  C --> G
+  G --> H[Observability 29-32]:::sec
+  E --> H
+  H --> I[Operations 33-38]:::sec
+  E --> J[Streaming 39-42]:::net
+  H --> J

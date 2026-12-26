@@ -1,0 +1,9 @@
+== summary: average and maximum delay between wake-up and execution
+  Task                  |   Runtime ms  |  Count   | Avg delay ms    | Max delay ms    | Max delay start           | Max delay end          |
+  aplay:398             |     16.416 ms |      843 | avg:   0.049 ms | max:   8.485 ms | max start:    27.137926 s | max end:    27.146411 s
+== worst wake-ups, in milliseconds (column: scheduling delay)
+      27.146429 [0002]  aplay[398]                          8.550      8.484      0.018 
+      27.194459 [0002]  aplay[398]                          8.176      8.044      0.025 
+      27.234507 [0002]  aplay[398]                          8.011      7.910      0.062 
+      29.126448 [0002]  aplay[398]                         19.971      4.000      0.029 
+      28.146442 [0002]  aplay[398]                         23.975      3.989      0.029 

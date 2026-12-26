@@ -1,0 +1,149 @@
+<svg width="555pt" height="447pt"
+ viewBox="0.00 0.00 555.20 447.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 443.6)">
+<title>G</title>
+<!-- Q -->
+<g id="node1" class="node">
+<title>Q</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="133,-440 35,-440 35,-412 133,-412 133,-440"/>
+<text text-anchor="middle" x="84" y="-428.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Something does not</text>
+<text text-anchor="middle" x="84" y="-418.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">work</text>
+</g>
+<!-- A -->
+<g id="node2" class="node">
+<title>A</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="84,-393 0,-371 84,-349 168,-371 84,-393"/>
+<text text-anchor="middle" x="84" y="-373.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Does the kernel see</text>
+<text text-anchor="middle" x="84" y="-363.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">the hardware?</text>
+</g>
+<!-- Q&#45;&gt;A -->
+<g id="edge1" class="edge">
+<title>Q&#45;&gt;A</title>
+<path fill="none" stroke="#44576a" d="M84,-411.9C84,-408.2 84,-404.02 84,-399.8"/>
+<polygon fill="#44576a" stroke="#44576a" points="86.28,-399.7 84,-393.2 81.73,-399.7 86.28,-399.7"/>
+</g>
+<!-- A1 -->
+<g id="node3" class="node">
+<title>A1</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="99.5,-314 30.5,-314 30.5,-286 99.5,-286 99.5,-314"/>
+<text text-anchor="middle" x="65" y="-302.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">lsusb &#45;t, lspci</text>
+<text text-anchor="middle" x="65" y="-292.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">&#45;nnk, dmesg</text>
+</g>
+<!-- A&#45;&gt;A1 -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;A1</title>
+<path fill="none" stroke="#44576a" d="M78.61,-350.41C76.03,-341.05 72.95,-329.87 70.38,-320.52"/>
+<polygon fill="#44576a" stroke="#44576a" points="72.52,-319.75 68.6,-314.08 68.14,-320.96 72.52,-319.75"/>
+<text text-anchor="middle" x="88.5" y="-333.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> check </text>
+</g>
+<!-- B -->
+<g id="node4" class="node">
+<title>B</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="191,-322 114,-300 191,-278 268,-300 191,-322"/>
+<text text-anchor="middle" x="191" y="-302.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Does a driver own</text>
+<text text-anchor="middle" x="191" y="-292.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">it?</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge3" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M107.22,-355.03C123.45,-344.56 145.24,-330.51 162.52,-319.37"/>
+<polygon fill="#44576a" stroke="#44576a" points="163.97,-321.14 168.2,-315.71 161.5,-317.32 163.97,-321.14"/>
+</g>
+<!-- B1 -->
+<g id="node5" class="node">
+<title>B1</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="187.5,-243 110.5,-243 110.5,-215 187.5,-215 187.5,-243"/>
+<text text-anchor="middle" x="149" y="-231.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">lspci &#45;k, lsmod,</text>
+<text text-anchor="middle" x="149" y="-221.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">journalctl &#45;k</text>
+</g>
+<!-- B&#45;&gt;B1 -->
+<g id="edge4" class="edge">
+<title>B&#45;&gt;B1</title>
+<path fill="none" stroke="#44576a" d="M179.96,-280.87C173.95,-270.99 166.52,-258.78 160.44,-248.8"/>
+<polygon fill="#44576a" stroke="#44576a" points="162.37,-247.58 157.04,-243.21 158.48,-249.95 162.37,-247.58"/>
+<text text-anchor="middle" x="185.5" y="-262.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> check </text>
+</g>
+<!-- C -->
+<g id="node6" class="node">
+<title>C</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="282,-251 202,-229 282,-207 362,-229 282,-251"/>
+<text text-anchor="middle" x="282" y="-231.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Can this user open</text>
+<text text-anchor="middle" x="282" y="-221.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">the node?</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge5" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M211.2,-283.69C224.42,-273.66 241.82,-260.47 256.06,-249.67"/>
+<polygon fill="#44576a" stroke="#44576a" points="257.74,-251.25 261.55,-245.51 254.99,-247.62 257.74,-251.25"/>
+</g>
+<!-- C1 -->
+<g id="node7" class="node">
+<title>C1</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="272.5,-172 207.5,-172 207.5,-144 272.5,-144 272.5,-172"/>
+<text text-anchor="middle" x="240" y="-160.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">ls &#45;l, getfacl,</text>
+<text text-anchor="middle" x="240" y="-150.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">fuser</text>
+</g>
+<!-- C&#45;&gt;C1 -->
+<g id="edge6" class="edge">
+<title>C&#45;&gt;C1</title>
+<path fill="none" stroke="#44576a" d="M270.96,-209.87C264.95,-199.99 257.52,-187.78 251.44,-177.8"/>
+<polygon fill="#44576a" stroke="#44576a" points="253.37,-176.58 248.04,-172.21 249.48,-178.95 253.37,-176.58"/>
+<text text-anchor="middle" x="276.5" y="-191.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> check </text>
+</g>
+<!-- D -->
+<g id="node8" class="node">
+<title>D</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="372,-180 287,-158 372,-136 457,-158 372,-180"/>
+<text text-anchor="middle" x="372" y="-160.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">What can the device</text>
+<text text-anchor="middle" x="372" y="-150.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">do?</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge7" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M302.42,-212.34C315.33,-202.44 332.14,-189.56 346,-178.93"/>
+<polygon fill="#44576a" stroke="#44576a" points="347.57,-180.59 351.35,-174.83 344.8,-176.98 347.57,-180.59"/>
+</g>
+<!-- D1 -->
+<g id="node9" class="node">
+<title>D1</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="366,-101 292,-101 292,-73 366,-73 366,-101"/>
+<text text-anchor="middle" x="329" y="-89.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">v4l2&#45;ctl, aplay,</text>
+<text text-anchor="middle" x="329" y="-79.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">vainfo</text>
+</g>
+<!-- D&#45;&gt;D1 -->
+<g id="edge8" class="edge">
+<title>D&#45;&gt;D1</title>
+<path fill="none" stroke="#44576a" d="M360.7,-138.87C354.55,-128.99 346.94,-116.78 340.71,-106.8"/>
+<polygon fill="#44576a" stroke="#44576a" points="342.6,-105.53 337.23,-101.21 338.74,-107.93 342.6,-105.53"/>
+<text text-anchor="middle" x="366.5" y="-120.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> check </text>
+</g>
+<!-- E -->
+<g id="node10" class="node">
+<title>E</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="464,-109 380,-87 464,-65 548,-87 464,-109"/>
+<text text-anchor="middle" x="464" y="-89.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Does the framework</text>
+<text text-anchor="middle" x="464" y="-79.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">expose it?</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge9" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M392.88,-141.34C406.17,-131.37 423.5,-118.38 437.72,-107.71"/>
+<polygon fill="#44576a" stroke="#44576a" points="439.37,-109.32 443.21,-103.6 436.64,-105.68 439.37,-109.32"/>
+</g>
+<!-- E1 -->
+<g id="node11" class="node">
+<title>E1</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="509,-38 419,-38 419,0 509,0 509,-38"/>
+<text text-anchor="middle" x="464" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">gst&#45;inspect&#45;1.0,</text>
+<text text-anchor="middle" x="464" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">ffmpeg &#45;encoders,</text>
+<text text-anchor="middle" x="464" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">vlc &#45;&#45;list</text>
+</g>
+<!-- E&#45;&gt;E1 -->
+<g id="edge10" class="edge">
+<title>E&#45;&gt;E1</title>
+<path fill="none" stroke="#44576a" d="M464,-64.75C464,-58.44 464,-51.48 464,-44.95"/>
+<polygon fill="#44576a" stroke="#44576a" points="466.28,-44.6 464,-38.1 461.73,-44.6 466.28,-44.6"/>
+<text text-anchor="middle" x="476.5" y="-49.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> check </text>
+</g>
+</g>
+</svg>

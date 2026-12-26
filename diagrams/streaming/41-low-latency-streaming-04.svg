@@ -1,0 +1,99 @@
+<svg width="403pt" height="171pt"
+ viewBox="0.00 0.00 402.70 171.05" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 167.45)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="247.98,-145.89 217.24,-163.81 155.76,-163.81 125.02,-145.89 155.76,-127.96 217.24,-127.96 247.98,-145.89"/>
+<text text-anchor="middle" x="186.5" y="-148.69" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Is the queue often</text>
+<text text-anchor="middle" x="186.5" y="-138.69" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">full?</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="176.61,-82.96 145.55,-100.89 83.45,-100.89 52.39,-82.96 83.45,-65.04 145.55,-65.04 176.61,-82.96"/>
+<text text-anchor="middle" x="114.5" y="-85.76" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Is it always almost</text>
+<text text-anchor="middle" x="114.5" y="-75.76" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">empty?</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M166.44,-127.92C158.24,-120.98 148.66,-112.87 139.97,-105.52"/>
+<polygon fill="#44576a" stroke="#44576a" points="141.13,-103.52 134.7,-101.05 138.19,-106.99 141.13,-103.52"/>
+<text text-anchor="middle" x="163.5" y="-112.53" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> No </text>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="328.17,-82.96 293.84,-100.89 225.16,-100.89 190.83,-82.96 225.16,-65.04 293.84,-65.04 328.17,-82.96"/>
+<text text-anchor="middle" x="259.5" y="-85.76" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Is the consumer</text>
+<text text-anchor="middle" x="259.5" y="-75.76" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">slower on average?</text>
+</g>
+<!-- A&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>A&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M206.83,-127.92C215.15,-120.98 224.87,-112.87 233.68,-105.52"/>
+<polygon fill="#44576a" stroke="#44576a" points="235.49,-106.97 239.02,-101.05 232.57,-103.47 235.49,-106.97"/>
+<text text-anchor="middle" x="236.5" y="-112.53" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> Yes </text>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="83,-33 0,-33 0,-5 83,-5 83,-33"/>
+<text text-anchor="middle" x="41.5" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Good: reduce its</text>
+<text text-anchor="middle" x="41.5" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">limit</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M94.55,-65.03C84.49,-56.49 72.29,-46.14 62.13,-37.51"/>
+<polygon fill="#44576a" stroke="#44576a" points="63.45,-35.65 57.03,-33.18 60.51,-39.12 63.45,-35.65"/>
+<text text-anchor="middle" x="91.5" y="-49.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> Yes </text>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="180,-38 97,-38 97,0 180,0 180,-38"/>
+<text text-anchor="middle" x="138.5" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">It absorbs jitter:</text>
+<text text-anchor="middle" x="138.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">limit = p99 of the</text>
+<text text-anchor="middle" x="138.5" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">jitter</text>
+</g>
+<!-- B&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M121.06,-65.03C123.52,-58.67 126.38,-51.3 129.05,-44.39"/>
+<polygon fill="#44576a" stroke="#44576a" points="131.22,-45.1 131.45,-38.21 126.98,-43.45 131.22,-45.1"/>
+<text text-anchor="middle" x="136.5" y="-49.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> No </text>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="289,-38 206,-38 206,0 289,0 289,-38"/>
+<text text-anchor="middle" x="247.5" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Make it faster, or</text>
+<text text-anchor="middle" x="247.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">drop before the</text>
+<text text-anchor="middle" x="247.5" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">encoder</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M256.22,-65.03C255.01,-58.8 253.62,-51.6 252.31,-44.81"/>
+<polygon fill="#44576a" stroke="#44576a" points="254.5,-44.16 251.03,-38.21 250.03,-45.03 254.5,-44.16"/>
+<text text-anchor="middle" x="263.5" y="-49.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> Yes </text>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="395.5,-33 303.5,-33 303.5,-5 395.5,-5 395.5,-33"/>
+<text text-anchor="middle" x="349.5" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Bursts: smooth the</text>
+<text text-anchor="middle" x="349.5" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">producer</text>
+</g>
+<!-- E&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>E&#45;&gt;G</title>
+<path fill="none" stroke="#44576a" d="M284.09,-65.03C296.73,-56.33 312.09,-45.75 324.75,-37.04"/>
+<polygon fill="#44576a" stroke="#44576a" points="326.29,-38.74 330.36,-33.18 323.71,-34.99 326.29,-38.74"/>
+<text text-anchor="middle" x="318.5" y="-49.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> No </text>
+</g>
+</g>
+</svg>

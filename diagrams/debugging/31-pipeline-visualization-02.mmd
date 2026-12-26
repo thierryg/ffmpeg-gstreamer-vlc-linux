@@ -1,0 +1,12 @@
+---
+title: What to search in a GStreamer graph
+---
+flowchart TB
+  A{"Is an element absent?"} -->|yes| A1["pad never added: demuxer, decodebin"]:::bad
+  A -->|no| B{"Are all the links labeled with fixed caps?"}
+  B -->|no| B1["negotiation stopped at this link"]:::bad
+  B -->|yes| C{"videoconvert between two hardware elements?"}
+  C -->|yes| C1["hidden copy and CPU load"]:::bad
+  C -->|no| D{"A queue after each tee branch?"}
+  D -->|no| D1["risk of deadlock"]:::bad
+  D -->|yes| E["look at the states and at the properties"]:::good

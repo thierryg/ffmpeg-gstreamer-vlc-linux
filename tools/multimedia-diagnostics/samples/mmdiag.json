@@ -1,0 +1,993 @@
+{
+  "tool": "mmdiag",
+  "version": "1.0",
+  "mode": "comprehensive",
+  "anonymized": true,
+  "levels": {
+    "hardware": [
+      "pci",
+      "usb"
+    ],
+    "kernel": [
+      "system",
+      "gpu"
+    ],
+    "media": [
+      "audio",
+      "video",
+      "acceleration",
+      "network"
+    ],
+    "application": [
+      "ffmpeg",
+      "gstreamer",
+      "vlc",
+      "libraries",
+      "streaming"
+    ]
+  },
+  "findings": [
+    {
+      "severity": "error",
+      "area": "permission",
+      "evidence": "video node /dev/video0 is not accessible for this user",
+      "hypothesis": "user not in the render or video group, or no active seat (ACL)",
+      "commands": [
+        "getfacl /dev/video0",
+        "id"
+      ],
+      "needs_root": false
+    },
+    {
+      "severity": "error",
+      "area": "permission",
+      "evidence": "video node /dev/video1 is not accessible for this user",
+      "hypothesis": "user not in the render or video group, or no active seat (ACL)",
+      "commands": [
+        "getfacl /dev/video1",
+        "id"
+      ],
+      "needs_root": false
+    },
+    {
+      "severity": "error",
+      "area": "permission",
+      "evidence": "video node /dev/video2 is not accessible for this user",
+      "hypothesis": "user not in the render or video group, or no active seat (ACL)",
+      "commands": [
+        "getfacl /dev/video2",
+        "id"
+      ],
+      "needs_root": false
+    },
+    {
+      "severity": "error",
+      "area": "permission",
+      "evidence": "video node /dev/video3 is not accessible for this user",
+      "hypothesis": "user not in the render or video group, or no active seat (ACL)",
+      "commands": [
+        "getfacl /dev/video3",
+        "id"
+      ],
+      "needs_root": false
+    },
+    {
+      "severity": "error",
+      "area": "permission",
+      "evidence": "video node /dev/video4 is not accessible for this user",
+      "hypothesis": "user not in the render or video group, or no active seat (ACL)",
+      "commands": [
+        "getfacl /dev/video4",
+        "id"
+      ],
+      "needs_root": false
+    },
+    {
+      "severity": "warning",
+      "area": "audio",
+      "evidence": "ALSA cards exist but no sound server answers",
+      "hypothesis": "PipeWire is not running in this session, or the report runs in another session",
+      "commands": [
+        "systemctl --user status pipewire wireplumber pipewire-pulse"
+      ],
+      "needs_root": false
+    },
+    {
+      "severity": "warning",
+      "area": "acceleration",
+      "evidence": "VA-API does not initialize on /dev/dri/renderD129",
+      "hypothesis": "media driver missing, wrong LIBVA_DRIVER_NAME, or GPU without VA-API driver",
+      "commands": [
+        "vainfo --display drm --device /dev/dri/renderD129"
+      ],
+      "needs_root": false
+    },
+    {
+      "severity": "info",
+      "area": "bandwidth",
+      "evidence": "camera HD Pro Webcam C920 is connected at 480 Mbit/s",
+      "hypothesis": "raw formats are limited in size and rate; HD needs a compressed format",
+      "commands": [
+        "lsusb -t",
+        "v4l2-ctl --list-formats-ext"
+      ],
+      "needs_root": false
+    },
+    {
+      "severity": "info",
+      "area": "bandwidth",
+      "evidence": "camera Integrated_Webcam_FHD is connected at 480 Mbit/s",
+      "hypothesis": "raw formats are limited in size and rate; HD needs a compressed format",
+      "commands": [
+        "lsusb -t",
+        "v4l2-ctl --list-formats-ext"
+      ],
+      "needs_root": false
+    },
+    {
+      "severity": "info",
+      "area": "acceleration",
+      "evidence": "VA-API av1 encode failed on /dev/dri/renderD128: [av1_vaapi] No usable encoding entrypoint found for profile VAProfileAV1Profile0 (32).",
+      "hypothesis": "codec absent from this GPU, or driver and library versions do not match",
+      "commands": [],
+      "needs_root": false
+    },
+    {
+      "severity": "info",
+      "area": "acceleration",
+      "evidence": "VA-API all encode failed on /dev/dri/renderD129: [AVHWDeviceContext] Failed to initialise VAAPI connection: -1 (unknown libva error).",
+      "hypothesis": "codec absent from this GPU, or driver and library versions do not match",
+      "commands": [],
+      "needs_root": false
+    },
+    {
+      "severity": "info",
+      "area": "acceleration",
+      "evidence": "NVENC av1 encode failed on /dev/nvidia0: [av1_nvenc] No capable devices found",
+      "hypothesis": "codec absent from this GPU, or driver and library versions do not match",
+      "commands": [],
+      "needs_root": false
+    },
+    {
+      "severity": "info",
+      "area": "permission",
+      "evidence": "'dmesg --level=err,warn' was refused",
+      "hypothesis": "this information needs more privileges",
+      "commands": [
+        "sudo dmesg --level=err,warn"
+      ],
+      "needs_root": true
+    }
+  ],
+  "missing_commands": [
+    {
+      "command": "tcpdump",
+      "package": "tcpdump"
+    },
+    {
+      "command": "tshark",
+      "package": "tshark"
+    }
+  ],
+  "codec_matrix": [
+    {
+      "device": "/dev/dri/renderD128",
+      "api": "VA-API",
+      "codec": "av1",
+      "decode": "exposed",
+      "encode": "-"
+    },
+    {
+      "device": "/dev/dri/renderD128",
+      "api": "VA-API",
+      "codec": "h264",
+      "decode": "exposed",
+      "encode": "tested"
+    },
+    {
+      "device": "/dev/dri/renderD128",
+      "api": "VA-API",
+      "codec": "hevc",
+      "decode": "exposed",
+      "encode": "tested"
+    },
+    {
+      "device": "/dev/dri/renderD128",
+      "api": "VA-API",
+      "codec": "jpeg",
+      "decode": "exposed",
+      "encode": "-"
+    },
+    {
+      "device": "/dev/dri/renderD128",
+      "api": "VA-API",
+      "codec": "mpeg2",
+      "decode": "exposed",
+      "encode": "exposed"
+    },
+    {
+      "device": "/dev/dri/renderD128",
+      "api": "VA-API",
+      "codec": "vc1",
+      "decode": "exposed",
+      "encode": "-"
+    },
+    {
+      "device": "/dev/dri/renderD128",
+      "api": "VA-API",
+      "codec": "vp8",
+      "decode": "exposed",
+      "encode": "-"
+    },
+    {
+      "device": "/dev/dri/renderD128",
+      "api": "VA-API",
+      "codec": "vp9",
+      "decode": "exposed",
+      "encode": "tested"
+    },
+    {
+      "device": "/dev/nvidia0",
+      "api": "NVENC",
+      "codec": "h264",
+      "decode": "-",
+      "encode": "tested"
+    },
+    {
+      "device": "/dev/nvidia0",
+      "api": "NVENC",
+      "codec": "hevc",
+      "decode": "-",
+      "encode": "tested"
+    }
+  ],
+  "data": {
+    "system": {
+      "distribution": "Debian GNU/Linux 13 (trixie)",
+      "kernel": "6.8.0-149-generic",
+      "architecture": "x86_64",
+      "hostname": "HOST",
+      "session": "",
+      "cpu": "13th Gen Intel(R) Core(TM) i7-1360P",
+      "cpus": 16,
+      "simd": [
+        "sse2",
+        "ssse3",
+        "sse4_1",
+        "sse4_2",
+        "avx",
+        "avx2",
+        "avx_vnni"
+      ],
+      "ram_mib": 39766,
+      "available_mib": 7786,
+      "groups": [
+        "110",
+        "audio",
+        "USER",
+        "render",
+        "video"
+      ]
+    },
+    "pci": [
+      {
+        "address": "0000:00:02.0",
+        "kind": "display",
+        "class": "0300",
+        "id": "8086:a7a0",
+        "name": "Intel Corporation Raptor Lake-P [Iris Xe Graphics] (rev 04)",
+        "driver": "i915",
+        "iommu_group": "0"
+      },
+      {
+        "address": "0000:00:1f.3",
+        "kind": "multimedia",
+        "class": "0403",
+        "id": "8086:51ca",
+        "name": "Intel Corporation Raptor Lake-P/U/H cAVS (rev 01)",
+        "driver": "snd_hda_intel",
+        "iommu_group": "15"
+      },
+      {
+        "address": "0000:02:00.0",
+        "kind": "display",
+        "class": "0302",
+        "id": "10de:25bb",
+        "name": "NVIDIA Corporation GA107GLM [RTX A500 Laptop GPU] (rev a1)",
+        "driver": "nvidia",
+        "iommu_group": "17"
+      }
+    ],
+    "usb": [
+      {
+        "path": "3-2.1.1.4",
+        "interface": "3-2.1.1.4:1.0",
+        "class": "audio",
+        "driver": "snd-usb-audio",
+        "id": "0b0e:245e",
+        "name": "Jabra Link 370",
+        "speed_mbps": "12",
+        "serial": "SERIAL"
+      },
+      {
+        "path": "3-2.1.1.4",
+        "interface": "3-2.1.1.4:1.1",
+        "class": "audio",
+        "driver": "snd-usb-audio",
+        "id": "0b0e:245e",
+        "name": "Jabra Link 370",
+        "speed_mbps": "12",
+        "serial": "SERIAL"
+      },
+      {
+        "path": "3-2.1.1.4",
+        "interface": "3-2.1.1.4:1.2",
+        "class": "audio",
+        "driver": "snd-usb-audio",
+        "id": "0b0e:245e",
+        "name": "Jabra Link 370",
+        "speed_mbps": "12",
+        "serial": "SERIAL"
+      },
+      {
+        "path": "3-2.1.3",
+        "interface": "3-2.1.3:1.0",
+        "class": "audio",
+        "driver": "snd-usb-audio",
+        "id": "0b0e:0306",
+        "name": "Jabra EVOLVE LINK",
+        "speed_mbps": "12",
+        "serial": "SERIAL"
+      },
+      {
+        "path": "3-2.1.3",
+        "interface": "3-2.1.3:1.1",
+        "class": "audio",
+        "driver": "snd-usb-audio",
+        "id": "0b0e:0306",
+        "name": "Jabra EVOLVE LINK",
+        "speed_mbps": "12",
+        "serial": "SERIAL"
+      },
+      {
+        "path": "3-2.1.3",
+        "interface": "3-2.1.3:1.2",
+        "class": "audio",
+        "driver": "snd-usb-audio",
+        "id": "0b0e:0306",
+        "name": "Jabra EVOLVE LINK",
+        "speed_mbps": "12",
+        "serial": "SERIAL"
+      },
+      {
+        "path": "3-2.4",
+        "interface": "3-2.4:1.0",
+        "class": "video",
+        "driver": "uvcvideo",
+        "id": "046d:082d",
+        "name": "HD Pro Webcam C920",
+        "speed_mbps": "480",
+        "serial": "SERIAL"
+      },
+      {
+        "path": "3-2.4",
+        "interface": "3-2.4:1.1",
+        "class": "video",
+        "driver": "uvcvideo",
+        "id": "046d:082d",
+        "name": "HD Pro Webcam C920",
+        "speed_mbps": "480",
+        "serial": "SERIAL"
+      },
+      {
+        "path": "3-2.4",
+        "interface": "3-2.4:1.2",
+        "class": "audio",
+        "driver": "snd-usb-audio",
+        "id": "046d:082d",
+        "name": "HD Pro Webcam C920",
+        "speed_mbps": "480",
+        "serial": "SERIAL"
+      },
+      {
+        "path": "3-2.4",
+        "interface": "3-2.4:1.3",
+        "class": "audio",
+        "driver": "snd-usb-audio",
+        "id": "046d:082d",
+        "name": "HD Pro Webcam C920",
+        "speed_mbps": "480",
+        "serial": "SERIAL"
+      },
+      {
+        "path": "3-6",
+        "interface": "3-6:1.0",
+        "class": "video",
+        "driver": "uvcvideo",
+        "id": "0c45:6d22",
+        "name": "Integrated_Webcam_FHD",
+        "speed_mbps": "480",
+        "serial": "SERIAL"
+      },
+      {
+        "path": "3-6",
+        "interface": "3-6:1.1",
+        "class": "video",
+        "driver": "uvcvideo",
+        "id": "0c45:6d22",
+        "name": "Integrated_Webcam_FHD",
+        "speed_mbps": "480",
+        "serial": "SERIAL"
+      }
+    ],
+    "gpu": {
+      "gpus": [
+        {
+          "node": "/dev/dri/renderD128",
+          "driver": "i915",
+          "id": "8086:a7a0",
+          "pci": "0000:00:02.0",
+          "accessible": true
+        },
+        {
+          "node": "/dev/dri/renderD129",
+          "driver": "nvidia",
+          "id": "10de:25bb",
+          "pci": "0000:02:00.0",
+          "accessible": true
+        }
+      ],
+      "connectors": [
+        {
+          "connector": "card1-DP-1",
+          "status": "disconnected",
+          "mode": ""
+        },
+        {
+          "connector": "card1-DP-2",
+          "status": "connected",
+          "mode": "1440x900"
+        },
+        {
+          "connector": "card1-HDMI-A-1",
+          "status": "connected",
+          "mode": "1920x1080"
+        },
+        {
+          "connector": "card1-eDP-1",
+          "status": "connected",
+          "mode": "1920x1080"
+        }
+      ],
+      "nvidia": [
+        {
+          "name": "NVIDIA RTX A500 Laptop GPU",
+          "driver": "580.196.07",
+          "memory": "4096 MiB",
+          "uuid": "UUID"
+        }
+      ],
+      "vulkan": [
+        {
+          "name": "Intel(R) Iris(R) Xe Graphics (RPL-P)",
+          "driver": "Intel open-source Mesa driver"
+        },
+        {
+          "name": "llvmpipe (LLVM 19.1.7, 256 bits)",
+          "driver": "llvmpipe"
+        }
+      ],
+      "opencl": []
+    },
+    "audio": {
+      "cards": [
+        {
+          "card": 0,
+          "id": "PCH",
+          "driver": "snd_hda_intel",
+          "playback": [
+            "pcmC0D0p",
+            "pcmC0D3p",
+            "pcmC0D7p",
+            "pcmC0D8p",
+            "pcmC0D9p"
+          ],
+          "capture": [
+            "pcmC0D0c"
+          ]
+        },
+        {
+          "card": 1,
+          "id": "LINK",
+          "driver": "snd-usb-audio",
+          "playback": [
+            "pcmC1D0p"
+          ],
+          "capture": [
+            "pcmC1D0c"
+          ]
+        },
+        {
+          "card": 2,
+          "id": "J370",
+          "driver": "snd-usb-audio",
+          "playback": [
+            "pcmC2D0p"
+          ],
+          "capture": [
+            "pcmC2D0c"
+          ]
+        },
+        {
+          "card": 3,
+          "id": "C920",
+          "driver": "snd-usb-audio",
+          "playback": [],
+          "capture": [
+            "pcmC3D0c"
+          ]
+        }
+      ],
+      "alsa": {
+        "aplay": [],
+        "arecord": []
+      },
+      "running_streams": 0,
+      "server": "",
+      "pipewire_nodes": [],
+      "pulse": {
+        "sources": [],
+        "sinks": []
+      },
+      "jack_ports": []
+    },
+    "video": {
+      "v4l2": [
+        {
+          "node": "/dev/video0",
+          "name": "Virtual Camera",
+          "driver": "",
+          "index": "0",
+          "accessible": false
+        },
+        {
+          "node": "/dev/video1",
+          "name": "Integrated_Webcam_FHD: Integrat",
+          "driver": "uvcvideo",
+          "index": "0",
+          "accessible": false
+        },
+        {
+          "node": "/dev/video2",
+          "name": "Integrated_Webcam_FHD: Integrat",
+          "driver": "uvcvideo",
+          "index": "1",
+          "accessible": false
+        },
+        {
+          "node": "/dev/video3",
+          "name": "HD Pro Webcam C920",
+          "driver": "uvcvideo",
+          "index": "0",
+          "accessible": false
+        },
+        {
+          "node": "/dev/video4",
+          "name": "HD Pro Webcam C920",
+          "driver": "uvcvideo",
+          "index": "1",
+          "accessible": false
+        }
+      ],
+      "media_controllers": [
+        {
+          "node": "/dev/media0",
+          "model": "Integrated_Webcam_FHD: Integrat",
+          "driver": "uvcvideo"
+        },
+        {
+          "node": "/dev/media1",
+          "model": "HD Pro Webcam C920",
+          "driver": "uvcvideo"
+        }
+      ],
+      "libcamera": []
+    },
+    "network": {
+      "interfaces": [
+        {
+          "name": "eth0",
+          "state": "up",
+          "mtu": "1500",
+          "speed_mbps": "10000",
+          "mac": "MAC",
+          "rx_dropped": 0,
+          "rx_errors": 0
+        },
+        {
+          "name": "lo",
+          "state": "unknown",
+          "mtu": "65536",
+          "speed_mbps": "",
+          "mac": "MAC",
+          "rx_dropped": 0,
+          "rx_errors": 0
+        }
+      ],
+      "udp": {
+        "InErrors": 0,
+        "RcvbufErrors": 0
+      },
+      "rmem_max": 0
+    },
+    "ffmpeg": {
+      "version": "7.1.6-0+deb13u1",
+      "hwaccels": [
+        "vdpau",
+        "cuda",
+        "vaapi",
+        "qsv",
+        "drm",
+        "opencl",
+        "vulkan"
+      ],
+      "encoders": 225,
+      "hw_encoders": [
+        "av1_nvenc",
+        "av1_qsv",
+        "av1_vaapi",
+        "h263_v4l2m2m",
+        "h264_nvenc",
+        "h264_qsv",
+        "h264_v4l2m2m",
+        "h264_vaapi",
+        "h264_vulkan",
+        "hevc_nvenc",
+        "hevc_qsv",
+        "hevc_v4l2m2m",
+        "hevc_vaapi",
+        "hevc_vulkan",
+        "mjpeg_qsv",
+        "mjpeg_vaapi",
+        "mpeg2_qsv",
+        "mpeg2_vaapi",
+        "mpeg4_v4l2m2m",
+        "vp8_v4l2m2m",
+        "vp8_vaapi",
+        "vp9_vaapi",
+        "vp9_qsv"
+      ],
+      "decoders": 537,
+      "hw_decoders": [
+        "av1_cuvid",
+        "av1_qsv",
+        "h263_v4l2m2m",
+        "h264_v4l2m2m",
+        "h264_qsv",
+        "h264_cuvid",
+        "hevc_qsv",
+        "hevc_v4l2m2m",
+        "hevc_cuvid",
+        "mjpeg_cuvid",
+        "mjpeg_qsv",
+        "mpeg1_v4l2m2m",
+        "mpeg1_cuvid",
+        "mpeg2_v4l2m2m",
+        "mpeg2_qsv",
+        "mpeg2_cuvid",
+        "mpeg4_v4l2m2m",
+        "mpeg4_cuvid",
+        "vc1_qsv",
+        "vc1_v4l2m2m",
+        "vc1_cuvid",
+        "vp8_v4l2m2m",
+        "vp8_cuvid",
+        "vp8_qsv",
+        "vp9_v4l2m2m",
+        "vp9_cuvid",
+        "vp9_qsv",
+        "vvc_qsv"
+      ],
+      "filters": 555
+    },
+    "gstreamer": {
+      "version": "1.26.2",
+      "plugins": 279,
+      "features": 1432,
+      "hw_elements": [
+        "nvautogpuh264enc",
+        "nvautogpuh265enc",
+        "nvav1dec",
+        "nvh264dec",
+        "nvh264enc",
+        "nvh265dec",
+        "nvh265enc",
+        "nvjpegdec",
+        "nvmpeg2videodec",
+        "nvmpeg4videodec",
+        "nvmpegvideodec",
+        "nvvp8dec",
+        "nvvp9dec",
+        "qsvh264dec",
+        "qsvh264enc",
+        "qsvh265dec",
+        "qsvh265enc",
+        "qsvjpegdec",
+        "qsvjpegenc",
+        "qsvvp9dec",
+        "qsvvp9enc",
+        "vaav1dec",
+        "vah264dec",
+        "vah264enc",
+        "vah264lpenc",
+        "vah265dec",
+        "vah265enc",
+        "vah265lpenc",
+        "vajpegdec",
+        "vajpegenc",
+        "vampeg2dec",
+        "vapostproc",
+        "vavp8alphadecodebin",
+        "vavp8dec",
+        "vavp9alphadecodebin",
+        "vavp9dec",
+        "vavp9lpenc"
+      ],
+      "missing_common": []
+    },
+    "vlc": {
+      "version": "3.0.24",
+      "modules": 504,
+      "hw_modules": [
+        "glconv_vaapi_drm",
+        "glconv_vaapi_wl",
+        "glconv_vaapi_x11",
+        "glconv_vdpau",
+        "vaapi",
+        "vaapi_drm",
+        "vaapi_filters",
+        "vdpau_adjust",
+        "vdpau_avcodec",
+        "vdpau_chroma",
+        "vdpau_deinterlace",
+        "vdpau_display",
+        "vdpau_sharpen"
+      ]
+    },
+    "libraries": {
+      "alsa": "1.2.14",
+      "libpipewire-0.3": "1.4.2",
+      "libpulse": "17.0",
+      "jack": null,
+      "libcamera": "0.4.0",
+      "libdrm": "2.4.124",
+      "libva": "1.22.0",
+      "vpl": "2.14",
+      "vulkan": "1.4.309",
+      "libavcodec": "61.19.101",
+      "gstreamer-1.0": "1.26.2",
+      "libvlc": "3.0.24",
+      "x264": "0.164.3108",
+      "x265": "4.1",
+      "SvtAv1Enc": "2.3.0",
+      "dav1d": "1.5.1",
+      "opus": "1.5.2",
+      "srt": "1.5.4"
+    },
+    "acceleration": {
+      "vaapi": [
+        {
+          "node": "/dev/dri/renderD128",
+          "driver": "Intel iHD driver for Intel(R) Gen Graphics - 25.2.3 ()",
+          "state": "initialized",
+          "decode": [
+            "AV1Profile0",
+            "H264ConstrainedBaseline",
+            "H264High",
+            "H264Main",
+            "HEVCMain",
+            "HEVCMain10",
+            "HEVCMain12",
+            "HEVCMain422_10",
+            "HEVCMain422_12",
+            "HEVCMain444",
+            "HEVCMain444_10",
+            "HEVCMain444_12",
+            "HEVCSccMain",
+            "HEVCSccMain10",
+            "HEVCSccMain444",
+            "HEVCSccMain444_10",
+            "JPEGBaseline",
+            "MPEG2Main",
+            "MPEG2Simple",
+            "VC1Advanced",
+            "VC1Main",
+            "VC1Simple",
+            "VP8Version0_3",
+            "VP9Profile0",
+            "VP9Profile1",
+            "VP9Profile2",
+            "VP9Profile3"
+          ],
+          "encode": [
+            "H264ConstrainedBaseline",
+            "H264High",
+            "H264Main",
+            "HEVCMain",
+            "HEVCMain10",
+            "HEVCMain12",
+            "HEVCMain422_10",
+            "HEVCMain422_12",
+            "HEVCMain444",
+            "HEVCMain444_10",
+            "HEVCSccMain",
+            "HEVCSccMain10",
+            "HEVCSccMain444",
+            "HEVCSccMain444_10",
+            "MPEG2Main",
+            "MPEG2Simple",
+            "VP9Profile0",
+            "VP9Profile1",
+            "VP9Profile2",
+            "VP9Profile3"
+          ]
+        },
+        {
+          "node": "/dev/dri/renderD129",
+          "driver": null,
+          "state": "failed",
+          "decode": [],
+          "encode": []
+        }
+      ],
+      "tests": [
+        {
+          "device": "/dev/dri/renderD128",
+          "api": "VA-API",
+          "codec": "h264",
+          "operation": "encode",
+          "status": "tested",
+          "reason": ""
+        },
+        {
+          "device": "/dev/dri/renderD128",
+          "api": "VA-API",
+          "codec": "hevc",
+          "operation": "encode",
+          "status": "tested",
+          "reason": ""
+        },
+        {
+          "device": "/dev/dri/renderD128",
+          "api": "VA-API",
+          "codec": "av1",
+          "operation": "encode",
+          "status": "failed",
+          "reason": "[av1_vaapi] No usable encoding entrypoint found for profile VAProfileAV1Profile0 (32)."
+        },
+        {
+          "device": "/dev/dri/renderD128",
+          "api": "VA-API",
+          "codec": "vp9",
+          "operation": "encode",
+          "status": "tested",
+          "reason": ""
+        },
+        {
+          "device": "/dev/dri/renderD129",
+          "api": "VA-API",
+          "codec": "all",
+          "operation": "encode",
+          "status": "failed",
+          "reason": "[AVHWDeviceContext] Failed to initialise VAAPI connection: -1 (unknown libva error)."
+        },
+        {
+          "device": "/dev/nvidia0",
+          "api": "NVENC",
+          "codec": "h264",
+          "operation": "encode",
+          "status": "tested",
+          "reason": ""
+        },
+        {
+          "device": "/dev/nvidia0",
+          "api": "NVENC",
+          "codec": "hevc",
+          "operation": "encode",
+          "status": "tested",
+          "reason": ""
+        },
+        {
+          "device": "/dev/nvidia0",
+          "api": "NVENC",
+          "codec": "av1",
+          "operation": "encode",
+          "status": "failed",
+          "reason": "[av1_nvenc] No capable devices found"
+        }
+      ]
+    },
+    "streaming": {
+      "protocols": [
+        "https",
+        "rist",
+        "rtmp",
+        "rtmps",
+        "rtp",
+        "srt",
+        "srtp",
+        "tcp",
+        "udp"
+      ],
+      "tools": {
+        "srt-live-transmit": true,
+        "tcpdump": false,
+        "tshark": false
+      }
+    },
+    "kernel_messages": []
+  },
+  "command_problems": [
+    {
+      "argv": [
+        "pw-dump"
+      ],
+      "status": "error",
+      "error": "can't connect: Host is down"
+    },
+    {
+      "argv": [
+        "pactl",
+        "info"
+      ],
+      "status": "error",
+      "error": "Connection failure: Connection refused\npa_context_connect() failed: Connection refused"
+    },
+    {
+      "argv": [
+        "pactl",
+        "list",
+        "short",
+        "sources"
+      ],
+      "status": "error",
+      "error": "Connection failure: Connection refused\npa_context_connect() failed: Connection refused"
+    },
+    {
+      "argv": [
+        "pactl",
+        "list",
+        "short",
+        "sinks"
+      ],
+      "status": "error",
+      "error": "Connection failure: Connection refused\npa_context_connect() failed: Connection refused"
+    },
+    {
+      "argv": [
+        "jack_lsp"
+      ],
+      "status": "error",
+      "error": "Cannot connect to server socket err = No such file or directory\nCannot connect to server request channel\njack server is not running or cannot be started\nJackShmReadWritePtr::~JackShmReadWritePtr - Ini"
+    },
+    {
+      "argv": [
+        "vainfo",
+        "--display",
+        "drm",
+        "--device",
+        "/dev/dri/renderD129"
+      ],
+      "status": "error",
+      "error": "libva info: VA-API version 1.22.0\nlibva info: Trying to open /usr/lib/x86_64-linux-gnu/dri/nvidia_drv_video.so\nlibva info: va_openDriver() returns -1\nvaInitialize failed with error code -1 (unknown li"
+    },
+    {
+      "argv": [
+        "dmesg",
+        "--level=err,warn"
+      ],
+      "status": "denied",
+      "error": "dmesg: read kernel buffer failed: Operation not permitted"
+    }
+  ]
+}

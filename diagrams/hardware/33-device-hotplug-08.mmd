@@ -1,0 +1,15 @@
+---
+title: States of a supervisor
+---
+stateDiagram-v2
+  [*] --> Searching
+  Searching --> Starting : device found
+  Searching --> Waiting : absent
+  Waiting --> Starting : udev add
+  Starting --> Running : first buffer
+  Starting --> Backoff : error
+  Running --> Waiting : removed
+  Running --> Backoff : error, device present
+  Running --> Backoff : no buffer for 3 s
+  Backoff --> Searching : 0.1 s to 5 s
+  Running --> [*] : stop

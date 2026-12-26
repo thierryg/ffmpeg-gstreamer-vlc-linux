@@ -1,0 +1,26 @@
+---
+title: PipeWire objects used to draw the graph
+---
+classDiagram
+  class Node {
+    id
+    node.name
+    media.class
+    state
+  }
+  class Port {
+    id
+    node.id
+    audio.channel
+    direction
+  }
+  class Link {
+    output-node-id
+    output-port-id
+    input-node-id
+    input-port-id
+    state
+  }
+  Node "1" --> "many" Port
+  Link --> Port : output
+  Link --> Port : input

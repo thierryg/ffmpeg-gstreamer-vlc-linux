@@ -1,0 +1,12 @@
+---
+title: Selection of a codec path at run time
+---
+stateDiagram-v2
+  [*] --> Announced: query the driver
+  Announced --> Probe: profile, depth, size are listed
+  Announced --> Software: not listed
+  Probe --> Hardware: 10 frames decoded, pictures right
+  Probe --> Software: error or time-out
+  Hardware --> Software: error during the stream
+  Software --> [*]
+  Hardware --> [*]

@@ -1,0 +1,17 @@
+#!/usr/bin/env bpftrace
+// alsa-pcm.bt: ALSA streams: open, trigger, interval between periods, underruns and overruns.
+// ALSA has few tracepoints in distribution kernels: kprobes on exported functions of snd_pcm.
+// Load the modules first (snd_pcm must be present). A kprobe depends on the kernel version.
+kprobe:snd_pcm_open_substream { printf("%-8d open by %s\n", elapsed / 1000000, comm); }
+
+kprobe:snd_pcm_period_elapsed_under_stream_lock {
+    if (@p[arg0]) { @period_us = hist((nsecs - @p[arg0]) / 1000); }
+    @p[arg0] = nsecs;
+}
+
+kprobe:__snd_pcm_xrun {
+    @xruns = count();
+    printf("%-8d XRUN, substream %p, current task %s\n", elapsed / 1000000, arg0, comm);
+}
+
+END { clear(@p); }

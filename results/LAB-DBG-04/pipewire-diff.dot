@@ -1,0 +1,8 @@
+digraph { rankdir=LR; bgcolor="white"; node [shape=box, style="rounded,filled", fillcolor="#eef3f8", color="#5d7a96", fontname="Liberation Sans", fontsize=10]; edge [color="#44576a", fontname="Liberation Sans", fontsize=8];
+
+n49 [label="LabSink\nAudio/Sink, running, id 49", fillcolor="#fdf1dc"];
+n50 [label="pw-play\nStream/Output/Audio, running, id 50", fillcolor="#dff3f4", penwidth=2.5, color="#2c8a4f"];
+n51 [label="parec\nStream/Input/Audio, running, id 51", fillcolor="#dff3f4", penwidth=2.5, color="#2c8a4f"];
+n49 -> n51 [label="FL, FR", color="#2c8a4f", penwidth=2];
+n50 -> n49 [label="FL, FR", color="#2c8a4f", penwidth=2];
+}

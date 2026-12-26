@@ -1,0 +1,36 @@
+bpftrace = \bbpftrace\b
+BCC = \bbpfcc|\bBCC\b
+clocks!monotonic = CLOCK_MONOTONIC
+correlation of logs = [Cc]orrelat
+debugfs
+deferred probe = EPROBE_DEFER|devices_deferred
+Dynamic Debug
+firmware!loading failure = Direct firmware load
+ftrace = \bftrace\b|function_graph
+GDB = \bGDB\b|\bgdb\b
+Graphviz
+GST_DEBUG = GST_DEBUG\b
+GST_DEBUG_DUMP_DOT_DIR
+GST_TRACERS
+journald = \bjournald\b|\bjournalctl\b
+KASAN
+logging!FFmpeg = av_log
+logging!LibVLC = libvlc_log
+logging!rotation = logrotate
+lockdep
+mmdiag = \bmmdiag\b
+mmlog = \bmmlog
+mmviz = \bmmviz
+perf = \bperf (stat|record|report|sched|trace|top)
+PIPEWIRE_DEBUG
+printk
+pw-dump
+pw-top
+rsyslog
+scheduling latency = [Ss]cheduling (latency|delay)
+strace = \bstrace\b
+trace-cmd
+tracepoints = tracepoint
+uprobes = uprobe
+videobuf2 = videobuf2|\bvb2
+xrun = \bxruns?\b

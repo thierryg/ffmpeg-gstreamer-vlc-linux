@@ -1,0 +1,12 @@
+---
+title: Five levels between the silicon and a proof
+---
+flowchart TB
+  A[1. Theory: the vendor documents the feature for this chip]:::hw --> B[2. Driver: kernel module, firmware, user-space driver announce it]:::kernel
+  B --> C[3. Library: compiled with the API]:::user
+  C --> D[4. Application: offers an option or an element]:::user
+  D --> E[5. Tested: a stream was processed and the pictures are right]:::good
+  A -.->|no driver for Linux| X[Not usable]:::bad
+  B -.->|package missing| X
+  C -.->|build option missing| X
+  D -.->|profile, level, size refused| X

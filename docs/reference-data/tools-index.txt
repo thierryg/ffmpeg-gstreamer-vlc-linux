@@ -1,0 +1,59 @@
+toolcheck
+SDP
+SDP!offer and answer = [Oo]ffer and answer
+SIP = \bSIP\b
+SIPp
+baresip
+sngrep
+ICE = \bICE\b
+STUN = \bSTUN\b
+TURN = \bTURN\b
+coturn
+aiortc
+Pion
+SFU = \bSFU\b
+MCU = \bMCU\b
+Simulcast = [Ss]imulcast
+SVC = \bSVC\b
+Congestion control = [Cc]ongestion control
+GCC (Google Congestion Control) = Google Congestion Control
+TWCC
+PLI = \bPLI\b
+Packet loss concealment = [Cc]oncealment
+SFrame
+AES67
+Dante
+AVB = \bAVB\b
+Echo cancellation = [Ee]cho cancell|\bAEC\b
+Noise suppression = [Nn]oise suppression
+AGC = \bAGC\b
+webrtcdsp
+RNNoise
+v4l2loopback
+akvcam
+snd-aloop
+snd-dummy
+Null sink = [Nn]ull sink
+pw-loopback
+alsabat
+MIDI = \bMIDI\b
+fluidsynth
+aseqdump
+xdg-desktop-portal
+Wayland
+wf-recorder
+busctl
+libmpv
+miniaudio
+PortAudio
+OpenCV
+SDL = \bSDL\b
+libdatachannel
+Live555
+SoX = \b[Ss]o[Xx]\b
+aubio
+Rubber Band = [Rr]ubber ?[Bb]and
+LADSPA
+LV2
+stress-ng
+usbip

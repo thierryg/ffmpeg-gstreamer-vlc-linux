@@ -1,0 +1,95 @@
+<svg width="257pt" height="261pt"
+ viewBox="0.00 0.00 256.85 261.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 257.6)">
+<title>G</title>
+<!-- __p1 -->
+<g id="node1" class="node">
+<title>__p1</title>
+<ellipse fill="#1b2733" stroke="black" cx="156.65" cy="-249" rx="5" ry="5"/>
+</g>
+<!-- NULL -->
+<g id="node2" class="node">
+<title>NULL</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M176.32,-211C176.32,-211 136.98,-211 136.98,-211 133.32,-211 129.65,-207.33 129.65,-203.67 129.65,-203.67 129.65,-196.33 129.65,-196.33 129.65,-192.67 133.32,-189 136.98,-189 136.98,-189 176.32,-189 176.32,-189 179.98,-189 183.65,-192.67 183.65,-196.33 183.65,-196.33 183.65,-203.67 183.65,-203.67 183.65,-207.33 179.98,-211 176.32,-211"/>
+<text text-anchor="middle" x="156.65" y="-197.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">NULL</text>
+</g>
+<!-- __p1&#45;&gt;NULL -->
+<g id="edge1" class="edge">
+<title>__p1&#45;&gt;NULL</title>
+<path fill="none" stroke="#44576a" d="M156.65,-243.99C156.65,-238.26 156.65,-227.38 156.65,-218"/>
+<polygon fill="#44576a" stroke="#44576a" points="158.93,-217.72 156.65,-211.22 154.38,-217.72 158.93,-217.72"/>
+</g>
+<!-- READY -->
+<g id="node3" class="node">
+<title>READY</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M106.32,-148C106.32,-148 66.98,-148 66.98,-148 63.32,-148 59.65,-144.33 59.65,-140.67 59.65,-140.67 59.65,-133.33 59.65,-133.33 59.65,-129.67 63.32,-126 66.98,-126 66.98,-126 106.32,-126 106.32,-126 109.98,-126 113.65,-129.67 113.65,-133.33 113.65,-133.33 113.65,-140.67 113.65,-140.67 113.65,-144.33 109.98,-148 106.32,-148"/>
+<text text-anchor="middle" x="86.65" y="-134.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">READY</text>
+</g>
+<!-- NULL&#45;&gt;READY -->
+<g id="edge2" class="edge">
+<title>NULL&#45;&gt;READY</title>
+<path fill="none" stroke="#44576a" d="M129.36,-198.09C91.82,-196.21 27.23,-190.45 12.65,-173 -1.21,-156.41 27.53,-147.18 53.13,-142.42"/>
+<polygon fill="#44576a" stroke="#44576a" points="53.53,-144.66 59.55,-141.3 52.75,-140.18 53.53,-144.66"/>
+<text text-anchor="middle" x="64.65" y="-166.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">open the device or the library</text>
+</g>
+<!-- __p2 -->
+<g id="node6" class="node">
+<title>__p2</title>
+<ellipse fill="#1b2733" stroke="black" cx="235.65" cy="-137" rx="4.5" ry="4.5"/>
+<ellipse fill="none" stroke="black" cx="235.65" cy="-137" rx="8.5" ry="8.5"/>
+</g>
+<!-- NULL&#45;&gt;__p2 -->
+<g id="edge8" class="edge">
+<title>NULL&#45;&gt;__p2</title>
+<path fill="none" stroke="#44576a" d="M172.92,-188.83C180.04,-184.21 188.41,-178.54 195.65,-173 206.01,-165.07 217.13,-155.22 225,-148"/>
+<polygon fill="#44576a" stroke="#44576a" points="226.67,-149.55 229.89,-143.47 223.58,-146.22 226.67,-149.55"/>
+</g>
+<!-- READY&#45;&gt;NULL -->
+<g id="edge7" class="edge">
+<title>READY&#45;&gt;NULL</title>
+<path fill="none" stroke="#44576a" d="M100.51,-148.02C106.79,-152.7 114.24,-158.46 120.65,-164 128.01,-170.35 135.79,-177.82 142.23,-184.22"/>
+<polygon fill="#44576a" stroke="#44576a" points="140.67,-185.87 146.86,-188.87 143.89,-182.65 140.67,-185.87"/>
+<text text-anchor="middle" x="159.15" y="-166.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">close the device</text>
+</g>
+<!-- PAUSED -->
+<g id="node4" class="node">
+<title>PAUSED</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M106.32,-85C106.32,-85 66.98,-85 66.98,-85 63.32,-85 59.65,-81.33 59.65,-77.67 59.65,-77.67 59.65,-70.33 59.65,-70.33 59.65,-66.67 63.32,-63 66.98,-63 66.98,-63 106.32,-63 106.32,-63 109.98,-63 113.65,-66.67 113.65,-70.33 113.65,-70.33 113.65,-77.67 113.65,-77.67 113.65,-81.33 109.98,-85 106.32,-85"/>
+<text text-anchor="middle" x="86.65" y="-71.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">PAUSED</text>
+</g>
+<!-- READY&#45;&gt;PAUSED -->
+<g id="edge3" class="edge">
+<title>READY&#45;&gt;PAUSED</title>
+<path fill="none" stroke="#44576a" d="M59.48,-135.4C40.49,-133.39 16.35,-127.28 3.65,-110 -10.92,-90.17 23.79,-81.49 52.7,-77.75"/>
+<polygon fill="#44576a" stroke="#44576a" points="53.33,-79.97 59.51,-76.94 52.79,-75.45 53.33,-79.97"/>
+<text text-anchor="middle" x="65.65" y="-103.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">start the threads, negotiate, preroll</text>
+</g>
+<!-- PAUSED&#45;&gt;READY -->
+<g id="edge6" class="edge">
+<title>PAUSED&#45;&gt;READY</title>
+<path fill="none" stroke="#44576a" d="M113.9,-84.27C126.73,-90.28 137.98,-99.03 131.65,-110 128.73,-115.06 124.42,-119.22 119.59,-122.61"/>
+<polygon fill="#44576a" stroke="#44576a" points="118.07,-120.88 113.76,-126.25 120.47,-124.74 118.07,-120.88"/>
+<text text-anchor="middle" x="191.65" y="-103.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">stop the threads, forget the caps</text>
+</g>
+<!-- PLAYING -->
+<g id="node5" class="node">
+<title>PLAYING</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M106.82,-22C106.82,-22 66.48,-22 66.48,-22 62.82,-22 59.15,-18.33 59.15,-14.67 59.15,-14.67 59.15,-7.33 59.15,-7.33 59.15,-3.67 62.82,0 66.48,0 66.48,0 106.82,0 106.82,0 110.48,0 114.15,-3.67 114.15,-7.33 114.15,-7.33 114.15,-14.67 114.15,-14.67 114.15,-18.33 110.48,-22 106.82,-22"/>
+<text text-anchor="middle" x="86.65" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">PLAYING</text>
+</g>
+<!-- PAUSED&#45;&gt;PLAYING -->
+<g id="edge4" class="edge">
+<title>PAUSED&#45;&gt;PLAYING</title>
+<path fill="none" stroke="#44576a" d="M59.42,-63.35C47.12,-57.33 36.56,-48.68 42.65,-38 45.43,-33.13 49.53,-29.07 54.11,-25.73"/>
+<polygon fill="#44576a" stroke="#44576a" points="55.45,-27.58 59.67,-22.13 52.98,-23.76 55.45,-27.58"/>
+<text text-anchor="middle" x="65.65" y="-40.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">run the clock</text>
+</g>
+<!-- PLAYING&#45;&gt;PAUSED -->
+<g id="edge5" class="edge">
+<title>PLAYING&#45;&gt;PAUSED</title>
+<path fill="none" stroke="#44576a" d="M89.53,-22.03C90.75,-26.82 92.04,-32.66 92.65,-38 93.34,-44.08 92.6,-50.7 91.43,-56.53"/>
+<polygon fill="#44576a" stroke="#44576a" points="89.19,-56.09 89.91,-62.93 93.62,-57.13 89.19,-56.09"/>
+<text text-anchor="middle" x="118.15" y="-40.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">stop the clock</text>
+</g>
+</g>
+</svg>

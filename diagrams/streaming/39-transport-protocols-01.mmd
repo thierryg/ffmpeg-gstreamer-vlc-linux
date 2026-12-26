@@ -1,0 +1,43 @@
+---
+title: Media protocols and the transports below them
+---
+flowchart LR
+  subgraph A[Media protocols]
+    HLS["HLS, DASH, LL-HLS"]:::user
+    RTMP["RTMP, E-RTMP"]:::user
+    RTSP[RTSP]:::user
+    WRTC["WebRTC: WHIP, WHEP"]:::user
+    RTP["RTP, SRTP, RTCP"]:::user
+    SRT[SRT]:::user
+    RIST[RIST]:::user
+    MOQ[Media over QUIC]:::user
+    TS[MPEG-TS]:::user
+  end
+  subgraph S[Session and security]
+    HTTP["HTTP/1.1, HTTP/2"]:::sec
+    H3["HTTP/3, WebTransport"]:::sec
+    TLS[TLS]:::sec
+    DTLS["ICE, DTLS"]:::sec
+  end
+  subgraph T[Transport]
+    TCP[TCP]:::kernel
+    UDP[UDP and multicast]:::kernel
+    QUIC[QUIC]:::net
+  end
+  HLS --> HTTP
+  HLS --> H3
+  RTMP --> TCP
+  RTSP --> TCP
+  RTSP --> RTP
+  WRTC --> DTLS
+  WRTC --> RTP
+  RTP --> UDP
+  SRT --> UDP
+  RIST --> UDP
+  TS --> UDP
+  MOQ --> QUIC
+  HTTP --> TLS
+  TLS --> TCP
+  H3 --> QUIC
+  DTLS --> UDP
+  QUIC --> UDP

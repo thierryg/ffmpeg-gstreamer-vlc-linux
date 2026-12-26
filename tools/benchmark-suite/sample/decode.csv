@@ -1,0 +1,11 @@
+group,name,streams,fps,ms_per_frame,cpu_ms_per_frame,cpu_cores,rss_mib,spread_pct,gpu_video_pct,nv_enc,nv_dec,nv_sm,nv_watt,nv_mem_mib
+decode,"h264 CPU, all threads",1,399.4,2.5,10.98,4.38,212.79,26.5,,,,,,
+decode,"h264 CPU, 1 thread",1,94.57,10.57,10.09,0.95,81.82,17.3,,,,,,
+decode,"h264 VA-API, stays on GPU",1,565.27,1.77,0.79,0.45,137.91,27.9,76.82,,,,,
+decode,"h264 VA-API, copied back",1,145.82,6.86,6.01,0.88,158.93,29.5,36.83,,,,,
+decode,"h264 QSV, stays on GPU",1,599.45,1.67,0.62,0.39,78.3,12.4,75.51,,,,,
+decode,"h264 NVDEC, stays on GPU",1,471.95,2.12,0.76,0.36,244.96,8.0,,0.0,61.2,5.8,18.4,211.5
+decode,"h264 NVDEC, copied back",1,317.87,3.15,1.33,0.42,260.81,10.2,,0.0,45.2,18.5,16.8,195.4
+decode,"hevc CPU, all threads",1,114.62,8.72,13.5,1.55,196.91,40.3,,,,,,
+decode,"hevc VA-API, stays on GPU",1,1124.05,0.89,0.6,0.64,129.52,11.9,76.32,,,,,
+decode,"hevc NVDEC, stays on GPU",1,739.24,1.35,0.64,0.49,235.02,20.7,,0.0,43.3,11.1,18.8,190.7

@@ -1,0 +1,8 @@
+---
+title: Which threads touch the counters
+---
+flowchart LR
+  T1[Streaming thread: capture]:::kernel -->|probe| M[(Counters, one mutex)]:::good
+  T2[Streaming thread: after a queue]:::kernel -->|probe| M
+  T3[Threads of the library: log]:::sec -->|atomic counters| M
+  T4[Main thread: bus]:::user -->|reads for the report| M

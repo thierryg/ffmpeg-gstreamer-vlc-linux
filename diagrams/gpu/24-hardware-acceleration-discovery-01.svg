@@ -1,0 +1,84 @@
+<svg width="353pt" height="239pt"
+ viewBox="0.00 0.00 353.20 239.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 235.6)">
+<title>G</title>
+<!-- OP -->
+<g id="node1" class="node">
+<title>OP</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="143,-127 0,-127 0,-105 143,-105 143,-127"/>
+<text text-anchor="middle" x="71.5" y="-113.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Decode, scale, encode a frame</text>
+</g>
+<!-- C1 -->
+<g id="node2" class="node">
+<title>C1</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="302,-232 214,-232 214,-210 302,-210 302,-232"/>
+<text text-anchor="middle" x="258" y="-218.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">CPU, scalar code</text>
+</g>
+<!-- OP&#45;&gt;C1 -->
+<g id="edge1" class="edge">
+<title>OP&#45;&gt;C1</title>
+<path fill="none" stroke="#44576a" d="M82.09,-127.15C98.31,-145.28 133.02,-181.03 170,-200 181.54,-205.92 194.8,-210.21 207.43,-213.31"/>
+<polygon fill="#44576a" stroke="#44576a" points="207.12,-215.57 213.97,-214.82 208.15,-211.14 207.12,-215.57"/>
+</g>
+<!-- C2 -->
+<g id="node3" class="node">
+<title>C2</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="318.5,-190 197.5,-190 197.5,-168 318.5,-168 318.5,-190"/>
+<text text-anchor="middle" x="258" y="-176.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">CPU, SIMD: AVX2, NEON</text>
+</g>
+<!-- OP&#45;&gt;C2 -->
+<g id="edge2" class="edge">
+<title>OP&#45;&gt;C2</title>
+<path fill="none" stroke="#44576a" d="M95.32,-127.14C114.81,-136.34 143.77,-149.26 170,-158 179.19,-161.06 189.06,-163.88 198.74,-166.39"/>
+<polygon fill="#44576a" stroke="#44576a" points="198.21,-168.6 205.07,-167.99 199.32,-164.19 198.21,-168.6"/>
+</g>
+<!-- G1 -->
+<g id="node4" class="node">
+<title>G1</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="346,-148 170,-148 170,-126 346,-126 346,-148"/>
+<text text-anchor="middle" x="258" y="-134.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GPU compute: CUDA, OpenCL, Vulkan</text>
+</g>
+<!-- OP&#45;&gt;G1 -->
+<g id="edge3" class="edge">
+<title>OP&#45;&gt;G1</title>
+<path fill="none" stroke="#44576a" d="M143.04,-124.03C149.6,-124.78 156.32,-125.54 163.05,-126.31"/>
+<polygon fill="#44576a" stroke="#44576a" points="163.06,-128.6 169.78,-127.07 163.58,-124.08 163.06,-128.6"/>
+</g>
+<!-- G2 -->
+<g id="node5" class="node">
+<title>G2</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="333,-106 183,-106 183,-84 333,-84 333,-106"/>
+<text text-anchor="middle" x="258" y="-92.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GPU rendering: OpenGL, Vulkan</text>
+</g>
+<!-- OP&#45;&gt;G2 -->
+<g id="edge4" class="edge">
+<title>OP&#45;&gt;G2</title>
+<path fill="none" stroke="#44576a" d="M143.04,-107.97C153.93,-106.73 165.24,-105.44 176.32,-104.18"/>
+<polygon fill="#44576a" stroke="#44576a" points="176.62,-106.44 182.82,-103.44 176.11,-101.92 176.62,-106.44"/>
+</g>
+<!-- F1 -->
+<g id="node6" class="node">
+<title>F1</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="324,-64 192,-64 192,-42 324,-42 324,-64"/>
+<text text-anchor="middle" x="258" y="-50.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Fixed&#45;function codec engine</text>
+</g>
+<!-- OP&#45;&gt;F1 -->
+<g id="edge5" class="edge">
+<title>OP&#45;&gt;F1</title>
+<path fill="none" stroke="#44576a" d="M95.32,-104.86C114.81,-95.66 143.77,-82.74 170,-74 179.19,-70.94 189.06,-68.12 198.74,-65.61"/>
+<polygon fill="#44576a" stroke="#44576a" points="199.32,-67.81 205.07,-64.01 198.21,-63.4 199.32,-67.81"/>
+</g>
+<!-- F2 -->
+<g id="node7" class="node">
+<title>F2</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="340.5,-22 175.5,-22 175.5,0 340.5,0 340.5,-22"/>
+<text text-anchor="middle" x="258" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Fixed&#45;function scaler, ISP, 2D engine</text>
+</g>
+<!-- OP&#45;&gt;F2 -->
+<g id="edge6" class="edge">
+<title>OP&#45;&gt;F2</title>
+<path fill="none" stroke="#44576a" d="M82.09,-104.85C98.31,-86.72 133.02,-50.97 170,-32 175.91,-28.97 182.27,-26.36 188.77,-24.13"/>
+<polygon fill="#44576a" stroke="#44576a" points="189.82,-26.18 195.3,-22.01 188.42,-21.85 189.82,-26.18"/>
+</g>
+</g>
+</svg>

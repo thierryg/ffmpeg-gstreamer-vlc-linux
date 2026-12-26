@@ -1,0 +1,21 @@
+---
+title: Offer and answer with webrtcbin
+---
+sequenceDiagram
+  participant A as Program A
+  participant WA as webrtcbin A
+  participant WB as webrtcbin B
+  participant B as Program B
+  WA->>A: on-negotiation-needed
+  A->>WA: create-offer
+  WA-->>A: offer SDP
+  A->>WA: set-local-description
+  A->>B: offer, through your signaling
+  B->>WB: set-remote-description
+  B->>WB: create-answer, set-local-description
+  B->>A: answer
+  A->>WA: set-remote-description
+  WA->>B: ICE candidates, one by one
+  WB->>A: ICE candidates
+  WA->>WB: STUN, DTLS, then SRTP
+  WB->>B: pad-added: the received stream

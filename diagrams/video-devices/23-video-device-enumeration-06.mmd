@@ -1,0 +1,13 @@
+---
+title: One webcam through two providers
+---
+flowchart LR
+  W["Webcam: /dev/video0"]:::hw --> V[SPA plug-in v4l2]:::kernel
+  W --> L[SPA plug-in libcamera]:::kernel
+  V --> WP[WirePlumber: hides the duplicates]:::sec
+  L --> WP
+  WP --> N["Node Video/Source"]:::good
+  N --> P[Portal and permission of the user]:::user
+  P --> B[Browser, OBS, Snapshot]:::user
+  N --> G[pipewiresrc]:::user
+  W --> D[v4l2src, ffmpeg -f v4l2: exclusive]:::bad

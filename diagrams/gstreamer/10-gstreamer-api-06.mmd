@@ -1,0 +1,16 @@
+---
+title: The latency query and the latency event
+---
+sequenceDiagram
+  participant P as Pipeline
+  participant K as Sink
+  participant E as Encoder
+  participant S as Camera
+  P->>K: query LATENCY
+  K->>E: query LATENCY
+  E->>S: query LATENCY
+  S-->>E: live, min 33 ms, max 133 ms
+  E-->>K: live, min 33 + 66 = 99 ms
+  K-->>P: live, min 99 ms
+  P->>K: event LATENCY 99 ms, all the sinks
+  Note over K: shows each buffer 99 ms after its capture

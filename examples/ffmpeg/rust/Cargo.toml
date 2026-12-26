@@ -1,0 +1,7 @@
+[package]
+name = "scenecut"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+ffmpeg-next = "7.1"     # the major version must be that of the installed FFmpeg

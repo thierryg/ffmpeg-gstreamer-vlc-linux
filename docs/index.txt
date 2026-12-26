@@ -1,0 +1,466 @@
+4:2:0
+AAC = \bAAC\b
+ACL (device permissions) = \bACLs?\b
+ACPI = \bACPI\b
+adaptive bit rate (ABR) = \bABR\b|[Aa]daptive bit rate
+AES67
+AGC = \bAGC\b
+aiortc = \baiortc\b
+akvcam
+ALSA = \bALSA\b
+alsa-lib!enumeration = snd_card_next|snd_ctl_pcm_next_device
+alsabat = alsabat
+alternate setting = [Aa]lternate settings?
+AMD!VCN = \bVCN\b
+Annex B
+appsink = appsink
+appsink!to libav = gst_to_libav
+appsrc = appsrc
+ARQ = \bARQ\b
+aseqdump
+asyncio = asyncio
+aubio
+AV1 = \bAV1\b
+av_log callback = av_log_set_callback
+av_log_set_callback = av_log_set_callback
+AVB
+AVB/TSN = \bAVB\b
+AVBufferRef
+AVCodecContext
+AVFormatContext
+AVFrame
+AVHWDeviceContext
+AVHWFramesContext
+AVIOContext
+AVPacket
+AVTP
+B-frames = [Bb]-frames?
+backoff = \bbackoff\b
+bandwidth of raw video = [Rr]aw video
+baresip
+BCC = \bbpfcc|\bBCC\b
+Benchmark = [Bb]enchmark
+Benchmark!harness = harness
+bitstream filter = [Bb]itstream filters?
+BOLA = \bBOLA\b
+bottleneck = [Bb]ottleneck
+bpftrace = \bbpftrace\b
+Buffer pool = [Bb]uffer pool|\bpools?\b
+Bus (GStreamer) = \bbus\b
+busctl
+by-id and by-path links = by-id|by-path
+Cancellation of a conversion = SIGINT|[Cc]ancel(?:ed|lation)
+caps features = memory:(VAMemory|DMABuf|CUDAMemory|GLMemory)
+caps negotiation = not-negotiated|[Nn]egotiation
+CDN = \bCDNs?\b
+CENC = \bCENC\b|\bcbcs\b
+cgo = \bcgo\b
+clock offset = [Cc]lock offset
+clocks!monotonic = CLOCK_MONOTONIC
+CMAF = \bCMAF\b
+CMAX
+color range = [Cc]olor range|color_range
+colorimetry
+compositor = \bcompositor\b
+Congestion control = [Cc]ongestion control
+connector (DRM) = [Cc]onnectors?\b
+container = [Cc]ontainers?\b
+Correlation identifier = \bJOB=
+correlation of logs = [Cc]orrelat
+CORS = \bCORS\b
+coturn
+CRF = \bCRF\b
+cyclictest = cyclictest
+Dante
+DASH = \bDASH\b
+DASH!availability time = availabilityStartTime|[Aa]vailability time
+DASH!low latency = LL-DASH
+DCCP
+debugfs
+decodebin3
+deferred probe = EPROBE_DEFER|devices_deferred
+demuxer see demultiplexer
+descriptors, USB = [Dd]escriptors of
+Device Tree = Device Tree
+device_caps
+devtmpfs
+dither = [Dd]ither\b
+DMA-BUF = DMA-BUF
+DMA-BUF!cache synchronization = DMA_BUF_IOCTL_SYNC
+DMA-BUF!heaps = dma_heap
+DMA-BUF!modifier = [Mm]odifier
+drift = \bdrifts?\b
+DRM = \bDRM\b
+DRM PRIME = PRIME
+DRM!enumeration = drmGetDevices2
+DSCP = \bDSCP\b
+DTS (time stamp) = \bDTS\b
+Dynamic Debug
+EBUSY = \bEBUSY\b
+Echo cancellation = [Ee]cho cancell|\bAEC\b
+EDID = \bEDID\b
+ELD = \bELD\b
+encodebin2
+ENODEV = \bENODEV\b
+ENOSPC (USB bandwidth) = \bENOSPC\b
+ENUM_FRAMEINTERVALS = ENUM_FRAMEINTERVALS
+ENUM_FRAMESIZES = ENUM_FRAMESIZES
+EOS event = EOS event
+EPIPE at STREAMON = EPIPE
+FEC = \bFEC\b|[Ff]orward error correction
+Fence = \b[Ff]ences?\b
+FFI = \bFFI\b
+FFmpeg!as a subprocess = -progress pipe:1
+FFmpeg!hardware acceleration = -hwaccel
+FFmpeg!print graphs = print_graphs
+FFmpeg!progress output = -progress
+FFmpeg!stream selection (-map) = -map\b
+ffmpeg-next
+ffprobe
+FFV1 = \bFFV1\b
+FIFO = \bFIFOs?\b
+Filter graph = [Ff]ilter graph
+firmware!loading failure = Direct firmware load
+FLAC = \bFLAC\b
+fluidsynth
+frame rate!variable = [Vv]ariable frame rate
+ftrace = \bftrace\b|function_graph
+GBM = \bGBM\b
+GCC (Google Congestion Control) = Google Congestion Control
+GDB = \bGDB\b|\bgdb\b
+GEM = \bGEM\b
+get_format = \bget_format\b
+glass to glass = [Gg]lass[- ]to[- ]glass
+Go!context = context\.WithTimeout|signal\.NotifyContext
+go-astiav
+GObject introspection = [Ii]ntrospection
+GOP = \bGOP\b
+gosrt = \bgosrt\b
+Graphviz
+gst-device-monitor-1.0
+gst-discoverer-1.0
+gst-inspect-1.0
+gst-launch-1.0
+gst-plugins-bad
+gst-plugins-base
+gst-plugins-good
+gst-plugins-rs
+gst-plugins-ugly
+gst-stats-1.0
+GST_DEBUG = GST_DEBUG\b
+gst_debug_add_log_function = gst_debug_add_log_function
+GST_DEBUG_DUMP_DOT_DIR
+GST_TRACERS
+GstBaseTransform
+GstBufferPool
+GstDeviceMonitor
+GstDiscoverer
+GStreamer = \bGStreamer\b
+GStreamer!autoplugging = [Aa]utoplugg
+GStreamer!blacklist = [Bb]lacklist
+GStreamer!DOT graphs = GST_DEBUG_DUMP_DOT_DIR
+GStreamer!log categories = GST_DEBUG=
+GStreamer!rank = GST_PLUGIN_FEATURE_RANK
+GStreamer!registry = \b[Rr]egistry\b
+GStreamer!states = GST_STATE_|READY_PAUSED
+GStreamer!tracers = GST_TRACERS
+gstreamer-rs = gstreamer-rs
+GstVideoFilter
+H.264 = H\.264
+Hardware acceleration!levels of evidence = [Ff]ive levels
+Hardware acceleration!software fallback = software fallback
+Hardware encoder!fallback to software = software fallback|fallback
+HDR = \bHDR\b
+head-of-line blocking = [Hh]ead-of-line
+HEVC = \bHEVC\b
+HLS = \bHLS\b
+HLS!low latency = LL-HLS
+hotplug = [Hh]otplug
+hwinfo
+i2cdetect
+ICE = \bICE\b
+IGMP = \bIGMP\b
+Intel!HuC firmware = \bHuC\b
+Intel!Quick Sync = Quick Sync|\bQSV\b
+Intel!VPL = \bVPL\b|oneVPL
+intel-media-va-driver
+intel_gpu_top = intel_gpu_top
+interlacing = [Ii]nterlac
+intra refresh = [Ii]ntra[- ]refresh
+inxi
+IOMMU = \bIOMMU\b
+iperf3 = \biperf3\b
+isochronous transfer = [Ii]sochronous
+jack detection = \b[Jj]acks?\b
+jitter = \b[Jj]itter\b
+jitter buffer = [Jj]itter buffers?|rtpjitterbuffer
+jitter!RFC 3550 formula = \|D\| - J
+journald = \bjournald\b|\bjournalctl\b
+JPEG XS
+JSON lines = JSON lines?
+KASAN
+koffi = \bkoffi\b
+LADSPA
+Language bindings = \bbindings?\b
+latency!measurement = framestamp|gst_stages
+libcamera
+libcamera!Request = createRequest|queueRequest
+libdatachannel = \blibdatachannel\b
+libmpv
+libudev
+LibVLC = \bLibVLC\b
+LibVLC!events = libvlc_event_attach
+LibVLC!version 4 = LibVLC 4
+LibVLC!video callbacks = libvlc_video_set_callbacks
+LibVLCSharp = LibVLCSharp
+license = [Ll]icenses?\b
+Live555
+Livewire+ = Livewire
+lockdep
+log callback = log callback|av_log_set_callback|gst_debug_add_log_function|libvlc_log_set
+logging!FFmpeg = av_log
+logging!LibVLC = libvlc_log
+logging!rotation = logrotate
+loudness = [Ll]oudness
+Loudness normalization = loudnorm|[Ll]oudness normal
+lspci
+lsusb
+LUFS = \bLUFS\b
+LV2
+Matroska
+MCU = \bMCU\b
+Media Controller = Media Controller
+Media over QUIC
+media-ctl
+MediaMTX = MediaMTX
+memfd = memfd
+memfd!seals = F_SEAL_\w+
+mesa-va-drivers-freeworld
+MIDI = \bMIDI\b
+miniaudio
+mmdiag = \bmmdiag\b
+mmlog = \bmmlog
+mmviz = \bmmviz
+monitor (audio source) = \.monitor\b
+MP4 = \bMP4\b
+MP4!moov box = \bmoov\b
+MPEG-TS
+MPRIS = \bMPRIS\b
+mpv = \bmpv\b
+MRL = \bMRL\b
+MTU = \bMTU\b
+multicast = [Mm]ulticast
+NDI = \bNDI\b
+netem = \bnetem\b
+netlink = [Nn]etlink
+NMOS
+Node-API = Node-API
+node-av
+Node.js!node-gtk = node-gtk
+Noise suppression = [Nn]oise suppression
+Null sink = [Nn]ull sink
+NumPy = NumPy
+NUT = \bNUT\b
+NV12 = \bNV12\b
+nvcodec = \bnvcodec\b|\bnvh26[45](enc|dec)\b
+NVENC
+NVIDIA Container Toolkit = nvidia-container-toolkit|nvidia-ctk
+NVIDIA!containers = NVIDIA_DRIVER_CAPABILITIES
+NVIDIA!NVDEC = \bNVDEC\b
+NVIDIA!NVENC = \bNVENC\b
+NVIDIA!nvidia-smi = nvidia-smi
+nvtop = \bnvtop\b
+OpenCV
+OpenMAX IL = OpenMAX
+Opus = \bOpus\b
+Packet loss concealment = [Cc]oncealment
+pactl
+pad probe = [Pp]robes?\b.*pad|pad probes?
+pad!dynamic = pad-added
+pad!probe = [Pp]ad probe|GST_PAD_PROBE
+pad!request = [Rr]equest pad
+patents = [Pp]atents?
+perf = \bperf (stat|record|sched|top)
+permissions, device = [Pp]ermissions
+Pion = \bPion\b
+Pipe = \b[Pp]ipes?\b
+pipeline handler = [Pp]ipeline handlers?
+PipeWire = \bPipeWire\b
+PipeWire!registry = [Rr]egistry
+PipeWire!synchronization = pw_core_sync
+PIPEWIRE_DEBUG
+Pixel format!negotiation = [Nn]egotiat
+playbin3
+PLI = \bPLI\b
+portal (XDG) = [Pp]ortal
+PortAudio
+posix_spawn = posix_spawnp?
+preroll = [Pp]reroll
+priming samples
+printk
+probe (driver) = `probe`
+profile (sound card) = card profile|Profiles and routes
+Progress of a conversion = out_time_us
+ProRes
+PSNR = \bPSNR\b
+PTP = \bPTP
+PTS = \bPTS\b
+pw-dump
+pw-loopback
+pw-top
+PyAV
+Python bindings!PyAV = PyAV
+queue (GStreamer) = \bmultiqueue\b|\bqueue2\b
+QUIC = \bQUIC\b
+Quick Sync
+rank, GStreamer = \brank\b
+rate control = [Rr]ate control
+Ravenna
+remuxing = [Rr]emux
+rename(), atomic = rename\(\)
+report, diagnostic = [Dd]iagnostic information|JSON report
+RIST = \bRIST\b
+RNNoise
+Rockchip MPP = \bMPP\b
+rollover counter
+rsyslog
+RTCP = \bRTCP\b
+rtla = \brtla\b
+RTMP = \bRTMPS?\b
+RTP = \bRTP\b
+RTP over QUIC
+RTSP = \bRTSPS?\b
+Rubber Band = [Rr]ubber ?[Bb]and
+running time = [Rr]unning time
+Rust!Drop = `Drop`
+sandbox = [Ss]andbox|bubblewrap|bwrap
+scheduling latency = [Ss]cheduling (latency|delay)
+SCM_RIGHTS = SCM_RIGHTS
+SCTE-35 = SCTE-35
+SCTP
+SDES
+SDL = \bSDL\b
+SDP
+SDP!offer and answer = [Oo]ffer and answer
+Secure Boot
+Seeking = av_seek_frame|avformat_seek_file
+SegmentTimeline = \bSegmentTimeline\b
+SET_INTERFACE
+setpci
+SFrame
+SFU = \bSFU\b
+shmsink = shmsink
+Side data = [Ss]ide data
+SIMD = \bSIMD\b
+SIMD!AVX2 = \bAVX2\b
+SIMD!NEON = \bNEON\b
+Simulcast = [Ss]imulcast
+SIP = \bSIP\b
+SIPp
+SMPTE ST 2110 = ST 2110
+snd-aloop
+snd-dummy
+snd_pcm_hw_params_any = hw_params_any
+sngrep
+SO_TXTIME
+SOCK_SEQPACKET = SOCK_SEQPACKET
+SoX = \b[Ss]o[Xx]\b
+SPA POD = SPA POD
+splitmuxsink
+SRT = \bSRT\b
+srt-tokio = \bsrt-tokio\b
+SRTP = \bSRTP\b
+SSIM = \bSSIM\b
+ST 2022-1
+ST 2022-7
+ST 2110
+stable identifiers = [Ss]table identif
+std::expected = std::expected
+strace = \bstrace\b
+stress-ng
+stride = \b[Ss]tride\b
+STUN = \bSTUN\b
+STUN and TURN = \bSTUN\b|\bTURN\b
+subdevice (ALSA) = [Ss]ubdevices?
+SVC = \bSVC\b
+sysfs = \bsysfs\b
+taprio
+Tiling = [Tt]iling|\btiled\b
+time base = [Tt]ime bases?
+tone mapping = [Tt]one mapping|tonemap
+toolcheck
+trace-cmd
+tracepoints = tracepoint
+transcoding = [Tt]ranscoding
+tshark = \btshark\b
+TSN = \bTSN\b
+TURN = \bTURN\b
+TWCC
+uaccess
+udev!rules = udev rules?|rules\.d
+udevadm
+udmabuf = \budmabuf\b
+UDP-Lite = UDP-Lite
+unbind = \bunbind\b
+unixfdsink = unixfdsink
+uprobes = uprobe
+uridecodebin3
+usbip
+usbmon
+V4L2 = \bV4L2\b
+V4L2!enumeration = VIDIOC_ENUM_FMT|VIDIOC_QUERYCAP
+V4L2!memory-to-memory = \bM2M\b|m2m
+V4L2!stateless codecs = [Ss]tateless
+v4l2-compliance
+v4l2-ctl
+v4l2loopback
+va plug-in = \bvah26[45](enc|dec)\b|\bvapostproc\b
+VA-API
+VA-API!entry points = VAEntrypoint|[Ee]ntry point
+VA-API!surface export = vaExportSurfaceHandle
+VA-API!vainfo = \bvainfo\b
+VA-API!vaSyncSurface = vaSyncSurface
+VBV = \bVBV\b
+VDPAU = \bVDPAU\b
+videobuf2 = videobuf2|\bvb2
+vimc
+vivid
+VLC = \bVLC\b
+VLC!command line = \bcvlc\b
+VLC!hardware decoding = avcodec-hw
+VLC!logs = --file-logging|libvlc_log_set
+VLC!modules = vlc --list|libvlccore
+VLC!remote control = oldrc|rc interface
+VLC!stream output = --sout|sout chain
+VLC!VLM = \bVLM\b
+VLC!writing a module = vlc_module_begin
+VMAF = \bVMAF\b
+VRXFULL
+Vulkan
+Vulkan Video = Vulkan Video
+wait4 = wait4
+watchdog = [Ww]atchdog
+Wayland = \bWayland\b
+WebRTC = \bWebRTC\b
+webrtc-rs = \bwebrtc-rs\b
+webrtcbin
+webrtcdsp
+WebSocket = WebSocket
+WebTransport
+werift = \bwerift\b
+wf-recorder
+WHEP = \bWHEP\b
+WHIP = \bWHIP\b
+WHIP and WHEP = \bWHIP\b|\bWHEP\b
+WirePlumber
+wpctl
+x264 = \bx264\b
+x265 = \bx265\b
+xdg-desktop-portal
+XRUN = \bXRUN
+Y4M = \bY4M\b
+YCbCr
+YUV see YCbCr
+Zero-copy = [Zz]ero-copy
+zerolatency = zerolatency
+Zixi

@@ -1,0 +1,19 @@
+---
+title: Zero-copy path from the camera to the network
+---
+sequenceDiagram
+  participant S as Sensor and ISP
+  participant V as V4L2 capture
+  participant G as GStreamer or program
+  participant E as Hardware encoder
+  participant N as Network
+  G->>V: REQBUFS(MMAP, 4), EXPBUF: 4 descriptors
+  G->>V: QBUF 0..3, STREAMON
+  S->>V: DMA into buffer 0
+  V-->>G: DQBUF: index 0 (no pixel is read)
+  G->>E: import the descriptor of buffer 0 (cached after the first time)
+  E->>E: reads the same memory by DMA
+  E-->>G: packet of 40 kB
+  G->>N: RTP packets
+  E-->>G: buffer 0 is no longer used
+  G->>V: QBUF 0: the camera can write again

@@ -1,0 +1,17 @@
+---
+title: Life of a job in a transcoding service
+---
+stateDiagram-v2
+  [*] --> Received
+  Received --> Probed: ffprobe, limits
+  Probed --> Rejected: not on the list
+  Probed --> Queued
+  Queued --> Running: a worker is free
+  Running --> Verified: exit code 0
+  Running --> Queued: worker lost, retry
+  Running --> Failed: error, timeout
+  Verified --> Published: full decode, duration
+  Verified --> Failed: check refused
+  Published --> [*]
+  Rejected --> [*]
+  Failed --> [*]

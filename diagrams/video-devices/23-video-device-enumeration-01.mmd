@@ -1,0 +1,14 @@
+---
+title: Which interface for which video device
+---
+flowchart TB
+  D[Video device]:::user --> Q{What does it do?}:::user
+  Q -->|captures| C{Is there an ISP or several subdevices?}:::user
+  Q -->|encodes or decodes| M{On which chip?}:::user
+  Q -->|displays| K[DRM/KMS connector]:::kernel
+  C -->|no: USB, HDMI capture| V["V4L2: /dev/video0"]:::good
+  C -->|yes: CSI-2 sensor| L[libcamera over Media Controller]:::good
+  M -->|SoC| M2M[V4L2 memory-to-memory]:::good
+  M -->|GPU| R["DRM render node: /dev/dri/renderD128"]:::good
+  V --> P[PipeWire publishes both to the desktop]:::sec
+  L --> P

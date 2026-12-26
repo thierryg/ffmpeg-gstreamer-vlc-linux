@@ -1,0 +1,104 @@
+<svg width="485pt" height="190pt"
+ viewBox="0.00 0.00 484.70 190.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 186.6)">
+<title>G</title>
+<!-- APP -->
+<g id="node1" class="node">
+<title>APP</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="285.5,-183 187.5,-183 187.5,-155 285.5,-155 285.5,-183"/>
+<text text-anchor="middle" x="236.5" y="-171.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">vlc program, or your</text>
+<text text-anchor="middle" x="236.5" y="-161.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">application</text>
+</g>
+<!-- LIB -->
+<g id="node2" class="node">
+<title>LIB</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="279.5,-138 193.5,-138 193.5,-110 279.5,-110 279.5,-138"/>
+<text text-anchor="middle" x="236.5" y="-126.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">libvlc.so.5: public</text>
+<text text-anchor="middle" x="236.5" y="-116.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">C API</text>
+</g>
+<!-- APP&#45;&gt;LIB -->
+<g id="edge1" class="edge">
+<title>APP&#45;&gt;LIB</title>
+<path fill="none" stroke="#44576a" d="M236.5,-154.86C236.5,-151.61 236.5,-148.06 236.5,-144.58"/>
+<polygon fill="#44576a" stroke="#44576a" points="238.78,-144.55 236.5,-138.05 234.23,-144.55 238.78,-144.55"/>
+</g>
+<!-- CORE -->
+<g id="node3" class="node">
+<title>CORE</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="275,-93 198,-93 198,-45 275,-45 275,-93"/>
+<text text-anchor="middle" x="236.5" y="-81.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">libvlccore.so.9:</text>
+<text text-anchor="middle" x="236.5" y="-71.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">threads, input,</text>
+<text text-anchor="middle" x="236.5" y="-61.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">clock, playlist,</text>
+<text text-anchor="middle" x="236.5" y="-51.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">variables</text>
+</g>
+<!-- LIB&#45;&gt;CORE -->
+<g id="edge2" class="edge">
+<title>LIB&#45;&gt;CORE</title>
+<path fill="none" stroke="#44576a" d="M236.5,-109.9C236.5,-106.84 236.5,-103.45 236.5,-99.98"/>
+<polygon fill="#44576a" stroke="#44576a" points="238.78,-99.77 236.5,-93.27 234.23,-99.77 238.78,-99.77"/>
+</g>
+<!-- M1 -->
+<g id="node4" class="node">
+<title>M1</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="77,-25 0,-25 0,-3 77,-3 77,-25"/>
+<text text-anchor="middle" x="38.5" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">access, demux</text>
+</g>
+<!-- CORE&#45;&gt;M1 -->
+<g id="edge3" class="edge">
+<title>CORE&#45;&gt;M1</title>
+<path fill="none" stroke="#44576a" d="M197.71,-58C166.97,-50.02 122.93,-38.49 84.5,-28 83.07,-27.61 81.61,-27.21 80.14,-26.81"/>
+<polygon fill="#44576a" stroke="#44576a" points="80.51,-24.55 73.64,-25 79.3,-28.93 80.51,-24.55"/>
+</g>
+<!-- M2 -->
+<g id="node5" class="node">
+<title>M2</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="179.5,-25 91.5,-25 91.5,-3 179.5,-3 179.5,-25"/>
+<text text-anchor="middle" x="135.5" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">codec, packetizer</text>
+</g>
+<!-- CORE&#45;&gt;M2 -->
+<g id="edge4" class="edge">
+<title>CORE&#45;&gt;M2</title>
+<path fill="none" stroke="#44576a" d="M197.74,-47.66C185.35,-41.16 171.96,-34.13 160.78,-28.27"/>
+<polygon fill="#44576a" stroke="#44576a" points="161.64,-26.15 154.82,-25.14 159.52,-30.18 161.64,-26.15"/>
+</g>
+<!-- M3 -->
+<g id="node6" class="node">
+<title>M3</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="279,-28 194,-28 194,0 279,0 279,-28"/>
+<text text-anchor="middle" x="236.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">video filter, video</text>
+<text text-anchor="middle" x="236.5" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">output</text>
+</g>
+<!-- CORE&#45;&gt;M3 -->
+<g id="edge5" class="edge">
+<title>CORE&#45;&gt;M3</title>
+<path fill="none" stroke="#44576a" d="M236.5,-44.91C236.5,-41.53 236.5,-38.07 236.5,-34.77"/>
+<polygon fill="#44576a" stroke="#44576a" points="238.78,-34.77 236.5,-28.27 234.23,-34.77 238.78,-34.77"/>
+</g>
+<!-- M4 -->
+<g id="node7" class="node">
+<title>M4</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="379.5,-28 293.5,-28 293.5,0 379.5,0 379.5,-28"/>
+<text text-anchor="middle" x="336.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">audio filter, audio</text>
+<text text-anchor="middle" x="336.5" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">output</text>
+</g>
+<!-- CORE&#45;&gt;M4 -->
+<g id="edge6" class="edge">
+<title>CORE&#45;&gt;M4</title>
+<path fill="none" stroke="#44576a" d="M275.16,-47.51C285.36,-42.11 296.22,-36.35 305.92,-31.21"/>
+<polygon fill="#44576a" stroke="#44576a" points="307.12,-33.15 311.8,-28.09 304.99,-29.13 307.12,-33.15"/>
+</g>
+<!-- M5 -->
+<g id="node8" class="node">
+<title>M5</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="477.5,-28 393.5,-28 393.5,0 477.5,0 477.5,-28"/>
+<text text-anchor="middle" x="435.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">interface, stream</text>
+<text text-anchor="middle" x="435.5" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">output, logger</text>
+</g>
+<!-- CORE&#45;&gt;M5 -->
+<g id="edge7" class="edge">
+<title>CORE&#45;&gt;M5</title>
+<path fill="none" stroke="#44576a" d="M275.34,-57.66C307.15,-49.18 352.34,-37.15 386.61,-28.02"/>
+<polygon fill="#44576a" stroke="#44576a" points="387.62,-30.11 393.32,-26.23 386.45,-25.71 387.62,-30.11"/>
+</g>
+</g>
+</svg>

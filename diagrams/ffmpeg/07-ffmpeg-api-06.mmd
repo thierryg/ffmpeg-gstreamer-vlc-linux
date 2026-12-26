@@ -1,0 +1,22 @@
+---
+title: Encode and multiplex
+---
+sequenceDiagram
+  participant A as Program
+  participant E as Encoder
+  participant M as Muxer
+  A->>M: avformat_alloc_output_context2
+  A->>E: alloc, size, format, time_base, options
+  A->>E: avcodec_open2
+  A->>M: avformat_new_stream, avcodec_parameters_from_context
+  A->>M: avio_open, avformat_write_header
+  Note over A,M: the muxer can change stream.time_base here
+  loop for each frame
+    A->>E: avcodec_send_frame, pts in enc.time_base
+    E-->>A: avcodec_receive_packet, 0 to n times
+    A->>A: av_packet_rescale_ts to stream.time_base
+    A->>M: av_interleaved_write_frame
+  end
+  A->>E: avcodec_send_frame(NULL)
+  E-->>A: last packets
+  A->>M: av_write_trailer

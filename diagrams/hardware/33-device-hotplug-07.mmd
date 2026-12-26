@@ -1,0 +1,17 @@
+---
+title: Automatic recovery
+---
+sequenceDiagram
+  participant A as Supervisor
+  participant P as Pipeline
+  participant U as udev
+  participant T as Timer
+  P-->>A: error
+  A->>P: state NULL, release everything
+  A->>T: retry in 0.1 s
+  T-->>A: camera absent, wait
+  U-->>A: add, ID_PATH is the expected one
+  A->>A: wait for the end of the rules
+  A->>P: build a new pipeline on the new node
+  P-->>A: first buffer
+  A->>A: log the gap, reset the retry delay

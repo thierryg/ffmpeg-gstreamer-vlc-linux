@@ -1,0 +1,10 @@
+memfd: Anonymous file in memory, created with memfd_create() and shared through its descriptor.
+Seal: Permanent restriction on a memfd, for example "the size cannot decrease" (F_SEAL_SHRINK).
+SCM_RIGHTS: Message type of Unix sockets that transfers open file descriptors to another process.
+Configuration space: In ALSA, the set of all parameter combinations that a PCM accepts.
+Structured log: Log made of records with named fields, usually one JSON object on each line.
+Correlation identifier: Value repeated in all messages of one task, across processes and libraries.
+Node-API: Stable C interface for native addons of Node.js.
+FFI (Foreign Function Interface): Mechanism of a language to call functions of a C library.
+Peak RSS: Largest quantity of physical memory used by a process, ru_maxrss in getrusage() and wait4().
+Warm-up run: Execution that fills the caches before a benchmark and is not counted.

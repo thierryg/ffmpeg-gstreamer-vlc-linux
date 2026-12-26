@@ -1,0 +1,15 @@
+bpftrace: Language and tool that compile short tracing programs to eBPF.
+Correlation identifier: Value written in every log line of one session or call, to follow it through several programs.
+Dynamic Debug: Kernel facility that activates debug messages of a driver at run time.
+eBPF: Verified programs that run in the kernel, attached to probes; used for tracing with low overhead.
+ftrace: Tracer built into the Linux kernel, controlled through tracefs.
+kprobe: Dynamic probe on almost any kernel function; it depends on the kernel version.
+Monotonic clock: Clock that never jumps; the reference to compare kernel and application events.
+Probe (driver): Function of a driver that initializes a device after the match; a failure leaves the device without node.
+Ring buffer: Fixed-size circular memory; new messages overwrite the oldest.
+Scheduling latency: Time between the wake-up of a thread and its execution on a CPU.
+Tracepoint: Static event in the kernel source, more stable than a kprobe.
+Tracer (GStreamer): Plug-in that observes a pipeline: statistics, latency, leaks.
+Uprobe: Dynamic probe on a function of a program or library in user space.
+USDT: Static probe placed in the source of a user-space program.
+Xrun: Underrun or overrun: the audio thread missed the deadline of the buffer.

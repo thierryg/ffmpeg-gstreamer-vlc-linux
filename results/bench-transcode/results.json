@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1",
+ "frames": 300,
+ "size": "1920x1080",
+ "loop": 4,
+ "repeat": 3,
+ "load_before": 11.42041015625,
+ "rows": [
+  {
+   "group": "transcode",
+   "name": "CPU only",
+   "streams": 1,
+   "fps": 134.14,
+   "ms_per_frame": 7.45,
+   "cpu_ms_per_frame": 59.8,
+   "cpu_cores": 7.93,
+   "rss_mib": 850.84,
+   "spread_pct": 5.0
+  },
+  {
+   "group": "transcode",
+   "name": "VA-API, frames copied twice",
+   "streams": 1,
+   "fps": 234.54,
+   "ms_per_frame": 4.26,
+   "cpu_ms_per_frame": 6.31,
+   "cpu_cores": 1.48,
+   "rss_mib": 167.27,
+   "gpu_render_pct": 36.51,
+   "gpu_video_pct": 64.05,
+   "spread_pct": 39.4
+  },
+  {
+   "group": "transcode",
+   "name": "VA-API, zero-copy",
+   "streams": 1,
+   "fps": 328.03,
+   "ms_per_frame": 3.05,
+   "cpu_ms_per_frame": 1.02,
+   "cpu_cores": 0.33,
+   "rss_mib": 143.55,
+   "gpu_render_pct": 49.4,
+   "gpu_video_pct": 82.54,
+   "spread_pct": 1.6
+  },
+  {
+   "group": "transcode",
+   "name": "NVIDIA, frames copied twice",
+   "streams": 1,
+   "fps": 311.77,
+   "ms_per_frame": 3.21,
+   "cpu_ms_per_frame": 1.84,
+   "cpu_cores": 0.53,
+   "rss_mib": 491.84,
+   "nv_enc": 73.4,
+   "nv_dec": 44.9,
+   "nv_sm": 34.1,
+   "nv_watt": 21.6,
+   "nv_mem_mib": 720.6,
+   "spread_pct": 9.0
+  },
+  {
+   "group": "transcode",
+   "name": "NVIDIA, zero-copy",
+   "streams": 1,
+   "fps": 313.61,
+   "ms_per_frame": 3.19,
+   "cpu_ms_per_frame": 0.81,
+   "cpu_cores": 0.25,
+   "rss_mib": 351.16,
+   "nv_enc": 73.7,
+   "nv_dec": 42.3,
+   "nv_sm": 6.6,
+   "nv_watt": 21.6,
+   "nv_mem_mib": 727.6,
+   "spread_pct": 2.4
+  }
+ ]
+}

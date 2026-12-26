@@ -1,0 +1,16 @@
+---
+title: Where the decision between hardware and software is taken
+---
+sequenceDiagram
+  participant A as Application
+  participant C as avcodec
+  participant H as Hardware driver
+  A->>H: av_hwdevice_ctx_create
+  H-->>A: device, or error
+  A->>C: avcodec_open2 with hw_device_ctx, get_format
+  A->>C: first packet with the sequence header
+  C->>H: is this profile supported?
+  C-->>A: get_format: vaapi, yuv420p
+  A-->>C: choose vaapi, record "active"
+  Note over C,A: If the list has only yuv420p, the hardware was refused
+  C-->>A: frame with hw_frames_ctx: the proof

@@ -1,0 +1,14 @@
+---
+title: Which protocol?
+---
+flowchart TB
+  Q{{Who receives?}}
+  Q -->|More than 1000 people| Q1{{Is less than 2 s necessary?}}
+  Q1 -->|No| HLS["HLS and DASH, LL variants"]:::good
+  Q1 -->|Yes| WE["WebRTC with SFU servers; MoQ later"]:::good
+  Q -->|People who answer: conversation| W[WebRTC]:::good
+  Q -->|One site, over the Internet| S[SRT or RIST]:::good
+  Q -->|Machines on my own LAN| Q2{{Which quality?}}
+  Q2 -->|Compressed| T["RTP or MPEG-TS, multicast"]:::good
+  Q2 -->|Uncompressed| P["ST 2110, AES67, NDI"]:::good
+  Q -->|A platform such as YouTube| R["RTMPS, or SRT if accepted"]:::good

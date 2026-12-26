@@ -1,0 +1,19 @@
+---
+title: From the first error to the user
+---
+sequenceDiagram
+  participant K as Kernel
+  participant S as Source element
+  participant D as Decoder
+  participant B as Bus or return code
+  participant A as Application
+  participant U as User
+  K-->>S: ENODEV
+  S->>B: ERROR: resource, code READ, source v4l2src0
+  S->>D: flow error
+  D->>B: ERROR: internal data stream error
+  B-->>A: first message
+  A->>A: keep the first, ignore the consequences
+  A->>A: domain and code decide: retry, replace, or stop
+  A-->>U: "The camera was disconnected. Waiting."
+  A->>A: details in the report

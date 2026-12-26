@@ -1,0 +1,225 @@
+# name; URL; description
+## Frameworks
+FFmpeg; https://github.com/FFmpeg/FFmpeg; Libraries and tools for audio and video. Mirror of git.ffmpeg.org
+FFmpeg, new forge; https://code.ffmpeg.org/FFmpeg/FFmpeg; Development, issues, and pull requests of FFmpeg
+GStreamer; https://gitlab.freedesktop.org/gstreamer/gstreamer; Core, base, good, bad, ugly, libav, RTSP server, editing services: one repository since 1.20
+GStreamer mirror; https://github.com/GStreamer/gstreamer; Mirror on GitHub
+gst-plugins-rs; https://gitlab.freedesktop.org/gstreamer/gst-plugins-rs; Plug-ins in Rust: WebRTC, NDI, HLS, fMP4, fallback, transcription
+Cerbero; https://gitlab.freedesktop.org/gstreamer/cerbero; Builds the binary packages of GStreamer
+VLC; https://code.videolan.org/videolan/vlc; Player, streaming server, and LibVLC
+VLC mirror; https://github.com/videolan/vlc; Mirror on GitHub
+mpv; https://github.com/mpv-player/mpv; Player based on FFmpeg, with the library libmpv
+Libav fork, history; https://github.com/libav/libav; The fork of 2011, stopped. Historical interest
+## Codecs
+x264; https://code.videolan.org/videolan/x264; H.264 encoder
+x265; https://bitbucket.org/multicoreware/x265_git; HEVC encoder
+OpenH264; https://github.com/cisco/openh264; H.264 encoder and decoder, binary license paid by Cisco
+SVT-AV1; https://gitlab.com/AOMediaCodec/SVT-AV1; Fast AV1 encoder
+libaom; https://aomedia.googlesource.com/aom; Reference AV1 encoder and decoder
+dav1d; https://code.videolan.org/videolan/dav1d; Fast AV1 decoder
+rav1e; https://github.com/xiph/rav1e; AV1 encoder in Rust
+libvpx; https://chromium.googlesource.com/webm/libvpx; VP8 and VP9
+vvenc; https://github.com/fraunhoferhhi/vvenc; H.266 encoder
+vvdec; https://github.com/fraunhoferhhi/vvdec; H.266 decoder
+SVT-JPEG-XS; https://github.com/OpenVisualCloud/SVT-JPEG-XS; JPEG XS encoder and decoder
+kvazaar; https://github.com/ultravideo/kvazaar; HEVC encoder of a university
+libde265; https://github.com/strukturag/libde265; HEVC decoder
+Opus; https://github.com/xiph/opus; Speech and music codec. Mirror of gitlab.xiph.org
+FLAC; https://github.com/xiph/flac; Lossless audio
+WavPack; https://github.com/dbry/WavPack; Lossless and hybrid audio
+fdk-aac; https://github.com/mstorsjo/fdk-aac; AAC encoder of Fraunhofer, special license
+LC3 (liblc3); https://github.com/google/liblc3; Codec of Bluetooth LE Audio
+libldac; https://github.com/EHfive/ldacBT; LDAC encoder for Bluetooth
+libvmaf; https://github.com/Netflix/vmaf; Perceptual quality measurement
+## Transport and streaming libraries
+libsrt; https://github.com/Haivision/srt; Reference implementation of SRT
+librist; https://code.videolan.org/rist/librist; RIST, simple and main profiles
+rist-cpp; https://github.com/OwnZones/rist-cpp; C++ wrapper of librist
+srtgo; https://github.com/Haivision/srtgo; Go binding of libsrt
+gosrt; https://github.com/datarhei/gosrt; SRT in pure Go
+srt-rs; https://github.com/rosalyntg/srt-rs; SRT in pure Rust
+libsrtp; https://github.com/cisco/libsrtp; SRTP, used by most WebRTC stacks
+live555; https://github.com/rgaufman/live555; RTSP and RTP in C++. Unofficial mirror
+gortsplib; https://github.com/bluenviron/gortsplib; RTSP client and server in Go
+retina; https://github.com/scottlamb/retina; RTSP client in Rust
+usrsctp; https://github.com/sctplab/usrsctp; SCTP in user space, for data channels
+librtmp; https://git.ffmpeg.org/rtmpdump.git; RTMP library and rtmpdump
+aioquic; https://github.com/aiortc/aioquic; QUIC and HTTP/3 in Python
+quiche; https://github.com/cloudflare/quiche; QUIC and HTTP/3 in Rust, with a C API
+quic-go; https://github.com/quic-go/quic-go; QUIC and HTTP/3 in Go
+webtransport-go; https://github.com/quic-go/webtransport-go; WebTransport in Go
+quinn; https://github.com/quinn-rs/quinn; QUIC in Rust
+MsQuic; https://github.com/microsoft/msquic; QUIC in C
+moq-rs; https://github.com/moq-dev/moq; Media over QUIC in Rust and TypeScript, simplified profile
+moqtransport; https://github.com/mengelbart/moqtransport; Media over QUIC Transport in Go
+moxygen; https://github.com/facebookexperimental/moxygen; Media over QUIC in C++
+Enhanced RTMP; https://github.com/veovera/enhanced-rtmp; Specification: HEVC, AV1, multitrack in RTMP
+## WebRTC
+libwebrtc; https://webrtc.googlesource.com/src; Google implementation, used by the browsers
+Pion WebRTC; https://github.com/pion/webrtc; WebRTC in pure Go
+aiortc; https://github.com/aiortc/aiortc; WebRTC in Python
+webrtc-rs; https://github.com/webrtc-rs/webrtc; WebRTC in Rust
+str0m; https://github.com/algesten/str0m; WebRTC in Rust without its own threads
+libdatachannel; https://github.com/paullouisageneau/libdatachannel; Small WebRTC library, C and C++
+node-datachannel; https://github.com/murat-dogan/node-datachannel; Node.js binding of libdatachannel
+werift; https://github.com/shinyoshiaki/werift-webrtc; WebRTC in TypeScript
+libnice; https://gitlab.freedesktop.org/libnice/libnice; ICE library of GStreamer
+coturn; https://github.com/coturn/coturn; STUN and TURN server
+mediasoup; https://github.com/versatica/mediasoup; SFU library for Node.js and Rust
+Janus; https://github.com/meetecho/janus-gateway; WebRTC server with plug-ins, SIP gateway
+LiveKit; https://github.com/livekit/livekit; SFU with clients, recording, ingestion
+Jitsi Videobridge; https://github.com/jitsi/jitsi-videobridge; SFU of Jitsi Meet
+ion-sfu; https://github.com/ionorg/ion-sfu; SFU in Go
+## Media servers and packagers
+MediaMTX; https://github.com/bluenviron/mediamtx; One program: RTSP, RTMP, SRT, WebRTC, HLS
+OvenMediaEngine; https://github.com/OvenMediaLabs/OvenMediaEngine; WebRTC and LL-HLS server with transcoder
+SRS; https://github.com/ossrs/srs; RTMP, WebRTC, SRT, HLS server
+nginx-rtmp-module; https://github.com/arut/nginx-rtmp-module; RTMP and HLS for nginx, little maintained
+Shaka Packager; https://github.com/shaka-project/shaka-packager; HLS and DASH packager with encryption
+GPAC; https://github.com/gpac/gpac; MP4Box, packager, filters
+Bento4; https://github.com/axiomatic-systems/Bento4; MP4 tools
+TSDuck; https://github.com/tsduck/tsduck; Analysis and modification of MPEG-TS
+Owncast; https://github.com/owncast/owncast; Personal live server
+go2rtc; https://github.com/AlexxIT/go2rtc; Cameras to WebRTC, RTSP, HLS
+hls.js; https://github.com/video-dev/hls.js; HLS player in JavaScript
+dash.js; https://github.com/Dash-Industry-Forum/dash.js; Reference DASH player
+Shaka Player; https://github.com/shaka-project/shaka-player; DASH and HLS player with DRM
+OBS Studio; https://github.com/obsproject/obs-studio; Recording and streaming studio
+DistroAV; https://github.com/DistroAV/DistroAV; NDI for OBS (previously obs-ndi)
+## Telephony
+baresip; https://github.com/baresip/baresip; Modular SIP client for the terminal
+PJSIP; https://github.com/pjsip/pjproject; SIP library and pjsua
+SIPp; https://github.com/SIPp/sipp; SIP traffic generator
+sngrep; https://github.com/irontec/sngrep; SIP dialogs in the terminal
+rtpengine; https://github.com/sipwise/rtpengine; Media relay for SIP, WebRTC gateway
+Asterisk; https://github.com/asterisk/asterisk; Telephone exchange
+FreeSWITCH; https://github.com/signalwire/freeswitch; Telephone exchange and conferences
+Kamailio; https://github.com/kamailio/kamailio; SIP proxy
+## Professional media networks
+Media Transport Library (MTL); https://github.com/OpenVisualCloud/Media-Transport-Library; ST 2110 with DPDK, plug-ins for FFmpeg and GStreamer
+aes67-linux-daemon; https://github.com/bondagit/aes67-linux-daemon; AES67 on Linux with web interface
+Inferno; https://gitlab.com/lumifaza/inferno; Independent implementation of Dante receivers and senders
+libavtp; https://github.com/Avnu/libavtp; IEEE 1722 packets
+OpenAvnu; https://github.com/Avnu/OpenAvnu; AVB: gPTP, stream reservation
+linuxptp; https://github.com/richardcochran/linuxptp; ptp4l, phc2sys, pmc. Mirror
+statime; https://github.com/pendulum-project/statime; PTP in Rust
+nmos-cpp; https://github.com/sony/nmos-cpp; NMOS IS-04, IS-05 in C++
+ST 2110 tools (EBU LIST); https://github.com/ebu/pi-list; Analysis of ST 2110 captures
+## Audio on Linux
+PipeWire; https://gitlab.freedesktop.org/pipewire/pipewire; Audio and video server
+WirePlumber; https://gitlab.freedesktop.org/pipewire/wireplumber; Session manager of PipeWire
+ALSA library; https://github.com/alsa-project/alsa-lib; User-space ALSA
+ALSA tools; https://github.com/alsa-project/alsa-utils; aplay, arecord, amixer, alsabat
+ALSA UCM; https://github.com/alsa-project/alsa-ucm-conf; Profiles of the sound cards
+JACK 2; https://github.com/jackaudio/jack2; Low-latency audio server
+PulseAudio; https://gitlab.freedesktop.org/pulseaudio/pulseaudio; Older sound server
+SoX; https://codeberg.org/sox_ng/sox_ng; Maintained fork of SoX
+Sound Open Firmware; https://github.com/thesofproject/sof; Firmware of the audio DSPs
+EasyEffects; https://github.com/wwmm/easyeffects; Effects for PipeWire
+RNNoise; https://github.com/xiph/rnnoise; Noise suppression by a neural network
+qpwgraph; https://github.com/rncbc/qpwgraph; Graph of PipeWire
+miniaudio; https://github.com/mackron/miniaudio; Audio library in one C file
+PortAudio; https://github.com/PortAudio/portaudio; Portable audio library
+## Cameras and video devices
+v4l-utils; https://git.linuxtv.org/v4l-utils.git; v4l2-ctl, media-ctl, v4l2-compliance
+libcamera; https://gitlab.freedesktop.org/camera/libcamera; Cameras with an ISP
+Picamera2; https://github.com/raspberrypi/picamera2; Python library for Raspberry Pi cameras
+v4l2loopback; https://github.com/v4l2loopback/v4l2loopback; Virtual camera
+wf-recorder; https://github.com/ammen99/wf-recorder; Screen recording for Wayland
+gpu-screen-recorder; https://git.dec05eba.com/gpu-screen-recorder; Screen recording with the GPU encoder
+scrcpy; https://github.com/Genymobile/scrcpy; Screen of an Android device
+OpenCV; https://github.com/opencv/opencv; Computer vision
+## GPU: drivers and libraries
+libva; https://github.com/intel/libva; VA-API
+libva-utils; https://github.com/intel/libva-utils; vainfo and examples
+Intel Media Driver; https://github.com/intel/media-driver; VA-API driver iHD
+Intel VAAPI driver; https://github.com/intel/intel-vaapi-driver; VA-API driver i965, old GPUs. Archived
+libvpl; https://github.com/intel/libvpl; Dispatcher of Intel VPL
+libvpl-tools; https://github.com/intel/libvpl-tools; vpl-inspect, sample_encode
+VPL GPU Runtime; https://github.com/intel/vpl-gpu-rt; Runtime for recent Intel GPUs
+Intel Media SDK; https://github.com/Intel-Media-SDK/MediaSDK; Runtime for older Intel GPUs. Archived
+Intel Compute Runtime; https://github.com/intel/compute-runtime; OpenCL and Level Zero
+IGT GPU Tools; https://gitlab.freedesktop.org/drm/igt-gpu-tools; intel_gpu_top and tests
+Mesa; https://gitlab.freedesktop.org/mesa/mesa; OpenGL, Vulkan, VA-API for most GPUs
+NVIDIA open kernel modules; https://github.com/NVIDIA/open-gpu-kernel-modules; Kernel part of the NVIDIA driver
+nv-codec-headers; https://github.com/FFmpeg/nv-codec-headers; Headers of NVENC and NVDEC for FFmpeg
+nvidia-vaapi-driver; https://github.com/elFarto/nvidia-vaapi-driver; VA-API decoding on NVDEC
+NVIDIA Container Toolkit; https://github.com/NVIDIA/nvidia-container-toolkit; GPUs in containers
+VPF; https://github.com/NVIDIA/VideoProcessingFramework; Python and NVDEC, replaced by PyNvVideoCodec. Archived
+AMF; https://github.com/GPUOpen-LibrariesAndSDKs/AMF; Encoder and decoder API of AMD
+ROCm; https://github.com/ROCm/legacy-rocm-build; GPU computing of AMD: documentation and build. Archived; each library has its repository
+rocDecode; https://github.com/ROCm/rocDecode; Video decoding for ROCm
+libplacebo; https://code.videolan.org/videolan/libplacebo; Scaling and tone mapping on the GPU
+Vulkan-Tools; https://github.com/KhronosGroup/Vulkan-Tools; vulkaninfo
+Vulkan Video samples; https://github.com/KhronosGroup/Vulkan-Video-Samples; Decoder and encoder examples
+clinfo; https://github.com/Oblomov/clinfo; OpenCL platforms
+nvtop; https://github.com/Syllo/nvtop; Load of all GPUs
+amdgpu_top; https://github.com/Umio-Yasuno/amdgpu_top; Load of AMD GPUs
+radeontop; https://github.com/clbr/radeontop; Load of AMD GPUs, older
+Fluster; https://github.com/fluendo/fluster; Conformance tests of decoders
+Rockchip MPP; https://github.com/rockchip-linux/mpp; Codecs of Rockchip SoCs
+jetson-ffmpeg; https://github.com/Keylost/jetson-ffmpeg; FFmpeg codecs for Jetson
+## Bindings: FFmpeg
+PyAV; https://github.com/PyAV-Org/PyAV; Python
+TorchCodec; https://github.com/meta-pytorch/torchcodec; Python, frames as tensors
+typed-ffmpeg; https://github.com/lucemia/typed-ffmpeg; Python, command builder
+ffmpeg-python; https://github.com/kkroening/ffmpeg-python; Python, command builder, dormant
+go-astiav; https://github.com/asticode/go-astiav; Go
+ffmpeg-go; https://github.com/u2takey/ffmpeg-go; Go, command builder
+rust-ffmpeg (ffmpeg-next); https://github.com/zmwangx/rust-ffmpeg; Rust
+rsmpeg; https://github.com/larksuite/rsmpeg; Rust
+ffmpeg-sidecar; https://github.com/nathanbabcock/ffmpeg-sidecar; Rust, subprocess
+node-av; https://github.com/seydx/node-av; Node.js, complete N-API binding
+beamcoder; https://github.com/Streampunk/beamcoder; Node.js, dormant
+fluent-ffmpeg; https://github.com/fluent-ffmpeg/node-fluent-ffmpeg; Node.js, command builder. Archived
+ffmpeg.wasm; https://github.com/ffmpegwasm/ffmpeg.wasm; Browser, WebAssembly
+libav.js; https://github.com/Yahweasel/libav.js; Browser, WebAssembly
+JavaCPP Presets; https://github.com/bytedeco/javacpp-presets; Java, C API
+JavaCV; https://github.com/bytedeco/javacv; Java, high level
+FFmpeg.AutoGen; https://github.com/Ruslan-B/FFmpeg.AutoGen; C#
+FFMpegCore; https://github.com/rosenbjerg/FFMpegCore; C#, subprocess
+FFmpegKit; https://github.com/arthenica/ffmpeg-kit; Android, iOS. Archived
+VideoIO.jl; https://github.com/JuliaIO/VideoIO.jl; Julia
+PHP-FFMpeg; https://github.com/PHP-FFMpeg/PHP-FFMpeg; PHP
+Membrane; https://github.com/membraneframework/membrane_core; Elixir, media framework
+## Bindings: GStreamer and LibVLC
+gstreamer-rs; https://gitlab.freedesktop.org/gstreamer/gstreamer-rs; Rust, official
+go-gst; https://github.com/go-gst/go-gst; Go
+PyGObject; https://gitlab.gnome.org/GNOME/pygobject; Python
+node-gtk; https://github.com/romgrk/node-gtk; Node.js, introspection
+Gir.Core; https://github.com/gircore/gir.core; C#
+gst1-java-core; https://github.com/gstreamer-java/gst1-java-core; Java
+haskell-gi; https://github.com/haskell-gi/haskell-gi; Haskell
+ruby-gnome; https://github.com/ruby-gnome/ruby-gnome; Ruby
+libvlcpp; https://code.videolan.org/videolan/libvlcpp; C++
+LibVLCSharp; https://code.videolan.org/videolan/LibVLCSharp; C#
+VLCKit; https://code.videolan.org/videolan/VLCKit; Swift, Objective-C
+vlcj; https://github.com/caprica/vlcj; Java
+python-vlc; https://github.com/oaubert/python-vlc; Python
+libvlc-go; https://github.com/adrg/libvlc-go; Go
+vlc-rs; https://github.com/garkimasera/vlc-rs; Rust, dormant
+koffi; https://github.com/Koromix/koffi; Node.js, dynamic FFI used in our examples
+go4vl; https://github.com/vladimirvivien/go4vl; Go, V4L2
+cpal; https://github.com/RustAudio/cpal; Rust, audio devices
+pipewire-rs; https://gitlab.freedesktop.org/pipewire/pipewire-rs; Rust, PipeWire
+## Analysis, tracing, diagnostics
+MediaInfo; https://github.com/MediaArea/MediaInfo; Description of files
+MediaConch; https://github.com/MediaArea/MediaConch_SourceCode; Conformance of files
+MKVToolNix; https://codeberg.org/mbunkus/mkvtoolnix; Matroska tools
+ExifTool; https://github.com/exiftool/exiftool; Metadata
+Wireshark; https://gitlab.com/wireshark/wireshark; Network analysis
+tcpdump; https://github.com/the-tcpdump-group/tcpdump; Packet capture
+iperf3; https://github.com/esnet/iperf; Network capacity
+bpftrace; https://github.com/bpftrace/bpftrace; Scripts for eBPF
+BCC; https://github.com/iovisor/bcc; eBPF tools
+trace-cmd; https://git.kernel.org/pub/scm/utils/trace-cmd/trace-cmd.git; Front end of ftrace
+KernelShark; https://git.kernel.org/pub/scm/utils/trace-cmd/kernel-shark.git; Graphs of kernel traces
+Perfetto; https://github.com/google/perfetto; Traces of the complete system
+Hotspot; https://github.com/KDAB/hotspot; Graphical view of perf
+FlameGraph; https://github.com/brendangregg/FlameGraph; Flame graphs
+Heaptrack; https://github.com/KDE/heaptrack; Memory allocations
+Tracy; https://github.com/wolfpld/tracy; Frame profiler
+RenderDoc; https://github.com/baldurk/renderdoc; Graphics debugger
+rtptools; https://github.com/irtlab/rtptools; Record and replay RTP
+Graphviz; https://gitlab.com/graphviz/graphviz; Drawing of pipeline graphs
+virtme-ng; https://github.com/arighi/virtme-ng; Kernel tests in a virtual machine, used by our laboratory

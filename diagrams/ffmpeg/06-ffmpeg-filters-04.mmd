@@ -1,0 +1,5 @@
+---
+title: Order of the filters
+---
+flowchart LR
+  A[trim, crop]:::good --> B[deinterlace]:::user --> C[downscale]:::good --> D[denoise, color]:::sec --> E[text, logo]:::user --> F[format]:::hw --> G[encoder]:::user

@@ -1,0 +1,17 @@
+---
+title: Screen capture through the desktop portal
+---
+sequenceDiagram
+  participant A as Application
+  participant P as xdg-desktop-portal
+  participant C as Compositor
+  participant W as PipeWire
+  A->>P: CreateSession, SelectSources (D-Bus)
+  A->>P: Start
+  P->>C: Show the selection dialog
+  C-->>P: The user chooses a window
+  P-->>A: PipeWire node number
+  A->>P: OpenPipeWireRemote
+  P-->>A: File descriptor
+  C->>W: Frames, DMA-BUF when possible
+  W->>A: Frames

@@ -1,0 +1,105 @@
+<svg width="253pt" height="402pt"
+ viewBox="0.00 0.00 253.20 402.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 398.6)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="176,-395 79,-395 79,-373 176,-373 176,-395"/>
+<text text-anchor="middle" x="127.5" y="-381.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Bytes from a source</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="189,-344 66,-344 66,-322 189,-322 189,-344"/>
+<text text-anchor="middle" x="127.5" y="-330.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">typefind: video/x&#45;matroska</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M127.5,-372.61C127.5,-366.29 127.5,-358.07 127.5,-350.84"/>
+<polygon fill="#44576a" stroke="#44576a" points="129.78,-350.54 127.5,-344.04 125.23,-350.54 129.78,-350.54"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="246,-293 9,-293 9,-271 246,-271 246,-293"/>
+<text text-anchor="middle" x="127.5" y="-279.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Factories: class Demuxer, caps accepted, highest rank</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M127.5,-321.61C127.5,-315.29 127.5,-307.07 127.5,-299.84"/>
+<polygon fill="#44576a" stroke="#44576a" points="129.78,-299.54 127.5,-293.04 125.23,-299.54 129.78,-299.54"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="206.5,-242 48.5,-242 48.5,-220 206.5,-220 206.5,-242"/>
+<text text-anchor="middle" x="127.5" y="-228.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">matroskademux: pad video/x&#45;h264</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M127.5,-270.61C127.5,-264.29 127.5,-256.07 127.5,-248.84"/>
+<polygon fill="#44576a" stroke="#44576a" points="129.78,-248.54 127.5,-242.04 125.23,-248.54 129.78,-248.54"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="173.5,-191 81.5,-191 81.5,-169 173.5,-169 173.5,-191"/>
+<text text-anchor="middle" x="127.5" y="-177.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Parser: h264parse</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M127.5,-219.61C127.5,-213.29 127.5,-205.07 127.5,-197.84"/>
+<polygon fill="#44576a" stroke="#44576a" points="129.78,-197.54 127.5,-191.04 125.23,-197.54 129.78,-197.54"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="127.5,-140 14.4,-129 127.5,-118 240.6,-129 127.5,-140"/>
+<text text-anchor="middle" x="127.5" y="-126.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Decoders for this profile, by rank</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M127.5,-168.61C127.5,-162.29 127.5,-154.07 127.5,-146.84"/>
+<polygon fill="#44576a" stroke="#44576a" points="129.78,-146.54 127.5,-140.04 125.23,-146.54 129.78,-146.54"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="113,-81 0,-81 0,-59 113,-59 113,-81"/>
+<text text-anchor="middle" x="56.5" y="-67.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">vah264dec, nvh264dec</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#44576a" d="M116.09,-118.84C104.84,-109.81 87.48,-95.87 74.39,-85.36"/>
+<polygon fill="#44576a" stroke="#44576a" points="75.57,-83.39 69.08,-81.1 72.72,-86.94 75.57,-83.39"/>
+<text text-anchor="middle" x="106" y="-97.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> 257 </text>
+</g>
+<!-- H -->
+<g id="node8" class="node">
+<title>H</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="138.5,-22 70.5,-22 70.5,0 138.5,0 138.5,-22"/>
+<text text-anchor="middle" x="104.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">avdec_h264</text>
+</g>
+<!-- F&#45;&gt;H -->
+<g id="edge7" class="edge">
+<title>F&#45;&gt;H</title>
+<path fill="none" stroke="#44576a" d="M136.2,-118.73C151.42,-101.37 179.58,-63.24 161.5,-36 157.41,-29.84 151.39,-25.25 144.78,-21.84"/>
+<polygon fill="#44576a" stroke="#44576a" points="145.44,-19.64 138.58,-19.03 143.56,-23.79 145.44,-19.64"/>
+<text text-anchor="middle" x="177" y="-68.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> 256 </text>
+</g>
+<!-- G&#45;&gt;H -->
+<g id="edge8" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#44576a" d="M42.09,-58.84C34.6,-52.29 28.04,-43.6 33.5,-36 40.67,-26.01 52.22,-20.12 63.94,-16.68"/>
+<polygon fill="#44576a" stroke="#44576a" points="64.72,-18.83 70.44,-15 63.58,-14.42 64.72,-18.83"/>
+<text text-anchor="middle" x="97" y="-38.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> refuses the caps or does not open </text>
+</g>
+</g>
+</svg>

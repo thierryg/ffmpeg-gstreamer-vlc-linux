@@ -1,0 +1,11 @@
+---
+title: A player that falls back by itself
+---
+stateDiagram-v2
+  [*] --> TryGPU : media option avcodec-hw=any
+  TryGPU --> GPU : log says hardware decoding
+  TryGPU --> CPU : no such line after the first picture
+  GPU --> Retry : EncounteredError, or many lost pictures
+  Retry --> CPU : stop(), option avcodec-hw=none, play()
+  CPU --> [*]
+  GPU --> [*]

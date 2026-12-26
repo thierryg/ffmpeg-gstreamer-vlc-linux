@@ -1,0 +1,115 @@
+<svg width="400pt" height="182pt"
+ viewBox="0.00 0.00 400.20 182.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 178.6)">
+<title>G</title>
+<!-- H -->
+<g id="node1" class="node">
+<title>H</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="78,-90 0,-90 0,-42 78,-42 78,-90"/>
+<text text-anchor="middle" x="39" y="-78.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">C headers with</text>
+<text text-anchor="middle" x="39" y="-68.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">annotations:</text>
+<text text-anchor="middle" x="39" y="-58.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">transfer full,</text>
+<text text-anchor="middle" x="39" y="-48.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">nullable</text>
+</g>
+<!-- GIR -->
+<g id="node2" class="node">
+<title>GIR</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="176,-77 95,-77 95,-55 176,-55 176,-77"/>
+<text text-anchor="middle" x="135.5" y="-63.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Gst&#45;1.0.gir, XML</text>
+</g>
+<!-- H&#45;&gt;GIR -->
+<g id="edge1" class="edge">
+<title>H&#45;&gt;GIR</title>
+<path fill="none" stroke="#44576a" d="M78.16,-66C81.54,-66 84.97,-66 88.4,-66"/>
+<polygon fill="#44576a" stroke="#44576a" points="88.46,-68.28 94.96,-66 88.46,-63.73 88.46,-68.28"/>
+</g>
+<!-- TL -->
+<g id="node3" class="node">
+<title>TL</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="272,-142 195,-142 195,-114 272,-114 272,-142"/>
+<text text-anchor="middle" x="233.5" y="-130.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Gst&#45;1.0.typelib,</text>
+<text text-anchor="middle" x="233.5" y="-120.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">binary</text>
+</g>
+<!-- GIR&#45;&gt;TL -->
+<g id="edge2" class="edge">
+<title>GIR&#45;&gt;TL</title>
+<path fill="none" stroke="#44576a" d="M150.52,-77.01C161.72,-85.61 177.99,-97.63 193,-107 194.84,-108.15 196.76,-109.3 198.7,-110.44"/>
+<polygon fill="#44576a" stroke="#44576a" points="197.82,-112.56 204.6,-113.79 200.07,-108.6 197.82,-112.56"/>
+</g>
+<!-- RS -->
+<g id="node4" class="node">
+<title>RS</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="269,-100 198,-100 198,-72 269,-72 269,-100"/>
+<text text-anchor="middle" x="233.5" y="-88.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">gir generator:</text>
+<text text-anchor="middle" x="233.5" y="-78.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">gstreamer&#45;rs</text>
+</g>
+<!-- GIR&#45;&gt;RS -->
+<g id="edge3" class="edge">
+<title>GIR&#45;&gt;RS</title>
+<path fill="none" stroke="#44576a" d="M176.1,-74.25C181.19,-75.31 186.4,-76.4 191.51,-77.46"/>
+<polygon fill="#44576a" stroke="#44576a" points="191.07,-79.69 197.9,-78.79 192,-75.24 191.07,-79.69"/>
+</g>
+<!-- GO -->
+<g id="node5" class="node">
+<title>GO</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="274,-58 193,-58 193,-36 274,-36 274,-58"/>
+<text text-anchor="middle" x="233.5" y="-44.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">gotk4 generator</text>
+</g>
+<!-- GIR&#45;&gt;GO -->
+<g id="edge4" class="edge">
+<title>GIR&#45;&gt;GO</title>
+<path fill="none" stroke="#44576a" d="M176.1,-58.16C179.5,-57.49 182.96,-56.81 186.4,-56.12"/>
+<polygon fill="#44576a" stroke="#44576a" points="187.06,-58.31 192.99,-54.82 186.17,-53.85 187.06,-58.31"/>
+</g>
+<!-- CS -->
+<g id="node6" class="node">
+<title>CS</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="270.5,-22 196.5,-22 196.5,0 270.5,0 270.5,-22"/>
+<text text-anchor="middle" x="233.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GirCore, .NET</text>
+</g>
+<!-- GIR&#45;&gt;CS -->
+<g id="edge5" class="edge">
+<title>GIR&#45;&gt;CS</title>
+<path fill="none" stroke="#44576a" d="M151.93,-54.97C163.07,-47.25 178.62,-36.92 193,-29 195.45,-27.65 198.02,-26.31 200.62,-25.01"/>
+<polygon fill="#44576a" stroke="#44576a" points="201.86,-26.94 206.72,-22.06 199.88,-22.85 201.86,-26.94"/>
+</g>
+<!-- PY -->
+<g id="node7" class="node">
+<title>PY</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="372,-175 312,-175 312,-153 372,-153 372,-175"/>
+<text text-anchor="middle" x="342" y="-161.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">PyGObject</text>
+</g>
+<!-- TL&#45;&gt;PY -->
+<g id="edge6" class="edge">
+<title>TL&#45;&gt;PY</title>
+<path fill="none" stroke="#44576a" d="M272.05,-140.69C282.96,-144.38 294.84,-148.4 305.62,-152.04"/>
+<polygon fill="#44576a" stroke="#44576a" points="304.93,-154.21 311.82,-154.14 306.39,-149.9 304.93,-154.21"/>
+</g>
+<!-- JS -->
+<g id="node8" class="node">
+<title>JS</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="379,-139 305,-139 305,-117 379,-117 379,-139"/>
+<text text-anchor="middle" x="342" y="-125.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GJS, node&#45;gtk</text>
+</g>
+<!-- TL&#45;&gt;JS -->
+<g id="edge7" class="edge">
+<title>TL&#45;&gt;JS</title>
+<path fill="none" stroke="#44576a" d="M272.05,-128C280.54,-128 289.62,-128 298.31,-128"/>
+<polygon fill="#44576a" stroke="#44576a" points="298.36,-130.28 304.86,-128 298.36,-125.73 298.36,-130.28"/>
+</g>
+<!-- LUA -->
+<g id="node9" class="node">
+<title>LUA</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="393,-103 291,-103 291,-65 393,-65 393,-103"/>
+<text text-anchor="middle" x="342" y="-91.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">lgi for Lua,</text>
+<text text-anchor="middle" x="342" y="-81.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">gobject&#45;introspection</text>
+<text text-anchor="middle" x="342" y="-71.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">for Ruby</text>
+</g>
+<!-- TL&#45;&gt;LUA -->
+<g id="edge8" class="edge">
+<title>TL&#45;&gt;LUA</title>
+<path fill="none" stroke="#44576a" d="M268.49,-113.96C274.92,-111.3 281.79,-108.46 288.63,-105.64"/>
+<polygon fill="#44576a" stroke="#44576a" points="289.76,-107.63 294.9,-103.05 288.02,-103.43 289.76,-107.63"/>
+</g>
+</g>
+</svg>

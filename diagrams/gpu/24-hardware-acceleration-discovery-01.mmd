@@ -1,0 +1,11 @@
+---
+title: Where a video operation can run
+---
+flowchart LR
+  OP[Decode, scale, encode a frame]:::user
+  OP --> C1[CPU, scalar code]:::kernel
+  OP --> C2["CPU, SIMD: AVX2, NEON"]:::kernel
+  OP --> G1[GPU compute: CUDA, OpenCL, Vulkan]:::sec
+  OP --> G2[GPU rendering: OpenGL, Vulkan]:::sec
+  OP --> F1[Fixed-function codec engine]:::good
+  OP --> F2[Fixed-function scaler, ISP, 2D engine]:::good

@@ -1,0 +1,186 @@
+<svg width="636pt" height="191pt"
+ viewBox="0.00 0.00 636.20 191.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 187.6)">
+<title>G</title>
+<g id="clust1" class="cluster">
+<title>cluster_1</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M20,-26C20,-26 85,-26 85,-26 91,-26 97,-32 97,-38 97,-38 97,-150 97,-150 97,-156 91,-162 85,-162 85,-162 20,-162 20,-162 14,-162 8,-156 8,-150 8,-150 8,-38 8,-38 8,-32 14,-26 20,-26"/>
+<text text-anchor="middle" x="41.5" y="-150.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">1. Hardware</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_2</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M117,-65C117,-65 275,-65 275,-65 281,-65 287,-71 287,-77 287,-77 287,-117 287,-117 287,-123 281,-129 275,-129 275,-129 117,-129 117,-129 111,-129 105,-123 105,-117 105,-117 105,-77 105,-77 105,-71 111,-65 117,-65"/>
+<text text-anchor="middle" x="131.5" y="-117.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">2. Kernel</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_3</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M307,-8C307,-8 377,-8 377,-8 383,-8 389,-14 389,-20 389,-20 389,-164 389,-164 389,-170 383,-176 377,-176 377,-176 307,-176 307,-176 301,-176 295,-170 295,-164 295,-164 295,-20 295,-20 295,-14 301,-8 307,-8"/>
+<text text-anchor="middle" x="342" y="-164.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">3. Media interfaces</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_4</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M409,-46C409,-46 609,-46 609,-46 615,-46 621,-52 621,-58 621,-58 621,-98 621,-98 621,-104 615,-110 609,-110 609,-110 409,-110 409,-110 403,-110 397,-104 397,-98 397,-98 397,-58 397,-58 397,-52 403,-46 409,-46"/>
+<text text-anchor="middle" x="435.5" y="-98.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">4. Applications</text>
+</g>
+<!-- PCI -->
+<g id="node1" class="node">
+<title>PCI</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="88,-135 17,-135 17,-113 88,-113 88,-135"/>
+<text text-anchor="middle" x="52.5" y="-121.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">PCIe devices</text>
+</g>
+<!-- DRV -->
+<g id="node4" class="node">
+<title>DRV</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="188,-102 114,-102 114,-74 188,-74 188,-102"/>
+<text text-anchor="middle" x="151" y="-90.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Drivers bound</text>
+<text text-anchor="middle" x="151" y="-80.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">in sysfs</text>
+</g>
+<!-- PCI&#45;&gt;DRV -->
+<g id="edge1" class="edge">
+<title>PCI&#45;&gt;DRV</title>
+<path fill="none" stroke="#44576a" d="M83.24,-112.91C90.92,-110.04 99.34,-106.9 107.53,-103.85"/>
+<polygon fill="#44576a" stroke="#44576a" points="108.43,-105.93 113.73,-101.53 106.84,-101.67 108.43,-105.93"/>
+</g>
+<!-- USB -->
+<g id="node2" class="node">
+<title>USB</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="87,-99 18,-99 18,-77 87,-77 87,-99"/>
+<text text-anchor="middle" x="52.5" y="-85.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">USB devices</text>
+</g>
+<!-- USB&#45;&gt;DRV -->
+<g id="edge2" class="edge">
+<title>USB&#45;&gt;DRV</title>
+<path fill="none" stroke="#44576a" d="M87.25,-88C93.69,-88 100.51,-88 107.19,-88"/>
+<polygon fill="#44576a" stroke="#44576a" points="107.31,-90.28 113.81,-88 107.31,-85.73 107.31,-90.28"/>
+</g>
+<!-- SOC -->
+<g id="node3" class="node">
+<title>SOC</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="85,-63 20,-63 20,-35 85,-35 85,-63"/>
+<text text-anchor="middle" x="52.5" y="-51.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">SoC blocks,</text>
+<text text-anchor="middle" x="52.5" y="-41.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">I2C sensors</text>
+</g>
+<!-- SOC&#45;&gt;DRV -->
+<g id="edge3" class="edge">
+<title>SOC&#45;&gt;DRV</title>
+<path fill="none" stroke="#44576a" d="M85.1,-61.77C92.81,-64.89 101.16,-68.26 109.23,-71.52"/>
+<polygon fill="#44576a" stroke="#44576a" points="108.45,-73.66 115.33,-73.99 110.16,-69.44 108.45,-73.66"/>
+</g>
+<!-- NOD -->
+<g id="node5" class="node">
+<title>NOD</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="278,-99 205,-99 205,-77 278,-77 278,-99"/>
+<text text-anchor="middle" x="241.5" y="-85.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Nodes in /dev</text>
+</g>
+<!-- DRV&#45;&gt;NOD -->
+<g id="edge4" class="edge">
+<title>DRV&#45;&gt;NOD</title>
+<path fill="none" stroke="#44576a" d="M188.25,-88C191.48,-88 194.77,-88 198.05,-88"/>
+<polygon fill="#44576a" stroke="#44576a" points="198.23,-90.28 204.73,-88 198.23,-85.73 198.23,-90.28"/>
+</g>
+<!-- ALSA -->
+<g id="node6" class="node">
+<title>ALSA</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="373.5,-149 309.5,-149 309.5,-121 373.5,-121 373.5,-149"/>
+<text text-anchor="middle" x="341.5" y="-137.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">ALSA cards</text>
+<text text-anchor="middle" x="341.5" y="-127.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">and PCMs</text>
+</g>
+<!-- NOD&#45;&gt;ALSA -->
+<g id="edge5" class="edge">
+<title>NOD&#45;&gt;ALSA</title>
+<path fill="none" stroke="#44576a" d="M264.4,-99.01C273.79,-103.69 284.91,-109.17 295,-114 297.8,-115.34 300.7,-116.71 303.61,-118.08"/>
+<polygon fill="#44576a" stroke="#44576a" points="302.76,-120.19 309.61,-120.88 304.68,-116.07 302.76,-120.19"/>
+</g>
+<!-- V4L -->
+<g id="node7" class="node">
+<title>V4L</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="370,-107 313,-107 313,-69 370,-69 370,-107"/>
+<text text-anchor="middle" x="341.5" y="-95.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">V4L2 and</text>
+<text text-anchor="middle" x="341.5" y="-85.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Media</text>
+<text text-anchor="middle" x="341.5" y="-75.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Controller</text>
+</g>
+<!-- NOD&#45;&gt;V4L -->
+<g id="edge6" class="edge">
+<title>NOD&#45;&gt;V4L</title>
+<path fill="none" stroke="#44576a" d="M278.16,-88C287.23,-88 296.96,-88 305.97,-88"/>
+<polygon fill="#44576a" stroke="#44576a" points="306.2,-90.28 312.7,-88 306.2,-85.73 306.2,-90.28"/>
+</g>
+<!-- DRM -->
+<g id="node8" class="node">
+<title>DRM</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="375,-55 308,-55 308,-17 375,-17 375,-55"/>
+<text text-anchor="middle" x="341.5" y="-43.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">DRM render</text>
+<text text-anchor="middle" x="341.5" y="-33.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">nodes,</text>
+<text text-anchor="middle" x="341.5" y="-23.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">connectors</text>
+</g>
+<!-- NOD&#45;&gt;DRM -->
+<g id="edge7" class="edge">
+<title>NOD&#45;&gt;DRM</title>
+<path fill="none" stroke="#44576a" d="M263.28,-76.97C274.49,-71.03 288.68,-63.49 301.84,-56.52"/>
+<polygon fill="#44576a" stroke="#44576a" points="303.12,-58.41 307.79,-53.36 300.98,-54.39 303.12,-58.41"/>
+</g>
+<!-- PW -->
+<g id="node9" class="node">
+<title>PW</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="534,-83 480,-83 480,-55 534,-55 534,-83"/>
+<text text-anchor="middle" x="507" y="-71.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">PipeWire</text>
+<text text-anchor="middle" x="507" y="-61.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">nodes</text>
+</g>
+<!-- ALSA&#45;&gt;PW -->
+<g id="edge8" class="edge">
+<title>ALSA&#45;&gt;PW</title>
+<path fill="none" stroke="#44576a" d="M373.7,-130.33C398.8,-125.74 434.45,-117.3 463,-103 471.14,-98.92 479.2,-93.15 486.1,-87.51"/>
+<polygon fill="#44576a" stroke="#44576a" points="487.63,-89.19 491.13,-83.26 484.7,-85.72 487.63,-89.19"/>
+</g>
+<!-- GST -->
+<g id="node11" class="node">
+<title>GST</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="612,-83 551,-83 551,-55 612,-55 612,-83"/>
+<text text-anchor="middle" x="581.5" y="-71.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GStreamer</text>
+<text text-anchor="middle" x="581.5" y="-61.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">devices</text>
+</g>
+<!-- ALSA&#45;&gt;GST -->
+<g id="edge13" class="edge">
+<title>ALSA&#45;&gt;GST</title>
+<path fill="none" stroke="#44576a" d="M373.73,-135.09C398.37,-134.47 433.4,-132.02 463,-124 494.33,-115.52 527.63,-99.15 550.74,-86.47"/>
+<polygon fill="#44576a" stroke="#44576a" points="552.11,-88.31 556.69,-83.17 549.9,-84.34 552.11,-88.31"/>
+</g>
+<!-- V4L&#45;&gt;PW -->
+<g id="edge9" class="edge">
+<title>V4L&#45;&gt;PW</title>
+<path fill="none" stroke="#44576a" d="M370.18,-92.21C394.86,-95.09 431.81,-97.21 463,-90 467.35,-88.99 471.77,-87.49 476.04,-85.73"/>
+<polygon fill="#44576a" stroke="#44576a" points="477.14,-87.73 482.16,-83.01 475.29,-83.57 477.14,-87.73"/>
+</g>
+<!-- CAM -->
+<g id="node10" class="node">
+<title>CAM</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="463,-83 406,-83 406,-55 463,-55 463,-83"/>
+<text text-anchor="middle" x="434.5" y="-71.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">libcamera</text>
+<text text-anchor="middle" x="434.5" y="-61.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">cameras</text>
+</g>
+<!-- V4L&#45;&gt;CAM -->
+<g id="edge10" class="edge">
+<title>V4L&#45;&gt;CAM</title>
+<path fill="none" stroke="#44576a" d="M370.3,-82.2C379.47,-80.28 389.78,-78.13 399.37,-76.13"/>
+<polygon fill="#44576a" stroke="#44576a" points="399.97,-78.32 405.87,-74.77 399.04,-73.87 399.97,-78.32"/>
+</g>
+<!-- V4L&#45;&gt;GST -->
+<g id="edge14" class="edge">
+<title>V4L&#45;&gt;GST</title>
+<path fill="none" stroke="#44576a" d="M370.28,-75.69C376.91,-71.92 383.61,-67.34 389,-62 394.09,-56.96 390.8,-51.6 397,-48 449.66,-17.44 474.48,-35.18 534,-48 538.76,-49.03 543.63,-50.58 548.33,-52.39"/>
+<polygon fill="#44576a" stroke="#44576a" points="547.73,-54.6 554.61,-54.99 549.47,-50.4 547.73,-54.6"/>
+</g>
+<!-- PW&#45;&gt;GST -->
+<g id="edge12" class="edge">
+<title>PW&#45;&gt;GST</title>
+<path fill="none" stroke="#44576a" d="M534.17,-69C537.35,-69 540.64,-69 543.94,-69"/>
+<polygon fill="#44576a" stroke="#44576a" points="544.17,-71.28 550.67,-69 544.17,-66.73 544.17,-71.28"/>
+</g>
+<!-- CAM&#45;&gt;PW -->
+<g id="edge11" class="edge">
+<title>CAM&#45;&gt;PW</title>
+<path fill="none" stroke="#44576a" d="M463.36,-69C466.56,-69 469.85,-69 473.1,-69"/>
+<polygon fill="#44576a" stroke="#44576a" points="473.22,-71.28 479.72,-69 473.22,-66.73 473.22,-71.28"/>
+</g>
+</g>
+</svg>

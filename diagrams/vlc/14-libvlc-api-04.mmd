@@ -1,0 +1,17 @@
+---
+title: Life of a frame with the memory callbacks
+---
+sequenceDiagram
+  participant D as VLC decoder and converter
+  participant A as Application
+  D->>A: format(chroma, width, height)
+  A-->>D: I420, pitches, lines, number of buffers
+  loop each picture
+    D->>A: lock()
+    A-->>D: addresses of the planes
+    D->>D: writes the pixels
+    D->>A: unlock(): the picture is complete
+    D->>D: waits for the presentation time
+    D->>A: display(): show it now
+  end
+  D->>A: cleanup()

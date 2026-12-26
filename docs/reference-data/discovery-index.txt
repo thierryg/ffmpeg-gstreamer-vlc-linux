@@ -1,0 +1,69 @@
+ACL (device permissions) = \bACLs?\b
+ACPI = \bACPI\b
+alsa-lib!enumeration = snd_card_next|snd_ctl_pcm_next_device
+alsabat
+alternate setting = [Aa]lternate settings?
+by-id and by-path links = by-id|by-path
+backoff = \bbackoff\b
+connector (DRM) = [Cc]onnectors?\b
+descriptors, USB = [Dd]escriptors of
+Device Tree = Device Tree
+device_caps
+devtmpfs
+drift = drift_ppm
+DRM!enumeration = drmGetDevices2
+EBUSY = \bEBUSY\b
+EDID = \bEDID\b
+ELD = \bELD\b
+ENODEV = \bENODEV\b
+ENOSPC (USB bandwidth) = \bENOSPC\b
+EPIPE at STREAMON = EPIPE
+get_format = \bget_format\b
+GstDeviceMonitor
+hotplug = [Hh]otplug
+hwinfo
+i2cdetect
+inxi
+IOMMU = \bIOMMU\b
+isochronous transfer = [Ii]sochronous
+jack detection = \b[Jj]acks?\b
+libcamera!Request = createRequest|queueRequest
+libudev
+log callback = log callback|av_log_set_callback|gst_debug_add_log_function|libvlc_log_set
+lsusb
+lspci
+Media Controller = Media Controller
+media-ctl
+MIDI = \bMIDI\b
+monitor (audio source) = \.monitor\b
+netlink = [Nn]etlink
+pad probe = [Pp]robes?\b.*pad|pad probes?
+pactl
+permissions, device = [Pp]ermissions
+pipeline handler = [Pp]ipeline handlers?
+PipeWire!registry = [Rr]egistry
+PipeWire!synchronization = pw_core_sync
+probe (driver) = `probe`
+profile (sound card) = card profile|Profiles and routes
+pw-dump
+report, diagnostic = [Dd]iagnostic information|JSON report
+SET_INTERFACE
+setpci
+snd-aloop
+SPA POD = SPA POD
+stable identifiers = [Ss]table identif
+subdevice (ALSA) = [Ss]ubdevices?
+sysfs = \bsysfs\b
+uaccess
+udev!rules = udev rules?|rules\.d
+udevadm
+unbind = \bunbind\b
+usbmon
+V4L2!enumeration = VIDIOC_ENUM_FMT|VIDIOC_QUERYCAP
+v4l2-ctl
+v4l2-compliance
+vimc
+vivid
+watchdog = [Ww]atchdog
+WirePlumber
+wpctl

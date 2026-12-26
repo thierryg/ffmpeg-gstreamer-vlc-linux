@@ -1,0 +1,161 @@
+<svg width="468pt" height="309pt"
+ viewBox="0.00 0.00 467.70 309.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 305.6)">
+<title>G</title>
+<g id="clust1" class="cluster">
+<title>cluster_1</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M20,-236C20,-236 432,-236 432,-236 438,-236 444,-242 444,-248 444,-248 444,-282 444,-282 444,-288 438,-294 432,-294 432,-294 20,-294 20,-294 14,-294 8,-288 8,-282 8,-282 8,-248 8,-248 8,-242 14,-236 20,-236"/>
+<text text-anchor="middle" x="58.5" y="-282.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">GStreamer elements</text>
+</g>
+<!-- VA -->
+<g id="node1" class="node">
+<title>VA</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="94.5,-267 17.5,-267 17.5,-245 94.5,-245 94.5,-267"/>
+<text text-anchor="middle" x="56" y="-253.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">va: vah264enc</text>
+</g>
+<!-- LV -->
+<g id="node5" class="node">
+<title>LV</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="114,-169 60,-169 60,-147 114,-147 114,-169"/>
+<text text-anchor="middle" x="87" y="-155.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">libva</text>
+</g>
+<!-- VA&#45;&gt;LV -->
+<g id="edge1" class="edge">
+<title>VA&#45;&gt;LV</title>
+<path fill="none" stroke="#44576a" d="M56.94,-244.73C58.25,-232.76 61.16,-212.5 67,-196 69.52,-188.87 73.27,-181.46 76.85,-175.16"/>
+<polygon fill="#44576a" stroke="#44576a" points="78.97,-176.04 80.31,-169.28 75.05,-173.73 78.97,-176.04"/>
+</g>
+<!-- QS -->
+<g id="node2" class="node">
+<title>QS</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="201,-267 115,-267 115,-245 201,-245 201,-267"/>
+<text text-anchor="middle" x="158" y="-253.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">qsv: qsvh264enc</text>
+</g>
+<!-- VPL -->
+<g id="node7" class="node">
+<title>VPL</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="203,-218 77,-218 77,-196 203,-196 203,-218"/>
+<text text-anchor="middle" x="140" y="-204.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">libvpl and the GPU runtime</text>
+</g>
+<!-- QS&#45;&gt;VPL -->
+<g id="edge3" class="edge">
+<title>QS&#45;&gt;VPL</title>
+<path fill="none" stroke="#44576a" d="M154.01,-244.57C151.74,-238.65 148.85,-231.1 146.28,-224.4"/>
+<polygon fill="#44576a" stroke="#44576a" points="148.31,-223.34 143.86,-218.08 144.06,-224.96 148.31,-223.34"/>
+</g>
+<!-- NV -->
+<g id="node3" class="node">
+<title>NV</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="322.5,-267 221.5,-267 221.5,-245 322.5,-245 322.5,-267"/>
+<text text-anchor="middle" x="272" y="-253.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">nvcodec: nvh264enc</text>
+</g>
+<!-- CU -->
+<g id="node8" class="node">
+<title>CU</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="342.5,-218 223.5,-218 223.5,-196 342.5,-196 342.5,-218"/>
+<text text-anchor="middle" x="283" y="-204.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">libnvidia&#45;encode, libcuda</text>
+</g>
+<!-- NV&#45;&gt;CU -->
+<g id="edge5" class="edge">
+<title>NV&#45;&gt;CU</title>
+<path fill="none" stroke="#44576a" d="M274.44,-244.57C275.8,-238.77 277.52,-231.41 279.06,-224.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="281.37,-224.93 280.64,-218.08 276.94,-223.89 281.37,-224.93"/>
+</g>
+<!-- V4 -->
+<g id="node4" class="node">
+<title>V4</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="435,-267 343,-267 343,-245 435,-245 435,-267"/>
+<text text-anchor="middle" x="389" y="-253.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">v4l2: v4l2h264enc</text>
+</g>
+<!-- VD -->
+<g id="node9" class="node">
+<title>VD</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="436,-218 368,-218 368,-196 436,-196 436,-218"/>
+<text text-anchor="middle" x="402" y="-204.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">/dev/video11</text>
+</g>
+<!-- V4&#45;&gt;VD -->
+<g id="edge6" class="edge">
+<title>V4&#45;&gt;VD</title>
+<path fill="none" stroke="#44576a" d="M391.89,-244.57C393.52,-238.65 395.61,-231.1 397.46,-224.4"/>
+<polygon fill="#44576a" stroke="#44576a" points="399.67,-224.95 399.21,-218.08 395.29,-223.74 399.67,-224.95"/>
+</g>
+<!-- DRI -->
+<g id="node6" class="node">
+<title>DRI</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="152.5,-120 21.5,-120 21.5,-98 152.5,-98 152.5,-120"/>
+<text text-anchor="middle" x="87" y="-106.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">iHD, i965, or radeonsi driver</text>
+</g>
+<!-- LV&#45;&gt;DRI -->
+<g id="edge2" class="edge">
+<title>LV&#45;&gt;DRI</title>
+<path fill="none" stroke="#44576a" d="M87,-146.57C87,-140.77 87,-133.41 87,-126.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="89.28,-126.58 87,-120.08 84.73,-126.58 89.28,-126.58"/>
+</g>
+<!-- RN -->
+<g id="node10" class="node">
+<title>RN</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="173.5,-71 0.5,-71 0.5,-49 173.5,-49 173.5,-71"/>
+<text text-anchor="middle" x="87" y="-57.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">/dev/dri/renderD128: i915, xe, amdgpu</text>
+</g>
+<!-- DRI&#45;&gt;RN -->
+<g id="edge7" class="edge">
+<title>DRI&#45;&gt;RN</title>
+<path fill="none" stroke="#44576a" d="M87,-97.57C87,-91.77 87,-84.41 87,-77.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="89.28,-77.58 87,-71.08 84.73,-77.58 89.28,-77.58"/>
+</g>
+<!-- VPL&#45;&gt;LV -->
+<g id="edge4" class="edge">
+<title>VPL&#45;&gt;LV</title>
+<path fill="none" stroke="#44576a" d="M128.5,-195.8C121.28,-189.4 111.84,-181.03 103.79,-173.89"/>
+<polygon fill="#44576a" stroke="#44576a" points="104.85,-171.79 98.48,-169.18 101.83,-175.19 104.85,-171.79"/>
+</g>
+<!-- NK -->
+<g id="node11" class="node">
+<title>NK</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="327.5,-169 232.5,-169 232.5,-147 327.5,-147 327.5,-169"/>
+<text text-anchor="middle" x="280" y="-155.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">/dev/nvidia0: nvidia</text>
+</g>
+<!-- CU&#45;&gt;NK -->
+<g id="edge8" class="edge">
+<title>CU&#45;&gt;NK</title>
+<path fill="none" stroke="#44576a" d="M282.33,-195.57C281.96,-189.77 281.49,-182.41 281.07,-175.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="283.33,-175.42 280.64,-169.08 278.79,-175.71 283.33,-175.42"/>
+</g>
+<!-- H3 -->
+<g id="node14" class="node">
+<title>H3</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="460.5,-169 347.5,-169 347.5,-147 460.5,-147 460.5,-169"/>
+<text text-anchor="middle" x="404" y="-155.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Codec block of the SoC</text>
+</g>
+<!-- VD&#45;&gt;H3 -->
+<g id="edge11" class="edge">
+<title>VD&#45;&gt;H3</title>
+<path fill="none" stroke="#44576a" d="M402.44,-195.57C402.69,-189.77 403,-182.41 403.28,-175.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="405.57,-175.67 403.57,-169.08 401.02,-175.48 405.57,-175.67"/>
+</g>
+<!-- H1 -->
+<g id="node12" class="node">
+<title>H1</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="146.5,-22 27.5,-22 27.5,0 146.5,0 146.5,-22"/>
+<text text-anchor="middle" x="87" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Media engine of the GPU</text>
+</g>
+<!-- RN&#45;&gt;H1 -->
+<g id="edge9" class="edge">
+<title>RN&#45;&gt;H1</title>
+<path fill="none" stroke="#44576a" d="M87,-48.57C87,-42.77 87,-35.41 87,-28.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="89.28,-28.58 87,-22.08 84.73,-28.58 89.28,-28.58"/>
+</g>
+<!-- H2 -->
+<g id="node13" class="node">
+<title>H2</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="348.5,-120 211.5,-120 211.5,-98 348.5,-98 348.5,-120"/>
+<text text-anchor="middle" x="280" y="-106.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">NVENC and NVDEC engines</text>
+</g>
+<!-- NK&#45;&gt;H2 -->
+<g id="edge10" class="edge">
+<title>NK&#45;&gt;H2</title>
+<path fill="none" stroke="#44576a" d="M280,-146.57C280,-140.77 280,-133.41 280,-126.82"/>
+<polygon fill="#44576a" stroke="#44576a" points="282.28,-126.58 280,-120.08 277.73,-126.58 282.28,-126.58"/>
+</g>
+</g>
+</svg>

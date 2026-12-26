@@ -1,0 +1,83 @@
+<svg width="497pt" height="205pt"
+ viewBox="0.00 0.00 497.20 205.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 201.6)">
+<title>G</title>
+<g id="clust1" class="cluster">
+<title>cluster_1</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M20,-8C20,-8 470,-8 470,-8 476,-8 482,-14 482,-20 482,-20 482,-129 482,-129 482,-135 476,-141 470,-141 470,-141 20,-141 20,-141 14,-141 8,-135 8,-129 8,-129 8,-20 8,-20 8,-14 14,-8 20,-8"/>
+<text text-anchor="middle" x="33" y="-129.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">Pipeline</text>
+</g>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="71,-82 17,-82 17,-60 71,-60 71,-82"/>
+<text text-anchor="middle" x="44" y="-68.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Source</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="252,-82 198,-82 198,-60 252,-60 252,-82"/>
+<text text-anchor="middle" x="225" y="-68.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Filter</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M71.03,-71C102.84,-71 156.71,-71 191.29,-71"/>
+<polygon fill="#44576a" stroke="#44576a" points="191.44,-73.28 197.94,-71 191.44,-68.73 191.44,-73.28"/>
+<text text-anchor="middle" x="132.5" y="-73.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> buffers, events: serialized </text>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="473,-82 419,-82 419,-60 473,-60 473,-82"/>
+<text text-anchor="middle" x="446" y="-68.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Sink</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M236.75,-59.75C245.01,-51.97 257.14,-42.29 270,-38 326.92,-19.03 348.53,-17.71 405,-38 414.59,-41.44 423.51,-48.29 430.49,-54.86"/>
+<polygon fill="#44576a" stroke="#44576a" points="429.21,-56.8 435.43,-59.77 432.42,-53.57 429.21,-56.8"/>
+<text text-anchor="middle" x="337.5" y="-40.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> buffers, events </text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge4" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" stroke-dasharray="5,2" d="M252.42,-71C292.48,-71 368.54,-71 412.12,-71"/>
+<polygon fill="#44576a" stroke="#44576a" points="412.33,-73.28 418.83,-71 412.33,-68.73 412.33,-73.28"/>
+<text text-anchor="middle" x="337.5" y="-73.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> queries: caps, allocation, latency </text>
+</g>
+<!-- C&#45;&gt;B -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" stroke-dasharray="5,2" d="M418.92,-78.49C414.32,-79.54 409.55,-80.44 405,-81 345.45,-88.33 329.63,-87.69 270,-81 266.4,-80.6 262.66,-80.01 258.96,-79.33"/>
+<polygon fill="#44576a" stroke="#44576a" points="259.18,-77.05 252.36,-78 258.28,-81.51 259.18,-77.05"/>
+<text text-anchor="middle" x="337.5" y="-89.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> upstream events: QoS, seek, latency </text>
+</g>
+<!-- P -->
+<g id="node4" class="node">
+<title>P</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="71,-198 17,-198 17,-176 71,-176 71,-198"/>
+<text text-anchor="middle" x="44" y="-184.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">P</text>
+</g>
+<!-- APP -->
+<g id="node5" class="node">
+<title>APP</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="256,-198 194,-198 194,-176 256,-176 256,-198"/>
+<text text-anchor="middle" x="225" y="-184.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Application</text>
+</g>
+<!-- P&#45;&gt;APP -->
+<g id="edge5" class="edge">
+<title>P&#45;&gt;APP</title>
+<path fill="none" stroke="#44576a" d="M71.03,-187C101.57,-187 152.43,-187 187.05,-187"/>
+<polygon fill="#44576a" stroke="#44576a" points="187.25,-189.28 193.75,-187 187.25,-184.73 187.25,-189.28"/>
+<text text-anchor="middle" x="132.5" y="-189.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> messages on the bus </text>
+</g>
+<!-- APP&#45;&gt;P -->
+<g id="edge6" class="edge">
+<title>APP&#45;&gt;P</title>
+<path fill="none" stroke="#44576a" d="M194,-176.11C189.37,-174.82 184.59,-173.71 180,-173 138.28,-166.52 126.63,-165.93 85,-173 82.61,-173.41 80.17,-173.94 77.74,-174.56"/>
+<polygon fill="#44576a" stroke="#44576a" points="76.98,-172.41 71.35,-176.38 78.22,-176.79 76.98,-172.41"/>
+<text text-anchor="middle" x="132.5" y="-175.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> events: seek, EOS </text>
+</g>
+</g>
+</svg>

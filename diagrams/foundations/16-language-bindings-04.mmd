@@ -1,0 +1,12 @@
+---
+title: One description, many bindings
+---
+flowchart LR
+  H["C headers with annotations: transfer full, nullable"]:::hw --> GIR["Gst-1.0.gir, XML"]:::kernel
+  GIR --> TL["Gst-1.0.typelib, binary"]:::kernel
+  GIR --> RS["gir generator: gstreamer-rs"]:::user
+  GIR --> GO["gotk4 generator"]:::user
+  GIR --> CS["GirCore, .NET"]:::user
+  TL --> PY[PyGObject]:::good
+  TL --> JS["GJS, node-gtk"]:::good
+  TL --> LUA["lgi for Lua, gobject-introspection for Ruby"]:::good

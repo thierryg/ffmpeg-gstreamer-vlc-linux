@@ -1,0 +1,10 @@
+---
+title: SFrame inside SRTP
+---
+flowchart LR
+  A["Encoder of A"]:::user --> S1["SFrame: group key"]:::sec
+  S1 --> R1["SRTP: key of A and SFU"]:::net
+  R1 --> F["SFU: reads the headers only"]:::good
+  F --> R2["SRTP: key of SFU and B"]:::net
+  R2 --> S2["SFrame: group key"]:::sec
+  S2 --> D["Decoder of B"]:::user

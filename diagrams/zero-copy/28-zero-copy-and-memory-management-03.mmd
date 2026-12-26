@@ -1,0 +1,38 @@
+---
+title: Objects behind a shared frame
+---
+classDiagram
+  class DmaBuf {
+    +size
+    +inode
+    +name
+    +reservation object
+    +mmap()
+    +DMA_BUF_IOCTL_SYNC
+  }
+  class Exporter {
+    <<driver>>
+    +attach()
+    +map_dma_buf() scatter list
+    +begin_cpu_access()
+  }
+  class Importer {
+    <<driver>>
+    +dma_buf_get(fd)
+    +attachment
+  }
+  class FileDescriptor {
+    +one per process and dup()
+  }
+  class Fence {
+    +signaled
+    +wait()
+  }
+  class GemHandle {
+    +number, valid for one DRM file
+  }
+  FileDescriptor --> DmaBuf : refers to
+  Exporter --> DmaBuf : creates
+  Importer --> DmaBuf : attaches
+  DmaBuf --> Fence : read and write fences
+  GemHandle --> DmaBuf : PRIME export

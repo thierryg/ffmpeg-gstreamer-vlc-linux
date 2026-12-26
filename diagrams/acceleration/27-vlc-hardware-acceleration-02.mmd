@@ -1,0 +1,19 @@
+---
+title: From the option to the decoder
+---
+sequenceDiagram
+  participant D as avcodec
+  participant V as Video output
+  participant H as hw decoder module
+  D->>D: the codec and profile have a hwaccel for this GPU API?
+  D->>V: create a window for the opaque chroma
+  V-->>D: window: X11, Wayland, or none
+  D->>H: Open(window)
+  alt accepted
+    H-->>D: surfaces
+    Note over D,H: log: Using ... for hardware decoding
+  else refused
+    H-->>D: error
+    D->>D: next pixel format, finally the CPU
+    Note over D,H: no error for the user
+  end

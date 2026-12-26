@@ -1,0 +1,97 @@
+<svg width="436pt" height="133pt"
+ viewBox="0.00 0.00 436.20 133.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 129.6)">
+<title>G</title>
+<!-- L -->
+<g id="node1" class="node">
+<title>L</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="260.5,-126 183.5,-126 183.5,-104 260.5,-104 260.5,-126"/>
+<text text-anchor="middle" x="222" y="-112.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Your language</text>
+</g>
+<!-- P -->
+<g id="node2" class="node">
+<title>P</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="100,-77 0,-77 0,-49 100,-49 100,-77"/>
+<text text-anchor="middle" x="50" y="-65.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Subprocess: ffmpeg,</text>
+<text text-anchor="middle" x="50" y="-55.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">gst&#45;launch&#45;1.0, cvlc</text>
+</g>
+<!-- L&#45;&gt;P -->
+<g id="edge1" class="edge">
+<title>L&#45;&gt;P</title>
+<path fill="none" stroke="#44576a" d="M183.27,-106.45C160.77,-101.68 132.02,-94.93 107,-87 100.15,-84.83 92.95,-82.2 86.07,-79.52"/>
+<polygon fill="#44576a" stroke="#44576a" points="86.74,-77.34 79.86,-77.05 85.06,-81.56 86.74,-77.34"/>
+</g>
+<!-- F -->
+<g id="node3" class="node">
+<title>F</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="215.5,-77 114.5,-77 114.5,-49 215.5,-49 215.5,-77"/>
+<text text-anchor="middle" x="165" y="-65.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Dynamic FFI: ctypes,</text>
+<text text-anchor="middle" x="165" y="-55.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">koffi, JNA, LuaJIT</text>
+</g>
+<!-- L&#45;&gt;F -->
+<g id="edge2" class="edge">
+<title>L&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M210.47,-103.88C203.25,-97.55 193.74,-89.21 185.29,-81.8"/>
+<polygon fill="#44576a" stroke="#44576a" points="186.58,-79.91 180.2,-77.33 183.58,-83.33 186.58,-79.91"/>
+</g>
+<!-- C -->
+<g id="node4" class="node">
+<title>C</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="330.5,-82 229.5,-82 229.5,-44 330.5,-44 330.5,-82"/>
+<text text-anchor="middle" x="280" y="-70.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Compiled binding:</text>
+<text text-anchor="middle" x="280" y="-60.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">cgo, bindgen, N&#45;API,</text>
+<text text-anchor="middle" x="280" y="-50.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">JNI, Cython</text>
+</g>
+<!-- L&#45;&gt;C -->
+<g id="edge3" class="edge">
+<title>L&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M233.74,-103.88C239.43,-98.97 246.53,-92.85 253.44,-86.9"/>
+<polygon fill="#44576a" stroke="#44576a" points="255.22,-88.36 258.66,-82.4 252.25,-84.92 255.22,-88.36"/>
+</g>
+<!-- G -->
+<g id="node5" class="node">
+<title>G</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="429,-87 345,-87 345,-39 429,-39 429,-87"/>
+<text text-anchor="middle" x="387" y="-75.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GObject</text>
+<text text-anchor="middle" x="387" y="-65.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">introspection:</text>
+<text text-anchor="middle" x="387" y="-55.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">PyGObject, GJS,</text>
+<text text-anchor="middle" x="387" y="-45.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GirCore</text>
+</g>
+<!-- L&#45;&gt;G -->
+<g id="edge4" class="edge">
+<title>L&#45;&gt;G</title>
+<path fill="none" stroke="#44576a" d="M260.71,-107.11C283.54,-102.53 312.8,-95.74 338,-87 338.14,-86.95 338.28,-86.9 338.42,-86.85"/>
+<polygon fill="#44576a" stroke="#44576a" points="339.43,-88.9 344.73,-84.5 337.85,-84.64 339.43,-88.9"/>
+</g>
+<!-- LIB -->
+<g id="node6" class="node">
+<title>LIB</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="251.5,-22 192.5,-22 192.5,0 251.5,0 251.5,-22"/>
+<text text-anchor="middle" x="222" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">C libraries</text>
+</g>
+<!-- P&#45;&gt;LIB -->
+<g id="edge5" class="edge">
+<title>P&#45;&gt;LIB</title>
+<path fill="none" stroke="#44576a" d="M79.86,-48.95C88.52,-45.44 98.05,-41.84 107,-39 132.98,-30.76 162.97,-23.8 185.81,-19.01"/>
+<polygon fill="#44576a" stroke="#44576a" points="186.45,-21.2 192.36,-17.66 185.53,-16.75 186.45,-21.2"/>
+</g>
+<!-- F&#45;&gt;LIB -->
+<g id="edge6" class="edge">
+<title>F&#45;&gt;LIB</title>
+<path fill="none" stroke="#44576a" d="M179.98,-48.86C187.69,-42.09 197.14,-33.81 205.11,-26.81"/>
+<polygon fill="#44576a" stroke="#44576a" points="206.98,-28.21 210.36,-22.21 203.98,-24.78 206.98,-28.21"/>
+</g>
+<!-- C&#45;&gt;LIB -->
+<g id="edge7" class="edge">
+<title>C&#45;&gt;LIB</title>
+<path fill="none" stroke="#44576a" d="M259.06,-43.95C252.37,-38.18 245.05,-31.87 238.7,-26.4"/>
+<polygon fill="#44576a" stroke="#44576a" points="240.04,-24.55 233.63,-22.03 237.07,-28 240.04,-24.55"/>
+</g>
+<!-- G&#45;&gt;LIB -->
+<g id="edge8" class="edge">
+<title>G&#45;&gt;LIB</title>
+<path fill="none" stroke="#44576a" d="M344.73,-41.5C342.47,-40.61 340.22,-39.77 338,-39 311.86,-29.94 281.36,-22.97 258.2,-18.39"/>
+<polygon fill="#44576a" stroke="#44576a" points="258.38,-16.11 251.56,-17.1 257.51,-20.57 258.38,-16.11"/>
+</g>
+</g>
+</svg>

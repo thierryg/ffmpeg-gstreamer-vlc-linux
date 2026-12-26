@@ -1,0 +1,24 @@
+AES67: Interoperability standard for uncompressed audio over IP: RTP, L16 or L24, usually 1 ms packets, clock from PTP.
+Binding: Library that makes a C API usable from another language.
+Capability (VLC): Type of service that a VLC module offers, such as "video decoder". The core tries the modules by decreasing score.
+cgo: Mechanism of the Go compiler to call C code.
+ES (elementary stream): One audio, video, or subtitle stream after the demultiplexer.
+FFI: Foreign function interface; calls a C library from another language without a compiled wrapper.
+FIFO (named pipe): Pipe with a name in the file system. An open blocks until the other side is open.
+GObject introspection: Machine-readable description of GLib-based libraries, used to generate bindings.
+LibVLC: C library with the VLC engine, for applications.
+MPRIS: D-Bus interface used by Linux desktops to control media players.
+MRL: Media resource locator; the URL-like syntax of VLC for a source.
+NDI: Proprietary protocol for compressed video on a local network.
+NUT: Simple container of FFmpeg that can carry any stream through a pipe.
+RIST: Reliable Internet Stream Transport; RTP with retransmission, specified by the VSF.
+SDP: Session Description Protocol; text that describes the streams, codecs, and addresses of a session.
+Shim: Small C library with a simple interface that hides a complex one from another language.
+SRT: Secure Reliable Transport; UDP protocol with retransmission in a fixed latency window and AES encryption.
+ST 2110: SMPTE standards for uncompressed media over managed IP networks.
+Stream output (VLC): Chain of modules given to --sout that converts and sends a stream.
+VLM: VideoLAN Manager; scheduler of broadcasts in VLC 3, removed in VLC 4.
+vout, aout: Video output and audio output of VLC.
+WHEP: WebRTC-HTTP Egress Protocol; signaling to read a WebRTC stream with one HTTP request.
+WHIP: WebRTC-HTTP Ingestion Protocol (RFC 9725); signaling to send a WebRTC stream with one HTTP request.
+Y4M: Raw video format with a text header; carries the size and the frame rate.

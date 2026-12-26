@@ -1,0 +1,14 @@
+---
+title: Reference architecture of the final project
+---
+flowchart LR
+  S1[Camera]:::hw --> IN[Input with reconnection]:::user
+  S2[Test source]:::hw --> IN
+  IN --> T[tee]:::good
+  T --> R[Encoder, fragmented recording]:::user --> F[Files]:::hw
+  T --> E[Hardware encoder, fallback software]:::user
+  E --> L[SRT or WebRTC]:::net
+  E --> H[HLS segments]:::net
+  IN --> M[Statistics]:::sec
+  E --> M
+  M --> P[Status page and report]:::sec

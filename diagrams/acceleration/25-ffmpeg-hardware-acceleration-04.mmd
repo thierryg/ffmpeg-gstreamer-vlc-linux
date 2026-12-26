@@ -1,0 +1,21 @@
+---
+title: Negotiation between the decoder and the program
+---
+sequenceDiagram
+  participant A as Program
+  participant D as Decoder h264
+  participant H as VA-API driver
+  A->>D: avcodec_open2 with hw_device_ctx
+  A->>D: first packet
+  D->>A: get_format: vaapi, vulkan, cuda, yuv420p
+  A-->>D: vaapi
+  D->>H: create the configuration: profile, size
+  alt supported
+    H-->>D: context and pool of surfaces
+    D-->>A: frame with format vaapi and hw_frames_ctx
+  else refused, for example H.264 High 10
+    H-->>D: error
+    D->>A: get_format again, without vaapi
+    A-->>D: yuv420p10le
+    D-->>A: software frame, no error
+  end

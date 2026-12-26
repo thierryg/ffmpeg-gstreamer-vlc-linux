@@ -1,0 +1,11 @@
+---
+title: Layers of VLC 3
+---
+flowchart TB
+  APP["vlc program, or your application"]:::user --> LIB["libvlc.so.5: public C API"]:::good
+  LIB --> CORE["libvlccore.so.9: threads, input, clock, playlist, variables"]:::kernel
+  CORE --> M1["access, demux"]:::net
+  CORE --> M2["codec, packetizer"]:::net
+  CORE --> M3["video filter, video output"]:::net
+  CORE --> M4["audio filter, audio output"]:::net
+  CORE --> M5["interface, stream output, logger"]:::net

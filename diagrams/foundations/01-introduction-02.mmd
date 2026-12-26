@@ -1,0 +1,11 @@
+---
+title: First choice of framework
+---
+flowchart TB
+  Q0{{What do you build?}}
+  Q0 -->|Convert, cut, analyze files| FC[ffmpeg command]:::good
+  Q0 -->|Play media in my application| Q1{{Do you process the frames?}}
+  Q0 -->|Live chain: camera, network, several outputs| G1[GStreamer]:::good
+  Q0 -->|Read or write media inside my program| LA[libav* libraries]:::good
+  Q1 -->|No| V1[LibVLC]:::good
+  Q1 -->|Yes| G2[GStreamer with appsink, or libav*]:::good

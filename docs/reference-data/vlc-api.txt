@@ -1,0 +1,20 @@
+| Function | Purpose |
+|---|---|
+| `libvlc_new`, `libvlc_release` | Create and release the instance |
+| `libvlc_media_new_path`, `libvlc_media_new_location` | Media from a file or a URL |
+| `libvlc_media_new_callbacks` | Media read by your functions |
+| `libvlc_media_add_option` | Option for one media, `:network-caching=200` |
+| `libvlc_media_parse_with_options` | Read the headers without playback |
+| `libvlc_media_tracks_get`, `libvlc_media_tracks_release` | List of the tracks |
+| `libvlc_media_get_stats` | Decoded, displayed, and lost pictures |
+| `libvlc_media_player_new_from_media` | Player for one media |
+| `libvlc_media_player_play`, `_set_pause`, `_stop` | Control; `stop` is blocking |
+| `libvlc_media_player_get_time`, `_set_time` | Position, in ms |
+| `libvlc_media_player_set_xwindow` | Draw in an X11 window |
+| `libvlc_media_player_event_manager`, `libvlc_event_attach` | Events |
+| `libvlc_video_set_callbacks`, `libvlc_video_set_format_callbacks` | Pictures in memory |
+| `libvlc_audio_set_callbacks`, `libvlc_audio_set_format` | Samples in memory |
+| `libvlc_audio_output_list_get`, `libvlc_audio_output_device_set` | Audio outputs and devices |
+| `libvlc_media_player_set_equalizer` | Equalizer |
+| `libvlc_media_player_set_renderer` | Send to a Chromecast |
+| `libvlc_log_set`, `libvlc_log_unset` | Log callback |

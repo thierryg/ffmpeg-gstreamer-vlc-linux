@@ -1,0 +1,10 @@
+---
+title: Choose a protocol
+---
+flowchart TB
+  A{"Who receives?"}:::sec
+  A -->|"Many viewers"| B["HLS or DASH through a CDN"]:::good
+  A -->|"Browsers, conversation"| C[WebRTC]:::good
+  A -->|"One server or studio"| D{"Which network?"}:::sec
+  D -->|Internet| E["SRT or RIST; RTMP if the platform requires it"]:::good
+  D -->|"Managed local network"| F["RTP, multicast, RTSP"]:::good

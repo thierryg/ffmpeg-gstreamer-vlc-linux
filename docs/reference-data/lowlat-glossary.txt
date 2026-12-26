@@ -1,0 +1,27 @@
+ARQ: Automatic repeat request. The receiver asks for the missing packets; with a deadline in SRT and RIST
+AES67: Common subset of audio-over-IP systems: L16 or L24 in RTP, PTP clock, 1 ms packets
+AVTP: Audio Video Transport Protocol, IEEE 1722. Media directly in Ethernet frames
+AVB: Audio Video Bridging. Reservation and shaping in switches; the first application of TSN
+TSN: Time-Sensitive Networking. IEEE 802.1 standards that guarantee time and bandwidth
+CMAX: Largest burst that a ST 2110-21 sender may create in the network
+VRXFULL: Size of the virtual receiver buffer in ST 2110-21, in packets
+PTP: Precision Time Protocol, IEEE 1588. Clock synchronization below one microsecond with hardware support
+Grandmaster: Clock that all other PTP clocks follow
+gPTP: PTP profile of AVB and TSN, IEEE 802.1AS
+Pgroup: Smallest group of pixels that ends on a byte limit in RFC 4175; 2 pixels in 5 bytes for 10-bit 4:2:2
+ST 2110: SMPTE standards for uncompressed video, audio, and data in separate RTP streams
+ST 2022-7: The same RTP packets on two paths; the receiver takes the first copy
+NMOS: Open specifications of the AMWA for discovery and connection of studio devices (IS-04, IS-05)
+JPEG XS: Codec with a latency of some lines and a ratio of about 10
+NDI: Proprietary system for video on local networks, by Vizrt
+Dante: Proprietary audio network of Audinate
+RIST: Reliable Internet Stream Transport. ARQ based on RTP, specified by the VSF
+ROC: Rollover counter. Number of overflows of the RTP sequence number in SRTP; never transmitted
+SDES: Exchange of SRTP keys in the SDP, in clear text for the signaling servers
+MoQ: Media over QUIC. Publish and subscribe protocol with relays, in development at the IETF
+WebTransport: Browser API and protocol for streams and datagrams over HTTP/3
+PR-SCTP: Partial reliability of SCTP: a message is abandoned after a time or a number of attempts
+SO_TXTIME: Linux socket option that gives the transmission time of each packet
+taprio: Linux queueing discipline with a cyclic schedule, 802.1Qbv
+HuC: Firmware of the Intel video engines, needed by low-power encoders
+Rank: Priority of a GStreamer element for the automatic elements; 0 means never automatic

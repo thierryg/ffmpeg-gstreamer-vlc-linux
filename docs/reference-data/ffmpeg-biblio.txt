@@ -1,0 +1,12 @@
+FFmpeg Documentation, FFmpeg project, https://ffmpeg.org/documentation.html
+FFmpeg Filters Documentation, FFmpeg project, https://ffmpeg.org/ffmpeg-filters.html
+FFmpeg API documentation (Doxygen), FFmpeg project, https://ffmpeg.org/doxygen/trunk/
+APIchanges, FFmpeg project, https://github.com/FFmpeg/FFmpeg/blob/master/doc/APIchanges
+FFmpeg Changelog, FFmpeg project, https://github.com/FFmpeg/FFmpeg/blob/master/Changelog
+H.264 Video Encoding Guide, FFmpeg wiki, https://trac.ffmpeg.org/wiki/Encode/H.264
+Hardware/VAAPI, FFmpeg wiki, https://trac.ffmpeg.org/wiki/Hardware/VAAPI
+Using FFmpeg with NVIDIA GPU Hardware Acceleration, NVIDIA, https://docs.nvidia.com/video-technologies/video-codec-sdk/
+VMAF, Netflix, https://github.com/Netflix/vmaf
+PyAV Documentation, PyAV project, https://pyav.org/docs/stable/
+go-astiav, Quentin Renard, https://github.com/asticode/go-astiav
+rust-ffmpeg (ffmpeg-next), contributors, https://github.com/zmwangx/rust-ffmpeg

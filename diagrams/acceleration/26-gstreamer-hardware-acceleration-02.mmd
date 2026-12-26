@@ -1,0 +1,17 @@
+---
+title: Memory types and the elements that connect them
+---
+flowchart LR
+  SYS[System memory]:::kernel
+  VAM["memory:VAMemory"]:::hw
+  DMA["memory:DMABuf"]:::good
+  CUD["memory:CUDAMemory"]:::hw
+  GLM["memory:GLMemory"]:::hw
+  VKM["memory:VulkanImage"]:::hw
+  SYS <-->|vapostproc: copy| VAM
+  VAM <-->|vapostproc: no copy| DMA
+  SYS <-->|cudaupload, cudadownload: copy| CUD
+  CUD <-->|"cudaupload, gldownload: GPU copy"| GLM
+  SYS <-->|glupload, gldownload: copy| GLM
+  DMA -->|glupload: no copy| GLM
+  SYS <-->|vulkanupload, vulkandownload: copy| VKM

@@ -1,0 +1,12 @@
+---
+title: Which interface each video tool opens
+---
+flowchart LR
+  A["v4l2-ctl, yavta, qv4l2"]:::user --> V["/dev/videoN"]:::kernel
+  B["media-ctl"]:::user --> M["/dev/mediaN"]:::kernel
+  C["cam, qcam"]:::user --> L["libcamera"]:::user --> M
+  L --> V
+  L --> SD["/dev/v4l-subdevN"]:::kernel
+  D["modetest, drm_info, kmsprint"]:::user --> K["/dev/dri/cardN"]:::kernel
+  E["vainfo, vulkaninfo"]:::user --> R["/dev/dri/renderDN"]:::kernel
+  F["xrandr, wlr-randr, wayland-info"]:::user --> W["X server or compositor"]:::user --> K

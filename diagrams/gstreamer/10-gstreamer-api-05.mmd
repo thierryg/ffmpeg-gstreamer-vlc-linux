@@ -1,0 +1,10 @@
+---
+title: What a buffer contains
+---
+flowchart LR
+  B["GstBuffer: pts, dts, duration, flags"]:::user --> M1[GstMemory 0]:::kernel
+  B --> M2[GstMemory 1]:::kernel
+  B --> V["GstVideoMeta: strides, offsets"]:::net
+  B --> R["Other metas: crop, ROI, captions, analytics"]:::net
+  M1 --> A1["GstAllocator: SystemMemory, DMABuf, VA, CUDA"]:::hw
+  B -.->|returns at the last unref| P[GstBufferPool]:::good

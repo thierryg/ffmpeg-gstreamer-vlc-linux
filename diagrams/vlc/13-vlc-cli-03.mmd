@@ -1,0 +1,10 @@
+---
+title: Remote interfaces of VLC
+---
+flowchart LR
+  SH[Shell script]:::user --> RC["rc: text over TCP or a Unix socket"]:::good
+  WEB[Browser, home automation]:::user --> HT["http: JSON and XML"]:::good
+  DE[Desktop keys, playerctl]:::user --> DB["dbus: MPRIS 2"]:::good
+  RC --> P[Playlist and input]:::kernel
+  HT --> P
+  DB --> P

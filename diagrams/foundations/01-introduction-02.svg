@@ -1,0 +1,97 @@
+<svg width="444pt" height="165pt"
+ viewBox="0.00 0.00 443.70 165.13" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 161.53)">
+<title>G</title>
+<!-- Q0 -->
+<g id="node1" class="node">
+<title>Q0</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="283.09,-146.93 255.3,-157.93 199.7,-157.93 171.91,-146.93 199.7,-135.93 255.3,-135.93 283.09,-146.93"/>
+<text text-anchor="middle" x="227.5" y="-144.73" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">What do you build?</text>
+</g>
+<!-- FC -->
+<g id="node2" class="node">
+<title>FC</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="87,-83.96 0,-83.96 0,-61.96 87,-61.96 87,-83.96"/>
+<text text-anchor="middle" x="43.5" y="-70.76" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">ffmpeg command</text>
+</g>
+<!-- Q0&#45;&gt;FC -->
+<g id="edge1" class="edge">
+<title>Q0&#45;&gt;FC</title>
+<path fill="none" stroke="#44576a" d="M180.86,-143.25C159.63,-140.77 134.6,-136.01 113.5,-126.93 92.25,-117.78 71.58,-100.85 58.28,-88.59"/>
+<polygon fill="#44576a" stroke="#44576a" points="59.68,-86.78 53.39,-83.98 56.56,-90.09 59.68,-86.78"/>
+<text text-anchor="middle" x="139" y="-116.03" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> Convert, cut, </text>
+<text text-anchor="middle" x="139" y="-107.03" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> analyze files </text>
+</g>
+<!-- Q1 -->
+<g id="node3" class="node">
+<title>Q1</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="233.77,-72.96 200.64,-90.89 134.36,-90.89 101.23,-72.96 134.36,-55.04 200.64,-55.04 233.77,-72.96"/>
+<text text-anchor="middle" x="167.5" y="-75.76" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Do you process the</text>
+<text text-anchor="middle" x="167.5" y="-65.76" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">frames?</text>
+</g>
+<!-- Q0&#45;&gt;Q1 -->
+<g id="edge2" class="edge">
+<title>Q0&#45;&gt;Q1</title>
+<path fill="none" stroke="#44576a" d="M193.28,-138.3C187.3,-135.59 181.67,-131.91 177.5,-126.93 170.76,-118.88 168.01,-107.72 167.04,-97.72"/>
+<polygon fill="#44576a" stroke="#44576a" points="169.3,-97.38 166.63,-91.04 164.76,-97.66 169.3,-97.38"/>
+<text text-anchor="middle" x="210" y="-116.03" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> Play media in my </text>
+<text text-anchor="middle" x="210" y="-107.03" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> application </text>
+</g>
+<!-- G1 -->
+<g id="node4" class="node">
+<title>G1</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="309,-83.96 248,-83.96 248,-61.96 309,-61.96 309,-83.96"/>
+<text text-anchor="middle" x="278.5" y="-70.76" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GStreamer</text>
+</g>
+<!-- Q0&#45;&gt;G1 -->
+<g id="edge3" class="edge">
+<title>Q0&#45;&gt;G1</title>
+<path fill="none" stroke="#44576a" d="M237.8,-135.81C240.43,-133.03 243.17,-129.95 245.5,-126.93 254.58,-115.17 263.4,-100.82 269.63,-90.02"/>
+<polygon fill="#44576a" stroke="#44576a" points="271.75,-90.89 272.99,-84.12 267.8,-88.65 271.75,-90.89"/>
+<text text-anchor="middle" x="301.5" y="-120.53" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> Live chain: camera, </text>
+<text text-anchor="middle" x="301.5" y="-111.53" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> network, several </text>
+<text text-anchor="middle" x="301.5" y="-102.53" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> outputs </text>
+</g>
+<!-- LA -->
+<g id="node5" class="node">
+<title>LA</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="403,-83.96 328,-83.96 328,-61.96 403,-61.96 403,-83.96"/>
+<text text-anchor="middle" x="365.5" y="-70.76" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">libav* libraries</text>
+</g>
+<!-- Q0&#45;&gt;LA -->
+<g id="edge4" class="edge">
+<title>Q0&#45;&gt;LA</title>
+<path fill="none" stroke="#44576a" d="M272.63,-142.74C299.65,-140.01 330.76,-135.18 341.5,-126.93 352.87,-118.18 359.02,-102.83 362.23,-90.89"/>
+<polygon fill="#44576a" stroke="#44576a" points="364.5,-91.19 363.8,-84.34 360.07,-90.13 364.5,-91.19"/>
+<text text-anchor="middle" x="397.5" y="-116.03" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> Read or write media </text>
+<text text-anchor="middle" x="397.5" y="-107.03" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> inside my program </text>
+</g>
+<!-- V1 -->
+<g id="node6" class="node">
+<title>V1</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="152.5,-25 98.5,-25 98.5,-3 152.5,-3 152.5,-25"/>
+<text text-anchor="middle" x="125.5" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">LibVLC</text>
+</g>
+<!-- Q1&#45;&gt;V1 -->
+<g id="edge5" class="edge">
+<title>Q1&#45;&gt;V1</title>
+<path fill="none" stroke="#44576a" d="M154.9,-54.87C149.2,-47.14 142.51,-38.07 136.96,-30.54"/>
+<polygon fill="#44576a" stroke="#44576a" points="138.65,-29 132.96,-25.12 134.99,-31.7 138.65,-29"/>
+<text text-anchor="middle" x="156.5" y="-39.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> No </text>
+</g>
+<!-- G2 -->
+<g id="node7" class="node">
+<title>G2</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="254,-28 167,-28 167,0 254,0 254,-28"/>
+<text text-anchor="middle" x="210.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GStreamer with</text>
+<text text-anchor="middle" x="210.5" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">appsink, or libav*</text>
+</g>
+<!-- Q1&#45;&gt;G2 -->
+<g id="edge6" class="edge">
+<title>Q1&#45;&gt;G2</title>
+<path fill="none" stroke="#44576a" d="M180.4,-54.87C185.43,-48.22 191.2,-40.57 196.34,-33.76"/>
+<polygon fill="#44576a" stroke="#44576a" points="198.38,-34.84 200.48,-28.28 194.75,-32.09 198.38,-34.84"/>
+<text text-anchor="middle" x="202.5" y="-39.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> Yes </text>
+</g>
+</g>
+</svg>

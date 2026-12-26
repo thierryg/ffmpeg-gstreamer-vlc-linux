@@ -1,0 +1,685 @@
+path,value
+tool,mmdiag
+version,1.0
+mode,comprehensive
+anonymized,True
+levels.hardware[0],pci
+levels.hardware[1],usb
+levels.kernel[0],system
+levels.kernel[1],gpu
+levels.media[0],audio
+levels.media[1],video
+levels.media[2],acceleration
+levels.media[3],network
+levels.application[0],ffmpeg
+levels.application[1],gstreamer
+levels.application[2],vlc
+levels.application[3],libraries
+levels.application[4],streaming
+findings[0].severity,error
+findings[0].area,permission
+findings[0].evidence,video node /dev/video0 is not accessible for this user
+findings[0].hypothesis,"user not in the render or video group, or no active seat (ACL)"
+findings[0].commands[0],getfacl /dev/video0
+findings[0].commands[1],id
+findings[0].needs_root,False
+findings[1].severity,error
+findings[1].area,permission
+findings[1].evidence,video node /dev/video1 is not accessible for this user
+findings[1].hypothesis,"user not in the render or video group, or no active seat (ACL)"
+findings[1].commands[0],getfacl /dev/video1
+findings[1].commands[1],id
+findings[1].needs_root,False
+findings[2].severity,error
+findings[2].area,permission
+findings[2].evidence,video node /dev/video2 is not accessible for this user
+findings[2].hypothesis,"user not in the render or video group, or no active seat (ACL)"
+findings[2].commands[0],getfacl /dev/video2
+findings[2].commands[1],id
+findings[2].needs_root,False
+findings[3].severity,error
+findings[3].area,permission
+findings[3].evidence,video node /dev/video3 is not accessible for this user
+findings[3].hypothesis,"user not in the render or video group, or no active seat (ACL)"
+findings[3].commands[0],getfacl /dev/video3
+findings[3].commands[1],id
+findings[3].needs_root,False
+findings[4].severity,error
+findings[4].area,permission
+findings[4].evidence,video node /dev/video4 is not accessible for this user
+findings[4].hypothesis,"user not in the render or video group, or no active seat (ACL)"
+findings[4].commands[0],getfacl /dev/video4
+findings[4].commands[1],id
+findings[4].needs_root,False
+findings[5].severity,warning
+findings[5].area,audio
+findings[5].evidence,ALSA cards exist but no sound server answers
+findings[5].hypothesis,"PipeWire is not running in this session, or the report runs in another session"
+findings[5].commands[0],systemctl --user status pipewire wireplumber pipewire-pulse
+findings[5].needs_root,False
+findings[6].severity,warning
+findings[6].area,acceleration
+findings[6].evidence,VA-API does not initialize on /dev/dri/renderD129
+findings[6].hypothesis,"media driver missing, wrong LIBVA_DRIVER_NAME, or GPU without VA-API driver"
+findings[6].commands[0],vainfo --display drm --device /dev/dri/renderD129
+findings[6].needs_root,False
+findings[7].severity,info
+findings[7].area,bandwidth
+findings[7].evidence,camera HD Pro Webcam C920 is connected at 480 Mbit/s
+findings[7].hypothesis,raw formats are limited in size and rate; HD needs a compressed format
+findings[7].commands[0],lsusb -t
+findings[7].commands[1],v4l2-ctl --list-formats-ext
+findings[7].needs_root,False
+findings[8].severity,info
+findings[8].area,bandwidth
+findings[8].evidence,camera Integrated_Webcam_FHD is connected at 480 Mbit/s
+findings[8].hypothesis,raw formats are limited in size and rate; HD needs a compressed format
+findings[8].commands[0],lsusb -t
+findings[8].commands[1],v4l2-ctl --list-formats-ext
+findings[8].needs_root,False
+findings[9].severity,info
+findings[9].area,acceleration
+findings[9].evidence,VA-API av1 encode failed on /dev/dri/renderD128: [av1_vaapi] No usable encoding entrypoint found for profile VAProfileAV1Profile0 (32).
+findings[9].hypothesis,"codec absent from this GPU, or driver and library versions do not match"
+findings[9].needs_root,False
+findings[10].severity,info
+findings[10].area,acceleration
+findings[10].evidence,VA-API all encode failed on /dev/dri/renderD129: [AVHWDeviceContext] Failed to initialise VAAPI connection: -1 (unknown libva error).
+findings[10].hypothesis,"codec absent from this GPU, or driver and library versions do not match"
+findings[10].needs_root,False
+findings[11].severity,info
+findings[11].area,acceleration
+findings[11].evidence,NVENC av1 encode failed on /dev/nvidia0: [av1_nvenc] No capable devices found
+findings[11].hypothesis,"codec absent from this GPU, or driver and library versions do not match"
+findings[11].needs_root,False
+findings[12].severity,info
+findings[12].area,permission
+findings[12].evidence,"'dmesg --level=err,warn' was refused"
+findings[12].hypothesis,this information needs more privileges
+findings[12].commands[0],"sudo dmesg --level=err,warn"
+findings[12].needs_root,True
+missing_commands[0].command,tcpdump
+missing_commands[0].package,tcpdump
+missing_commands[1].command,tshark
+missing_commands[1].package,tshark
+codec_matrix[0].device,/dev/dri/renderD128
+codec_matrix[0].api,VA-API
+codec_matrix[0].codec,av1
+codec_matrix[0].decode,exposed
+codec_matrix[0].encode,-
+codec_matrix[1].device,/dev/dri/renderD128
+codec_matrix[1].api,VA-API
+codec_matrix[1].codec,h264
+codec_matrix[1].decode,exposed
+codec_matrix[1].encode,tested
+codec_matrix[2].device,/dev/dri/renderD128
+codec_matrix[2].api,VA-API
+codec_matrix[2].codec,hevc
+codec_matrix[2].decode,exposed
+codec_matrix[2].encode,tested
+codec_matrix[3].device,/dev/dri/renderD128
+codec_matrix[3].api,VA-API
+codec_matrix[3].codec,jpeg
+codec_matrix[3].decode,exposed
+codec_matrix[3].encode,-
+codec_matrix[4].device,/dev/dri/renderD128
+codec_matrix[4].api,VA-API
+codec_matrix[4].codec,mpeg2
+codec_matrix[4].decode,exposed
+codec_matrix[4].encode,exposed
+codec_matrix[5].device,/dev/dri/renderD128
+codec_matrix[5].api,VA-API
+codec_matrix[5].codec,vc1
+codec_matrix[5].decode,exposed
+codec_matrix[5].encode,-
+codec_matrix[6].device,/dev/dri/renderD128
+codec_matrix[6].api,VA-API
+codec_matrix[6].codec,vp8
+codec_matrix[6].decode,exposed
+codec_matrix[6].encode,-
+codec_matrix[7].device,/dev/dri/renderD128
+codec_matrix[7].api,VA-API
+codec_matrix[7].codec,vp9
+codec_matrix[7].decode,exposed
+codec_matrix[7].encode,tested
+codec_matrix[8].device,/dev/nvidia0
+codec_matrix[8].api,NVENC
+codec_matrix[8].codec,h264
+codec_matrix[8].decode,-
+codec_matrix[8].encode,tested
+codec_matrix[9].device,/dev/nvidia0
+codec_matrix[9].api,NVENC
+codec_matrix[9].codec,hevc
+codec_matrix[9].decode,-
+codec_matrix[9].encode,tested
+data.system.distribution,Debian GNU/Linux 13 (trixie)
+data.system.kernel,6.8.0-149-generic
+data.system.architecture,x86_64
+data.system.hostname,HOST
+data.system.session,
+data.system.cpu,13th Gen Intel(R) Core(TM) i7-1360P
+data.system.cpus,16
+data.system.simd[0],sse2
+data.system.simd[1],ssse3
+data.system.simd[2],sse4_1
+data.system.simd[3],sse4_2
+data.system.simd[4],avx
+data.system.simd[5],avx2
+data.system.simd[6],avx_vnni
+data.system.ram_mib,39766
+data.system.available_mib,7786
+data.system.groups[0],110
+data.system.groups[1],audio
+data.system.groups[2],USER
+data.system.groups[3],render
+data.system.groups[4],video
+data.pci[0].address,0000:00:02.0
+data.pci[0].kind,display
+data.pci[0].class,0300
+data.pci[0].id,8086:a7a0
+data.pci[0].name,Intel Corporation Raptor Lake-P [Iris Xe Graphics] (rev 04)
+data.pci[0].driver,i915
+data.pci[0].iommu_group,0
+data.pci[1].address,0000:00:1f.3
+data.pci[1].kind,multimedia
+data.pci[1].class,0403
+data.pci[1].id,8086:51ca
+data.pci[1].name,Intel Corporation Raptor Lake-P/U/H cAVS (rev 01)
+data.pci[1].driver,snd_hda_intel
+data.pci[1].iommu_group,15
+data.pci[2].address,0000:02:00.0
+data.pci[2].kind,display
+data.pci[2].class,0302
+data.pci[2].id,10de:25bb
+data.pci[2].name,NVIDIA Corporation GA107GLM [RTX A500 Laptop GPU] (rev a1)
+data.pci[2].driver,nvidia
+data.pci[2].iommu_group,17
+data.usb[0].path,3-2.1.1.4
+data.usb[0].interface,3-2.1.1.4:1.0
+data.usb[0].class,audio
+data.usb[0].driver,snd-usb-audio
+data.usb[0].id,0b0e:245e
+data.usb[0].name,Jabra Link 370
+data.usb[0].speed_mbps,12
+data.usb[0].serial,SERIAL
+data.usb[1].path,3-2.1.1.4
+data.usb[1].interface,3-2.1.1.4:1.1
+data.usb[1].class,audio
+data.usb[1].driver,snd-usb-audio
+data.usb[1].id,0b0e:245e
+data.usb[1].name,Jabra Link 370
+data.usb[1].speed_mbps,12
+data.usb[1].serial,SERIAL
+data.usb[2].path,3-2.1.1.4
+data.usb[2].interface,3-2.1.1.4:1.2
+data.usb[2].class,audio
+data.usb[2].driver,snd-usb-audio
+data.usb[2].id,0b0e:245e
+data.usb[2].name,Jabra Link 370
+data.usb[2].speed_mbps,12
+data.usb[2].serial,SERIAL
+data.usb[3].path,3-2.1.3
+data.usb[3].interface,3-2.1.3:1.0
+data.usb[3].class,audio
+data.usb[3].driver,snd-usb-audio
+data.usb[3].id,0b0e:0306
+data.usb[3].name,Jabra EVOLVE LINK
+data.usb[3].speed_mbps,12
+data.usb[3].serial,SERIAL
+data.usb[4].path,3-2.1.3
+data.usb[4].interface,3-2.1.3:1.1
+data.usb[4].class,audio
+data.usb[4].driver,snd-usb-audio
+data.usb[4].id,0b0e:0306
+data.usb[4].name,Jabra EVOLVE LINK
+data.usb[4].speed_mbps,12
+data.usb[4].serial,SERIAL
+data.usb[5].path,3-2.1.3
+data.usb[5].interface,3-2.1.3:1.2
+data.usb[5].class,audio
+data.usb[5].driver,snd-usb-audio
+data.usb[5].id,0b0e:0306
+data.usb[5].name,Jabra EVOLVE LINK
+data.usb[5].speed_mbps,12
+data.usb[5].serial,SERIAL
+data.usb[6].path,3-2.4
+data.usb[6].interface,3-2.4:1.0
+data.usb[6].class,video
+data.usb[6].driver,uvcvideo
+data.usb[6].id,046d:082d
+data.usb[6].name,HD Pro Webcam C920
+data.usb[6].speed_mbps,480
+data.usb[6].serial,SERIAL
+data.usb[7].path,3-2.4
+data.usb[7].interface,3-2.4:1.1
+data.usb[7].class,video
+data.usb[7].driver,uvcvideo
+data.usb[7].id,046d:082d
+data.usb[7].name,HD Pro Webcam C920
+data.usb[7].speed_mbps,480
+data.usb[7].serial,SERIAL
+data.usb[8].path,3-2.4
+data.usb[8].interface,3-2.4:1.2
+data.usb[8].class,audio
+data.usb[8].driver,snd-usb-audio
+data.usb[8].id,046d:082d
+data.usb[8].name,HD Pro Webcam C920
+data.usb[8].speed_mbps,480
+data.usb[8].serial,SERIAL
+data.usb[9].path,3-2.4
+data.usb[9].interface,3-2.4:1.3
+data.usb[9].class,audio
+data.usb[9].driver,snd-usb-audio
+data.usb[9].id,046d:082d
+data.usb[9].name,HD Pro Webcam C920
+data.usb[9].speed_mbps,480
+data.usb[9].serial,SERIAL
+data.usb[10].path,3-6
+data.usb[10].interface,3-6:1.0
+data.usb[10].class,video
+data.usb[10].driver,uvcvideo
+data.usb[10].id,0c45:6d22
+data.usb[10].name,Integrated_Webcam_FHD
+data.usb[10].speed_mbps,480
+data.usb[10].serial,SERIAL
+data.usb[11].path,3-6
+data.usb[11].interface,3-6:1.1
+data.usb[11].class,video
+data.usb[11].driver,uvcvideo
+data.usb[11].id,0c45:6d22
+data.usb[11].name,Integrated_Webcam_FHD
+data.usb[11].speed_mbps,480
+data.usb[11].serial,SERIAL
+data.gpu.gpus[0].node,/dev/dri/renderD128
+data.gpu.gpus[0].driver,i915
+data.gpu.gpus[0].id,8086:a7a0
+data.gpu.gpus[0].pci,0000:00:02.0
+data.gpu.gpus[0].accessible,True
+data.gpu.gpus[1].node,/dev/dri/renderD129
+data.gpu.gpus[1].driver,nvidia
+data.gpu.gpus[1].id,10de:25bb
+data.gpu.gpus[1].pci,0000:02:00.0
+data.gpu.gpus[1].accessible,True
+data.gpu.connectors[0].connector,card1-DP-1
+data.gpu.connectors[0].status,disconnected
+data.gpu.connectors[0].mode,
+data.gpu.connectors[1].connector,card1-DP-2
+data.gpu.connectors[1].status,connected
+data.gpu.connectors[1].mode,1440x900
+data.gpu.connectors[2].connector,card1-HDMI-A-1
+data.gpu.connectors[2].status,connected
+data.gpu.connectors[2].mode,1920x1080
+data.gpu.connectors[3].connector,card1-eDP-1
+data.gpu.connectors[3].status,connected
+data.gpu.connectors[3].mode,1920x1080
+data.gpu.nvidia[0].name,NVIDIA RTX A500 Laptop GPU
+data.gpu.nvidia[0].driver,580.196.07
+data.gpu.nvidia[0].memory,4096 MiB
+data.gpu.nvidia[0].uuid,UUID
+data.gpu.vulkan[0].name,Intel(R) Iris(R) Xe Graphics (RPL-P)
+data.gpu.vulkan[0].driver,Intel open-source Mesa driver
+data.gpu.vulkan[1].name,"llvmpipe (LLVM 19.1.7, 256 bits)"
+data.gpu.vulkan[1].driver,llvmpipe
+data.audio.cards[0].card,0
+data.audio.cards[0].id,PCH
+data.audio.cards[0].driver,snd_hda_intel
+data.audio.cards[0].playback[0],pcmC0D0p
+data.audio.cards[0].playback[1],pcmC0D3p
+data.audio.cards[0].playback[2],pcmC0D7p
+data.audio.cards[0].playback[3],pcmC0D8p
+data.audio.cards[0].playback[4],pcmC0D9p
+data.audio.cards[0].capture[0],pcmC0D0c
+data.audio.cards[1].card,1
+data.audio.cards[1].id,LINK
+data.audio.cards[1].driver,snd-usb-audio
+data.audio.cards[1].playback[0],pcmC1D0p
+data.audio.cards[1].capture[0],pcmC1D0c
+data.audio.cards[2].card,2
+data.audio.cards[2].id,J370
+data.audio.cards[2].driver,snd-usb-audio
+data.audio.cards[2].playback[0],pcmC2D0p
+data.audio.cards[2].capture[0],pcmC2D0c
+data.audio.cards[3].card,3
+data.audio.cards[3].id,C920
+data.audio.cards[3].driver,snd-usb-audio
+data.audio.cards[3].capture[0],pcmC3D0c
+data.audio.running_streams,0
+data.audio.server,
+data.video.v4l2[0].node,/dev/video0
+data.video.v4l2[0].name,Virtual Camera
+data.video.v4l2[0].driver,
+data.video.v4l2[0].index,0
+data.video.v4l2[0].accessible,False
+data.video.v4l2[1].node,/dev/video1
+data.video.v4l2[1].name,Integrated_Webcam_FHD: Integrat
+data.video.v4l2[1].driver,uvcvideo
+data.video.v4l2[1].index,0
+data.video.v4l2[1].accessible,False
+data.video.v4l2[2].node,/dev/video2
+data.video.v4l2[2].name,Integrated_Webcam_FHD: Integrat
+data.video.v4l2[2].driver,uvcvideo
+data.video.v4l2[2].index,1
+data.video.v4l2[2].accessible,False
+data.video.v4l2[3].node,/dev/video3
+data.video.v4l2[3].name,HD Pro Webcam C920
+data.video.v4l2[3].driver,uvcvideo
+data.video.v4l2[3].index,0
+data.video.v4l2[3].accessible,False
+data.video.v4l2[4].node,/dev/video4
+data.video.v4l2[4].name,HD Pro Webcam C920
+data.video.v4l2[4].driver,uvcvideo
+data.video.v4l2[4].index,1
+data.video.v4l2[4].accessible,False
+data.video.media_controllers[0].node,/dev/media0
+data.video.media_controllers[0].model,Integrated_Webcam_FHD: Integrat
+data.video.media_controllers[0].driver,uvcvideo
+data.video.media_controllers[1].node,/dev/media1
+data.video.media_controllers[1].model,HD Pro Webcam C920
+data.video.media_controllers[1].driver,uvcvideo
+data.network.interfaces[0].name,eth0
+data.network.interfaces[0].state,up
+data.network.interfaces[0].mtu,1500
+data.network.interfaces[0].speed_mbps,10000
+data.network.interfaces[0].mac,MAC
+data.network.interfaces[0].rx_dropped,0
+data.network.interfaces[0].rx_errors,0
+data.network.interfaces[1].name,lo
+data.network.interfaces[1].state,unknown
+data.network.interfaces[1].mtu,65536
+data.network.interfaces[1].speed_mbps,
+data.network.interfaces[1].mac,MAC
+data.network.interfaces[1].rx_dropped,0
+data.network.interfaces[1].rx_errors,0
+data.network.udp.InErrors,0
+data.network.udp.RcvbufErrors,0
+data.network.rmem_max,0
+data.ffmpeg.version,7.1.6-0+deb13u1
+data.ffmpeg.hwaccels[0],vdpau
+data.ffmpeg.hwaccels[1],cuda
+data.ffmpeg.hwaccels[2],vaapi
+data.ffmpeg.hwaccels[3],qsv
+data.ffmpeg.hwaccels[4],drm
+data.ffmpeg.hwaccels[5],opencl
+data.ffmpeg.hwaccels[6],vulkan
+data.ffmpeg.encoders,225
+data.ffmpeg.hw_encoders[0],av1_nvenc
+data.ffmpeg.hw_encoders[1],av1_qsv
+data.ffmpeg.hw_encoders[2],av1_vaapi
+data.ffmpeg.hw_encoders[3],h263_v4l2m2m
+data.ffmpeg.hw_encoders[4],h264_nvenc
+data.ffmpeg.hw_encoders[5],h264_qsv
+data.ffmpeg.hw_encoders[6],h264_v4l2m2m
+data.ffmpeg.hw_encoders[7],h264_vaapi
+data.ffmpeg.hw_encoders[8],h264_vulkan
+data.ffmpeg.hw_encoders[9],hevc_nvenc
+data.ffmpeg.hw_encoders[10],hevc_qsv
+data.ffmpeg.hw_encoders[11],hevc_v4l2m2m
+data.ffmpeg.hw_encoders[12],hevc_vaapi
+data.ffmpeg.hw_encoders[13],hevc_vulkan
+data.ffmpeg.hw_encoders[14],mjpeg_qsv
+data.ffmpeg.hw_encoders[15],mjpeg_vaapi
+data.ffmpeg.hw_encoders[16],mpeg2_qsv
+data.ffmpeg.hw_encoders[17],mpeg2_vaapi
+data.ffmpeg.hw_encoders[18],mpeg4_v4l2m2m
+data.ffmpeg.hw_encoders[19],vp8_v4l2m2m
+data.ffmpeg.hw_encoders[20],vp8_vaapi
+data.ffmpeg.hw_encoders[21],vp9_vaapi
+data.ffmpeg.hw_encoders[22],vp9_qsv
+data.ffmpeg.decoders,537
+data.ffmpeg.hw_decoders[0],av1_cuvid
+data.ffmpeg.hw_decoders[1],av1_qsv
+data.ffmpeg.hw_decoders[2],h263_v4l2m2m
+data.ffmpeg.hw_decoders[3],h264_v4l2m2m
+data.ffmpeg.hw_decoders[4],h264_qsv
+data.ffmpeg.hw_decoders[5],h264_cuvid
+data.ffmpeg.hw_decoders[6],hevc_qsv
+data.ffmpeg.hw_decoders[7],hevc_v4l2m2m
+data.ffmpeg.hw_decoders[8],hevc_cuvid
+data.ffmpeg.hw_decoders[9],mjpeg_cuvid
+data.ffmpeg.hw_decoders[10],mjpeg_qsv
+data.ffmpeg.hw_decoders[11],mpeg1_v4l2m2m
+data.ffmpeg.hw_decoders[12],mpeg1_cuvid
+data.ffmpeg.hw_decoders[13],mpeg2_v4l2m2m
+data.ffmpeg.hw_decoders[14],mpeg2_qsv
+data.ffmpeg.hw_decoders[15],mpeg2_cuvid
+data.ffmpeg.hw_decoders[16],mpeg4_v4l2m2m
+data.ffmpeg.hw_decoders[17],mpeg4_cuvid
+data.ffmpeg.hw_decoders[18],vc1_qsv
+data.ffmpeg.hw_decoders[19],vc1_v4l2m2m
+data.ffmpeg.hw_decoders[20],vc1_cuvid
+data.ffmpeg.hw_decoders[21],vp8_v4l2m2m
+data.ffmpeg.hw_decoders[22],vp8_cuvid
+data.ffmpeg.hw_decoders[23],vp8_qsv
+data.ffmpeg.hw_decoders[24],vp9_v4l2m2m
+data.ffmpeg.hw_decoders[25],vp9_cuvid
+data.ffmpeg.hw_decoders[26],vp9_qsv
+data.ffmpeg.hw_decoders[27],vvc_qsv
+data.ffmpeg.filters,555
+data.gstreamer.version,1.26.2
+data.gstreamer.plugins,279
+data.gstreamer.features,1432
+data.gstreamer.hw_elements[0],nvautogpuh264enc
+data.gstreamer.hw_elements[1],nvautogpuh265enc
+data.gstreamer.hw_elements[2],nvav1dec
+data.gstreamer.hw_elements[3],nvh264dec
+data.gstreamer.hw_elements[4],nvh264enc
+data.gstreamer.hw_elements[5],nvh265dec
+data.gstreamer.hw_elements[6],nvh265enc
+data.gstreamer.hw_elements[7],nvjpegdec
+data.gstreamer.hw_elements[8],nvmpeg2videodec
+data.gstreamer.hw_elements[9],nvmpeg4videodec
+data.gstreamer.hw_elements[10],nvmpegvideodec
+data.gstreamer.hw_elements[11],nvvp8dec
+data.gstreamer.hw_elements[12],nvvp9dec
+data.gstreamer.hw_elements[13],qsvh264dec
+data.gstreamer.hw_elements[14],qsvh264enc
+data.gstreamer.hw_elements[15],qsvh265dec
+data.gstreamer.hw_elements[16],qsvh265enc
+data.gstreamer.hw_elements[17],qsvjpegdec
+data.gstreamer.hw_elements[18],qsvjpegenc
+data.gstreamer.hw_elements[19],qsvvp9dec
+data.gstreamer.hw_elements[20],qsvvp9enc
+data.gstreamer.hw_elements[21],vaav1dec
+data.gstreamer.hw_elements[22],vah264dec
+data.gstreamer.hw_elements[23],vah264enc
+data.gstreamer.hw_elements[24],vah264lpenc
+data.gstreamer.hw_elements[25],vah265dec
+data.gstreamer.hw_elements[26],vah265enc
+data.gstreamer.hw_elements[27],vah265lpenc
+data.gstreamer.hw_elements[28],vajpegdec
+data.gstreamer.hw_elements[29],vajpegenc
+data.gstreamer.hw_elements[30],vampeg2dec
+data.gstreamer.hw_elements[31],vapostproc
+data.gstreamer.hw_elements[32],vavp8alphadecodebin
+data.gstreamer.hw_elements[33],vavp8dec
+data.gstreamer.hw_elements[34],vavp9alphadecodebin
+data.gstreamer.hw_elements[35],vavp9dec
+data.gstreamer.hw_elements[36],vavp9lpenc
+data.vlc.version,3.0.24
+data.vlc.modules,504
+data.vlc.hw_modules[0],glconv_vaapi_drm
+data.vlc.hw_modules[1],glconv_vaapi_wl
+data.vlc.hw_modules[2],glconv_vaapi_x11
+data.vlc.hw_modules[3],glconv_vdpau
+data.vlc.hw_modules[4],vaapi
+data.vlc.hw_modules[5],vaapi_drm
+data.vlc.hw_modules[6],vaapi_filters
+data.vlc.hw_modules[7],vdpau_adjust
+data.vlc.hw_modules[8],vdpau_avcodec
+data.vlc.hw_modules[9],vdpau_chroma
+data.vlc.hw_modules[10],vdpau_deinterlace
+data.vlc.hw_modules[11],vdpau_display
+data.vlc.hw_modules[12],vdpau_sharpen
+data.libraries.alsa,1.2.14
+data.libraries.libpipewire-0.3,1.4.2
+data.libraries.libpulse,17.0
+data.libraries.jack,
+data.libraries.libcamera,0.4.0
+data.libraries.libdrm,2.4.124
+data.libraries.libva,1.22.0
+data.libraries.vpl,2.14
+data.libraries.vulkan,1.4.309
+data.libraries.libavcodec,61.19.101
+data.libraries.gstreamer-1.0,1.26.2
+data.libraries.libvlc,3.0.24
+data.libraries.x264,0.164.3108
+data.libraries.x265,4.1
+data.libraries.SvtAv1Enc,2.3.0
+data.libraries.dav1d,1.5.1
+data.libraries.opus,1.5.2
+data.libraries.srt,1.5.4
+data.acceleration.vaapi[0].node,/dev/dri/renderD128
+data.acceleration.vaapi[0].driver,Intel iHD driver for Intel(R) Gen Graphics - 25.2.3 ()
+data.acceleration.vaapi[0].state,initialized
+data.acceleration.vaapi[0].decode[0],AV1Profile0
+data.acceleration.vaapi[0].decode[1],H264ConstrainedBaseline
+data.acceleration.vaapi[0].decode[2],H264High
+data.acceleration.vaapi[0].decode[3],H264Main
+data.acceleration.vaapi[0].decode[4],HEVCMain
+data.acceleration.vaapi[0].decode[5],HEVCMain10
+data.acceleration.vaapi[0].decode[6],HEVCMain12
+data.acceleration.vaapi[0].decode[7],HEVCMain422_10
+data.acceleration.vaapi[0].decode[8],HEVCMain422_12
+data.acceleration.vaapi[0].decode[9],HEVCMain444
+data.acceleration.vaapi[0].decode[10],HEVCMain444_10
+data.acceleration.vaapi[0].decode[11],HEVCMain444_12
+data.acceleration.vaapi[0].decode[12],HEVCSccMain
+data.acceleration.vaapi[0].decode[13],HEVCSccMain10
+data.acceleration.vaapi[0].decode[14],HEVCSccMain444
+data.acceleration.vaapi[0].decode[15],HEVCSccMain444_10
+data.acceleration.vaapi[0].decode[16],JPEGBaseline
+data.acceleration.vaapi[0].decode[17],MPEG2Main
+data.acceleration.vaapi[0].decode[18],MPEG2Simple
+data.acceleration.vaapi[0].decode[19],VC1Advanced
+data.acceleration.vaapi[0].decode[20],VC1Main
+data.acceleration.vaapi[0].decode[21],VC1Simple
+data.acceleration.vaapi[0].decode[22],VP8Version0_3
+data.acceleration.vaapi[0].decode[23],VP9Profile0
+data.acceleration.vaapi[0].decode[24],VP9Profile1
+data.acceleration.vaapi[0].decode[25],VP9Profile2
+data.acceleration.vaapi[0].decode[26],VP9Profile3
+data.acceleration.vaapi[0].encode[0],H264ConstrainedBaseline
+data.acceleration.vaapi[0].encode[1],H264High
+data.acceleration.vaapi[0].encode[2],H264Main
+data.acceleration.vaapi[0].encode[3],HEVCMain
+data.acceleration.vaapi[0].encode[4],HEVCMain10
+data.acceleration.vaapi[0].encode[5],HEVCMain12
+data.acceleration.vaapi[0].encode[6],HEVCMain422_10
+data.acceleration.vaapi[0].encode[7],HEVCMain422_12
+data.acceleration.vaapi[0].encode[8],HEVCMain444
+data.acceleration.vaapi[0].encode[9],HEVCMain444_10
+data.acceleration.vaapi[0].encode[10],HEVCSccMain
+data.acceleration.vaapi[0].encode[11],HEVCSccMain10
+data.acceleration.vaapi[0].encode[12],HEVCSccMain444
+data.acceleration.vaapi[0].encode[13],HEVCSccMain444_10
+data.acceleration.vaapi[0].encode[14],MPEG2Main
+data.acceleration.vaapi[0].encode[15],MPEG2Simple
+data.acceleration.vaapi[0].encode[16],VP9Profile0
+data.acceleration.vaapi[0].encode[17],VP9Profile1
+data.acceleration.vaapi[0].encode[18],VP9Profile2
+data.acceleration.vaapi[0].encode[19],VP9Profile3
+data.acceleration.vaapi[1].node,/dev/dri/renderD129
+data.acceleration.vaapi[1].driver,
+data.acceleration.vaapi[1].state,failed
+data.acceleration.tests[0].device,/dev/dri/renderD128
+data.acceleration.tests[0].api,VA-API
+data.acceleration.tests[0].codec,h264
+data.acceleration.tests[0].operation,encode
+data.acceleration.tests[0].status,tested
+data.acceleration.tests[0].reason,
+data.acceleration.tests[1].device,/dev/dri/renderD128
+data.acceleration.tests[1].api,VA-API
+data.acceleration.tests[1].codec,hevc
+data.acceleration.tests[1].operation,encode
+data.acceleration.tests[1].status,tested
+data.acceleration.tests[1].reason,
+data.acceleration.tests[2].device,/dev/dri/renderD128
+data.acceleration.tests[2].api,VA-API
+data.acceleration.tests[2].codec,av1
+data.acceleration.tests[2].operation,encode
+data.acceleration.tests[2].status,failed
+data.acceleration.tests[2].reason,[av1_vaapi] No usable encoding entrypoint found for profile VAProfileAV1Profile0 (32).
+data.acceleration.tests[3].device,/dev/dri/renderD128
+data.acceleration.tests[3].api,VA-API
+data.acceleration.tests[3].codec,vp9
+data.acceleration.tests[3].operation,encode
+data.acceleration.tests[3].status,tested
+data.acceleration.tests[3].reason,
+data.acceleration.tests[4].device,/dev/dri/renderD129
+data.acceleration.tests[4].api,VA-API
+data.acceleration.tests[4].codec,all
+data.acceleration.tests[4].operation,encode
+data.acceleration.tests[4].status,failed
+data.acceleration.tests[4].reason,[AVHWDeviceContext] Failed to initialise VAAPI connection: -1 (unknown libva error).
+data.acceleration.tests[5].device,/dev/nvidia0
+data.acceleration.tests[5].api,NVENC
+data.acceleration.tests[5].codec,h264
+data.acceleration.tests[5].operation,encode
+data.acceleration.tests[5].status,tested
+data.acceleration.tests[5].reason,
+data.acceleration.tests[6].device,/dev/nvidia0
+data.acceleration.tests[6].api,NVENC
+data.acceleration.tests[6].codec,hevc
+data.acceleration.tests[6].operation,encode
+data.acceleration.tests[6].status,tested
+data.acceleration.tests[6].reason,
+data.acceleration.tests[7].device,/dev/nvidia0
+data.acceleration.tests[7].api,NVENC
+data.acceleration.tests[7].codec,av1
+data.acceleration.tests[7].operation,encode
+data.acceleration.tests[7].status,failed
+data.acceleration.tests[7].reason,[av1_nvenc] No capable devices found
+data.streaming.protocols[0],https
+data.streaming.protocols[1],rist
+data.streaming.protocols[2],rtmp
+data.streaming.protocols[3],rtmps
+data.streaming.protocols[4],rtp
+data.streaming.protocols[5],srt
+data.streaming.protocols[6],srtp
+data.streaming.protocols[7],tcp
+data.streaming.protocols[8],udp
+data.streaming.tools.srt-live-transmit,True
+data.streaming.tools.tcpdump,False
+data.streaming.tools.tshark,False
+command_problems[0].argv[0],pw-dump
+command_problems[0].status,error
+command_problems[0].error,can't connect: Host is down
+command_problems[1].argv[0],pactl
+command_problems[1].argv[1],info
+command_problems[1].status,error
+command_problems[1].error,"Connection failure: Connection refused
+pa_context_connect() failed: Connection refused"
+command_problems[2].argv[0],pactl
+command_problems[2].argv[1],list
+command_problems[2].argv[2],short
+command_problems[2].argv[3],sources
+command_problems[2].status,error
+command_problems[2].error,"Connection failure: Connection refused
+pa_context_connect() failed: Connection refused"
+command_problems[3].argv[0],pactl
+command_problems[3].argv[1],list
+command_problems[3].argv[2],short
+command_problems[3].argv[3],sinks
+command_problems[3].status,error
+command_problems[3].error,"Connection failure: Connection refused
+pa_context_connect() failed: Connection refused"
+command_problems[4].argv[0],jack_lsp
+command_problems[4].status,error
+command_problems[4].error,"Cannot connect to server socket err = No such file or directory
+Cannot connect to server request channel
+jack server is not running or cannot be started
+JackShmReadWritePtr::~JackShmReadWritePtr - Ini"
+command_problems[5].argv[0],vainfo
+command_problems[5].argv[1],--display
+command_problems[5].argv[2],drm
+command_problems[5].argv[3],--device
+command_problems[5].argv[4],/dev/dri/renderD129
+command_problems[5].status,error
+command_problems[5].error,"libva info: VA-API version 1.22.0
+libva info: Trying to open /usr/lib/x86_64-linux-gnu/dri/nvidia_drv_video.so
+libva info: va_openDriver() returns -1
+vaInitialize failed with error code -1 (unknown li"
+command_problems[6].argv[0],dmesg
+command_problems[6].argv[1],"--level=err,warn"
+command_problems[6].status,denied
+command_problems[6].error,dmesg: read kernel buffer failed: Operation not permitted

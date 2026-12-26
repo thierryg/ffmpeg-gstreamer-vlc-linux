@@ -1,0 +1,16 @@
+---
+title: Dependencies between the FFmpeg libraries
+---
+flowchart TB
+  APP[Your program]:::user --> F[libavformat]:::good
+  APP --> C[libavcodec]:::good
+  APP --> FI[libavfilter]:::sec
+  D[libavdevice]:::hw --> F
+  F --> C
+  FI --> C
+  FI --> SC[libswscale]:::net
+  FI --> SR[libswresample]:::net
+  C --> U[libavutil]:::kernel
+  F --> U
+  SC --> U
+  SR --> U

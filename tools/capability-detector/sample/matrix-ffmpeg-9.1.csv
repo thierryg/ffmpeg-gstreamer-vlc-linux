@@ -1,0 +1,52 @@
+device,node,api,codec,profile,bits,direction,max_size,theory,driver,library,application,tested,detail
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,MPEG-2,Main,8,decode,,yes,no,yes,no,no,Task finished with error: Invalid argument
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,MPEG-2,Main,8,encode,,yes,no,no,no,no,not in this build of FFmpeg
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,H.264,High,8,decode,,yes,no,yes,no,no,Device does not support the VK_KHR_video_decode_queue extension!
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,H.264,High,8,encode,,yes,no,yes,no,no,Device does not support the VK_KHR_video_encode_queue extension!
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,H.264,High 10,10,decode,,no,no,yes,no,no,Device does not support the VK_KHR_video_decode_queue extension!
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,H.264,High 10,10,encode,,no,no,yes,no,no,Device does not support the VK_KHR_video_encode_queue extension!
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,HEVC,Main,8,decode,,yes,no,yes,no,no,Device does not support the VK_KHR_video_decode_queue extension!
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,HEVC,Main,8,encode,,yes,no,yes,no,no,Device does not support the VK_KHR_video_encode_queue extension!
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,HEVC,Main 10,10,decode,,yes,no,yes,no,no,Device does not support the VK_KHR_video_decode_queue extension!
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,HEVC,Main 10,10,encode,,yes,no,yes,no,no,Device does not support the VK_KHR_video_encode_queue extension!
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,VP8,0,8,decode,,yes,no,yes,no,no,Task finished with error: Invalid argument
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,VP9,0,8,decode,,yes,no,yes,no,no,Task finished with error: Invalid argument
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,VP9,0,8,encode,,yes,no,no,no,no,not in this build of FFmpeg
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,VP9,2,10,decode,,yes,no,yes,no,no,Task finished with error: Invalid argument
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,VP9,2,10,encode,,yes,no,no,no,no,not in this build of FFmpeg
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,AV1,Main,8,decode,,yes,no,yes,no,no,Device does not support the VK_KHR_video_decode_queue extension!
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,AV1,Main 10,10,decode,,yes,no,yes,no,no,Device does not support the VK_KHR_video_decode_queue extension!
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,JPEG,Baseline,8,decode,,yes,no,yes,no,no,Task finished with error: Invalid argument
+Intel Raptor Lake-P [Iris Xe Graphics],/dev/dri/renderD128,vulkan,JPEG,Baseline,8,encode,,yes,no,no,no,no,not in this build of FFmpeg
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,nvidia,MPEG-2,Main,8,decode,4080x4080,yes,yes,yes,yes,yes,PSNR 60.8 dB
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,nvidia,H.264,High,8,decode,4096x4096,yes,yes,yes,yes,yes,bit-exact
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,nvidia,H.264,High,8,encode,4096x4096,yes,yes,yes,yes,yes,PSNR 40.2 dB
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,nvidia,H.264,High 10,10,decode,,no,no,yes,yes,no,Hardware is lacking required capabilities
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,nvidia,H.264,High 10,10,encode,,no,no,yes,yes,no,Provided device doesn't support required NVENC features
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,nvidia,HEVC,Main,8,decode,8192x8192,yes,yes,yes,yes,yes,bit-exact
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,nvidia,HEVC,Main,8,encode,8192x8192,yes,yes,yes,yes,yes,PSNR 40.5 dB
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,nvidia,HEVC,Main 10,10,decode,8192x8192,yes,yes,yes,yes,yes,bit-exact
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,nvidia,HEVC,Main 10,10,encode,8192x8192,yes,yes,yes,yes,yes,PSNR 40.6 dB
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,nvidia,VP8,0,8,decode,4096x4096,yes,yes,yes,yes,yes,bit-exact
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,nvidia,VP9,0,8,decode,8192x8192,yes,yes,yes,yes,yes,bit-exact
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,nvidia,VP9,2,10,decode,8192x8192,yes,yes,yes,yes,yes,bit-exact
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,nvidia,AV1,Main,8,decode,8192x8192,yes,yes,yes,yes,yes,bit-exact
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,nvidia,AV1,Main,8,encode,,no,no,yes,no,no,Provided device doesn't support required NVENC features
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,nvidia,AV1,Main 10,10,decode,8192x8192,yes,yes,yes,yes,yes,bit-exact
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,nvidia,AV1,Main 10,10,encode,,no,no,yes,no,no,Provided device doesn't support required NVENC features
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,nvidia,JPEG,Baseline,8,decode,32768x16384,yes,yes,yes,yes,yes,PSNR 66.0 dB
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,vulkan,MPEG-2,Main,8,decode,,yes,no,yes,no,no,Task finished with error: Invalid argument
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,vulkan,H.264,High,8,decode,,yes,yes,yes,no,yes,bit-exact
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,vulkan,H.264,High,8,encode,,yes,yes,yes,no,yes,PSNR 39.4 dB
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,vulkan,H.264,High 10,10,decode,,no,?,yes,no,no,Task finished with error: Invalid argument
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,vulkan,H.264,High 10,10,encode,,no,?,yes,no,no,No supported profiles for given format
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,vulkan,HEVC,Main,8,decode,,yes,yes,yes,no,yes,bit-exact
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,vulkan,HEVC,Main,8,encode,,yes,yes,yes,no,yes,PSNR 40.2 dB
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,vulkan,HEVC,Main 10,10,decode,,yes,?,yes,no,yes,bit-exact
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,vulkan,HEVC,Main 10,10,encode,,yes,?,yes,no,yes,PSNR 40.3 dB
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,vulkan,VP8,0,8,decode,,yes,no,yes,no,no,Task finished with error: Invalid argument
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,vulkan,VP9,0,8,decode,,yes,no,yes,no,no,Task finished with error: Invalid argument
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,vulkan,VP9,2,10,decode,,yes,no,yes,no,no,Task finished with error: Invalid argument
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,vulkan,AV1,Main,8,decode,,yes,yes,yes,no,yes,bit-exact
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,vulkan,AV1,Main 10,10,decode,,yes,?,yes,no,yes,bit-exact
+NVIDIA GA107GLM [RTX A500 Laptop GPU],/dev/dri/renderD129,vulkan,JPEG,Baseline,8,decode,,yes,no,yes,no,no,Task finished with error: Invalid argument

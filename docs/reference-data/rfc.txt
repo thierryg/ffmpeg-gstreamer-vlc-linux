@@ -1,0 +1,183 @@
+# number: use in this book. "## " starts a group. Titles and states come from the RFC index.
+## Transport: UDP, TCP, SCTP, DCCP
+768: UDP
+9293: TCP, current specification
+7323: TCP windows larger than 64 KiB, time stamps
+2018: TCP selective acknowledgments
+8985: TCP loss detection by time (RACK-TLP)
+9438: CUBIC congestion control
+3828: UDP-Lite: damaged payloads are delivered
+8085: Rules for applications that use UDP
+9260: SCTP, current specification
+3758: SCTP partial reliability
+7496: Policies for SCTP partial reliability
+8260: SCTP: large messages do not block other streams
+8261: SCTP over DTLS, for WebRTC
+4340: DCCP
+5681: TCP congestion control
+9330: L4S architecture: low queueing delay
+9331: L4S: ECN protocol
+3168: Explicit congestion notification
+2784: GRE tunnel, base of the RIST main profile
+## IP, multicast, quality of service
+791: IPv4
+8200: IPv6
+1112: IPv4 multicast
+9776: IGMPv3, current specification
+9777: MLDv2 for IPv6
+4607: Source-specific multicast
+2365: Administratively scoped multicast addresses (239/8)
+2474: DSCP field
+3246: Expedited forwarding (EF)
+2597: Assured forwarding (AF41...)
+8837: DSCP values for WebRTC
+4594: DSCP values by class of service
+5905: NTP, clock synchronization
+8899: Discovery of the packet size (DPLPMTUD)
+## RTP: base
+3550: RTP and RTCP: headers, statistics, jitter formula
+3551: Audio and video profile: static payload types
+8285: Header extensions
+5761: RTP and RTCP on one port
+8108: Several streams in one RTP session
+7656: Vocabulary of RTP streams and sources
+8088: How to write a payload format
+3611: RTCP extended reports (XR)
+7273: Clock source in the SDP (`ts-refclk`)
+6051: Fast synchronization of flows
+5484: SMPTE time code in RTP
+6464: Audio level, client to mixer
+6465: Audio level, mixer to client
+9143: Bundle: all media on one port
+9335: Cryptex: encrypted header extensions
+2250: MPEG-1/2 and MPEG-TS in RTP
+## RTP: repair and congestion control
+4585: Fast feedback: NACK, PLI (AVPF)
+5104: FIR, TMMBR
+4588: Retransmission (RTX)
+5109: ULP FEC
+2198: Redundant audio (RED)
+8627: Flexible FEC
+6363: FEC framework
+2733: XOR FEC, base of ST 2022-1
+8888: Congestion control feedback
+8083: RTP circuit breakers
+8298: SCReAM congestion control
+8698: NADA congestion control
+8836: Requirements for congestion control of media
+5506: Reduced-size RTCP
+5725: Loss reports before and after repair
+## RTP: video payloads
+6184: H.264
+6190: H.264 SVC
+7798: H.265
+9328: H.266
+7741: VP8
+9628: VP9
+4175: Uncompressed video, base of ST 2110-20
+9134: JPEG XS
+2435: JPEG (motion JPEG cameras)
+5371: JPEG 2000
+8331: Ancillary data, ST 2110-40
+9828: JPEG 2000 with low latency (sub-codestream)
+## RTP: audio payloads
+7587: Opus
+3190: L16, L20, L24 for professional audio
+3640: AAC and other MPEG-4 streams
+6416: AAC with LATM
+4867: AMR, AMR-WB
+4184: AC-3
+4598: Enhanced AC-3
+5574: Speex
+4733: Telephone events (DTMF)
+5577: G.722.1
+## Security of media
+3711: SRTP
+7714: AES-GCM for SRTP
+6188: AES-192, AES-256 for SRTP
+4568: Keys in the SDP (SDES)
+5763: DTLS-SRTP: fingerprints
+5764: DTLS-SRTP: key export
+8870: Encrypted key transport
+8871: Private media in conferences: architecture
+9605: SFrame: end-to-end encryption of frames
+6189: ZRTP
+3830: MIKEY
+7201: Options to secure RTP sessions
+9147: DTLS 1.3
+6347: DTLS 1.2
+8446: TLS 1.3
+## Sessions: SDP, SIP, RTSP, SAP
+8866: SDP, current specification
+4566: SDP, older specification, still cited everywhere
+3264: Offer and answer
+8829: JSEP: SDP in JavaScript
+5888: Groups of media lines
+8851: `rid`: several encodings (simulcast)
+8853: Simulcast in SDP
+5576: SSRC attributes in SDP
+5939: Negotiation of capabilities
+7826: RTSP 2.0
+2326: RTSP 1.0, used by almost all cameras
+3261: SIP
+3581: SIP through NAT (`rport`)
+5626: SIP connections kept open
+7118: SIP over WebSocket
+3515: SIP REFER, call transfer
+2974: SAP announcements
+6716: Opus codec
+7845: Opus in Ogg
+9639: FLAC format
+9559: Matroska container
+9043: FFV1 codec
+6386: VP8 codec
+## NAT traversal and WebRTC
+8489: STUN, current specification
+8656: TURN, current specification
+8445: ICE
+8838: Trickle ICE
+8863: ICE: patience before failure
+7675: Consent to receive
+4787: Behavior of NAT for UDP
+5780: Discovery of the NAT behavior
+8825: WebRTC overview
+8826: WebRTC security considerations
+8827: WebRTC security architecture
+8834: RTP in WebRTC
+8835: Transports in WebRTC
+7874: Audio codecs of WebRTC
+7742: Video codecs of WebRTC
+8854: FEC in WebRTC
+8831: Data channels
+8832: Protocol to open data channels
+9725: WHIP
+8828: IP address handling and privacy
+## QUIC and HTTP
+9000: QUIC transport
+9001: TLS in QUIC
+9002: Loss detection and congestion control of QUIC
+9221: QUIC datagrams
+9369: QUIC version 2
+9287: Greasing the QUIC bit
+9297: HTTP datagrams, capsules
+9220: WebSocket over HTTP/3, extended CONNECT
+8441: Extended CONNECT for HTTP/2
+9114: HTTP/3
+9204: QPACK
+9113: HTTP/2
+9112: HTTP/1.1, chunked transfer
+9110: HTTP semantics, ranges
+9111: HTTP caching
+9218: Priorities
+6455: WebSocket
+5861: `stale-while-revalidate` in caches
+8246: `immutable` in caches
+8673: Ranges of growing files
+9211: `Cache-Status` header
+## Adaptive streaming and formats
+8216: HLS; the current text is the draft 8216bis
+6381: `codecs=` parameter
+4337: MIME types of MP4
+3339: Dates in ISO 8601 form
+6797: HTTPS only (HSTS)
+9317: Overview of the operation of video streaming

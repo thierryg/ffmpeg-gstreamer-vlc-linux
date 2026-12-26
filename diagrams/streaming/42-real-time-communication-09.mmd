@@ -1,0 +1,15 @@
+---
+title: The call does not work
+---
+flowchart TB
+  A{Signaling complete?}:::user
+  A -->|No| A1["SIP code, WebSocket, certificate"]:::bad
+  A -->|Yes| B{ICE connected?}:::user
+  B -->|No| B1["Candidates: missing TURN, UDP blocked"]:::bad
+  B -->|Yes| C{DTLS connected?}:::user
+  C -->|No| C1["Fingerprint, setup role, MTU, clock"]:::bad
+  C -->|Yes| D{Packets received?}:::user
+  D -->|No| D1["Direction in SDP, muted track, one-way NAT"]:::bad
+  D -->|Yes| E{Frames decoded?}:::user
+  E -->|No| E1["No key frame, wrong payload type or profile"]:::bad
+  E -->|Yes| F["Play-out: autoplay policy, output device"]:::good

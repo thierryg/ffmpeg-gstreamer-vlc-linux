@@ -1,0 +1,108 @@
+<svg width="656pt" height="163pt"
+ viewBox="0.00 0.00 656.20 163.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 159.6)">
+<title>G</title>
+<!-- SYS -->
+<g id="node1" class="node">
+<title>SYS</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="82,-77 0,-77 0,-55 82,-55 82,-77"/>
+<text text-anchor="middle" x="41" y="-63.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">System memory</text>
+</g>
+<!-- VAM -->
+<g id="node2" class="node">
+<title>VAM</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="265,-148 169,-148 169,-126 265,-126 265,-148"/>
+<text text-anchor="middle" x="217" y="-134.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">memory:VAMemory</text>
+</g>
+<!-- SYS&#45;&gt;VAM -->
+<g id="edge1" class="edge">
+<title>SYS&#45;&gt;VAM</title>
+<path fill="none" stroke="#44576a" d="M54.35,-82.38C63.32,-93.08 76.42,-106.44 91,-114 112.75,-125.28 139.15,-131.1 162.07,-134.08"/>
+<polygon fill="#44576a" stroke="#44576a" points="55.9,-80.69 50.04,-77.07 52.37,-83.55 55.9,-80.69"/>
+<polygon fill="#44576a" stroke="#44576a" points="162.03,-136.37 168.75,-134.88 162.57,-131.85 162.03,-136.37"/>
+<text text-anchor="middle" x="123" y="-143.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> vapostproc: </text>
+<text text-anchor="middle" x="123" y="-134.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> copy </text>
+</g>
+<!-- CUD -->
+<g id="node4" class="node">
+<title>CUD</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="390,-105 279,-105 279,-83 390,-83 390,-105"/>
+<text text-anchor="middle" x="334.5" y="-91.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">memory:CUDAMemory</text>
+</g>
+<!-- SYS&#45;&gt;CUD -->
+<g id="edge3" class="edge">
+<title>SYS&#45;&gt;CUD</title>
+<path fill="none" stroke="#44576a" d="M89.01,-70.52C138.81,-75.3 217.63,-82.87 272.26,-88.12"/>
+<polygon fill="#44576a" stroke="#44576a" points="88.91,-68.22 82.23,-69.86 88.48,-72.75 88.91,-68.22"/>
+<polygon fill="#44576a" stroke="#44576a" points="272.11,-90.39 278.79,-88.75 272.54,-85.86 272.11,-90.39"/>
+<text text-anchor="middle" x="123" y="-96.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> cudaupload, </text>
+<text text-anchor="middle" x="123" y="-87.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> cudadownload: </text>
+<text text-anchor="middle" x="123" y="-78.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> copy </text>
+</g>
+<!-- GLM -->
+<g id="node5" class="node">
+<title>GLM</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="649,-98 552,-98 552,-76 649,-76 649,-98"/>
+<text text-anchor="middle" x="600.5" y="-84.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">memory:GLMemory</text>
+</g>
+<!-- SYS&#45;&gt;GLM -->
+<g id="edge5" class="edge">
+<title>SYS&#45;&gt;GLM</title>
+<path fill="none" stroke="#44576a" d="M88.94,-59.59C155.88,-51.39 282.54,-39.33 390,-49 443.47,-53.81 503.7,-65.39 545.81,-74.51"/>
+<polygon fill="#44576a" stroke="#44576a" points="88.43,-57.36 82.26,-60.42 88.99,-61.88 88.43,-57.36"/>
+<polygon fill="#44576a" stroke="#44576a" points="545.57,-76.79 552.4,-75.96 546.54,-72.35 545.57,-76.79"/>
+<text text-anchor="middle" x="334.5" y="-69.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> glupload, </text>
+<text text-anchor="middle" x="334.5" y="-60.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> gldownload: </text>
+<text text-anchor="middle" x="334.5" y="-51.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> copy </text>
+</g>
+<!-- VKM -->
+<g id="node6" class="node">
+<title>VKM</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="270,-22 164,-22 164,0 270,0 270,-22"/>
+<text text-anchor="middle" x="217" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">memory:VulkanImage</text>
+</g>
+<!-- SYS&#45;&gt;VKM -->
+<g id="edge7" class="edge">
+<title>SYS&#45;&gt;VKM</title>
+<path fill="none" stroke="#44576a" d="M52.17,-49.11C60.77,-36.58 74.33,-20.45 91,-13 111.38,-3.89 135.56,-1.78 157.2,-2.51"/>
+<polygon fill="#44576a" stroke="#44576a" points="50.25,-47.88 48.58,-54.56 54.05,-50.39 50.25,-47.88"/>
+<polygon fill="#44576a" stroke="#44576a" points="157.23,-4.79 163.83,-2.83 157.45,-0.25 157.23,-4.79"/>
+<text text-anchor="middle" x="123" y="-33.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> vulkanupload, </text>
+<text text-anchor="middle" x="123" y="-24.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> vulkandownload: </text>
+<text text-anchor="middle" x="123" y="-15.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> copy </text>
+</g>
+<!-- DMA -->
+<g id="node3" class="node">
+<title>DMA</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="485,-150 399,-150 399,-128 485,-128 485,-150"/>
+<text text-anchor="middle" x="442" y="-136.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">memory:DMABuf</text>
+</g>
+<!-- VAM&#45;&gt;DMA -->
+<g id="edge2" class="edge">
+<title>VAM&#45;&gt;DMA</title>
+<path fill="none" stroke="#44576a" d="M271.66,-137.48C308.28,-137.81 356.41,-138.24 391.99,-138.56"/>
+<polygon fill="#44576a" stroke="#44576a" points="271.54,-135.21 265.02,-137.42 271.5,-139.76 271.54,-135.21"/>
+<polygon fill="#44576a" stroke="#44576a" points="392.42,-140.84 398.94,-138.62 392.46,-136.29 392.42,-140.84"/>
+<text text-anchor="middle" x="334.5" y="-149.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> vapostproc: </text>
+<text text-anchor="middle" x="334.5" y="-140.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no copy </text>
+</g>
+<!-- DMA&#45;&gt;GLM -->
+<g id="edge6" class="edge">
+<title>DMA&#45;&gt;GLM</title>
+<path fill="none" stroke="#44576a" d="M476.19,-127.97C500.67,-119.84 534.09,-108.74 559.95,-100.14"/>
+<polygon fill="#44576a" stroke="#44576a" points="560.91,-102.22 566.36,-98.01 559.47,-97.9 560.91,-102.22"/>
+<text text-anchor="middle" x="518.5" y="-131.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> glupload: no </text>
+<text text-anchor="middle" x="518.5" y="-122.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> copy </text>
+</g>
+<!-- CUD&#45;&gt;GLM -->
+<g id="edge4" class="edge">
+<title>CUD&#45;&gt;GLM</title>
+<path fill="none" stroke="#44576a" d="M396.75,-92.38C441.73,-91.18 502.26,-89.58 545.44,-88.43"/>
+<polygon fill="#44576a" stroke="#44576a" points="396.64,-90.1 390.2,-92.55 396.76,-94.65 396.64,-90.1"/>
+<polygon fill="#44576a" stroke="#44576a" points="545.51,-90.71 551.95,-88.26 545.39,-86.16 545.51,-90.71"/>
+<text text-anchor="middle" x="442" y="-112.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> cudaupload, </text>
+<text text-anchor="middle" x="442" y="-103.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> gldownload: </text>
+<text text-anchor="middle" x="442" y="-94.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> GPU copy </text>
+</g>
+</g>
+</svg>

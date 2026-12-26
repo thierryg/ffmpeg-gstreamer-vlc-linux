@@ -1,0 +1,25 @@
+{
+ "session": "20261226-120128-467",
+ "start_epoch": 1798286488.3924844,
+ "start_uptime": 333585.02,
+ "exit_code": 0,
+ "command": [
+  "gst-launch-1.0",
+  "-q",
+  "videotestsrc",
+  "num-buffers=25",
+  "!",
+  "x264enc",
+  "!",
+  "h264parse",
+  "!",
+  "fakesink"
+ ],
+ "kernel": "6.8.0-149-generic",
+ "env": {
+  "GST_DEBUG_NO_COLOR": "1",
+  "GST_DEBUG_DUMP_DOT_DIR": "/tmp/w/results/LAB-DBG-15/run-ok/dot",
+  "GST_DEBUG": "2",
+  "GST_DEBUG_FILE": "/tmp/w/results/LAB-DBG-15/run-ok/gst.log"
+ }
+}

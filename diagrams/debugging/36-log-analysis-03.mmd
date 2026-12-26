@@ -1,0 +1,8 @@
+---
+title: Two logs, one event
+---
+timeline
+  title Removal of a USB sound card during playback
+  t0 : GStreamer, write fails, device disconnected
+  t0 + 20 ms : ALSA library, pause and drop fail with -19
+  t0 + 0.1 s : kernel log, USB disconnect

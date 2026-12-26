@@ -1,0 +1,94 @@
+<svg width="556pt" height="107pt"
+ viewBox="0.00 0.00 556.20 107.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 103.6)">
+<title>G</title>
+<!-- P -->
+<g id="node1" class="node">
+<title>P</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="54,-77 0,-77 0,-55 54,-55 54,-77"/>
+<text text-anchor="middle" x="27" y="-63.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Packets</text>
+</g>
+<!-- D -->
+<g id="node2" class="node">
+<title>D</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="153,-77 73,-77 73,-55 153,-55 153,-77"/>
+<text text-anchor="middle" x="113" y="-63.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">NVDEC engine</text>
+</g>
+<!-- P&#45;&gt;D -->
+<g id="edge1" class="edge">
+<title>P&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M54.12,-66C58.04,-66 62.17,-66 66.36,-66"/>
+<polygon fill="#44576a" stroke="#44576a" points="66.45,-68.28 72.95,-66 66.45,-63.73 66.45,-68.28"/>
+</g>
+<!-- M -->
+<g id="node3" class="node">
+<title>M</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="278,-80 172,-80 172,-52 278,-52 278,-80"/>
+<text text-anchor="middle" x="225" y="-68.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Video memory: NV12,</text>
+<text text-anchor="middle" x="225" y="-58.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">P010</text>
+</g>
+<!-- D&#45;&gt;M -->
+<g id="edge2" class="edge">
+<title>D&#45;&gt;M</title>
+<path fill="none" stroke="#44576a" d="M153.09,-66C156.97,-66 160.96,-66 164.98,-66"/>
+<polygon fill="#44576a" stroke="#44576a" points="165.26,-68.28 171.76,-66 165.26,-63.73 165.26,-68.28"/>
+</g>
+<!-- C -->
+<g id="node4" class="node">
+<title>C</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="476,-100 381,-100 381,-72 476,-72 476,-100"/>
+<text text-anchor="middle" x="428.5" y="-88.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">CUDA cores: filters,</text>
+<text text-anchor="middle" x="428.5" y="-78.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">AI</text>
+</g>
+<!-- M&#45;&gt;C -->
+<g id="edge3" class="edge">
+<title>M&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M278.15,-66.51C307.64,-68.67 344.43,-72.31 374.12,-76.01"/>
+<polygon fill="#44576a" stroke="#44576a" points="373.99,-78.28 380.73,-76.84 374.56,-73.77 373.99,-78.28"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="468.5,-58 388.5,-58 388.5,-36 468.5,-36 468.5,-58"/>
+<text text-anchor="middle" x="428.5" y="-44.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">NVENC engine</text>
+</g>
+<!-- M&#45;&gt;E -->
+<g id="edge5" class="edge">
+<title>M&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M278.15,-61.08C310.13,-58.07 350.71,-54.24 381.49,-51.34"/>
+<polygon fill="#44576a" stroke="#44576a" points="382.04,-53.57 388.3,-50.7 381.61,-49.04 382.04,-53.57"/>
+</g>
+<!-- H -->
+<g id="node7" class="node">
+<title>H</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="469.5,-22 387.5,-22 387.5,0 469.5,0 469.5,-22"/>
+<text text-anchor="middle" x="428.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">System memory</text>
+</g>
+<!-- M&#45;&gt;H -->
+<g id="edge7" class="edge">
+<title>M&#45;&gt;H</title>
+<path fill="none" stroke="#44576a" stroke-dasharray="5,2" d="M245.96,-51.96C257.45,-44.56 272.45,-36 287,-31 317.31,-20.58 353.09,-15.59 380.96,-13.19"/>
+<polygon fill="#44576a" stroke="#44576a" points="381.2,-15.46 387.5,-12.67 380.84,-10.92 381.2,-15.46"/>
+<text text-anchor="middle" x="329.5" y="-42.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> cuvidMapVideoFrame, </text>
+<text text-anchor="middle" x="329.5" y="-33.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> then a PCIe copy </text>
+</g>
+<!-- C&#45;&gt;M -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;M</title>
+<path fill="none" stroke="#44576a" d="M380.73,-85.87C352.2,-83.9 315.47,-80.36 284.96,-76.68"/>
+<polygon fill="#44576a" stroke="#44576a" points="284.88,-74.38 278.15,-75.84 284.33,-78.89 284.88,-74.38"/>
+</g>
+<!-- O -->
+<g id="node6" class="node">
+<title>O</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="549,-58 495,-58 495,-36 549,-36 549,-58"/>
+<text text-anchor="middle" x="522" y="-44.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Packets</text>
+</g>
+<!-- E&#45;&gt;O -->
+<g id="edge6" class="edge">
+<title>E&#45;&gt;O</title>
+<path fill="none" stroke="#44576a" d="M468.57,-47C475.06,-47 481.74,-47 488.06,-47"/>
+<polygon fill="#44576a" stroke="#44576a" points="488.25,-49.28 494.75,-47 488.25,-44.73 488.25,-49.28"/>
+</g>
+</g>
+</svg>

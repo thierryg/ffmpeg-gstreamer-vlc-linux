@@ -1,0 +1,11 @@
+---
+title: The components of an ffmpeg process
+---
+flowchart LR
+  I[Input file]:::hw --> D[Demuxer]:::good
+  D -->|packets| DE[Decoder]:::user
+  DE -->|frames| F[Filter graph]:::sec
+  F -->|frames| EN[Encoder]:::user
+  EN -->|packets| M[Muxer]:::good
+  D -->|packets, -c copy| M
+  M --> O[Output file]:::hw

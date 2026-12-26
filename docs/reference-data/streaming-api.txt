@@ -1,0 +1,13 @@
+| Function | Purpose |
+|---|---|
+| `setsockopt(IP_ADD_MEMBERSHIP)` | Join a multicast group on one interface |
+| `setsockopt(SO_RCVBUF)`, `SO_RXQ_OVFL` | Receive buffer; counter of dropped datagrams |
+| `setsockopt(IP_TOS)` | DSCP mark |
+| `setsockopt(TCP_NODELAY)`, `TCP_NOTSENT_LOWAT` | Send at once; limit the unsent data |
+| `srt_startup()`, `srt_cleanup()` | Start and stop libsrt |
+| `srt_create_socket()`, `srt_setsockflag()` | Socket and options: `SRTO_LATENCY`, `SRTO_PASSPHRASE` |
+| `srt_bind()`, `srt_listen()`, `srt_accept()`, `srt_connect()` | Listener and caller |
+| `srt_sendmsg2()`, `srt_recvmsg()` | Live messages of up to 1316 bytes |
+| `srt_bstats()` | RTT, losses, retransmissions |
+| `gst_pad_add_probe()` | Observe the buffers of a pad |
+| `gst_query_new_latency()`, `gst_query_parse_latency()` | Declared latency of a pipeline |

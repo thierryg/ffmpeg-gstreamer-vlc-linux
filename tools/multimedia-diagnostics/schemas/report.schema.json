@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "mmdiag report",
+  "type": "object",
+  "required": ["tool", "version", "mode", "anonymized", "levels", "findings", "missing_commands",
+               "codec_matrix", "data", "command_problems"],
+  "properties": {
+    "tool": {"const": "mmdiag"},
+    "version": {"type": "string"},
+    "mode": {"enum": ["quick", "standard", "comprehensive", "hardware-only", "audio-only", "video-only",
+                      "acceleration-only", "streaming-only", "debug"]},
+    "anonymized": {"type": "boolean"},
+    "levels": {
+      "type": "object",
+      "required": ["hardware", "kernel", "media", "application"],
+      "additionalProperties": {"type": "array", "items": {"type": "string"}}
+    },
+    "findings": {"type": "array", "items": {"$ref": "#/$defs/finding"}},
+    "missing_commands": {
+      "type": "array",
+      "items": {"type": "object", "required": ["command", "package"]}
+    },
+    "codec_matrix": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["device", "api", "codec", "decode", "encode"],
+        "properties": {
+          "decode": {"enum": ["-", "exposed", "tested"]},
+          "encode": {"enum": ["-", "exposed", "tested"]}
+        }
+      }
+    },
+    "data": {"type": "object"},
+    "command_problems": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["argv", "status"],
+        "properties": {"status": {"enum": ["error", "denied", "timeout"]}}
+      }
+    },
+    "command_log": {"type": "array"}
+  },
+  "$defs": {
+    "finding": {
+      "type": "object",
+      "required": ["severity", "area", "evidence", "hypothesis", "commands", "needs_root"],
+      "properties": {
+        "severity": {"enum": ["error", "warning", "info"]},
+        "evidence": {"type": "string"},
+        "hypothesis": {"type": "string"},
+        "commands": {"type": "array", "items": {"type": "string"}},
+        "needs_root": {"type": "boolean"}
+      }
+    }
+  }
+}

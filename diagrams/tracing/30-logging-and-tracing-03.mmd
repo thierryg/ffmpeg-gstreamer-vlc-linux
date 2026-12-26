@@ -1,0 +1,9 @@
+---
+title: The path of a kernel trace
+---
+flowchart LR
+  E["Tracepoints and functions"]:::kernel --> B["Ring buffer, one per CPU"]:::kernel
+  B --> P["trace_pipe: live text"]:::user
+  B --> R["trace-cmd record: trace.dat"]:::user
+  R --> T["trace-cmd report"]:::user
+  R --> K["KernelShark: time line"]:::user

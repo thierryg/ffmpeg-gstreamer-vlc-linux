@@ -1,0 +1,21 @@
+---
+title: Read a media file
+---
+sequenceDiagram
+  participant A as Program
+  participant F as libavformat
+  participant P as Protocol
+  A->>F: avformat_open_input(url)
+  F->>P: open, read the first bytes
+  F->>F: probe: score of each demuxer
+  F->>F: read the header: streams
+  A->>F: avformat_find_stream_info
+  F->>F: read packets, decode a few if needed
+  A->>F: av_find_best_stream
+  loop until AVERROR_EOF
+    A->>F: av_read_frame(pkt)
+    F->>P: read
+    F-->>A: packet: stream_index, pts, dts, flags
+    A->>A: use, av_packet_unref
+  end
+  A->>F: avformat_close_input

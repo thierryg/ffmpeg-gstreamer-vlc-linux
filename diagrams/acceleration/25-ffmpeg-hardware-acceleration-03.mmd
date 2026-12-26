@@ -1,0 +1,34 @@
+---
+title: Objects of the hardware API
+---
+classDiagram
+  class AVBufferRef {
+    data
+    reference count
+  }
+  class AVHWDeviceContext {
+    AVHWDeviceType type
+    void* hwctx
+    free()
+  }
+  class AVHWFramesContext {
+    AVBufferRef* device_ref
+    AVPixelFormat format
+    AVPixelFormat sw_format
+    int width, height
+    int initial_pool_size
+  }
+  class AVFrame {
+    format = AV_PIX_FMT_VAAPI
+    AVBufferRef* hw_frames_ctx
+    data[3] = surface
+  }
+  class AVCodecContext {
+    AVBufferRef* hw_device_ctx
+    AVBufferRef* hw_frames_ctx
+    get_format()
+  }
+  AVBufferRef *-- AVHWDeviceContext : contains
+  AVHWFramesContext --> AVHWDeviceContext : device_ref
+  AVFrame --> AVHWFramesContext : hw_frames_ctx
+  AVCodecContext --> AVHWDeviceContext : hw_device_ctx

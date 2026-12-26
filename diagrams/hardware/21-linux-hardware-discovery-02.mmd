@@ -1,0 +1,13 @@
+---
+title: From the hardware to the application
+---
+flowchart LR
+  H[Hardware]:::hw --> B[Bus: PCI, USB, I2C, platform]:::kernel
+  B --> D[Driver: probe]:::kernel
+  D --> S[Subsystem: ALSA, V4L2, DRM]:::kernel
+  S --> FS["sysfs: /sys/class/video4linux/video0"]:::kernel
+  S --> N["Node: /dev/video0"]:::kernel
+  FS --> U[udev: names, permissions, properties]:::user
+  U --> N
+  N --> L[Library: alsa-lib, libcamera, libva]:::user
+  L --> A[Application]:::good

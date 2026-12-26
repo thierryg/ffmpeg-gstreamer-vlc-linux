@@ -1,0 +1,12 @@
+---
+title: Topology of vimc, read by media_graph
+---
+flowchart LR
+  SA["Sensor A, v4l-subdev0"]:::hw ==> DA["Debayer A, v4l-subdev2"]:::kernel
+  SA ==> RA["Raw Capture 0, video0"]:::user
+  SB["Sensor B, v4l-subdev1"]:::hw ==> DB["Debayer B, v4l-subdev3"]:::kernel
+  SB ==> RB["Raw Capture 1, video1"]:::user
+  DA -->|enabled| SC["Scaler, v4l-subdev5"]:::kernel
+  DB -.->|disabled| SC
+  IN["RGB/YUV Input, v4l-subdev4"]:::hw -.->|disabled| SC
+  SC ==> CAP["RGB/YUV Capture, video2"]:::good

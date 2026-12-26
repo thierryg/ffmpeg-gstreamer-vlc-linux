@@ -1,0 +1,5 @@
+group,name,streams,fps,ms_per_frame,cpu_ms_per_frame,cpu_cores,rss_mib,spread_pct,gpu_render_pct,gpu_video_pct,nv_enc,nv_dec,nv_sm,nv_watt,nv_mem_mib
+filter,scale 720p CPU bicubic,1,468.91,2.13,7.68,3.48,119.37,26.1,,,,,,,
+filter,"scale 720p VA-API, with transfers",1,176.16,5.68,5.74,1.01,136.62,15.8,2.96,,,,,,
+filter,"scale 720p VA-API, inside GPU chain",1,689.47,1.45,0.86,0.59,146.13,10.6,11.42,86.62,,,,,
+filter,"scale 720p CUDA, inside GPU chain",1,518.08,1.93,0.6,0.31,253.42,73.9,,,0.0,59.1,13.7,21.5,645.7

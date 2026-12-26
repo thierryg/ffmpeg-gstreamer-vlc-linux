@@ -1,0 +1,60 @@
+[h264 @ 0x56fa8d56e940] [error] error while decoding MB 6 12, bytestream -13
+[h264 @ 0x56fa8d56e940] [info] concealing 103 DC, 103 AC, 103 MV errors in P frame
+[sdp @ 0x56fa8d488080] [warning] max delay reached. need to consume packet
+[sdp @ 0x56fa8d488080] [warning] RTP: missed 1 packets
+[vist#0:0/h264 @ 0x56fa8d4dae80] [dec:h264 @ 0x56fa8d50c8c0] [warning] corrupt decoded frame
+[h264 @ 0x56fa8d4c77c0] [error] Reference 5 >= 4
+[h264 @ 0x56fa8d4c77c0] [error] error while decoding MB 13 11, bytestream 578
+[h264 @ 0x56fa8d4c77c0] [info] concealing 116 DC, 116 AC, 116 MV errors in P frame
+[sdp @ 0x56fa8d488080] [warning] max delay reached. need to consume packet
+[sdp @ 0x56fa8d488080] [warning] RTP: missed 1 packets
+[h264 @ 0x56fa8d55ba00] [error] left block unavailable for requested intra mode
+[h264 @ 0x56fa8d55ba00] [error] error while decoding MB 0 7, bytestream 7063
+[h264 @ 0x56fa8d55ba00] [info] concealing 209 DC, 209 AC, 209 MV errors in I frame
+[sdp @ 0x56fa8d488080] [warning] max delay reached. need to consume packet
+[sdp @ 0x56fa8d488080] [warning] RTP: missed 1 packets
+[sdp @ 0x56fa8d488080] [warning] max delay reached. need to consume packet
+[sdp @ 0x56fa8d488080] [warning] RTP: missed 1 packets
+[vist#0:0/h264 @ 0x56fa8d4dae80] [dec:h264 @ 0x56fa8d50c8c0] [warning] corrupt decoded frame
+[info] frame=   49 fps= 33 q=-0.0 size=N/A time=00:00:02.04 bitrate=N/A speed=1.36x    [vist#0:0/h264 @ 0x56fa8d4dae80] [dec:h264 @ 0x56fa8d50c8c0] [warning] corrupt decoded frame
+[sdp @ 0x56fa8d488080] [warning] max delay reached. need to consume packet
+[sdp @ 0x56fa8d488080] [warning] RTP: missed 1 packets
+[vist#0:0/h264 @ 0x56fa8d4dae80] [dec:h264 @ 0x56fa8d50c8c0] [warning] corrupt decoded frame
+[info] frame=   52 fps= 26 q=-0.0 size=N/A time=00:00:02.16 bitrate=N/A speed=1.08x    [vist#0:0/h264 @ 0x56fa8d4dae80] [dec:h264 @ 0x56fa8d50c8c0] [warning] corrupt decoded frame
+[h264 @ 0x56fa8d55ba00] [error] error while decoding MB 19 13, bytestream -28
+[h264 @ 0x56fa8d55ba00] [info] concealing 70 DC, 70 AC, 70 MV errors in P frame
+[sdp @ 0x56fa8d488080] [warning] max delay reached. need to consume packet
+[sdp @ 0x56fa8d488080] [warning] RTP: missed 1 packets
+[sdp @ 0x56fa8d488080] [warning] max delay reached. need to consume packet
+[sdp @ 0x56fa8d488080] [warning] RTP: missed 1 packets
+[h264 @ 0x56fa8d567800] [error] Reference 4 >= 4
+[h264 @ 0x56fa8d567800] [error] error while decoding MB 19 5, bytestream 1256
+[h264 @ 0x56fa8d567800] [info] concealing 230 DC, 230 AC, 230 MV errors in P frame
+[h264 @ 0x56fa8d56e940] [error] error while decoding MB 14 11, bytestream -62
+[h264 @ 0x56fa8d56e940] [info] concealing 115 DC, 115 AC, 115 MV errors in P frame
+[sdp @ 0x56fa8d488080] [warning] max delay reached. need to consume packet
+[sdp @ 0x56fa8d488080] [warning] RTP: missed 1 packets
+[vist#0:0/h264 @ 0x56fa8d4dae80] [dec:h264 @ 0x56fa8d50c8c0] [warning] corrupt decoded frame
+[sdp @ 0x56fa8d488080] [warning] max delay reached. need to consume packet
+[sdp @ 0x56fa8d488080] [warning] RTP: missed 1 packets
+[info] frame=   77 fps= 28 q=-0.0 size=N/A time=00:00:03.20 bitrate=N/A speed=1.16x    [sdp @ 0x56fa8d488080] [warning] max delay reached. need to consume packet
+[sdp @ 0x56fa8d488080] [warning] RTP: missed 1 packets
+[sdp @ 0x56fa8d488080] [warning] max delay reached. need to consume packet
+[sdp @ 0x56fa8d488080] [warning] RTP: missed 1 packets
+[h264 @ 0x56fa8d5c5b00] [error] error while decoding MB 14 12, bytestream -23
+[h264 @ 0x56fa8d5c5b00] [info] concealing 95 DC, 95 AC, 95 MV errors in P frame
+[h264 @ 0x56fa8d734380] [error] Reference 4 >= 4
+[h264 @ 0x56fa8d734380] [error] error while decoding MB 10 2, bytestream 8308
+[h264 @ 0x56fa8d734380] [info] concealing 299 DC, 299 AC, 299 MV errors in P frame
+[vist#0:0/h264 @ 0x56fa8d4dae80] [dec:h264 @ 0x56fa8d50c8c0] [warning] corrupt decoded frame
+[vist#0:0/h264 @ 0x56fa8d4dae80] [dec:h264 @ 0x56fa8d50c8c0] [warning] corrupt decoded frame
+[sdp @ 0x56fa8d488080] [warning] max delay reached. need to consume packet
+[sdp @ 0x56fa8d488080] [warning] RTP: missed 1 packets
+[sdp @ 0x56fa8d488080] [warning] max delay reached. need to consume packet
+[sdp @ 0x56fa8d488080] [warning] RTP: missed 1 packets
+[vist#0:0/h264 @ 0x56fa8d4dae80] [dec:h264 @ 0x56fa8d50c8c0] [warning] corrupt decoded frame
+[vist#0:0/h264 @ 0x56fa8d4dae80] [dec:h264 @ 0x56fa8d50c8c0] [warning] corrupt decoded frame
+[info] frame=   96 fps= 27 q=-0.0 size=N/A time=00:00:04.00 bitrate=N/A speed=1.14x    [sdp @ 0x56fa8d488080] [warning] max delay reached. need to consume packet
+[sdp @ 0x56fa8d488080] [warning] RTP: missed 1 packets
+[out#0/null @ 0x56fa8d4e0f00] [info] video:41KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+[info] frame=   96 fps= 26 q=-0.0 Lsize=N/A time=00:00:04.00 bitrate=N/A speed= 1.1x    

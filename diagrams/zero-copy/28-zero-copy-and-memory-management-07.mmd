@@ -1,0 +1,12 @@
+---
+title: Search for a hidden copy
+---
+flowchart TB
+  A[CPU time per frame grows with the resolution?]:::kernel -->|no| OK[No CPU copy]:::good
+  A -->|yes| B["perf: memcpy or conversion functions?"]:::kernel
+  B -->|"memcpy"| C[Look for a download or an upload in the graph]:::sec
+  B -->|conversion| D[Two elements disagree on the format]:::sec
+  C --> E[Add the output format option or the memory caps]:::user
+  D --> F[Ask the producer for the format of the consumer]:::user
+  E --> G[Measure again]:::good
+  F --> G

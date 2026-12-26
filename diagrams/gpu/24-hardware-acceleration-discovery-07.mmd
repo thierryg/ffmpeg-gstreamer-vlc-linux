@@ -1,0 +1,10 @@
+---
+title: Two models of V4L2 codecs
+---
+flowchart TB
+  subgraph SF[Stateful: firmware inside the codec]
+    A1[Bitstream]:::net --> B1[Queue OUTPUT]:::kernel --> F1[Firmware: parsing, references, rate control]:::hw --> C1[Queue CAPTURE: frames]:::good
+  end
+  subgraph SL[Stateless: the CPU does the bookkeeping]
+    A2[Bitstream]:::net --> P2[Parser in user space: libavcodec, GStreamer]:::user --> R2[Media request: slice + controls]:::kernel --> H2[Codec engine]:::hw --> C2[Queue CAPTURE: frames]:::good
+  end

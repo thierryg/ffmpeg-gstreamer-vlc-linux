@@ -1,0 +1,19 @@
+---
+title: Calls of a GstVideoFilter during its life
+---
+sequenceDiagram
+  participant A as Application
+  participant B as GstBaseTransform
+  participant E as Your element
+  A->>B: state PAUSED
+  B->>E: start
+  Note over B: caps event
+  B->>E: transform_caps, then set_info
+  loop each buffer
+    B->>B: make writable, map the frame
+    B->>E: transform_frame_ip
+    E-->>B: GST_FLOW_OK
+    B->>B: unmap, push downstream
+  end
+  A->>B: state READY
+  B->>E: stop

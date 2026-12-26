@@ -1,0 +1,12 @@
+---
+title: States of a player
+---
+stateDiagram-v2
+  [*] --> Startup
+  Startup --> Playing: buffer above the start level
+  Playing --> Higher: throughput and buffer are good
+  Higher --> Playing: next segment
+  Playing --> Lower: throughput falls
+  Lower --> Playing: next segment
+  Playing --> Stalled: buffer empty
+  Stalled --> Startup: lowest rendition

@@ -1,0 +1,11 @@
+---
+title: Choose the technique
+---
+flowchart TB
+  A{"Do you need each frame in your code?"}:::sec
+  A -->|no| B["Subprocess"]:::good
+  A -->|yes| C{"More than about 1 GB/s, or latency below 20 ms?"}:::sec
+  C -->|no| D["Subprocess with a raw pipe, or a binding"]:::good
+  C -->|yes| E{"Is there an active binding?"}:::sec
+  E -->|yes| F["Binding in the process"]:::good
+  E -->|no| G["Small C library with 5 to 10 functions, called by FFI"]:::kernel

@@ -1,0 +1,19 @@
+---
+title: Diagnostics inside a multimedia application
+---
+flowchart LR
+  subgraph APP[Application]
+    ENG[Media engine]:::user
+    OBS[Observer: counters, probes]:::good
+    LOG[Log filter]:::good
+    EVT[Event listener]:::good
+    REP[Report: JSON]:::sec
+  end
+  ENG -->|frames, times| OBS
+  ENG -->|library messages| LOG
+  ENG -->|errors, state| EVT
+  DEV[Devices and hotplug]:::hw --> EVT
+  OBS --> REP
+  LOG --> REP
+  EVT --> REP
+  REP --> F[File, support ticket, monitoring]:::user

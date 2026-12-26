@@ -1,0 +1,17 @@
+---
+title: Negotiation of a format, then of the memory
+---
+sequenceDiagram
+  participant S as Source
+  participant T as Converter
+  participant K as Sink
+  S->>T: query CAPS
+  T->>K: query CAPS
+  K-->>T: NV12 or BGRx, up to 4096
+  T-->>S: all formats, up to 4096
+  Note over S: intersect, order, fixate
+  S->>T: event CAPS: YUY2 1280x720
+  T->>K: event CAPS: NV12 1280x720
+  S->>T: query ALLOCATION
+  T-->>S: pool, 4 buffers, video meta
+  S->>T: buffers

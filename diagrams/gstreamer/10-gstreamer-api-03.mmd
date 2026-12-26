@@ -1,0 +1,11 @@
+---
+title: Four kinds of communication
+---
+flowchart LR
+  subgraph P[Pipeline]
+    A[Source]:::hw -->|"buffers, events: serialized"| B[Filter]:::user -->|"buffers, events"| C[Sink]:::good
+    C -.->|"upstream events: QoS, seek, latency"| B
+    B -.->|"queries: caps, allocation, latency"| C
+  end
+  P -->|messages on the bus| APP[Application]:::net
+  APP -->|"events: seek, EOS"| P

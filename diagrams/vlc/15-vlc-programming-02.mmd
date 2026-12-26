@@ -1,0 +1,15 @@
+---
+title: Selection of a module by capability and score
+---
+sequenceDiagram
+  participant C as Core
+  participant A as Module A, score 100
+  participant B as Module B, score 60
+  C->>C: list of the modules with the capability, sorted
+  C->>A: Open(object)
+  A-->>C: VLC_EGENERIC, format not supported
+  C->>B: Open(object)
+  B-->>C: VLC_SUCCESS
+  Note over C,B: log line: using ... module "B"
+  C->>B: callbacks, for each picture or block
+  C->>B: Close(object)

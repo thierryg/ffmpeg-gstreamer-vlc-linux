@@ -1,0 +1,21 @@
+---
+title: Asynchronous enumeration, with three synchronization points
+---
+sequenceDiagram
+  participant P as Program
+  participant C as Core
+  participant R as Registry
+  participant N as Node proxy
+  P->>C: pw_context_connect
+  P->>R: pw_core_get_registry, add listener
+  P->>C: sync 1
+  R-->>P: global: devices, nodes, ports...
+  P->>N: pw_registry_bind for each node
+  C-->>P: done 1
+  P->>C: sync 2
+  N-->>P: info: properties, list of parameters
+  P->>N: pw_node_enum_params EnumFormat
+  C-->>P: done 2
+  P->>C: sync 3
+  N-->>P: param: one SPA POD per format
+  C-->>P: done 3: the list is complete

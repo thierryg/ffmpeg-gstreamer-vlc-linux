@@ -1,0 +1,17 @@
+---
+title: Playback of protected content
+---
+sequenceDiagram
+  participant P as Player
+  participant C as CDN
+  participant D as Decryption module of the device
+  participant L as License server
+  P->>C: manifest and initialization segment
+  C-->>P: key ID, pssh box
+  P->>D: EME: create a session with the pssh
+  D-->>P: license request
+  P->>L: request + token of the user
+  L-->>P: license: keys, rights, expiration
+  P->>D: update the session
+  P->>C: encrypted segments
+  P->>D: decrypt and decode, on a protected path

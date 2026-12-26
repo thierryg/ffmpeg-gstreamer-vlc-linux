@@ -1,0 +1,10 @@
+---
+title: Loudness normalization in two passes
+---
+sequenceDiagram
+  participant S as Script
+  participant F as ffmpeg
+  S->>F: pass 1: loudnorm, print_format=json, output null
+  F-->>S: input_i -21.81, input_tp -17.69, input_lra 0.10, target_offset
+  S->>F: pass 2: the same targets + measured values + linear=true
+  F-->>S: file at -16 LUFS

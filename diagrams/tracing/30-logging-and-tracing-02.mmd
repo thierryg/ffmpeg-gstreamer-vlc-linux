@@ -1,0 +1,10 @@
+---
+title: From three formats to one stream
+---
+flowchart LR
+  A["FFmpeg: av_log_set_callback"]:::user --> E["emit(): one JSON line, one write()"]:::good
+  B["GStreamer: gst_debug_add_log_function"]:::user --> E
+  C["LibVLC: libvlc_log_set"]:::user --> E
+  E --> F["stderr or file"]:::sec
+  E --> J["journal, with fields"]:::kernel
+  J --> Q["journalctl MM_SESSION=call-42"]:::user

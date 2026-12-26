@@ -1,0 +1,95 @@
+digraph pipeline {
+  rankdir=LR;
+  fontname="sans";
+  fontsize="10";
+  labelloc=t;
+  nodesep=.1;
+  ranksep=.2;
+  label="<GstPipeline>\npipeline0\n[-] -> [=]";
+  node [style="filled,rounded", shape=box, fontsize="9", fontname="sans", margin="0.0,0.0"];
+  edge [labelfontsize="6", fontsize="9", fontname="monospace"];
+  
+  legend [
+    pos="0,0!",
+    margin="0.05,0.05",
+    style="filled",
+    label="Legend\lElement-States: [~] void-pending, [0] null, [-] ready, [=] paused, [>] playing\lPad-Activation: [-] none, [>] push, [<] pull\lPad-Flags: [b]locked, [f]lushing, [b]locking, [E]OS; upper-case is set\lPad-Task: [T] has started task, [t] has paused task\l",
+  ];
+  subgraph cluster_node_fakesink0_0x5fb99875f7e0 {
+    fontname="Bitstream Vera Sans";
+    fontsize="8";
+    style="filled,rounded";
+    color=black;
+    label="GstFakeSink\nfakesink0\n[-]\nsync=FALSE";
+    subgraph cluster_node_fakesink0_0x5fb99875f7e0_sink {
+      label="";
+      style="invis";
+      node_fakesink0_0x5fb99875f7e0_node_sink_0x5fb99851abe0 [color=black, fillcolor="#aaaaff", label="sink\n[-][bFb]", height="0.2", style="filled,solid"];
+    }
+
+    fillcolor="#aaaaff";
+  }
+
+  subgraph cluster_node_h264parse0_0x5fb9987566f0 {
+    fontname="Bitstream Vera Sans";
+    fontsize="8";
+    style="filled,rounded";
+    color=black;
+    label="GstH264Parse\nh264parse0\n[-]";
+    subgraph cluster_node_h264parse0_0x5fb9987566f0_sink {
+      label="";
+      style="invis";
+      node_h264parse0_0x5fb9987566f0_node_sink_0x5fb998618c10 [color=black, fillcolor="#aaaaff", label="sink\n[-][bFb]", height="0.2", style="filled,solid"];
+    }
+
+    subgraph cluster_node_h264parse0_0x5fb9987566f0_src {
+      label="";
+      style="invis";
+      node_h264parse0_0x5fb9987566f0_node_src_0x5fb9985aa9d0 [color=black, fillcolor="#ffaaaa", label="src\n[-][bFb]", height="0.2", style="filled,solid"];
+    }
+
+    node_h264parse0_0x5fb9987566f0_node_sink_0x5fb998618c10 -> node_h264parse0_0x5fb9987566f0_node_src_0x5fb9985aa9d0 [style="invis"];
+    fillcolor="#aaffaa";
+  }
+
+  node_h264parse0_0x5fb9987566f0_node_src_0x5fb9985aa9d0 -> node_fakesink0_0x5fb99875f7e0_node_sink_0x5fb99851abe0 [labeldistance="10", labelangle="0", label="                                                  ", taillabel="video/x-h264\l              parsed: true\l       stream-format: { (string)avc, (stri... }\l           alignment: { (string)au, (strin... }\l", headlabel="ANY"]
+  subgraph cluster_node_x264enc0_0x5fb9987525e0 {
+    fontname="Bitstream Vera Sans";
+    fontsize="8";
+    style="filled,rounded";
+    color=black;
+    label="GstX264Enc\nx264enc0\n[-]";
+    subgraph cluster_node_x264enc0_0x5fb9987525e0_sink {
+      label="";
+      style="invis";
+      node_x264enc0_0x5fb9987525e0_node_sink_0x5fb9984e8db0 [color=black, fillcolor="#aaaaff", label="sink\n[-][bFb]", height="0.2", style="filled,solid"];
+    }
+
+    subgraph cluster_node_x264enc0_0x5fb9987525e0_src {
+      label="";
+      style="invis";
+      node_x264enc0_0x5fb9987525e0_node_src_0x5fb9986e5580 [color=black, fillcolor="#ffaaaa", label="src\n[-][bFb]", height="0.2", style="filled,solid"];
+    }
+
+    node_x264enc0_0x5fb9987525e0_node_sink_0x5fb9984e8db0 -> node_x264enc0_0x5fb9987525e0_node_src_0x5fb9986e5580 [style="invis"];
+    fillcolor="#aaffaa";
+  }
+
+  node_x264enc0_0x5fb9987525e0_node_src_0x5fb9986e5580 -> node_h264parse0_0x5fb9987566f0_node_sink_0x5fb998618c10 [labeldistance="10", labelangle="0", label="                                                  ", taillabel="video/x-h264\l           framerate: [ 0/1, 2147483647/1 ]\l               width: [ 1, 2147483647 ]\l              height: [ 1, 2147483647 ]\l       stream-format: { (string)avc, (stri... }\l           alignment: au\l             profile: { (string)high-4:4:4... }\l", headlabel="video/x-h264\l"]
+  subgraph cluster_node_videotestsrc0_0x5fb998748fd0 {
+    fontname="Bitstream Vera Sans";
+    fontsize="8";
+    style="filled,rounded";
+    color=black;
+    label="GstVideoTestSrc\nvideotestsrc0\n[-]\nnum-buffers=25";
+    subgraph cluster_node_videotestsrc0_0x5fb998748fd0_src {
+      label="";
+      style="invis";
+      node_videotestsrc0_0x5fb998748fd0_node_src_0x5fb998746820 [color=black, fillcolor="#ffaaaa", label="src\n[-][bFb]", height="0.2", style="filled,solid"];
+    }
+
+    fillcolor="#ffaaaa";
+  }
+
+  node_videotestsrc0_0x5fb998748fd0_node_src_0x5fb998746820 -> node_x264enc0_0x5fb9987525e0_node_sink_0x5fb9984e8db0 [labeldistance="10", labelangle="0", label="                                                  ", taillabel="video/x-raw\l              format: { (string)A444_16LE,... }\l               width: [ 1, 2147483647 ]\l              height: [ 1, 2147483647 ]\l           framerate: [ 0/1, 2147483647/1 ]\l      multiview-mode: { (string)mono, (str... }\lvideo/x-bayer\l              format: { (string)bggr, (str... }\l               width: [ 1, 2147483647 ]\l              height: [ 1, 2147483647 ]\l           framerate: [ 0/1, 2147483647/1 ]\l      multiview-mode: { (string)mono, (str... }\l", headlabel="video/x-raw\l           framerate: [ 0/1, 2147483647/1 ]\l               width: [ 1, 2147483647 ]\l              height: [ 1, 2147483647 ]\l              format: { (string)Y444, (str... }\l"]
+}

@@ -1,0 +1,14 @@
+---
+title: WHIP, the standard signaling for sending
+---
+sequenceDiagram
+  participant E as Encoder
+  participant S as Media server
+  E->>S: HTTP POST /whip, SDP offer, Bearer token
+  S-->>E: 201 Created, SDP answer, Location
+  E->>S: ICE connectivity checks, UDP
+  S-->>E: ICE response
+  E->>S: DTLS handshake
+  E->>S: SRTP media
+  S-->>E: RTCP: NACK, PLI, bandwidth estimation
+  E->>S: HTTP DELETE Location

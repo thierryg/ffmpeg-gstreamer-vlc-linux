@@ -1,0 +1,21 @@
+---
+title: One lost segment delays all following frames
+---
+sequenceDiagram
+  participant S as Sender
+  participant N as Network
+  participant K as TCP of the receiver
+  participant A as Player
+  S->>N: frame 1
+  N->>K: frame 1
+  K->>A: frame 1
+  S->>N: frame 2
+  Note over N: frame 2 is lost
+  S->>N: frame 3
+  N->>K: frame 3, kept: 2 is missing
+  S->>N: frame 4
+  N->>K: frame 4, kept
+  K-->>S: duplicate acknowledgments
+  S->>N: frame 2 again, one RTT later
+  N->>K: frame 2
+  K->>A: frames 2, 3, 4 in a burst

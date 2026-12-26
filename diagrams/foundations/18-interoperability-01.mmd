@@ -1,0 +1,13 @@
+---
+title: Where can the two frameworks meet?
+---
+flowchart TB
+  A{"Same process?"}:::sec
+  A -->|no| B{"Same machine?"}:::sec
+  A -->|yes| M["appsink, appsrc, AVFrame, LibVLC callbacks"]:::good
+  B -->|no| N["SRT, RTP, HTTP"]:::net
+  B -->|yes| C{"Raw video at a high rate?"}:::sec
+  C -->|no| P["Pipe or FIFO: Matroska, NUT, TS"]:::good
+  C -->|yes| D{"Both sides use GStreamer?"}:::sec
+  D -->|yes| U["unixfdsink, or shmsink"]:::good
+  D -->|no| Y["Y4M pipe, PipeWire, or v4l2loopback"]:::good

@@ -1,0 +1,12 @@
+---
+title: The four states and what happens in the transitions
+---
+stateDiagram-v2
+  [*] --> NULL
+  NULL --> READY: open the device or the library
+  READY --> PAUSED: start the threads, negotiate, preroll
+  PAUSED --> PLAYING: run the clock
+  PLAYING --> PAUSED: stop the clock
+  PAUSED --> READY: stop the threads, forget the caps
+  READY --> NULL: close the device
+  NULL --> [*]

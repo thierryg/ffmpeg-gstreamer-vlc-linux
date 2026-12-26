@@ -1,0 +1,21 @@
+Aggregator: a GStreamer element with several inputs and its own output thread, such as a mixer or a multiplexer
+Autoplugging: the automatic choice of elements by class, caps, and rank
+Bin: a GStreamer element that contains other elements
+Bus: the queue that carries messages from the streaming threads to the application
+Caps: the description of a media format on a pad: media type, memory features, and fields
+Caps filter: an element that lets only one format pass, without converting it
+Element: the basic processing unit of a GStreamer pipeline
+Element factory: the registry entry that describes an element and creates it
+Ghost pad: a pad on the border of a bin that represents a pad of an element inside it
+Pad: a connection point of an element, source or sink
+Pad probe: a callback that observes, changes, drops, or blocks what crosses a pad
+Passthrough: the mode in which a transform element does not touch the data
+Preroll: the first buffer that a sink receives and keeps before the playback starts
+Rank: the priority of an element for autoplugging
+Registry: the cache that describes all the installed plug-ins
+Request pad: a pad created when the application asks for it, for example on a tee
+Running time: the time spent in the PLAYING state; the common time line of a pipeline
+Segment: the event that relates the time stamps of a stream to the running time and the stream time
+Sticky event: an event that a pad stores and sends again to a peer linked later
+Streaming thread: a thread of the pipeline that pushes buffers through the elements
+Tracer: a hook in the GStreamer core that measures a pipeline without changing it

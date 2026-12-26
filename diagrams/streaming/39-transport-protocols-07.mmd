@@ -1,0 +1,20 @@
+---
+title: Repair with NACK, then with a key frame
+---
+sequenceDiagram
+  participant E as Encoder
+  participant S as RTP sender
+  participant R as Receiver
+  participant D as Decoder
+  S->>R: packets 100, 101, 103
+  R->>S: RTCP NACK 102
+  S->>R: RTX: packet 102
+  R->>D: complete picture
+  S->>R: packets 104, 108
+  R->>S: NACK 105 to 107
+  Note over R: the deadline has passed
+  R->>S: RTCP PLI
+  S->>E: force a key frame
+  E->>S: IDR picture
+  S->>R: IDR picture
+  R->>D: decoding starts again

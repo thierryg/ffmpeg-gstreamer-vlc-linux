@@ -1,0 +1,131 @@
+<svg width="558pt" height="327pt"
+ viewBox="0.00 0.00 558.03 327.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 323.6)">
+<title>G</title>
+<!-- __p1 -->
+<g id="node1" class="node">
+<title>__p1</title>
+<ellipse fill="#1b2733" stroke="black" cx="277.83" cy="-315" rx="5" ry="5"/>
+</g>
+<!-- Open -->
+<g id="node2" class="node">
+<title>Open</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M297.49,-269C297.49,-269 258.16,-269 258.16,-269 254.49,-269 250.83,-265.33 250.83,-261.67 250.83,-261.67 250.83,-254.33 250.83,-254.33 250.83,-250.67 254.49,-247 258.16,-247 258.16,-247 297.49,-247 297.49,-247 301.16,-247 304.83,-250.67 304.83,-254.33 304.83,-254.33 304.83,-261.67 304.83,-261.67 304.83,-265.33 301.16,-269 297.49,-269"/>
+<text text-anchor="middle" x="277.83" y="-255.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Open</text>
+</g>
+<!-- __p1&#45;&gt;Open -->
+<g id="edge1" class="edge">
+<title>__p1&#45;&gt;Open</title>
+<path fill="none" stroke="#44576a" d="M277.83,-309.68C277.83,-302.55 277.83,-287.94 277.83,-276.23"/>
+<polygon fill="#44576a" stroke="#44576a" points="280.1,-275.9 277.83,-269.4 275.55,-275.9 280.1,-275.9"/>
+<text text-anchor="middle" x="306.33" y="-287.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">avcodec_open2</text>
+</g>
+<!-- Working -->
+<g id="node3" class="node">
+<title>Working</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M169.49,-206C169.49,-206 130.16,-206 130.16,-206 126.49,-206 122.83,-202.33 122.83,-198.67 122.83,-198.67 122.83,-191.33 122.83,-191.33 122.83,-187.67 126.49,-184 130.16,-184 130.16,-184 169.49,-184 169.49,-184 173.16,-184 176.83,-187.67 176.83,-191.33 176.83,-191.33 176.83,-198.67 176.83,-198.67 176.83,-202.33 173.16,-206 169.49,-206"/>
+<text text-anchor="middle" x="149.83" y="-192.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Working</text>
+</g>
+<!-- Open&#45;&gt;Working -->
+<g id="edge2" class="edge">
+<title>Open&#45;&gt;Working</title>
+<path fill="none" stroke="#44576a" d="M250.72,-255.6C196.9,-252.54 80.69,-244.43 68.83,-231 52.87,-212.93 87.14,-203.85 115.92,-199.54"/>
+<polygon fill="#44576a" stroke="#44576a" points="116.59,-201.74 122.71,-198.59 115.96,-197.23 116.59,-201.74"/>
+<text text-anchor="middle" x="108.83" y="-224.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">send_packet returns 0</text>
+</g>
+<!-- Draining -->
+<g id="node5" class="node">
+<title>Draining</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M329.49,-143C329.49,-143 290.16,-143 290.16,-143 286.49,-143 282.83,-139.33 282.83,-135.67 282.83,-135.67 282.83,-128.33 282.83,-128.33 282.83,-124.67 286.49,-121 290.16,-121 290.16,-121 329.49,-121 329.49,-121 333.16,-121 336.83,-124.67 336.83,-128.33 336.83,-128.33 336.83,-135.67 336.83,-135.67 336.83,-139.33 333.16,-143 329.49,-143"/>
+<text text-anchor="middle" x="309.83" y="-129.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Draining</text>
+</g>
+<!-- Open&#45;&gt;Draining -->
+<g id="edge7" class="edge">
+<title>Open&#45;&gt;Draining</title>
+<path fill="none" stroke="#44576a" d="M304.99,-254.18C319.98,-251.08 337.43,-244.58 346.83,-231 364.97,-204.78 340.9,-168.5 323.94,-148.25"/>
+<polygon fill="#44576a" stroke="#44576a" points="325.56,-146.65 319.59,-143.22 322.12,-149.63 325.56,-146.65"/>
+<text text-anchor="middle" x="389.33" y="-193.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">send_packet(NULL)</text>
+</g>
+<!-- Working&#45;&gt;Open -->
+<g id="edge4" class="edge">
+<title>Working&#45;&gt;Open</title>
+<path fill="none" stroke="#44576a" d="M157.95,-206.31C164.64,-214.15 174.8,-224.64 185.83,-231 203.75,-241.34 226.04,-247.78 244.19,-251.66"/>
+<polygon fill="#44576a" stroke="#44576a" points="243.85,-253.91 250.67,-252.98 244.76,-249.45 243.85,-253.91"/>
+<text text-anchor="middle" x="264.33" y="-224.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">receive_frame returns EAGAIN, needs input</text>
+</g>
+<!-- Working&#45;&gt;Working -->
+<g id="edge3" class="edge">
+<title>Working&#45;&gt;Working</title>
+<path fill="none" stroke="#44576a" d="M176.83,-200.25C193.27,-201.47 208.83,-199.72 208.83,-195 208.83,-190.95 197.34,-189.08 183.67,-189.41"/>
+<polygon fill="#44576a" stroke="#44576a" points="183.21,-187.16 176.83,-189.75 183.44,-191.7 183.21,-187.16"/>
+<text text-anchor="middle" x="251.83" y="-193.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">receive_frame returns 0</text>
+</g>
+<!-- Full -->
+<g id="node4" class="node">
+<title>Full</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M98.49,-143C98.49,-143 59.16,-143 59.16,-143 55.49,-143 51.83,-139.33 51.83,-135.67 51.83,-135.67 51.83,-128.33 51.83,-128.33 51.83,-124.67 55.49,-121 59.16,-121 59.16,-121 98.49,-121 98.49,-121 102.16,-121 105.83,-124.67 105.83,-128.33 105.83,-128.33 105.83,-135.67 105.83,-135.67 105.83,-139.33 102.16,-143 98.49,-143"/>
+<text text-anchor="middle" x="78.83" y="-129.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Full</text>
+</g>
+<!-- Working&#45;&gt;Full -->
+<g id="edge5" class="edge">
+<title>Working&#45;&gt;Full</title>
+<path fill="none" stroke="#44576a" d="M122.8,-193.18C84.84,-191.4 18.71,-185.76 3.83,-168 -10.21,-151.25 18.91,-142.04 44.86,-137.34"/>
+<polygon fill="#44576a" stroke="#44576a" points="45.33,-139.56 51.36,-136.23 44.57,-135.08 45.33,-139.56"/>
+<text text-anchor="middle" x="56.83" y="-161.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">send_packet returns EAGAIN</text>
+</g>
+<!-- Working&#45;&gt;Draining -->
+<g id="edge8" class="edge">
+<title>Working&#45;&gt;Draining</title>
+<path fill="none" stroke="#44576a" d="M176.25,-183.93C203.92,-173.38 247.44,-156.79 277.23,-145.43"/>
+<polygon fill="#44576a" stroke="#44576a" points="278.1,-147.53 283.37,-143.09 276.48,-143.28 278.1,-147.53"/>
+<text text-anchor="middle" x="275.33" y="-161.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">send_packet(NULL)</text>
+</g>
+<!-- Full&#45;&gt;Working -->
+<g id="edge6" class="edge">
+<title>Full&#45;&gt;Working</title>
+<path fill="none" stroke="#44576a" d="M93.46,-143.21C99.86,-147.84 107.37,-153.51 113.83,-159 121.23,-165.3 129.02,-172.76 135.45,-179.17"/>
+<polygon fill="#44576a" stroke="#44576a" points="133.88,-180.81 140.08,-183.83 137.11,-177.61 133.88,-180.81"/>
+<text text-anchor="middle" x="166.83" y="-161.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">receive_frame returns 0</text>
+</g>
+<!-- Draining&#45;&gt;Draining -->
+<g id="edge9" class="edge">
+<title>Draining&#45;&gt;Draining</title>
+<path fill="none" stroke="#44576a" d="M336.83,-137.25C353.27,-138.47 368.83,-136.72 368.83,-132 368.83,-127.95 357.34,-126.08 343.67,-126.41"/>
+<polygon fill="#44576a" stroke="#44576a" points="343.21,-124.16 336.83,-126.75 343.44,-128.7 343.21,-124.16"/>
+<text text-anchor="middle" x="411.83" y="-130.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">receive_frame returns 0</text>
+</g>
+<!-- Ended -->
+<g id="node6" class="node">
+<title>Ended</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M434.49,-80C434.49,-80 395.16,-80 395.16,-80 391.49,-80 387.83,-76.33 387.83,-72.67 387.83,-72.67 387.83,-65.33 387.83,-65.33 387.83,-61.67 391.49,-58 395.16,-58 395.16,-58 434.49,-58 434.49,-58 438.16,-58 441.83,-61.67 441.83,-65.33 441.83,-65.33 441.83,-72.67 441.83,-72.67 441.83,-76.33 438.16,-80 434.49,-80"/>
+<text text-anchor="middle" x="414.83" y="-66.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Ended</text>
+</g>
+<!-- Draining&#45;&gt;Ended -->
+<g id="edge10" class="edge">
+<title>Draining&#45;&gt;Ended</title>
+<path fill="none" stroke="#44576a" d="M325.66,-120.96C337.02,-113.83 352.75,-104.13 366.83,-96 374.14,-91.78 382.17,-87.35 389.54,-83.37"/>
+<polygon fill="#44576a" stroke="#44576a" points="390.89,-85.22 395.54,-80.14 388.74,-81.21 390.89,-85.22"/>
+<text text-anchor="middle" x="415.83" y="-98.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">receive_frame returns EOF</text>
+</g>
+<!-- Ended&#45;&gt;Open -->
+<g id="edge11" class="edge">
+<title>Ended&#45;&gt;Open</title>
+<path fill="none" stroke="#44576a" d="M442.11,-76.48C452.3,-80.37 462.85,-86.49 468.83,-96 496.12,-139.44 469.28,-168.92 433.83,-206 401.7,-239.59 347.18,-251.08 311.84,-255"/>
+<polygon fill="#44576a" stroke="#44576a" points="311.28,-252.77 305.04,-255.68 311.74,-257.29 311.28,-252.77"/>
+<text text-anchor="middle" x="510.83" y="-161.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">avcodec_flush_buffers</text>
+</g>
+<!-- __p2 -->
+<g id="node7" class="node">
+<title>__p2</title>
+<ellipse fill="#1b2733" stroke="black" cx="414.83" cy="-8.5" rx="4.5" ry="4.5"/>
+<ellipse fill="none" stroke="black" cx="414.83" cy="-8.5" rx="8.5" ry="8.5"/>
+</g>
+<!-- Ended&#45;&gt;__p2 -->
+<g id="edge12" class="edge">
+<title>Ended&#45;&gt;__p2</title>
+<path fill="none" stroke="#44576a" d="M414.83,-57.81C414.83,-48.45 414.83,-34.47 414.83,-23.96"/>
+<polygon fill="#44576a" stroke="#44576a" points="417.1,-23.83 414.83,-17.33 412.55,-23.83 417.1,-23.83"/>
+<text text-anchor="middle" x="454.33" y="-35.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">avcodec_free_context</text>
+</g>
+</g>
+</svg>

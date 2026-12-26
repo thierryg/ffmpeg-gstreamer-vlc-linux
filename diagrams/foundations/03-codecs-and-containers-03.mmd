@@ -1,0 +1,15 @@
+---
+title: Main boxes of an MP4 file
+---
+flowchart LR
+  F[file]:::hw --> FT[ftyp: brands]:::user
+  F --> MO[moov: the index]:::kernel
+  F --> MD[mdat: the packets]:::net
+  MO --> MV[mvhd: duration, time scale]:::kernel
+  MO --> TR[trak: one per stream]:::kernel
+  TR --> ED[edts: offset, trimming]:::kernel
+  TR --> ST[stbl: tables]:::kernel
+  ST --> S1[stsd: codec, extradata]:::good
+  ST --> S2[stts, ctts: durations, PTS - DTS]:::good
+  ST --> S3[stss: key frames]:::good
+  ST --> S4[stsz, stco: sizes and positions]:::good

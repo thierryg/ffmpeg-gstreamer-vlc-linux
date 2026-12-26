@@ -1,0 +1,105 @@
+<svg width="543pt" height="107pt"
+ viewBox="0.00 0.00 543.20 107.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 103.6)">
+<title>G</title>
+<!-- C -->
+<g id="node1" class="node">
+<title>C</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="101,-64 0,-64 0,-36 101,-36 101,-64"/>
+<text text-anchor="middle" x="50.5" y="-52.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Camera, uvcvideo or</text>
+<text text-anchor="middle" x="50.5" y="-42.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">ISP</text>
+</g>
+<!-- M -->
+<g id="node2" class="node">
+<title>M</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="267.5,-100 185.5,-100 185.5,-78 267.5,-78 267.5,-100"/>
+<text text-anchor="middle" x="226.5" y="-86.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">System memory</text>
+</g>
+<!-- C&#45;&gt;M -->
+<g id="edge1" class="edge">
+<title>C&#45;&gt;M</title>
+<path fill="none" stroke="#44576a" d="M101.36,-61.18C125.69,-66.63 154.78,-73.15 178.69,-78.51"/>
+<polygon fill="#44576a" stroke="#44576a" points="178.44,-80.78 185.28,-79.99 179.44,-76.34 178.44,-80.78"/>
+<text text-anchor="middle" x="143" y="-79.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> io&#45;mode=mmap </text>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="268,-64 185,-64 185,-36 268,-36 268,-64"/>
+<text text-anchor="middle" x="226.5" y="-52.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">DMA&#45;BUF of the</text>
+<text text-anchor="middle" x="226.5" y="-42.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">driver</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M101.36,-50C125.59,-50 154.56,-50 178.42,-50"/>
+<polygon fill="#44576a" stroke="#44576a" points="178.5,-52.28 185,-50 178.5,-47.73 178.5,-52.28"/>
+<text text-anchor="middle" x="143" y="-52.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> io&#45;mode=dmabuf </text>
+</g>
+<!-- J -->
+<g id="node7" class="node">
+<title>J</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="256,-22 197,-22 197,0 256,0 256,-22"/>
+<text text-anchor="middle" x="226.5" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">vajpegdec</text>
+</g>
+<!-- C&#45;&gt;J -->
+<g id="edge6" class="edge">
+<title>C&#45;&gt;J</title>
+<path fill="none" stroke="#44576a" d="M101.36,-38.82C129.75,-32.46 164.64,-24.64 190.2,-18.91"/>
+<polygon fill="#44576a" stroke="#44576a" points="190.97,-21.07 196.81,-17.43 189.97,-16.63 190.97,-21.07"/>
+<text text-anchor="middle" x="143" y="-39.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> MJPEG </text>
+</g>
+<!-- E1 -->
+<g id="node3" class="node">
+<title>E1</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="412,-100 350,-100 350,-78 412,-78 412,-100"/>
+<text text-anchor="middle" x="381" y="-86.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">vah264enc</text>
+</g>
+<!-- M&#45;&gt;E1 -->
+<g id="edge2" class="edge">
+<title>M&#45;&gt;E1</title>
+<path fill="none" stroke="#44576a" d="M267.57,-89C291.02,-89 320.42,-89 343.27,-89"/>
+<polygon fill="#44576a" stroke="#44576a" points="343.34,-91.28 349.84,-89 343.34,-86.73 343.34,-91.28"/>
+<text text-anchor="middle" x="309" y="-91.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> copy to the GPU </text>
+</g>
+<!-- P -->
+<g id="node5" class="node">
+<title>P</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="412,-61 350,-61 350,-39 412,-39 412,-61"/>
+<text text-anchor="middle" x="381" y="-47.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">vapostproc</text>
+</g>
+<!-- D&#45;&gt;P -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;P</title>
+<path fill="none" stroke="#44576a" d="M268.37,-50C291.55,-50 320.35,-50 342.89,-50"/>
+<polygon fill="#44576a" stroke="#44576a" points="343.17,-52.28 349.67,-50 343.17,-47.73 343.17,-52.28"/>
+<text text-anchor="middle" x="309" y="-52.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> import </text>
+</g>
+<!-- E2 -->
+<g id="node6" class="node">
+<title>E2</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="536,-61 474,-61 474,-39 536,-39 536,-61"/>
+<text text-anchor="middle" x="505" y="-47.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">vah264enc</text>
+</g>
+<!-- P&#45;&gt;E2 -->
+<g id="edge5" class="edge">
+<title>P&#45;&gt;E2</title>
+<path fill="none" stroke="#44576a" d="M412.16,-50C428.73,-50 449.42,-50 466.96,-50"/>
+<polygon fill="#44576a" stroke="#44576a" points="467.27,-52.28 473.77,-50 467.27,-47.73 467.27,-52.28"/>
+<text text-anchor="middle" x="443" y="-52.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> VAMemory </text>
+</g>
+<!-- E3 -->
+<g id="node8" class="node">
+<title>E3</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="412,-22 350,-22 350,0 412,0 412,-22"/>
+<text text-anchor="middle" x="381" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">vah264enc</text>
+</g>
+<!-- J&#45;&gt;E3 -->
+<g id="edge7" class="edge">
+<title>J&#45;&gt;E3</title>
+<path fill="none" stroke="#44576a" d="M256.18,-11C280.84,-11 316.55,-11 343.29,-11"/>
+<polygon fill="#44576a" stroke="#44576a" points="343.38,-13.28 349.88,-11 343.38,-8.73 343.38,-13.28"/>
+<text text-anchor="middle" x="309" y="-13.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> VAMemory </text>
+</g>
+</g>
+</svg>

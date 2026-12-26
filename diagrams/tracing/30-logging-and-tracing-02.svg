@@ -1,0 +1,89 @@
+<svg width="481pt" height="119pt"
+ viewBox="0.00 0.00 481.20 119.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 115.6)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="119,-112 18,-112 18,-84 119,-84 119,-112"/>
+<text text-anchor="middle" x="68.5" y="-100.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">FFmpeg:</text>
+<text text-anchor="middle" x="68.5" y="-90.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">av_log_set_callback</text>
+</g>
+<!-- E -->
+<g id="node2" class="node">
+<title>E</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="240,-70 154,-70 154,-42 240,-42 240,-70"/>
+<text text-anchor="middle" x="197" y="-58.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">emit(): one JSON</text>
+<text text-anchor="middle" x="197" y="-48.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">line, one write()</text>
+</g>
+<!-- A&#45;&gt;E -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M115.69,-83.9C122.84,-81.64 130.13,-79.29 137,-77 141.54,-75.49 146.26,-73.87 150.97,-72.24"/>
+<polygon fill="#44576a" stroke="#44576a" points="151.97,-74.3 157.36,-70.01 150.47,-70 151.97,-74.3"/>
+</g>
+<!-- F -->
+<g id="node5" class="node">
+<title>F</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="334.5,-85 269.5,-85 269.5,-63 334.5,-63 334.5,-85"/>
+<text text-anchor="middle" x="302" y="-71.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">stderr or file</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge4" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M240.19,-63.37C247.68,-64.68 255.44,-66.04 262.8,-67.32"/>
+<polygon fill="#44576a" stroke="#44576a" points="262.65,-69.61 269.44,-68.48 263.43,-65.12 262.65,-69.61"/>
+</g>
+<!-- J -->
+<g id="node6" class="node">
+<title>J</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="347,-49 257,-49 257,-27 347,-27 347,-49"/>
+<text text-anchor="middle" x="302" y="-35.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">journal, with fields</text>
+</g>
+<!-- E&#45;&gt;J -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;J</title>
+<path fill="none" stroke="#44576a" d="M240.19,-48.63C243.51,-48.05 246.88,-47.46 250.25,-46.87"/>
+<polygon fill="#44576a" stroke="#44576a" points="250.69,-49.1 256.7,-45.74 249.91,-44.62 250.69,-49.1"/>
+</g>
+<!-- B -->
+<g id="node3" class="node">
+<title>B</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="137,-70 0,-70 0,-42 137,-42 137,-70"/>
+<text text-anchor="middle" x="68.5" y="-58.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GStreamer:</text>
+<text text-anchor="middle" x="68.5" y="-48.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">gst_debug_add_log_function</text>
+</g>
+<!-- B&#45;&gt;E -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M137.19,-56C140.54,-56 143.87,-56 147.15,-56"/>
+<polygon fill="#44576a" stroke="#44576a" points="147.29,-58.28 153.79,-56 147.29,-53.73 147.29,-58.28"/>
+</g>
+<!-- C -->
+<g id="node4" class="node">
+<title>C</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="105,-28 32,-28 32,0 105,0 105,-28"/>
+<text text-anchor="middle" x="68.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">LibVLC:</text>
+<text text-anchor="middle" x="68.5" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">libvlc_log_set</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M105.32,-24.85C115.58,-28.04 126.75,-31.58 137,-35 141.54,-36.51 146.26,-38.13 150.97,-39.76"/>
+<polygon fill="#44576a" stroke="#44576a" points="150.47,-42 157.36,-41.99 151.97,-37.7 150.47,-42"/>
+</g>
+<!-- Q -->
+<g id="node7" class="node">
+<title>Q</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="474,-52 364,-52 364,-24 474,-24 474,-52"/>
+<text text-anchor="middle" x="419" y="-40.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">journalctl</text>
+<text text-anchor="middle" x="419" y="-30.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">MM_SESSION=call&#45;42</text>
+</g>
+<!-- J&#45;&gt;Q -->
+<g id="edge6" class="edge">
+<title>J&#45;&gt;Q</title>
+<path fill="none" stroke="#44576a" d="M347.13,-38C350.45,-38 353.83,-38 357.23,-38"/>
+<polygon fill="#44576a" stroke="#44576a" points="357.27,-40.28 363.77,-38 357.27,-35.73 357.27,-40.28"/>
+</g>
+</g>
+</svg>

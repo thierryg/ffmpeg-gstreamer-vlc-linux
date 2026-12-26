@@ -1,0 +1,15 @@
+---
+title: Where each view takes its information
+---
+flowchart BT
+  HW[Sound hardware]:::hw --> K["ALSA kernel: /dev/snd"]:::kernel
+  K --> AL[alsa-lib: hw, plughw, dmix]:::user
+  K --> PW[PipeWire and WirePlumber: devices and nodes]:::good
+  PW --> PP[pipewire-pulse: sources and sinks]:::user
+  PW --> PJ[pipewire-jack: clients and ports]:::user
+  PW --> PA[ALSA plug-in: default]:::user
+  AL --> APP1[aplay, direct ALSA programs]:::user
+  PW --> APP2[Native PipeWire programs]:::user
+  PP --> APP3[Browsers, VLC, pactl]:::user
+  PJ --> APP4[Ardour, audio workstations]:::user
+  PA --> APP1

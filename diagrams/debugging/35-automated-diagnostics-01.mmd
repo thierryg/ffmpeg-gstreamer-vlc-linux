@@ -1,0 +1,36 @@
+---
+title: Architecture of the diagnostic system of this book
+---
+flowchart TB
+  subgraph L[Observed system]
+    HW["Hardware: PCI, USB, sensors"]:::hw
+    KE["Kernel: drivers, nodes, log"]:::kernel
+    SW["Software: ALSA, PipeWire, V4L2, VA-API, FFmpeg, GStreamer, VLC"]:::user
+  end
+  subgraph D[Discovery and capabilities]
+    D1["mmdiag: inventory"]:::good
+    D2["mmdiag: capabilities and tests"]:::good
+  end
+  subgraph O[Observation over time]
+    O1["Logs: collect-logs.sh"]:::sec
+    O2["Traces: bpftrace, trace-cmd, strace"]:::sec
+    O3["Metrics: pw-top, progress, nstat"]:::sec
+  end
+  subgraph V[Interpretation]
+    V1["Report: mmdiag"]:::good
+    V2["Time line: mmlog"]:::good
+    V3["Graphs: mmviz"]:::good
+  end
+  HW --> D1
+  KE --> D1
+  SW --> D2
+  D1 --> D2
+  KE --> O1
+  SW --> O1
+  KE --> O2
+  SW --> O3
+  D2 --> V1
+  O1 --> V2
+  O2 --> V2
+  O3 --> V2
+  D2 --> V3

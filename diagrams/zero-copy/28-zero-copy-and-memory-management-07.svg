@@ -1,0 +1,106 @@
+<svg width="451pt" height="249pt"
+ viewBox="0.00 0.00 450.70 249.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 245.6)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="226,-242 20,-242 20,-220 226,-220 226,-242"/>
+<text text-anchor="middle" x="123" y="-228.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">CPU time per frame grows with the resolution?</text>
+</g>
+<!-- OK -->
+<g id="node2" class="node">
+<title>OK</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="140,-183 68,-183 68,-161 140,-161 140,-183"/>
+<text text-anchor="middle" x="104" y="-169.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">No CPU copy</text>
+</g>
+<!-- A&#45;&gt;OK -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;OK</title>
+<path fill="none" stroke="#44576a" d="M119.6,-219.81C116.79,-211.38 112.75,-199.24 109.48,-189.44"/>
+<polygon fill="#44576a" stroke="#44576a" points="111.58,-188.55 107.37,-183.1 107.26,-189.99 111.58,-188.55"/>
+<text text-anchor="middle" x="122" y="-199.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- B -->
+<g id="node3" class="node">
+<title>B</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="333.5,-183 160.5,-183 160.5,-161 333.5,-161 333.5,-183"/>
+<text text-anchor="middle" x="247" y="-169.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">perf: memcpy or conversion functions?</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M144.88,-219.94C165.47,-210.48 196.41,-196.25 218.83,-185.95"/>
+<polygon fill="#44576a" stroke="#44576a" points="219.96,-187.93 224.92,-183.15 218.06,-183.8 219.96,-187.93"/>
+<text text-anchor="middle" x="201.5" y="-199.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- C -->
+<g id="node4" class="node">
+<title>C</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="228.5,-124 23.5,-124 23.5,-102 228.5,-102 228.5,-124"/>
+<text text-anchor="middle" x="126" y="-110.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Look for a download or an upload in the graph</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M225.65,-160.94C205.55,-151.48 175.37,-137.25 153.48,-126.95"/>
+<polygon fill="#44576a" stroke="#44576a" points="154.4,-124.86 147.55,-124.15 152.46,-128.98 154.4,-124.86"/>
+<text text-anchor="middle" x="211.5" y="-140.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> memcpy </text>
+</g>
+<!-- D -->
+<g id="node5" class="node">
+<title>D</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="418.5,-124 251.5,-124 251.5,-102 418.5,-102 418.5,-124"/>
+<text text-anchor="middle" x="335" y="-110.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Two elements disagree on the format</text>
+</g>
+<!-- B&#45;&gt;D -->
+<g id="edge4" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M262.73,-160.81C277,-151.57 298.14,-137.88 313.87,-127.68"/>
+<polygon fill="#44576a" stroke="#44576a" points="315.18,-129.55 319.4,-124.1 312.71,-125.73 315.18,-129.55"/>
+<text text-anchor="middle" x="317.5" y="-140.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> conversion </text>
+</g>
+<!-- E -->
+<g id="node6" class="node">
+<title>E</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="214,-73 0,-73 0,-51 214,-51 214,-73"/>
+<text text-anchor="middle" x="107" y="-59.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Add the output format option or the memory caps</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge5" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M121.97,-101.61C119.47,-95.16 116.2,-86.72 113.35,-79.38"/>
+<polygon fill="#44576a" stroke="#44576a" points="115.36,-78.28 110.89,-73.04 111.12,-79.92 115.36,-78.28"/>
+</g>
+<!-- F -->
+<g id="node7" class="node">
+<title>F</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="443.5,-73 234.5,-73 234.5,-51 443.5,-51 443.5,-73"/>
+<text text-anchor="middle" x="339" y="-59.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Ask the producer for the format of the consumer</text>
+</g>
+<!-- D&#45;&gt;F -->
+<g id="edge6" class="edge">
+<title>D&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M335.85,-101.61C336.36,-95.29 337.04,-87.07 337.63,-79.84"/>
+<polygon fill="#44576a" stroke="#44576a" points="339.92,-79.71 338.18,-73.04 335.38,-79.33 339.92,-79.71"/>
+</g>
+<!-- G -->
+<g id="node8" class="node">
+<title>G</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="261,-22 183,-22 183,0 261,0 261,-22"/>
+<text text-anchor="middle" x="222" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Measure again</text>
+</g>
+<!-- E&#45;&gt;G -->
+<g id="edge7" class="edge">
+<title>E&#45;&gt;G</title>
+<path fill="none" stroke="#44576a" d="M130.55,-50.97C148.46,-43.34 173.21,-32.79 192.45,-24.59"/>
+<polygon fill="#44576a" stroke="#44576a" points="193.39,-26.66 198.48,-22.02 191.61,-22.48 193.39,-26.66"/>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge8" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#44576a" d="M315.04,-50.97C296.82,-43.34 271.64,-32.79 252.07,-24.59"/>
+<polygon fill="#44576a" stroke="#44576a" points="252.8,-22.43 245.93,-22.02 251.04,-26.63 252.8,-22.43"/>
+</g>
+</g>
+</svg>

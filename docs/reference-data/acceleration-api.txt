@@ -1,0 +1,20 @@
+| Function | Purpose |
+|---|---|
+| `vaInitialize`, `vaTerminate` | Load and release the VA-API driver of a display |
+| `vaQueryConfigProfiles`, `vaQueryConfigEntrypoints` | List the profiles, and the operations of a profile |
+| `vaGetConfigAttributes` | Read the limits: formats, sizes, rate control |
+| `vaCreateConfig`, `vaCreateContext` | Choose an operation, bind it to surfaces |
+| `vaCreateSurfaces`, `vaDestroySurfaces` | Allocate, import, and release pictures |
+| `vaBeginPicture`, `vaRenderPicture`, `vaEndPicture` | Submit the work for one picture |
+| `vaSyncSurface` | Wait for the end of the work on a surface |
+| `vaMapBuffer`, `vaUnmapBuffer` | Access a buffer or an image with the CPU |
+| `vaExportSurfaceHandle` | Export a surface as DMA-BUF |
+| `cuvidGetDecoderCaps` | Capabilities of NVDEC for a codec, chroma, and depth |
+| `nvEncOpenEncodeSessionEx`, `nvEncGetEncodeCaps` | Open an NVENC session and read its capabilities |
+| `MFXLoad`, `MFXEnumImplementations`, `MFXCreateSession` | Find an Intel VPL runtime, read its codecs, open it |
+| `vkGetPhysicalDeviceQueueFamilyProperties2` | Find the video queues of a Vulkan device |
+| `VIDIOC_REQBUFS`, `VIDIOC_EXPBUF` | Allocate V4L2 buffers, export one as DMA-BUF |
+| `VIDIOC_QBUF`, `VIDIOC_DQBUF`, `VIDIOC_ENCODER_CMD` | Exchange buffers with a V4L2 codec, drain it |
+| `DMA_BUF_IOCTL_SYNC` | Announce the start and the end of a CPU access |
+| `DMA_HEAP_IOCTL_ALLOC`, `UDMABUF_CREATE` | Create a DMA-BUF from a heap or from a memfd |
+| `__builtin_cpu_supports` | Test a CPU extension at run time (GCC, Clang) |

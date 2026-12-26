@@ -1,0 +1,125 @@
+<svg width="450pt" height="289pt"
+ viewBox="0.00 0.00 449.88 289.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 285.6)">
+<title>G</title>
+<!-- S -->
+<g id="node1" class="node">
+<title>S</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="69.18,-282 -0.18,-271 69.18,-260 138.54,-271 69.18,-282"/>
+<text text-anchor="middle" x="69.18" y="-268.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">arecord &#45;l shows it?</text>
+</g>
+<!-- K -->
+<g id="node2" class="node">
+<title>K</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="100.68,-225 5.68,-225 5.68,-197 100.68,-197 100.68,-225"/>
+<text text-anchor="middle" x="53.18" y="-213.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Kernel level: lsusb,</text>
+<text text-anchor="middle" x="53.18" y="-203.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">dmesg, Chapter 21</text>
+</g>
+<!-- S&#45;&gt;K -->
+<g id="edge1" class="edge">
+<title>S&#45;&gt;K</title>
+<path fill="none" stroke="#44576a" d="M66.47,-260.16C64.32,-252.39 61.26,-241.29 58.62,-231.71"/>
+<polygon fill="#44576a" stroke="#44576a" points="60.79,-231.04 56.87,-225.37 56.41,-232.25 60.79,-231.04"/>
+<text text-anchor="middle" x="71.18" y="-244.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- D -->
+<g id="node3" class="node">
+<title>D</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="179.18,-233 115.18,-211 179.18,-189 243.18,-211 179.18,-233"/>
+<text text-anchor="middle" x="179.18" y="-213.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Device in wpctl</text>
+<text text-anchor="middle" x="179.18" y="-203.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">status?</text>
+</g>
+<!-- S&#45;&gt;D -->
+<g id="edge2" class="edge">
+<title>S&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M84.02,-262.18C100.63,-253.42 128,-238.98 149.14,-227.84"/>
+<polygon fill="#44576a" stroke="#44576a" points="150.23,-229.84 154.92,-224.79 148.11,-225.81 150.23,-229.84"/>
+<text text-anchor="middle" x="129.68" y="-244.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- R -->
+<g id="node4" class="node">
+<title>R</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="190.18,-162 88.18,-162 88.18,-114 190.18,-114 190.18,-162"/>
+<text text-anchor="middle" x="139.18" y="-150.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Reserved by another</text>
+<text text-anchor="middle" x="139.18" y="-140.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">server, or no</text>
+<text text-anchor="middle" x="139.18" y="-130.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">permission:</text>
+<text text-anchor="middle" x="139.18" y="-120.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">WirePlumber log</text>
+</g>
+<!-- D&#45;&gt;R -->
+<g id="edge3" class="edge">
+<title>D&#45;&gt;R</title>
+<path fill="none" stroke="#44576a" d="M169.09,-192.08C164.99,-184.82 160.16,-176.23 155.58,-168.11"/>
+<polygon fill="#44576a" stroke="#44576a" points="157.32,-166.57 152.15,-162.02 153.36,-168.8 157.32,-166.57"/>
+<text text-anchor="middle" x="169.18" y="-173.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- P -->
+<g id="node5" class="node">
+<title>P</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="264.18,-160 204.18,-138 264.18,-116 324.18,-138 264.18,-160"/>
+<text text-anchor="middle" x="264.18" y="-140.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Profile with an</text>
+<text text-anchor="middle" x="264.18" y="-130.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">input?</text>
+</g>
+<!-- D&#45;&gt;P -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;P</title>
+<path fill="none" stroke="#44576a" d="M197.21,-194.94C210.03,-184.23 227.35,-169.76 241.17,-158.22"/>
+<polygon fill="#44576a" stroke="#44576a" points="242.94,-159.71 246.47,-153.79 240.02,-156.21 242.94,-159.71"/>
+<text text-anchor="middle" x="233.68" y="-173.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- C -->
+<g id="node6" class="node">
+<title>C</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="267.18,-87 187.18,-87 187.18,-65 267.18,-65 267.18,-87"/>
+<text text-anchor="middle" x="227.18" y="-73.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">wpctl set&#45;profile</text>
+</g>
+<!-- P&#45;&gt;C -->
+<g id="edge5" class="edge">
+<title>P&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M253.48,-119.65C248.31,-111.26 242.14,-101.26 237.08,-93.06"/>
+<polygon fill="#44576a" stroke="#44576a" points="238.81,-91.53 233.46,-87.19 234.94,-93.91 238.81,-91.53"/>
+<text text-anchor="middle" x="251.18" y="-98.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- T -->
+<g id="node7" class="node">
+<title>T</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="342.18,-87 281.19,-76 342.18,-65 403.17,-76 342.18,-87"/>
+<text text-anchor="middle" x="342.18" y="-73.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Route available?</text>
+</g>
+<!-- P&#45;&gt;T -->
+<g id="edge6" class="edge">
+<title>P&#45;&gt;T</title>
+<path fill="none" stroke="#44576a" d="M283.06,-122.48C296.2,-112.37 313.53,-99.04 326.03,-89.43"/>
+<polygon fill="#44576a" stroke="#44576a" points="327.63,-91.06 331.4,-85.3 324.86,-87.46 327.63,-91.06"/>
+<text text-anchor="middle" x="325.68" y="-98.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- J -->
+<g id="node8" class="node">
+<title>J</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="331.68,-38 246.68,-38 246.68,0 331.68,0 331.68,-38"/>
+<text text-anchor="middle" x="289.18" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Jack detected as</text>
+<text text-anchor="middle" x="289.18" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">unplugged: alsa</text>
+<text text-anchor="middle" x="289.18" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">controls, UCM</text>
+</g>
+<!-- T&#45;&gt;J -->
+<g id="edge7" class="edge">
+<title>T&#45;&gt;J</title>
+<path fill="none" stroke="#44576a" d="M333.9,-66.41C327.92,-60.2 319.54,-51.51 311.65,-43.32"/>
+<polygon fill="#44576a" stroke="#44576a" points="312.98,-41.42 306.83,-38.31 309.7,-44.57 312.98,-41.42"/>
+<text text-anchor="middle" x="331.18" y="-49.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- M -->
+<g id="node9" class="node">
+<title>M</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="442.68,-33 345.68,-33 345.68,-5 442.68,-5 442.68,-33"/>
+<text text-anchor="middle" x="394.18" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Muted, or volume at</text>
+<text text-anchor="middle" x="394.18" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">0: wpctl get&#45;volume</text>
+</g>
+<!-- T&#45;&gt;M -->
+<g id="edge8" class="edge">
+<title>T&#45;&gt;M</title>
+<path fill="none" stroke="#44576a" d="M350.31,-66.41C357.51,-58.79 368.25,-47.43 377.3,-37.85"/>
+<polygon fill="#44576a" stroke="#44576a" points="379.04,-39.32 381.86,-33.03 375.74,-36.19 379.04,-39.32"/>
+<text text-anchor="middle" x="376.68" y="-49.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+</g>
+</svg>

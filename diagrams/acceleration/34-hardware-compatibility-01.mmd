@@ -1,0 +1,14 @@
+---
+title: What a "no" means at each level
+---
+flowchart TB
+  T{Tested?}:::kernel -->|yes| OK[Supported: publish the versions]:::good
+  T -->|no| A{Application offers it?}
+  A -->|no| A1[Use another element or program]:::user
+  A -->|yes| L{Library compiled with it?}
+  L -->|no| L1[Other package or build option]:::user
+  L -->|yes| D{Driver announces it?}
+  D -->|no| D1["Driver, firmware, or package without the codec"]:::sec
+  D -->|yes| H{Theory says yes?}
+  H -->|no or unknown| H1[Read the vendor matrix]:::hw
+  H -->|yes| B[Bug: reduce the case and report it]:::bad

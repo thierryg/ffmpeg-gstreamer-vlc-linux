@@ -1,0 +1,12 @@
+---
+title: VA-API components
+---
+flowchart LR
+  A[Application or framework]:::user --> L[libva.so]:::user
+  A --> LD[libva-drm, libva-wayland, libva-x11]:::user
+  L -->|dlopen| D1[iHD_drv_video.so]:::kernel
+  L -->|dlopen| D2[radeonsi_drv_video.so]:::kernel
+  L -->|dlopen| D3[nvidia_drv_video.so, decode only]:::sec
+  D1 --> K1["/dev/dri/renderD128, i915 or xe"]:::hw
+  D2 --> K2["/dev/dri/renderD*, amdgpu"]:::hw
+  D3 --> K3[NVDEC]:::hw

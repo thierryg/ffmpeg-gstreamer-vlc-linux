@@ -1,0 +1,14 @@
+VA-API documentation (libva), Intel and contributors, https://intel.github.io/libva/
+Intel Media Driver for VA-API: supported codecs, Intel, https://github.com/intel/media-driver
+Intel Video Processing Library specification, Intel, https://intel.github.io/libvpl/
+NVIDIA Video Codec SDK documentation, NVIDIA, https://docs.nvidia.com/video-technologies/video-codec-sdk/
+Video Encode and Decode GPU Support Matrix, NVIDIA, https://developer.nvidia.com/video-encode-and-decode-gpu-support-matrix-new
+nv-codec-headers, FFmpeg project, https://github.com/FFmpeg/nv-codec-headers
+Vulkan specification: Video Coding, Khronos Group, https://registry.khronos.org/vulkan/
+Memory-to-memory Stateful Video Encoder Interface, Linux kernel documentation, https://docs.kernel.org/userspace-api/media/v4l/dev-encoder.html
+Memory-to-memory Stateless Video Decoder Interface, Linux kernel documentation, https://docs.kernel.org/userspace-api/media/v4l/dev-stateless-decoder.html
+Buffer Sharing and Synchronization (dma-buf), Linux kernel documentation, https://docs.kernel.org/driver-api/dma-buf.html
+DRM client usage stats (fdinfo), Linux kernel documentation, https://docs.kernel.org/gpu/drm-usage-stats.html
+Linux tracing: osnoise and timerlat tracers, Linux kernel documentation, https://docs.kernel.org/trace/
+VMAF, Netflix, https://github.com/Netflix/vmaf
+Fluster: conformance testing of decoders, Fluendo, https://github.com/fluendo/fluster

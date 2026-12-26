@@ -1,0 +1,19 @@
+---
+title: From an element to the circuit
+---
+flowchart TB
+  subgraph G[GStreamer elements]
+    VA["va: vah264enc"]:::user
+    QS["qsv: qsvh264enc"]:::user
+    NV["nvcodec: nvh264enc"]:::user
+    V4["v4l2: v4l2h264enc"]:::user
+  end
+  VA --> LV[libva]:::user --> DRI["iHD, i965, or radeonsi driver"]:::user
+  QS --> VPL[libvpl and the GPU runtime]:::user --> LV
+  NV --> CU[libnvidia-encode, libcuda]:::user
+  V4 --> VD["/dev/video11"]:::kernel
+  DRI --> RN["/dev/dri/renderD128: i915, xe, amdgpu"]:::kernel
+  CU --> NK["/dev/nvidia0: nvidia"]:::kernel
+  RN --> H1[Media engine of the GPU]:::hw
+  NK --> H2[NVENC and NVDEC engines]:::hw
+  VD --> H3[Codec block of the SoC]:::hw

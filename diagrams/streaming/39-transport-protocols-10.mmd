@@ -1,0 +1,21 @@
+---
+title: From HTTP to encrypted media with WHIP
+---
+sequenceDiagram
+  participant P as Publisher
+  participant H as WHIP endpoint
+  participant T as STUN and TURN
+  participant M as Media server
+  P->>T: STUN binding request
+  T-->>P: your public address
+  P->>H: HTTP POST, SDP offer, Bearer token
+  H-->>P: 201 Created, SDP answer, Location
+  P->>M: ICE: STUN checks on each pair of candidates
+  M-->>P: a pair works
+  P->>M: DTLS handshake: fingerprints of the SDP are checked
+  M-->>P: SRTP keys are derived
+  loop live
+    P->>M: SRTP audio and video, one UDP port
+    M-->>P: SRTCP: NACK, PLI, TWCC
+  end
+  P->>H: HTTP DELETE on Location: end

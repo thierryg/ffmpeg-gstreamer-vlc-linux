@@ -1,0 +1,21 @@
+---
+title: Microphone removed during a recording
+---
+sequenceDiagram
+  participant K as Kernel
+  participant P as PipeWire
+  participant W as WirePlumber
+  participant R as Recorder
+  participant F as File
+  R->>F: write blocks
+  K->>P: ALSA read returns ENODEV
+  K-->>W: udev remove card1
+  P-->>R: stream paused, link removed
+  W->>W: choose another default source
+  alt node.dont-move is not set
+    W->>P: link the recorder to the new source
+    P-->>R: streaming again, from another microphone
+  else fixed target
+    P-->>R: state unconnected or error
+    R->>F: write silence, or close the file properly
+  end

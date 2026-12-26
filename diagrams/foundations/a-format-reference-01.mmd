@@ -1,0 +1,11 @@
+---
+title: Choose the type of conversion
+---
+flowchart TB
+  A{{Is the codec accepted by the target?}} -->|Yes| B{{Only the container is wrong?}}
+  B -->|Yes| C[Remux: copy, seconds, no loss]:::good
+  B -->|Packaging of the stream| D[Bitstream filter or parser]:::good
+  A -->|No| E{{Is the source lossless?}}
+  E -->|Yes| F[Encode one time to the target]:::user
+  E -->|No| G[Transcode: accept a second loss]:::bad
+  G --> H[Use a higher bitrate than the source codec needs]:::user

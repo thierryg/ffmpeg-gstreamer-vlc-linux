@@ -1,0 +1,19 @@
+---
+title: Threads and queues during playback
+---
+flowchart LR
+  subgraph T1[Input thread]
+    AC["access + stream filter"]:::hw --> DX[demux]:::hw --> ES["es_out: tracks, clock"]:::kernel
+  end
+  subgraph T2[One thread for each decoder]
+    F1["block FIFO"]:::kernel --> PK[packetizer]:::user --> DE[decoder]:::user
+  end
+  subgraph T3[Video output thread]
+    PF["picture FIFO"]:::kernel --> VF[filters]:::user --> DI["display: gl, x11"]:::net
+  end
+  subgraph T4[Audio output]
+    AF["filters, resampler"]:::user --> AO["aout: pulse, alsa"]:::net
+  end
+  ES --> F1
+  DE --> PF
+  DE --> AF

@@ -1,0 +1,14 @@
+---
+title: Structure of an MPD
+---
+flowchart TB
+  MPD["MPD: static or dynamic, timing attributes"]:::good
+  MPD --> P1["Period 1: program"]:::user
+  MPD --> P2["Period 2: advertisement"]:::user
+  P1 --> A1["AdaptationSet: video"]:::kernel
+  P1 --> A2["AdaptationSet: audio, English"]:::kernel
+  P1 --> A3["AdaptationSet: subtitles"]:::kernel
+  A1 --> R1["Representation: 1280x720, 3 Mbit/s"]:::net
+  A1 --> R2["Representation: 640x360, 0.7 Mbit/s"]:::net
+  A2 --> R3["Representation: 128 kbit/s"]:::net
+  R1 --> T["SegmentTemplate or SegmentTimeline"]:::hw

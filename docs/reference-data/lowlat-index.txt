@@ -1,0 +1,38 @@
+ARQ = \bARQ\b
+AES67
+AVTP
+AVB
+TSN = \bTSN\b
+CMAX
+VRXFULL
+PTP = \bPTP
+NMOS
+JPEG XS
+NDI = \bNDI\b
+Dante
+Ravenna
+Livewire+ = Livewire
+RIST = \bRIST\b
+Zixi
+ST 2110
+ST 2022-7
+ST 2022-1
+SRTP = \bSRTP\b
+rollover counter
+SDES
+Media over QUIC
+WebTransport
+RTP over QUIC
+SCTP
+DCCP
+SO_TXTIME
+taprio
+gst-plugins-bad
+gst-plugins-ugly
+gst-plugins-good
+gst-plugins-base
+rank, GStreamer = \brank\b
+Secure Boot
+mesa-va-drivers-freeworld
+intel-media-va-driver
+NVIDIA Container Toolkit = nvidia-container-toolkit|nvidia-ctk

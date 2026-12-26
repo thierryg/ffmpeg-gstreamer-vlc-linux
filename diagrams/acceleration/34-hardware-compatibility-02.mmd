@@ -1,0 +1,28 @@
+---
+title: Data model of a compatibility report
+---
+classDiagram
+  class Report {
+    +schema
+    +ffmpeg version
+    +tested
+  }
+  class Gpu {
+    +pci id
+    +node
+    +kernel driver, version
+    +user driver, version
+  }
+  class Row {
+    +api, codec, profile, bits
+    +direction
+    +max size
+    +theory
+    +driver
+    +library
+    +application
+    +tested
+    +detail
+  }
+  Report "1" --> "many" Gpu
+  Gpu "1" --> "many" Row

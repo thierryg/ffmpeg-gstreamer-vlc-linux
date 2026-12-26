@@ -1,0 +1,8 @@
+memfd_create(2), Linux manual page, https://man7.org/linux/man-pages/man2/memfd_create.2.html
+unix(7): ancillary messages and SCM_RIGHTS, Linux manual page, https://man7.org/linux/man-pages/man7/unix.7.html
+fcntl_getseals and file sealing, Linux manual page, https://man7.org/linux/man-pages/man2/F_GET_SEALS.2const.html
+Node-API documentation, Node.js project, https://nodejs.org/api/n-api.html
+Package log/slog, Go project, https://pkg.go.dev/log/slog
+Crate libc, Rust project, https://docs.rs/libc/latest/libc/
+ctypes: a foreign function library for Python, Python project, https://docs.python.org/3/library/ctypes.html
+JSON Lines, text format, https://jsonlines.org/

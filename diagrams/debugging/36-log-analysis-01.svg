@@ -1,0 +1,128 @@
+<svg width="583pt" height="257pt"
+ viewBox="0.00 0.00 583.20 257.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 253.6)">
+<title>G</title>
+<g id="clust1" class="cluster">
+<title>cluster_1</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M20,-8C20,-8 75,-8 75,-8 81,-8 87,-14 87,-20 87,-20 87,-184 87,-184 87,-190 81,-196 75,-196 75,-196 20,-196 20,-196 14,-196 8,-190 8,-184 8,-184 8,-20 8,-20 8,-14 14,-8 20,-8"/>
+<text text-anchor="middle" x="28.5" y="-184.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">Inputs</text>
+</g>
+<!-- K -->
+<g id="node1" class="node">
+<title>K</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="74.5,-169 20.5,-169 20.5,-141 74.5,-141 74.5,-169"/>
+<text text-anchor="middle" x="47.5" y="-157.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">kernel,</text>
+<text text-anchor="middle" x="47.5" y="-147.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">journal</text>
+</g>
+<!-- G -->
+<g id="node2" class="node">
+<title>G</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="78,-127 17,-127 17,-105 78,-105 78,-127"/>
+<text text-anchor="middle" x="47.5" y="-113.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GStreamer</text>
+</g>
+<!-- F -->
+<g id="node3" class="node">
+<title>F</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="74.5,-91 20.5,-91 20.5,-69 74.5,-69 74.5,-91"/>
+<text text-anchor="middle" x="47.5" y="-77.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">FFmpeg</text>
+</g>
+<!-- V -->
+<g id="node4" class="node">
+<title>V</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="75.5,-55 19.5,-55 19.5,-17 75.5,-17 75.5,-55"/>
+<text text-anchor="middle" x="47.5" y="-43.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">VLC,</text>
+<text text-anchor="middle" x="47.5" y="-33.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">PipeWire,</text>
+<text text-anchor="middle" x="47.5" y="-23.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">text</text>
+</g>
+<!-- I -->
+<g id="node5" class="node">
+<title>I</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="74.5,-227 20.5,-227 20.5,-205 74.5,-205 74.5,-227"/>
+<text text-anchor="middle" x="47.5" y="-213.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">I</text>
+</g>
+<!-- P -->
+<g id="node6" class="node">
+<title>P</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="160,-240 95,-240 95,-192 160,-192 160,-240"/>
+<text text-anchor="middle" x="127.5" y="-228.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">parse: time,</text>
+<text text-anchor="middle" x="127.5" y="-218.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">severity,</text>
+<text text-anchor="middle" x="127.5" y="-208.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">component,</text>
+<text text-anchor="middle" x="127.5" y="-198.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">message</text>
+</g>
+<!-- I&#45;&gt;P -->
+<g id="edge1" class="edge">
+<title>I&#45;&gt;P</title>
+<path fill="none" stroke="#44576a" d="M74.91,-216C79.24,-216 83.81,-216 88.36,-216"/>
+<polygon fill="#44576a" stroke="#44576a" points="88.49,-218.28 94.99,-216 88.49,-213.73 88.49,-218.28"/>
+</g>
+<!-- N -->
+<g id="node7" class="node">
+<title>N</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="249,-230 177,-230 177,-202 249,-202 249,-230"/>
+<text text-anchor="middle" x="213" y="-218.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">normalize the</text>
+<text text-anchor="middle" x="213" y="-208.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">time</text>
+</g>
+<!-- P&#45;&gt;N -->
+<g id="edge2" class="edge">
+<title>P&#45;&gt;N</title>
+<path fill="none" stroke="#44576a" d="M160.07,-216C163.39,-216 166.8,-216 170.21,-216"/>
+<polygon fill="#44576a" stroke="#44576a" points="170.25,-218.28 176.75,-216 170.25,-213.73 170.25,-218.28"/>
+</g>
+<!-- D -->
+<g id="node8" class="node">
+<title>D</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="325,-230 266,-230 266,-202 325,-202 325,-230"/>
+<text text-anchor="middle" x="295.5" y="-218.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">merge the</text>
+<text text-anchor="middle" x="295.5" y="-208.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">duplicates</text>
+</g>
+<!-- N&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>N&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M249.07,-216C252.39,-216 255.76,-216 259.09,-216"/>
+<polygon fill="#44576a" stroke="#44576a" points="259.32,-218.28 265.82,-216 259.32,-213.73 259.32,-218.28"/>
+</g>
+<!-- C -->
+<g id="node9" class="node">
+<title>C</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="404,-230 342,-230 342,-202 404,-202 404,-230"/>
+<text text-anchor="middle" x="373" y="-218.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">classify: 16</text>
+<text text-anchor="middle" x="373" y="-208.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">filters</text>
+</g>
+<!-- D&#45;&gt;C -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M325.04,-216C328.4,-216 331.86,-216 335.32,-216"/>
+<polygon fill="#44576a" stroke="#44576a" points="335.41,-218.28 341.91,-216 335.41,-213.73 335.41,-218.28"/>
+</g>
+<!-- R -->
+<g id="node10" class="node">
+<title>R</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="493,-230 421,-230 421,-202 493,-202 493,-230"/>
+<text text-anchor="middle" x="457" y="-218.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">correlate:</text>
+<text text-anchor="middle" x="457" y="-208.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">window of 2 s</text>
+</g>
+<!-- C&#45;&gt;R -->
+<g id="edge5" class="edge">
+<title>C&#45;&gt;R</title>
+<path fill="none" stroke="#44576a" d="M404.07,-216C407.41,-216 410.86,-216 414.31,-216"/>
+<polygon fill="#44576a" stroke="#44576a" points="414.43,-218.28 420.93,-216 414.43,-213.73 414.43,-218.28"/>
+</g>
+<!-- O -->
+<g id="node11" class="node">
+<title>O</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="576,-250 510,-250 510,-182 576,-182 576,-250"/>
+<text text-anchor="middle" x="543" y="-238.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">time line,</text>
+<text text-anchor="middle" x="543" y="-228.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">problems,</text>
+<text text-anchor="middle" x="543" y="-218.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">hypotheses:</text>
+<text text-anchor="middle" x="543" y="-208.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">text,</text>
+<text text-anchor="middle" x="543" y="-198.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Markdown,</text>
+<text text-anchor="middle" x="543" y="-188.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">JSON, CSV</text>
+</g>
+<!-- R&#45;&gt;O -->
+<g id="edge6" class="edge">
+<title>R&#45;&gt;O</title>
+<path fill="none" stroke="#44576a" d="M493.14,-216C496.53,-216 499.99,-216 503.42,-216"/>
+<polygon fill="#44576a" stroke="#44576a" points="503.45,-218.28 509.95,-216 503.45,-213.73 503.45,-218.28"/>
+</g>
+</g>
+</svg>

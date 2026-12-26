@@ -1,0 +1,10 @@
+---
+title: Decide what to do with a queue
+---
+flowchart TB
+  A{{"Is the queue often full?"}} -->|No| B{{"Is it always almost empty?"}}
+  B -->|Yes| C["Good: reduce its limit"]:::good
+  B -->|No| D["It absorbs jitter: limit = p99 of the jitter"]:::good
+  A -->|Yes| E{{"Is the consumer slower on average?"}}
+  E -->|Yes| F["Make it faster, or drop before the encoder"]:::bad
+  E -->|No| G["Bursts: smooth the producer"]:::sec

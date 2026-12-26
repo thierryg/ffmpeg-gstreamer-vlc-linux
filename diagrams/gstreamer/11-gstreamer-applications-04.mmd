@@ -1,0 +1,10 @@
+---
+title: Life of a supervised source
+---
+stateDiagram-v2
+  [*] --> Connecting
+  Connecting --> Running: first buffer
+  Connecting --> Waiting: error or time-out
+  Running --> Waiting: error, end of stream, watchdog
+  Waiting --> Connecting: delay 1 s, 2 s, 4 s, maximum 30 s
+  Running --> [*]: stop, end of stream to the file

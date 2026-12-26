@@ -1,0 +1,15 @@
+---
+title: One queue adds one thread
+---
+flowchart LR
+  subgraph T1[Thread 1]
+    S[filesrc]:::hw --> D[demuxer]:::user
+  end
+  subgraph T2[Thread 2]
+    Q1[queue]:::kernel --> V1[video decoder]:::user --> V2[video sink]:::good
+  end
+  subgraph T3[Thread 3]
+    Q2[queue]:::kernel --> A1[audio decoder]:::user --> A2[audio sink]:::good
+  end
+  D --> Q1
+  D --> Q2

@@ -1,0 +1,121 @@
+<svg width="513pt" height="179pt"
+ viewBox="0.00 0.00 513.20 179.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 175.6)">
+<title>G</title>
+<g id="clust1" class="cluster">
+<title>cluster_1</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M20,-8C20,-8 248,-8 248,-8 254,-8 260,-14 260,-20 260,-20 260,-70 260,-70 260,-76 254,-82 248,-82 248,-82 20,-82 20,-82 14,-82 8,-76 8,-70 8,-70 8,-20 8,-20 8,-14 14,-8 20,-8"/>
+<text text-anchor="middle" x="68" y="-70.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">USB Video Class camera</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_2</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M22.5,-90C22.5,-90 486,-90 486,-90 492,-90 498,-96 498,-102 498,-102 498,-152 498,-152 498,-158 492,-164 486,-164 486,-164 22.5,-164 22.5,-164 16.5,-164 10.5,-158 10.5,-152 10.5,-152 10.5,-102 10.5,-102 10.5,-96 16.5,-90 22.5,-90"/>
+<text text-anchor="middle" x="57" y="-152.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">MIPI CSI&#45;2 camera</text>
+</g>
+<!-- U1 -->
+<g id="node1" class="node">
+<title>U1</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="87,-55 17,-55 17,-17 87,-17 87,-55"/>
+<text text-anchor="middle" x="52" y="-43.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Sensor + ISP</text>
+<text text-anchor="middle" x="52" y="-33.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">+ encoder in</text>
+<text text-anchor="middle" x="52" y="-23.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">the camera</text>
+</g>
+<!-- U2 -->
+<g id="node2" class="node">
+<title>U2</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="158,-47 104,-47 104,-25 158,-25 158,-47"/>
+<text text-anchor="middle" x="131" y="-33.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">uvcvideo</text>
+</g>
+<!-- U1&#45;&gt;U2 -->
+<g id="edge1" class="edge">
+<title>U1&#45;&gt;U2</title>
+<path fill="none" stroke="#44576a" d="M87.45,-36C90.59,-36 93.78,-36 96.92,-36"/>
+<polygon fill="#44576a" stroke="#44576a" points="97.17,-38.28 103.67,-36 97.17,-33.73 97.17,-38.28"/>
+</g>
+<!-- U3 -->
+<g id="node3" class="node">
+<title>U3</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="251,-50 175,-50 175,-22 251,-22 251,-50"/>
+<text text-anchor="middle" x="213" y="-38.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">/dev/video0:</text>
+<text text-anchor="middle" x="213" y="-28.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">YUYV, MJPEG</text>
+</g>
+<!-- U2&#45;&gt;U3 -->
+<g id="edge2" class="edge">
+<title>U2&#45;&gt;U3</title>
+<path fill="none" stroke="#44576a" d="M158.19,-36C161.42,-36 164.77,-36 168.17,-36"/>
+<polygon fill="#44576a" stroke="#44576a" points="168.22,-38.28 174.72,-36 168.22,-33.73 168.22,-38.28"/>
+</g>
+<!-- M1 -->
+<g id="node4" class="node">
+<title>M1</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="84.5,-129 19.5,-129 19.5,-107 84.5,-107 84.5,-129"/>
+<text text-anchor="middle" x="52" y="-115.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Raw sensor</text>
+</g>
+<!-- M2 -->
+<g id="node5" class="node">
+<title>M2</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="158,-132 104,-132 104,-104 158,-104 158,-132"/>
+<text text-anchor="middle" x="131" y="-120.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">CSI&#45;2</text>
+<text text-anchor="middle" x="131" y="-110.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">receiver</text>
+</g>
+<!-- M1&#45;&gt;M2 -->
+<g id="edge3" class="edge">
+<title>M1&#45;&gt;M2</title>
+<path fill="none" stroke="#44576a" d="M84.76,-118C88.8,-118 92.93,-118 96.99,-118"/>
+<polygon fill="#44576a" stroke="#44576a" points="97.2,-120.28 103.7,-118 97.2,-115.73 97.2,-120.28"/>
+</g>
+<!-- M3 -->
+<g id="node6" class="node">
+<title>M3</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="240,-129 186,-129 186,-107 240,-107 240,-129"/>
+<text text-anchor="middle" x="213" y="-115.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">ISP</text>
+</g>
+<!-- M2&#45;&gt;M3 -->
+<g id="edge4" class="edge">
+<title>M2&#45;&gt;M3</title>
+<path fill="none" stroke="#44576a" d="M158.19,-118C164.83,-118 172.03,-118 178.95,-118"/>
+<polygon fill="#44576a" stroke="#44576a" points="179.25,-120.28 185.75,-118 179.25,-115.73 179.25,-120.28"/>
+</g>
+<!-- M4 -->
+<g id="node7" class="node">
+<title>M4</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="327,-137 268,-137 268,-99 327,-99 327,-137"/>
+<text text-anchor="middle" x="297.5" y="-125.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">several</text>
+<text text-anchor="middle" x="297.5" y="-115.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">/dev/video</text>
+<text text-anchor="middle" x="297.5" y="-105.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">nodes</text>
+</g>
+<!-- M3&#45;&gt;M4 -->
+<g id="edge5" class="edge">
+<title>M3&#45;&gt;M4</title>
+<path fill="none" stroke="#44576a" d="M240.1,-118C246.76,-118 254.03,-118 261.06,-118"/>
+<polygon fill="#44576a" stroke="#44576a" points="261.49,-120.28 267.99,-118 261.49,-115.73 261.49,-120.28"/>
+</g>
+<!-- M5 -->
+<g id="node8" class="node">
+<title>M5</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="418,-137 344,-137 344,-99 418,-99 418,-137"/>
+<text text-anchor="middle" x="381" y="-125.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">libcamera:</text>
+<text text-anchor="middle" x="381" y="-115.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">exposure,</text>
+<text text-anchor="middle" x="381" y="-105.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">white balance</text>
+</g>
+<!-- M4&#45;&gt;M5 -->
+<g id="edge6" class="edge">
+<title>M4&#45;&gt;M5</title>
+<path fill="none" stroke="#44576a" d="M327,-118C330.31,-118 333.72,-118 337.16,-118"/>
+<polygon fill="#44576a" stroke="#44576a" points="337.27,-120.28 343.77,-118 337.27,-115.73 337.27,-120.28"/>
+</g>
+<!-- M6 -->
+<g id="node9" class="node">
+<title>M6</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="489,-132 435,-132 435,-104 489,-104 489,-132"/>
+<text text-anchor="middle" x="462" y="-120.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Finished</text>
+<text text-anchor="middle" x="462" y="-110.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">image</text>
+</g>
+<!-- M5&#45;&gt;M6 -->
+<g id="edge7" class="edge">
+<title>M5&#45;&gt;M6</title>
+<path fill="none" stroke="#44576a" d="M418.26,-118C421.54,-118 424.84,-118 428.09,-118"/>
+<polygon fill="#44576a" stroke="#44576a" points="428.13,-120.28 434.63,-118 428.13,-115.73 428.13,-120.28"/>
+</g>
+</g>
+</svg>

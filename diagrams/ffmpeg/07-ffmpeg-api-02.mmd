@@ -1,0 +1,49 @@
+---
+title: Main structures and their owners
+---
+classDiagram
+  class AVFormatContext {
+    AVStream** streams
+    AVIOContext* pb
+    int64 duration
+    AVDictionary* metadata
+  }
+  class AVStream {
+    int index
+    AVRational time_base
+    AVCodecParameters* codecpar
+    int disposition
+  }
+  class AVCodecParameters {
+    codec_id, format
+    extradata
+    width, height, ch_layout
+  }
+  class AVCodecContext {
+    const AVCodec* codec
+    AVRational time_base
+    void* priv_data
+  }
+  class AVPacket {
+    AVBufferRef* buf
+    uint8* data
+    pts, dts, duration
+    flags, stream_index
+  }
+  class AVFrame {
+    AVBufferRef* buf[]
+    uint8* data[]
+    int linesize[]
+    pts, format
+  }
+  class AVBufferRef {
+    AVBuffer* buffer
+    data, size
+  }
+  AVFormatContext *-- AVStream : owns
+  AVStream *-- AVCodecParameters : owns
+  AVCodecContext ..> AVCodecParameters : copies
+  AVFormatContext ..> AVPacket : fills
+  AVCodecContext ..> AVFrame : fills
+  AVPacket o-- AVBufferRef : references
+  AVFrame o-- AVBufferRef : references

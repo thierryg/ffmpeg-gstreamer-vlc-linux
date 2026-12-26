@@ -1,0 +1,10 @@
+---
+title: Compiled, available, usable
+---
+flowchart TB
+  A{{"Compiled in? ffmpeg -hwaccels, -encoders"}} -->|No| A1[Other build of FFmpeg]:::bad
+  A -->|Yes| B{{"Device opens? -init_hw_device"}}
+  B -->|No| B1[Driver, permission, container]:::bad
+  B -->|Yes| C{{"Codec, profile, size supported by this chip?"}}
+  C -->|No| C1[Silent software decoding, or error of the encoder]:::bad
+  C -->|Yes| D[The hardware works: verify it]:::good

@@ -1,0 +1,127 @@
+<svg width="450pt" height="329pt"
+ viewBox="0.00 0.00 449.70 329.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 325.6)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="69,-322 0,-300 69,-278 138,-300 69,-322"/>
+<text text-anchor="middle" x="69" y="-302.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Is there a render</text>
+<text text-anchor="middle" x="69" y="-292.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">node?</text>
+</g>
+<!-- A1 -->
+<g id="node2" class="node">
+<title>A1</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="93,-243 13,-243 13,-215 93,-215 93,-243"/>
+<text text-anchor="middle" x="53" y="-231.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">15: driver of the</text>
+<text text-anchor="middle" x="53" y="-221.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GPU</text>
+</g>
+<!-- A&#45;&gt;A1 -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;A1</title>
+<path fill="none" stroke="#44576a" d="M64.46,-279.41C62.29,-270.05 59.7,-258.87 57.53,-249.52"/>
+<polygon fill="#44576a" stroke="#44576a" points="59.72,-248.9 56.03,-243.08 55.29,-249.93 59.72,-248.9"/>
+<text text-anchor="middle" x="69" y="-262.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- B -->
+<g id="node3" class="node">
+<title>B</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="189,-251 107,-229 189,-207 271,-229 189,-251"/>
+<text text-anchor="middle" x="189" y="-231.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">vainfo or nvidia&#45;smi</text>
+<text text-anchor="middle" x="189" y="-221.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">answers?</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M92.71,-285.37C111.36,-274.64 137.5,-259.61 157.84,-247.92"/>
+<polygon fill="#44576a" stroke="#44576a" points="159.18,-249.77 163.68,-244.56 156.92,-245.82 159.18,-249.77"/>
+<text text-anchor="middle" x="145.5" y="-262.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- B1 -->
+<g id="node4" class="node">
+<title>B1</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="189,-172 115,-172 115,-144 189,-144 189,-172"/>
+<text text-anchor="middle" x="152" y="-160.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">16, 17: library,</text>
+<text text-anchor="middle" x="152" y="-150.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">permission</text>
+</g>
+<!-- B&#45;&gt;B1 -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;B1</title>
+<path fill="none" stroke="#44576a" d="M179.08,-209.51C173.84,-199.72 167.41,-187.73 162.13,-177.89"/>
+<polygon fill="#44576a" stroke="#44576a" points="164.09,-176.73 159.01,-172.07 160.08,-178.88 164.09,-176.73"/>
+<text text-anchor="middle" x="180" y="-191.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- C -->
+<g id="node5" class="node">
+<title>C</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="265,-180 203,-158 265,-136 327,-158 265,-180"/>
+<text text-anchor="middle" x="265" y="-160.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Is the profile in</text>
+<text text-anchor="middle" x="265" y="-150.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">the list?</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge4" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M207.01,-211.65C217.82,-201.83 231.65,-189.28 243.09,-178.89"/>
+<polygon fill="#44576a" stroke="#44576a" points="244.88,-180.34 248.16,-174.29 241.82,-176.97 244.88,-180.34"/>
+<text text-anchor="middle" x="240.5" y="-191.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- C1 -->
+<g id="node6" class="node">
+<title>C1</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="268,-106 184,-106 184,-68 268,-68 268,-106"/>
+<text text-anchor="middle" x="226" y="-94.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">33: change the</text>
+<text text-anchor="middle" x="226" y="-84.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">format, or accept</text>
+<text text-anchor="middle" x="226" y="-74.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">software</text>
+</g>
+<!-- C&#45;&gt;C1 -->
+<g id="edge5" class="edge">
+<title>C&#45;&gt;C1</title>
+<path fill="none" stroke="#44576a" d="M254.96,-139.23C250.29,-130.98 244.67,-121.04 239.63,-112.12"/>
+<polygon fill="#44576a" stroke="#44576a" points="241.6,-110.97 236.42,-106.43 237.64,-113.21 241.6,-110.97"/>
+<text text-anchor="middle" x="255" y="-120.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- D -->
+<g id="node7" class="node">
+<title>D</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="352,-109 282,-87 352,-65 422,-87 352,-109"/>
+<text text-anchor="middle" x="352" y="-89.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Does a synthetic</text>
+<text text-anchor="middle" x="352" y="-79.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">encode work?</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge6" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M283.45,-142.37C296.31,-132.17 313.6,-118.46 327.59,-107.36"/>
+<polygon fill="#44576a" stroke="#44576a" points="329.3,-108.91 332.97,-103.09 326.47,-105.35 329.3,-108.91"/>
+<text text-anchor="middle" x="322.5" y="-120.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- D1 -->
+<g id="node8" class="node">
+<title>D1</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="339,-33 271,-33 271,-5 339,-5 339,-33"/>
+<text text-anchor="middle" x="305" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">18: versions,</text>
+<text text-anchor="middle" x="305" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">sessions</text>
+</g>
+<!-- D&#45;&gt;D1 -->
+<g id="edge7" class="edge">
+<title>D&#45;&gt;D1</title>
+<path fill="none" stroke="#44576a" d="M339.65,-68.66C333.01,-59.34 324.83,-47.84 318.08,-38.37"/>
+<polygon fill="#44576a" stroke="#44576a" points="319.92,-37.03 314.3,-33.05 316.21,-39.67 319.92,-37.03"/>
+<text text-anchor="middle" x="337" y="-49.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- E -->
+<g id="node9" class="node">
+<title>E</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="442.5,-38 353.5,-38 353.5,0 442.5,0 442.5,-38"/>
+<text text-anchor="middle" x="398" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">19, 20, 21: choice</text>
+<text text-anchor="middle" x="398" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">made by the</text>
+<text text-anchor="middle" x="398" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">framework</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge8" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M364.09,-68.66C369.36,-61.09 375.64,-52.08 381.35,-43.89"/>
+<polygon fill="#44576a" stroke="#44576a" points="383.34,-45.01 385.19,-38.38 379.61,-42.41 383.34,-45.01"/>
+<text text-anchor="middle" x="387.5" y="-49.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+</g>
+</svg>

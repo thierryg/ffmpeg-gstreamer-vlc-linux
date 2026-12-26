@@ -1,0 +1,12 @@
+---
+title: Implicit and explicit synchronization
+---
+flowchart TB
+  subgraph IM[Implicit: the fence travels inside the DMA-BUF]
+    A1[GPU job writes]:::sec -->|the driver adds a fence| B1[DMA-BUF reservation object]:::kernel
+    B1 -->|the importer waits by itself| C1[Display or codec reads]:::good
+  end
+  subgraph EX[Explicit: the application carries the fence]
+    A2[GPU job writes]:::sec --> F2[Sync file or timeline point]:::kernel
+    F2 -->|given with the buffer| C2[Display or codec reads]:::good
+  end

@@ -1,0 +1,32 @@
+FFmpeg!stream selection (-map) = -map\b
+FFmpeg!progress output = -progress
+FFmpeg!print graphs = print_graphs
+FFmpeg!hardware acceleration = -hwaccel
+ffprobe
+Bitstream filter = [Bb]itstream filter
+Rate control = [Rr]ate control|CRF
+CRF
+NVENC
+VA-API
+Quick Sync
+Vulkan
+Filter graph = [Ff]ilter graph
+Loudness normalization = loudnorm|[Ll]oudness normal
+Tone mapping = [Tt]one mapping|tonemap
+AVFormatContext
+AVCodecContext
+AVPacket
+AVFrame
+AVBufferRef
+AVIOContext
+AVHWDeviceContext
+AVHWFramesContext
+Time base = [Tt]ime base|time_base
+Seeking = av_seek_frame|avformat_seek_file
+Side data = [Ss]ide data
+av_log callback = av_log_set_callback
+Pixel format!negotiation = [Nn]egotiat
+PyAV
+go-astiav
+ffmpeg-next
+node-av

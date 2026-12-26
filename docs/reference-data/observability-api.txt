@@ -1,0 +1,12 @@
+| Function | Purpose |
+|---|---|
+| `av_log()`, `av_log_set_level()`, `av_log_get_level()` | write a message; set and read the threshold |
+| `av_log_set_callback()` | receive the messages of the FFmpeg libraries |
+| `av_log_format_line2()` | format a line as the default callback does |
+| `GST_DEBUG_CATEGORY_INIT()` | create a debug category |
+| `GST_DEBUG_OBJECT()`, `GST_WARNING_OBJECT()`, `GST_ERROR_OBJECT()` | write a log line about an object |
+| `gst_debug_add_log_function()`, `gst_debug_remove_log_function()` | receive the GStreamer messages |
+| `gst_debug_set_default_threshold()` | level from the code |
+| `GST_DEBUG_BIN_TO_DOT_FILE()` | write the graph of a bin |
+| `libvlc_log_set()`, `libvlc_log_unset()` | receive the VLC messages |
+| `libvlc_log_get_context()` | module, file, and line of a VLC message |

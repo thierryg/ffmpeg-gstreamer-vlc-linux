@@ -1,0 +1,22 @@
+
+Timeline
+  12:00:56.791  warning  vivid-000  disconnection  x1  disconnect  kernel.log:51
+  12:01:19.101  warning  alsa  disconnection  x1  error: Error outputting to audio device. The device has been disconnected.  usb-unplug.log:9
+  12:01:19.103  warning  alsa  disconnection  x1  alsalib error: SNDRV_PCM_IOCTL_DELAY failed (-19): No such device  usb-unplug.log:16
+  12:01:19.105  warning  alsa  disconnection  x1  alsalib error: SNDRV_PCM_IOCTL_DELAY failed (-19): No such device  usb-unplug.log:20
+  12:01:19.105  warning  alsa  disconnection  x1  alsalib error: SNDRV_PCM_IOCTL_PAUSE failed (-19): No such device  usb-unplug.log:21
+  12:01:19.106  warning  alsa  disconnection  x1  Error -19 (No such device) calling snd_pcm_pause (alsa->handle, 1)  usb-unplug.log:22
+  12:01:19.106  error    alsa  disconnection  x1  alsa-pause: pcm pause error: No such device  usb-unplug.log:23
+  12:01:19.106  warning  alsa  disconnection  x1  alsalib error: SNDRV_PCM_IOCTL_DROP failed (-19): No such device  usb-unplug.log:24
+  12:01:19.107  warning  alsa  disconnection  x1  Error -19 (No such device) calling snd_pcm_drop (alsa->handle)  usb-unplug.log:25
+  12:01:19.107  error    alsa  disconnection  x1  alsa-stop: pcm drop error: No such device  usb-unplug.log:26
+  12:01:19.108  warning  alsa  disconnection  x1  alsalib error: SNDRV_PCM_IOCTL_DELAY failed (-19): No such device  usb-unplug.log:27
+  12:01:19.108  warning  alsa  disconnection  x1  alsalib error: SNDRV_PCM_IOCTL_DROP failed (-19): No such device  usb-unplug.log:28
+
+... 8 more events (--limit)
+
+Problems
+  disconnection  x20  the device left the bus: cable, power, hub, or driver removal  udevadm monitor -k -u; lsusb -t
+
+Possible relations (close in time, not proven)
+  disconnection  disconnection  0.053 s  one event seen by two layers  usb-unplug.log:9, kernel.log:53

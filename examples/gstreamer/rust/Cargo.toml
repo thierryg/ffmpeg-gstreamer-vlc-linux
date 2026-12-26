@@ -1,0 +1,12 @@
+[workspace]
+members = ["segmenter", "plugin"]
+resolver = "3"     # chooses versions that the declared rust-version can compile
+
+[workspace.dependencies]
+gst = { package = "gstreamer", version = "0.24", features = ["v1_24"] }
+gst-base = { package = "gstreamer-base", version = "0.24" }
+gst-video = { package = "gstreamer-video", version = "0.24" }
+gst-app = { package = "gstreamer-app", version = "0.24" }
+
+[profile.dev]
+debug = "line-tables-only"

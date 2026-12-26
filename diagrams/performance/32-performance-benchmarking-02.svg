@@ -1,0 +1,116 @@
+<svg width="375pt" height="394pt"
+ viewBox="0.00 0.00 374.70 394.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 390.6)">
+<title>G</title>
+<!-- Q -->
+<g id="node1" class="node">
+<title>Q</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="329,-387 135,-387 135,-365 329,-365 329,-387"/>
+<text text-anchor="middle" x="232" y="-373.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Question: which encoder for 8 live streams?</text>
+</g>
+<!-- F -->
+<g id="node2" class="node">
+<title>F</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="332,-336 132,-336 132,-314 332,-314 332,-336"/>
+<text text-anchor="middle" x="232" y="-322.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Fix: content, resolution, bitrate, GOP, versions</text>
+</g>
+<!-- Q&#45;&gt;F -->
+<g id="edge1" class="edge">
+<title>Q&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M232,-364.61C232,-358.29 232,-350.07 232,-342.84"/>
+<polygon fill="#44576a" stroke="#44576a" points="234.28,-342.54 232,-336.04 229.73,-342.54 234.28,-342.54"/>
+</g>
+<!-- V -->
+<g id="node3" class="node">
+<title>V</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="332.5,-285 131.5,-285 131.5,-263 332.5,-263 332.5,-285"/>
+<text text-anchor="middle" x="232" y="-271.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Verify that each path does what its name says</text>
+</g>
+<!-- F&#45;&gt;V -->
+<g id="edge2" class="edge">
+<title>F&#45;&gt;V</title>
+<path fill="none" stroke="#44576a" d="M232,-313.61C232,-307.29 232,-299.07 232,-291.84"/>
+<polygon fill="#44576a" stroke="#44576a" points="234.28,-291.54 232,-285.04 229.73,-291.54 234.28,-291.54"/>
+</g>
+<!-- W -->
+<g id="node4" class="node">
+<title>W</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="311,-234 153,-234 153,-212 311,-212 311,-234"/>
+<text text-anchor="middle" x="232" y="-220.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Warm up, then repeat 3 to 10 times</text>
+</g>
+<!-- V&#45;&gt;W -->
+<g id="edge3" class="edge">
+<title>V&#45;&gt;W</title>
+<path fill="none" stroke="#44576a" d="M232,-262.61C232,-256.29 232,-248.07 232,-240.84"/>
+<polygon fill="#44576a" stroke="#44576a" points="234.28,-240.54 232,-234.04 229.73,-240.54 234.28,-240.54"/>
+</g>
+<!-- M -->
+<g id="node5" class="node">
+<title>M</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="235,-183 139,-183 139,-161 235,-161 235,-183"/>
+<text text-anchor="middle" x="187" y="-169.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Median and spread</text>
+</g>
+<!-- W&#45;&gt;M -->
+<g id="edge4" class="edge">
+<title>W&#45;&gt;M</title>
+<path fill="none" stroke="#44576a" d="M222.46,-211.61C216.17,-204.76 207.83,-195.68 200.82,-188.05"/>
+<polygon fill="#44576a" stroke="#44576a" points="202.29,-186.29 196.22,-183.04 198.94,-189.37 202.29,-186.29"/>
+</g>
+<!-- S -->
+<g id="node6" class="node">
+<title>S</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="167,-132 92.51,-121 167,-110 241.49,-121 167,-132"/>
+<text text-anchor="middle" x="167" y="-118.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Spread below 10 %?</text>
+</g>
+<!-- M&#45;&gt;S -->
+<g id="edge5" class="edge">
+<title>M&#45;&gt;S</title>
+<path fill="none" stroke="#44576a" d="M182.76,-160.61C180.09,-154.07 176.59,-145.5 173.57,-138.09"/>
+<polygon fill="#44576a" stroke="#44576a" points="175.53,-136.87 170.96,-131.71 171.31,-138.59 175.53,-136.87"/>
+</g>
+<!-- R -->
+<g id="node7" class="node">
+<title>R</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="367.5,-73 176.5,-73 176.5,-51 367.5,-51 367.5,-73"/>
+<text text-anchor="middle" x="272" y="-59.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Quiet machine, longer run, count CPU time</text>
+</g>
+<!-- S&#45;&gt;R -->
+<g id="edge6" class="edge">
+<title>S&#45;&gt;R</title>
+<path fill="none" stroke="#44576a" d="M181.6,-112.07C198.63,-102.83 227.04,-87.4 247.48,-76.31"/>
+<polygon fill="#44576a" stroke="#44576a" points="248.65,-78.27 253.27,-73.17 246.48,-74.27 248.65,-78.27"/>
+<text text-anchor="middle" x="232" y="-89.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- K -->
+<g id="node8" class="node">
+<title>K</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="156,-73 0,-73 0,-51 156,-51 156,-73"/>
+<text text-anchor="middle" x="78" y="-59.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Compare the quality of the outputs</text>
+</g>
+<!-- S&#45;&gt;K -->
+<g id="edge8" class="edge">
+<title>S&#45;&gt;K</title>
+<path fill="none" stroke="#44576a" d="M154.25,-111.83C139.91,-102.65 116.4,-87.59 99.27,-76.62"/>
+<polygon fill="#44576a" stroke="#44576a" points="100.43,-74.66 93.73,-73.07 97.98,-78.49 100.43,-74.66"/>
+<text text-anchor="middle" x="135.5" y="-89.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- R&#45;&gt;W -->
+<g id="edge7" class="edge">
+<title>R&#45;&gt;W</title>
+<path fill="none" stroke="#44576a" d="M270.1,-73.04C266.09,-93.76 256.23,-142.68 245,-183 242.93,-190.43 240.3,-198.53 237.94,-205.41"/>
+<polygon fill="#44576a" stroke="#44576a" points="235.7,-204.94 235.7,-211.82 239.99,-206.43 235.7,-204.94"/>
+</g>
+<!-- A -->
+<g id="node9" class="node">
+<title>A</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="139,-22 17,-22 17,0 139,0 139,-22"/>
+<text text-anchor="middle" x="78" y="-8.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Answer with its conditions</text>
+</g>
+<!-- K&#45;&gt;A -->
+<g id="edge9" class="edge">
+<title>K&#45;&gt;A</title>
+<path fill="none" stroke="#44576a" d="M78,-50.61C78,-44.29 78,-36.07 78,-28.84"/>
+<polygon fill="#44576a" stroke="#44576a" points="80.28,-28.54 78,-22.04 75.73,-28.54 80.28,-28.54"/>
+</g>
+</g>
+</svg>

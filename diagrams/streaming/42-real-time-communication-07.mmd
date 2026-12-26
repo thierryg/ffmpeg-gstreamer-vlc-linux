@@ -1,0 +1,13 @@
+---
+title: Bandwidth estimation with transport-wide feedback
+---
+flowchart LR
+  E[Encoder]:::user --> P["Pacer: spread the packets"]:::kernel
+  P --> N[Network]:::net
+  N --> R["Receiver: arrival time of each packet"]:::user
+  R -->|"TWCC feedback, every 50 to 100 ms"| D["Delay trend: is the queue growing?"]:::good
+  R -->|"loss"| L["Loss: above 10%, reduce"]:::good
+  D --> T[Target bitrate]:::sec
+  L --> T
+  T --> E
+  T --> P

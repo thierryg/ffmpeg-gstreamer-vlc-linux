@@ -1,0 +1,14 @@
+#!/usr/bin/env bpftrace
+// v4l2-ioctl.bt: V4L2 ioctls of each program: number of calls, total time, failures.
+// The type byte of V4L2 requests is 'V' (0x56). The low byte is the number: 0 QUERYCAP, 5 S_FMT,
+// 8 REQBUFS, 15 QBUF, 17 DQBUF, 18 STREAMON.
+tracepoint:syscalls:sys_enter_ioctl /((args.cmd >> 8) & 0xff) == 0x56/ {
+    @t[tid] = nsecs; @c[tid] = args.cmd & 0xff;
+}
+
+tracepoint:syscalls:sys_exit_ioctl /@t[tid]/ {
+    @calls[comm, @c[tid]] = count();
+    @total_us[comm, @c[tid]] = sum((nsecs - @t[tid]) / 1000);
+    if (args.ret < 0) { @failed[comm, @c[tid], -args.ret] = count(); }
+    delete(@t, tid); delete(@c, tid);
+}

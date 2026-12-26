@@ -1,0 +1,8 @@
+---
+title: Attack surface of a media application
+---
+flowchart LR
+  F[File or stream of an unknown person]:::bad --> P[Protocol: redirects, local files]:::bad
+  P --> D[Demultiplexer: sizes, offsets]:::bad --> C[Decoder: C and assembly]:::bad --> R[Renderer, GPU driver]:::kernel
+  F --> S[Subtitles: fonts, scripts, HTML]:::bad
+  F --> L[Playlist: refers to other URLs]:::bad

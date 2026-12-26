@@ -1,0 +1,13 @@
+# Two of these run in the test, on the ports 5070 and 5080: no sound card is used.
+module_path             /usr/lib/baresip/modules
+module                  stdio.so
+module                  opus.so
+module                  g711.so
+module                  ausine.so
+module                  aufile.so
+module_app              account.so
+module_app              menu.so
+audio_source            ausine,440
+audio_alert             aufile,/dev/null
+opus_bitrate            64000
+rtp_stats               yes

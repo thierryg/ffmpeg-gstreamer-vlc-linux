@@ -1,0 +1,18 @@
+---
+title: Sources of hotplug events, from the kernel to the frameworks
+---
+flowchart LR
+  HW[Plug, cable, radio link]:::hw --> K[Kernel driver]:::kernel
+  K -->|netlink, group 1| KE[Kernel uevent]:::kernel
+  KE --> UD[systemd-udevd: rules]:::sec
+  UD -->|netlink, group 2| UE[udev event]:::good
+  K -->|control device| AC[ALSA control events: jack, volume]:::kernel
+  K -->|error of an open file| ER["ENODEV, POLLHUP"]:::bad
+  UE --> WP[WirePlumber]:::user
+  AC --> WP
+  WP --> PR[PipeWire registry events]:::good
+  PR --> PS[PulseAudio subscription]:::user
+  UE --> LC[libcamera: cameraAdded]:::user
+  UE --> GM[GstDeviceMonitor]:::user
+  PR --> GM
+  BZ[BlueZ on D-Bus]:::user --> WP

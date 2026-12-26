@@ -1,0 +1,11 @@
+GStreamer Application Development Manual, GStreamer project, https://gstreamer.freedesktop.org/documentation/application-development/
+GStreamer Plugin Writer's Guide, GStreamer project, https://gstreamer.freedesktop.org/documentation/plugin-development/
+GStreamer Core Library reference, GStreamer project, https://gstreamer.freedesktop.org/documentation/gstreamer/
+GStreamer 1.24 release notes, GStreamer project, https://gstreamer.freedesktop.org/releases/1.24/
+GStreamer 1.26 release notes, GStreamer project, https://gstreamer.freedesktop.org/releases/1.26/
+GStreamer 1.28 release notes, GStreamer project, https://gstreamer.freedesktop.org/releases/1.28/
+gst-plugins-rs, GStreamer project, https://gitlab.freedesktop.org/gstreamer/gst-plugins-rs
+gstreamer-rs, GStreamer project, https://gitlab.freedesktop.org/gstreamer/gstreamer-rs
+go-gst, go-gst contributors, https://github.com/go-gst/go-gst
+node-gtk, romgrk and contributors, https://github.com/romgrk/node-gtk
+Graphviz documentation, Graphviz authors, https://graphviz.org/documentation/

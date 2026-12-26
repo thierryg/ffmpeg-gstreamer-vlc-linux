@@ -1,0 +1,11 @@
+---
+title: The interleaving loop of encode.c
+---
+flowchart TB
+  A{{av_compare_ts: is the video late?}} -->|Yes| V[Draw a picture, send to the video encoder]:::user
+  A -->|No| S[Compute 1024 samples, send to the audio encoder]:::user
+  V --> W[Rescale, av_interleaved_write_frame]:::good
+  S --> W
+  W --> E{{Duration reached?}}
+  E -->|No| A
+  E -->|Yes| F[Flush both encoders, av_write_trailer]:::good

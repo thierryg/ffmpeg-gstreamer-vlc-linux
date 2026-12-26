@@ -1,0 +1,636 @@
+[
+ {
+  "element": "nvav1dec",
+  "rank": 257,
+  "role": "decode",
+  "codec": "av1",
+  "profiles": [
+   "main"
+  ],
+  "memory": [
+   "CUDAMemory",
+   "GLMemory",
+   "SystemMemory"
+  ],
+  "max_width": 8192,
+  "works": true,
+  "output": "video/x-raw(memory:CUDAMemory), format=(string)NV12, width=(",
+  "error": null
+ },
+ {
+  "element": "vaav1dec",
+  "rank": 257,
+  "role": "decode",
+  "codec": "av1",
+  "profiles": [
+   "main"
+  ],
+  "memory": [
+   "VAMemory",
+   "DMABuf",
+   "SystemMemory"
+  ],
+  "max_width": 16384,
+  "works": true,
+  "output": "video/x-raw, format=(string)NV12, width=(int)1280, height=(i",
+  "error": null
+ },
+ {
+  "element": "nvh264dec",
+  "rank": 257,
+  "role": "decode",
+  "codec": "h264",
+  "profiles": [
+   "high",
+   "main",
+   "constrained-high",
+   "constrained-baseline",
+   "baseline",
+   "progressive-high"
+  ],
+  "memory": [
+   "CUDAMemory",
+   "GLMemory",
+   "SystemMemory"
+  ],
+  "max_width": 4096,
+  "works": true,
+  "output": "video/x-raw(memory:CUDAMemory), format=(string)NV12, width=(",
+  "error": null
+ },
+ {
+  "element": "qsvh264dec",
+  "rank": 64,
+  "role": "decode",
+  "codec": "h264",
+  "profiles": [
+   "high",
+   "progressive-high",
+   "constrained-high",
+   "main",
+   "constrained-baseline",
+   "baseline"
+  ],
+  "memory": [
+   "SystemMemory"
+  ],
+  "max_width": 8192,
+  "works": true,
+  "output": "video/x-raw, format=(string)NV12, width=(int)1280, height=(i",
+  "error": null
+ },
+ {
+  "element": "vah264dec",
+  "rank": 257,
+  "role": "decode",
+  "codec": "h264",
+  "profiles": [
+   "main",
+   "extended",
+   "baseline",
+   "high",
+   "progressive-high",
+   "constrained-high",
+   "constrained-baseline"
+  ],
+  "memory": [
+   "VAMemory",
+   "DMABuf",
+   "SystemMemory"
+  ],
+  "max_width": 8192,
+  "works": true,
+  "output": "video/x-raw, format=(string)NV12, width=(int)1280, height=(i",
+  "error": null
+ },
+ {
+  "element": "nvh265dec",
+  "rank": 257,
+  "role": "decode",
+  "codec": "h265",
+  "profiles": [
+   "main",
+   "main-10",
+   "main-12",
+   "main-444",
+   "main-444-10",
+   "main-444-12"
+  ],
+  "memory": [
+   "CUDAMemory",
+   "GLMemory",
+   "SystemMemory"
+  ],
+  "max_width": 8192,
+  "works": true,
+  "output": "video/x-raw(memory:CUDAMemory), format=(string)NV12, width=(",
+  "error": null
+ },
+ {
+  "element": "qsvh265dec",
+  "rank": 64,
+  "role": "decode",
+  "codec": "h265",
+  "profiles": [
+   "main",
+   "main-10",
+   "main-12",
+   "main-422-10",
+   "main-422-12",
+   "main-444",
+   "main-444-10",
+   "main-444-12"
+  ],
+  "memory": [
+   "SystemMemory"
+  ],
+  "max_width": 16384,
+  "works": true,
+  "output": "video/x-raw, format=(string)NV12, width=(int)1280, height=(i",
+  "error": null
+ },
+ {
+  "element": "vah265dec",
+  "rank": 257,
+  "role": "decode",
+  "codec": "h265",
+  "profiles": [
+   "main",
+   "main-intra",
+   "main-still-picture",
+   "main-10",
+   "main-10-intra",
+   "main-12",
+   "main-422-10",
+   "main-422-12",
+   "main-444",
+   "main-444-10",
+   "main-444-12",
+   "screen-extended-main",
+   "screen-extended-main-10",
+   "screen-extended-main-444",
+   "screen-extended-main-444-10"
+  ],
+  "memory": [
+   "VAMemory",
+   "DMABuf",
+   "SystemMemory"
+  ],
+  "max_width": 16384,
+  "works": true,
+  "output": "video/x-raw, format=(string)NV12, width=(int)1280, height=(i",
+  "error": null
+ },
+ {
+  "element": "nvjpegdec",
+  "rank": 256,
+  "role": "decode",
+  "codec": "jpeg",
+  "profiles": [],
+  "memory": [
+   "CUDAMemory",
+   "GLMemory",
+   "SystemMemory"
+  ],
+  "max_width": 32768,
+  "works": true,
+  "output": "video/x-raw(memory:CUDAMemory), format=(string)NV12, width=(",
+  "error": null
+ },
+ {
+  "element": "qsvjpegdec",
+  "rank": 128,
+  "role": "decode",
+  "codec": "jpeg",
+  "profiles": [],
+  "memory": [
+   "SystemMemory"
+  ],
+  "max_width": 16384,
+  "works": false,
+  "output": null,
+  "error": "Internal data stream error."
+ },
+ {
+  "element": "nvmpegvideodec",
+  "rank": 256,
+  "role": "decode",
+  "codec": "mpeg1",
+  "profiles": [],
+  "memory": [
+   "CUDAMemory",
+   "GLMemory",
+   "SystemMemory"
+  ],
+  "max_width": 4080,
+  "works": true,
+  "output": "video/x-raw(memory:CUDAMemory), format=(string)NV12, width=(",
+  "error": null
+ },
+ {
+  "element": "nvmpeg2videodec",
+  "rank": 256,
+  "role": "decode",
+  "codec": "mpeg2",
+  "profiles": [],
+  "memory": [
+   "CUDAMemory",
+   "GLMemory",
+   "SystemMemory"
+  ],
+  "max_width": 4080,
+  "works": true,
+  "output": "video/x-raw(memory:CUDAMemory), format=(string)NV12, width=(",
+  "error": null
+ },
+ {
+  "element": "vampeg2dec",
+  "rank": 257,
+  "role": "decode",
+  "codec": "mpeg2",
+  "profiles": [
+   "simple",
+   "main"
+  ],
+  "memory": [
+   "VAMemory",
+   "DMABuf",
+   "SystemMemory"
+  ],
+  "max_width": 2048,
+  "works": true,
+  "output": "video/x-raw, format=(string)NV12, width=(int)1280, height=(i",
+  "error": null
+ },
+ {
+  "element": "nvmpeg4videodec",
+  "rank": 256,
+  "role": "decode",
+  "codec": "mpeg4",
+  "profiles": [],
+  "memory": [
+   "CUDAMemory",
+   "GLMemory",
+   "SystemMemory"
+  ],
+  "max_width": 2048,
+  "works": true,
+  "output": "video/x-raw(memory:CUDAMemory), format=(string)NV12, width=(",
+  "error": null
+ },
+ {
+  "element": "nvvp8dec",
+  "rank": 256,
+  "role": "decode",
+  "codec": "vp8",
+  "profiles": [],
+  "memory": [
+   "CUDAMemory",
+   "GLMemory",
+   "SystemMemory"
+  ],
+  "max_width": 4096,
+  "works": true,
+  "output": "video/x-raw(memory:CUDAMemory), format=(string)NV12, width=(",
+  "error": null
+ },
+ {
+  "element": "vavp8dec",
+  "rank": 257,
+  "role": "decode",
+  "codec": "vp8",
+  "profiles": [],
+  "memory": [
+   "VAMemory",
+   "DMABuf",
+   "SystemMemory"
+  ],
+  "max_width": 4096,
+  "works": true,
+  "output": "video/x-raw, format=(string)NV12, width=(int)1280, height=(i",
+  "error": null
+ },
+ {
+  "element": "nvvp9dec",
+  "rank": 256,
+  "role": "decode",
+  "codec": "vp9",
+  "profiles": [],
+  "memory": [
+   "CUDAMemory",
+   "GLMemory",
+   "SystemMemory"
+  ],
+  "max_width": 8192,
+  "works": true,
+  "output": "video/x-raw(memory:CUDAMemory), format=(string)NV12, width=(",
+  "error": null
+ },
+ {
+  "element": "qsvvp9dec",
+  "rank": 64,
+  "role": "decode",
+  "codec": "vp9",
+  "profiles": [],
+  "memory": [
+   "SystemMemory"
+  ],
+  "max_width": 16384,
+  "works": true,
+  "output": "video/x-raw, format=(string)NV12, width=(int)1280, height=(i",
+  "error": null
+ },
+ {
+  "element": "vavp9dec",
+  "rank": 257,
+  "role": "decode",
+  "codec": "vp9",
+  "profiles": [],
+  "memory": [
+   "VAMemory",
+   "DMABuf",
+   "SystemMemory"
+  ],
+  "max_width": 16384,
+  "works": true,
+  "output": "video/x-raw, format=(string)NV12, width=(int)1280, height=(i",
+  "error": null
+ },
+ {
+  "element": "nvautogpuh264enc",
+  "rank": 0,
+  "role": "encode",
+  "codec": "h264",
+  "profiles": [
+   "main",
+   "high",
+   "constrained-baseline",
+   "baseline",
+   "high-4:4:4"
+  ],
+  "memory": [
+   "CUDAMemory",
+   "GLMemory",
+   "SystemMemory"
+  ],
+  "max_width": 4096,
+  "works": true,
+  "output": "video/x-raw, format=(string)I420, width=(int)1280, height=(i",
+  "error": null
+ },
+ {
+  "element": "nvh264enc",
+  "rank": 257,
+  "role": "encode",
+  "codec": "h264",
+  "profiles": [
+   "main",
+   "high",
+   "constrained-baseline",
+   "baseline",
+   "high-4:4:4"
+  ],
+  "memory": [
+   "CUDAMemory",
+   "GLMemory",
+   "SystemMemory"
+  ],
+  "max_width": 4096,
+  "works": true,
+  "output": "video/x-raw, format=(string)I420, width=(int)1280, height=(i",
+  "error": null
+ },
+ {
+  "element": "qsvh264enc",
+  "rank": 0,
+  "role": "encode",
+  "codec": "h264",
+  "profiles": [
+   "high",
+   "main",
+   "constrained-baseline",
+   "progressive-high",
+   "constrained-high",
+   "baseline"
+  ],
+  "memory": [
+   "VAMemory",
+   "SystemMemory"
+  ],
+  "max_width": 4096,
+  "works": true,
+  "output": "video/x-raw, format=(string)I420, width=(int)1280, height=(i",
+  "error": null
+ },
+ {
+  "element": "vah264enc",
+  "rank": 0,
+  "role": "encode",
+  "codec": "h264",
+  "profiles": [
+   "main",
+   "high",
+   "constrained-baseline"
+  ],
+  "memory": [
+   "VAMemory",
+   "DMABuf",
+   "SystemMemory"
+  ],
+  "max_width": 4096,
+  "works": true,
+  "output": "video/x-raw, format=(string)I420, width=(int)1280, height=(i",
+  "error": null
+ },
+ {
+  "element": "vah264lpenc",
+  "rank": 0,
+  "role": "encode",
+  "codec": "h264",
+  "profiles": [
+   "main",
+   "high",
+   "constrained-baseline"
+  ],
+  "memory": [
+   "VAMemory",
+   "DMABuf",
+   "SystemMemory"
+  ],
+  "max_width": 4096,
+  "works": true,
+  "output": "video/x-raw, format=(string)I420, width=(int)1280, height=(i",
+  "error": null
+ },
+ {
+  "element": "nvautogpuh265enc",
+  "rank": 0,
+  "role": "encode",
+  "codec": "h265",
+  "profiles": [
+   "main",
+   "main-10",
+   "main-444",
+   "main-444-10"
+  ],
+  "memory": [
+   "CUDAMemory",
+   "GLMemory",
+   "SystemMemory"
+  ],
+  "max_width": 8192,
+  "works": true,
+  "output": "video/x-raw, format=(string)I420_10LE, width=(int)1280, heig",
+  "error": null
+ },
+ {
+  "element": "nvh265enc",
+  "rank": 257,
+  "role": "encode",
+  "codec": "h265",
+  "profiles": [
+   "main",
+   "main-10",
+   "main-444",
+   "main-444-10"
+  ],
+  "memory": [
+   "CUDAMemory",
+   "GLMemory",
+   "SystemMemory"
+  ],
+  "max_width": 8192,
+  "works": true,
+  "output": "video/x-raw, format=(string)I420_10LE, width=(int)1280, heig",
+  "error": null
+ },
+ {
+  "element": "qsvh265enc",
+  "rank": 0,
+  "role": "encode",
+  "codec": "h265",
+  "profiles": [
+   "main",
+   "main-10"
+  ],
+  "memory": [
+   "VAMemory",
+   "SystemMemory"
+  ],
+  "max_width": 16384,
+  "works": true,
+  "output": "video/x-raw, format=(string)I420_10LE, width=(int)1280, heig",
+  "error": null
+ },
+ {
+  "element": "vah265enc",
+  "rank": 0,
+  "role": "encode",
+  "codec": "h265",
+  "profiles": [
+   "main",
+   "main-10",
+   "main-12",
+   "main-422-10",
+   "main-422-12"
+  ],
+  "memory": [
+   "VAMemory",
+   "DMABuf",
+   "SystemMemory"
+  ],
+  "max_width": 16384,
+  "works": true,
+  "output": "video/x-raw, format=(string)I422_12LE, width=(int)1280, heig",
+  "error": null
+ },
+ {
+  "element": "vah265lpenc",
+  "rank": 0,
+  "role": "encode",
+  "codec": "h265",
+  "profiles": [
+   "main",
+   "main-10",
+   "main-444",
+   "main-444-10",
+   "screen-extended-main",
+   "screen-extended-main-10",
+   "screen-extended-main-444",
+   "screen-extended-main-444-10"
+  ],
+  "memory": [
+   "VAMemory",
+   "DMABuf",
+   "SystemMemory"
+  ],
+  "max_width": 16384,
+  "works": true,
+  "output": "video/x-raw, format=(string)Y444_10LE, width=(int)1280, heig",
+  "error": null
+ },
+ {
+  "element": "qsvjpegenc",
+  "rank": 0,
+  "role": "encode",
+  "codec": "jpeg",
+  "profiles": [],
+  "memory": [
+   "VAMemory",
+   "SystemMemory"
+  ],
+  "max_width": 16384,
+  "works": true,
+  "output": "video/x-raw, format=(string)RGB, width=(int)1280, height=(in",
+  "error": null
+ },
+ {
+  "element": "vajpegenc",
+  "rank": 0,
+  "role": "encode",
+  "codec": "jpeg",
+  "profiles": [],
+  "memory": [
+   "VAMemory",
+   "DMABuf",
+   "SystemMemory"
+  ],
+  "max_width": 16384,
+  "note": "only with format=NV12",
+  "works": true,
+  "output": "video/x-raw, format=(string)I420, width=(int)1280, height=(i",
+  "error": null
+ },
+ {
+  "element": "qsvvp9enc",
+  "rank": 0,
+  "role": "encode",
+  "codec": "vp9",
+  "profiles": [],
+  "memory": [
+   "VAMemory",
+   "SystemMemory"
+  ],
+  "max_width": 8192,
+  "works": true,
+  "output": "video/x-raw, format=(string)Y444_10LE, width=(int)1280, heig",
+  "error": null
+ },
+ {
+  "element": "vavp9lpenc",
+  "rank": 0,
+  "role": "encode",
+  "codec": "vp9",
+  "profiles": [],
+  "memory": [
+   "VAMemory",
+   "DMABuf",
+   "SystemMemory"
+  ],
+  "max_width": 8192,
+  "note": "only with format=NV12",
+  "works": true,
+  "output": "video/x-raw, format=(string)I420, width=(int)1280, height=(i",
+  "error": null
+ }
+]

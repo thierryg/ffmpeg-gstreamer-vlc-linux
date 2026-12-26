@@ -1,0 +1,127 @@
+<svg width="394pt" height="382pt"
+ viewBox="0.00 0.00 393.70 382.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 378.6)">
+<title>G</title>
+<!-- libvlc_instance_t -->
+<g id="node1" class="node">
+<title>libvlc_instance_t</title>
+<polygon fill="#e3eefb" stroke="transparent" points="142,-354.5 142,-374.5 235,-374.5 235,-354.5 142,-354.5"/>
+<polygon fill="none" stroke="#2f6db3" points="142,-354.5 142,-374.5 235,-374.5 235,-354.5 142,-354.5"/>
+<text text-anchor="start" x="152" y="-363.3" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">libvlc_instance_t</text>
+<polygon fill="white" stroke="transparent" points="142,-335.5 142,-354.5 235,-354.5 235,-335.5 142,-335.5"/>
+<polygon fill="none" stroke="#2f6db3" points="142,-335.5 142,-354.5 235,-354.5 235,-335.5 142,-335.5"/>
+<text text-anchor="start" x="147" y="-343.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">options, modules, log</text>
+<polygon fill="white" stroke="transparent" points="142,-307.5 142,-335.5 235,-335.5 235,-307.5 142,-307.5"/>
+<polygon fill="none" stroke="#2f6db3" points="142,-307.5 142,-335.5 235,-335.5 235,-307.5 142,-307.5"/>
+<text text-anchor="start" x="147" y="-324.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+libvlc_new(argc, argv)</text>
+<text text-anchor="start" x="147" y="-315.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+libvlc_log_set(cb)</text>
+</g>
+<!-- libvlc_media_t -->
+<g id="node2" class="node">
+<title>libvlc_media_t</title>
+<polygon fill="#e3eefb" stroke="transparent" points="109,-130.5 109,-150.5 279,-150.5 279,-130.5 109,-130.5"/>
+<polygon fill="none" stroke="#2f6db3" points="109,-130.5 109,-150.5 279,-150.5 279,-130.5 109,-130.5"/>
+<text text-anchor="start" x="162.5" y="-139.3" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">libvlc_media_t</text>
+<polygon fill="white" stroke="transparent" points="109,-111.5 109,-130.5 279,-130.5 279,-111.5 109,-111.5"/>
+<polygon fill="none" stroke="#2f6db3" points="109,-111.5 109,-130.5 279,-130.5 279,-111.5 109,-111.5"/>
+<text text-anchor="start" x="114" y="-119.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">MRL, options, tracks, metadata</text>
+<polygon fill="white" stroke="transparent" points="109,-83.5 109,-111.5 279,-111.5 279,-83.5 109,-83.5"/>
+<polygon fill="none" stroke="#2f6db3" points="109,-83.5 109,-111.5 279,-111.5 279,-83.5 109,-83.5"/>
+<text text-anchor="start" x="114" y="-100.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+new_path() new_location() new_callbacks()</text>
+<text text-anchor="start" x="114" y="-91.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+parse_with_options()</text>
+</g>
+<!-- libvlc_instance_t&#45;&gt;libvlc_media_t -->
+<g id="edge1" class="edge">
+<title>libvlc_instance_t&#45;&gt;libvlc_media_t</title>
+<path fill="none" stroke="#44576a" d="M188.89,-307.74C189.97,-267.79 191.79,-200.31 192.94,-157.65"/>
+<polygon fill="#44576a" stroke="#44576a" points="193.12,-151.03 195.87,-157.61 193.03,-154.28 192.95,-157.53 192.95,-157.53 192.95,-157.53 193.03,-154.28 190.02,-157.45 193.12,-151.03 193.12,-151.03"/>
+<text text-anchor="middle" x="205.5" y="-227.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">creates</text>
+</g>
+<!-- libvlc_media_player_t -->
+<g id="node3" class="node">
+<title>libvlc_media_player_t</title>
+<polygon fill="#e3eefb" stroke="transparent" points="256,-242.5 256,-262.5 370,-262.5 370,-242.5 256,-242.5"/>
+<polygon fill="none" stroke="#2f6db3" points="256,-242.5 256,-262.5 370,-262.5 370,-242.5 256,-242.5"/>
+<text text-anchor="start" x="265.5" y="-251.3" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">libvlc_media_player_t</text>
+<polygon fill="white" stroke="transparent" points="256,-223.5 256,-242.5 370,-242.5 370,-223.5 256,-223.5"/>
+<polygon fill="none" stroke="#2f6db3" points="256,-223.5 256,-242.5 370,-242.5 370,-223.5 256,-223.5"/>
+<text text-anchor="start" x="261" y="-231.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">one input, one playback state</text>
+<polygon fill="white" stroke="transparent" points="256,-195.5 256,-223.5 370,-223.5 370,-195.5 256,-195.5"/>
+<polygon fill="none" stroke="#2f6db3" points="256,-195.5 256,-223.5 370,-223.5 370,-195.5 256,-195.5"/>
+<text text-anchor="start" x="261" y="-212.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+play() set_pause() stop()</text>
+<text text-anchor="start" x="261" y="-203.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+set_time() set_rate()</text>
+</g>
+<!-- libvlc_instance_t&#45;&gt;libvlc_media_player_t -->
+<g id="edge2" class="edge">
+<title>libvlc_instance_t&#45;&gt;libvlc_media_player_t</title>
+<path fill="none" stroke="#44576a" d="M225.17,-307.79C239.52,-295.16 256.02,-280.64 270.81,-267.62"/>
+<polygon fill="#44576a" stroke="#44576a" points="275.76,-263.27 272.81,-269.76 273.32,-265.42 270.88,-267.56 270.88,-267.56 270.88,-267.56 273.32,-265.42 268.95,-265.37 275.76,-263.27 275.76,-263.27"/>
+<text text-anchor="middle" x="267.5" y="-283.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">creates</text>
+</g>
+<!-- libvlc_renderer_discoverer_t -->
+<g id="node6" class="node">
+<title>libvlc_renderer_discoverer_t</title>
+<polygon fill="#e3eefb" stroke="transparent" points="0,-228.5 0,-248.5 136,-248.5 136,-228.5 0,-228.5"/>
+<polygon fill="none" stroke="#2f6db3" points="0,-228.5 0,-248.5 136,-248.5 136,-228.5 0,-228.5"/>
+<text text-anchor="start" x="5" y="-237.3" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">libvlc_renderer_discoverer_t</text>
+<polygon fill="white" stroke="transparent" points="0,-209.5 0,-228.5 136,-228.5 136,-209.5 0,-209.5"/>
+<polygon fill="none" stroke="#2f6db3" points="0,-209.5 0,-228.5 136,-228.5 136,-209.5 0,-209.5"/>
+<text text-anchor="start" x="5" y="-217.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">Chromecast devices</text>
+</g>
+<!-- libvlc_instance_t&#45;&gt;libvlc_renderer_discoverer_t -->
+<g id="edge3" class="edge">
+<title>libvlc_instance_t&#45;&gt;libvlc_renderer_discoverer_t</title>
+<path fill="none" stroke="#44576a" d="M152.32,-307.79C133.41,-290.46 110.63,-269.57 93.51,-253.88"/>
+<polygon fill="#44576a" stroke="#44576a" points="88.39,-249.19 95.16,-251.43 90.79,-251.39 93.18,-253.58 93.18,-253.58 93.18,-253.58 90.79,-251.39 91.2,-255.74 88.39,-249.19 88.39,-249.19"/>
+<text text-anchor="middle" x="145.5" y="-283.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">creates</text>
+</g>
+<!-- libvlc_event_manager_t -->
+<g id="node5" class="node">
+<title>libvlc_event_manager_t</title>
+<polygon fill="#e3eefb" stroke="transparent" points="208,-18.5 208,-38.5 322,-38.5 322,-18.5 208,-18.5"/>
+<polygon fill="none" stroke="#2f6db3" points="208,-18.5 208,-38.5 322,-38.5 322,-18.5 208,-18.5"/>
+<text text-anchor="start" x="213" y="-27.3" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">libvlc_event_manager_t</text>
+<polygon fill="white" stroke="transparent" points="208,0.5 208,-18.5 322,-18.5 322,0.5 208,0.5"/>
+<polygon fill="none" stroke="#2f6db3" points="208,0.5 208,-18.5 322,-18.5 322,0.5 208,0.5"/>
+<text text-anchor="start" x="213" y="-7.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+attach(type, cb)</text>
+</g>
+<!-- libvlc_media_t&#45;&gt;libvlc_event_manager_t -->
+<g id="edge7" class="edge">
+<title>libvlc_media_t&#45;&gt;libvlc_event_manager_t</title>
+<path fill="none" stroke="#44576a" d="M218.04,-84C227.6,-71.07 238.4,-56.47 247.23,-44.53"/>
+<polygon fill="#44576a" stroke="#44576a" points="251.14,-39.24 249.62,-46.21 249.2,-41.86 247.27,-44.47 247.27,-44.47 247.27,-44.47 249.2,-41.86 244.92,-42.73 251.14,-39.24 251.14,-39.24"/>
+<text text-anchor="middle" x="246.5" y="-59.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">owns</text>
+</g>
+<!-- libvlc_media_player_t&#45;&gt;libvlc_media_t -->
+<g id="edge4" class="edge">
+<title>libvlc_media_player_t&#45;&gt;libvlc_media_t</title>
+<path fill="none" stroke="#44576a" d="M277.62,-195.79C264.07,-183.27 248.52,-168.9 234.53,-155.96"/>
+<polygon fill="#44576a" stroke="#44576a" points="229.45,-151.27 236.21,-153.53 231.84,-153.48 234.22,-155.68 234.22,-155.68 234.22,-155.68 231.84,-153.48 232.24,-157.83 229.45,-151.27 229.45,-151.27"/>
+<text text-anchor="middle" x="266.5" y="-171.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">plays</text>
+</g>
+<!-- libvlc_media_player_t&#45;&gt;libvlc_event_manager_t -->
+<g id="edge6" class="edge">
+<title>libvlc_media_player_t&#45;&gt;libvlc_event_manager_t</title>
+<path fill="none" stroke="#44576a" d="M311.48,-195.8C309.44,-166.14 304.75,-121.45 294,-84 290.19,-70.73 284.03,-56.7 278.36,-45.21"/>
+<polygon fill="#44576a" stroke="#44576a" points="275.29,-39.11 280.83,-43.59 276.75,-42.01 278.21,-44.91 278.21,-44.91 278.21,-44.91 276.75,-42.01 275.6,-46.23 275.29,-39.11 275.29,-39.11"/>
+<text text-anchor="middle" x="315.5" y="-115.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">owns</text>
+</g>
+<!-- libvlc_media_list_player_t -->
+<g id="node4" class="node">
+<title>libvlc_media_list_player_t</title>
+<polygon fill="#e3eefb" stroke="transparent" points="264,-340.5 264,-360.5 387,-360.5 387,-340.5 264,-340.5"/>
+<polygon fill="none" stroke="#2f6db3" points="264,-340.5 264,-360.5 387,-360.5 387,-340.5 264,-340.5"/>
+<text text-anchor="start" x="269" y="-349.3" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">libvlc_media_list_player_t</text>
+<polygon fill="white" stroke="transparent" points="264,-321.5 264,-340.5 387,-340.5 387,-321.5 264,-321.5"/>
+<polygon fill="none" stroke="#2f6db3" points="264,-321.5 264,-340.5 387,-340.5 387,-321.5 264,-321.5"/>
+<text text-anchor="start" x="269" y="-329.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+play_item() next()</text>
+</g>
+<!-- libvlc_media_list_player_t&#45;&gt;libvlc_media_player_t -->
+<g id="edge5" class="edge">
+<title>libvlc_media_list_player_t&#45;&gt;libvlc_media_player_t</title>
+<path fill="none" stroke="#44576a" d="M322.96,-321.84C321.42,-307.66 319.23,-287.65 317.31,-269.98"/>
+<polygon fill="#44576a" stroke="#44576a" points="316.55,-263.08 320.17,-269.22 316.91,-266.31 317.26,-269.54 317.26,-269.54 317.26,-269.54 316.91,-266.31 314.35,-269.86 316.55,-263.08 316.55,-263.08"/>
+<text text-anchor="middle" x="330" y="-283.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">drives</text>
+</g>
+</g>
+</svg>

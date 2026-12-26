@@ -1,0 +1,11 @@
+---
+title: Tools by stage of the work
+---
+flowchart LR
+  A[Capture: OBS, wf-recorder, arecord, v4l2-ctl]:::hw --> B[Inspect: MediaInfo, ffprobe, ExifTool]:::user
+  B --> C[Edit: Kdenlive, Shotcut, Blender, Audacity]:::user
+  C --> D[Encode: HandBrake, x264, SVT-AV1, opusenc]:::user
+  D --> E[Package: MKVToolNix, GPAC, Shaka Packager]:::good
+  E --> F[Publish: MediaMTX, nginx-rtmp, Icecast]:::net
+  F --> G[Play: mpv, VLC, ffplay]:::user
+  D --> H[Measure: VMAF, ebur128]:::sec

@@ -1,0 +1,19 @@
+---
+title: Three ways to connect a group
+---
+flowchart LR
+  subgraph ME[Mesh]
+    A1[A]:::user <--> B1[B]:::user
+    B1 <--> C1[C]:::user
+    A1 <--> C1
+  end
+  subgraph MC[MCU]
+    A2[A]:::user <--> X["Decode, mix, encode"]:::bad
+    B2[B]:::user <--> X
+    C2[C]:::user <--> X
+  end
+  subgraph SF[SFU]
+    A3[A]:::user <--> Y["Forward packets"]:::good
+    B3[B]:::user <--> Y
+    C3[C]:::user <--> Y
+  end

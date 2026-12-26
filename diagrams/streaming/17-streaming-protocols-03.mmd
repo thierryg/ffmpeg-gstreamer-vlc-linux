@@ -1,0 +1,17 @@
+---
+title: RTSP session of a player
+---
+sequenceDiagram
+  participant P as Player
+  participant S as Camera or server
+  P->>S: OPTIONS
+  S-->>P: 200, list of the methods
+  P->>S: DESCRIBE
+  S-->>P: 401, then 200 with the SDP
+  P->>S: SETUP track 1, transport UDP ports or TCP interleaved
+  S-->>P: 200, session identifier
+  P->>S: PLAY
+  S-->>P: 200
+  S->>P: RTP and RTCP
+  P->>S: GET_PARAMETER, every 30 s, keep-alive
+  P->>S: TEARDOWN

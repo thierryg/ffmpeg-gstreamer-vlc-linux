@@ -1,0 +1,5 @@
+Clock offset: Difference between two clocks at the same moment. Four time stamps estimate it, with an error of half of the path asymmetry.
+Extended sequence number: The 16-bit sequence number of RTP with the number of wraps in the upper 16 bits.
+Percentile: Value below which a given part of the measurements is found. p99 = 99 % are lower.
+SegmentTimeline: List of the durations of DASH segments, with repetitions, from which the player builds the addresses.
+Transit time: In RTP, arrival time minus time stamp, in units of the media clock. Only its variation has a meaning.

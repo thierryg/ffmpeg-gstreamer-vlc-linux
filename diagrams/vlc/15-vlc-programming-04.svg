@@ -1,0 +1,111 @@
+<svg width="551pt" height="217pt"
+ viewBox="0.00 0.00 550.70 217.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 213.6)">
+<title>G</title>
+<!-- Q1 -->
+<g id="node1" class="node">
+<title>Q1</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="291,-210 211,-178 291,-146 371,-178 291,-210"/>
+<text text-anchor="middle" x="291" y="-185.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Is the source or the</text>
+<text text-anchor="middle" x="291" y="-175.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">format unknown to</text>
+<text text-anchor="middle" x="291" y="-165.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">VLC?</text>
+</g>
+<!-- Q2 -->
+<g id="node2" class="node">
+<title>Q2</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="197,-119 122,-87 197,-55 272,-87 197,-119"/>
+<text text-anchor="middle" x="197" y="-94.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Only your</text>
+<text text-anchor="middle" x="197" y="-84.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">application needs</text>
+<text text-anchor="middle" x="197" y="-74.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">it?</text>
+</g>
+<!-- Q1&#45;&gt;Q2 -->
+<g id="edge1" class="edge">
+<title>Q1&#45;&gt;Q2</title>
+<path fill="none" stroke="#44576a" d="M267.76,-155C254.69,-142.62 238.29,-127.09 224.57,-114.1"/>
+<polygon fill="#44576a" stroke="#44576a" points="225.93,-112.26 219.64,-109.44 222.8,-115.56 225.93,-112.26"/>
+<text text-anchor="middle" x="255.5" y="-130.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- Q3 -->
+<g id="node5" class="node">
+<title>Q3</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="371,-109 301,-87 371,-65 441,-87 371,-109"/>
+<text text-anchor="middle" x="371" y="-89.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Do you need the</text>
+<text text-anchor="middle" x="371" y="-79.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">pixels?</text>
+</g>
+<!-- Q1&#45;&gt;Q3 -->
+<g id="edge4" class="edge">
+<title>Q1&#45;&gt;Q3</title>
+<path fill="none" stroke="#44576a" d="M311.6,-154.08C323.94,-140.35 339.54,-123 351.65,-109.52"/>
+<polygon fill="#44576a" stroke="#44576a" points="353.62,-110.74 356.28,-104.38 350.24,-107.69 353.62,-110.74"/>
+<text text-anchor="middle" x="341" y="-130.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- A -->
+<g id="node3" class="node">
+<title>A</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="140,-25 0,-25 0,-3 140,-3 140,-25"/>
+<text text-anchor="middle" x="70" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">libvlc_media_new_callbacks()</text>
+</g>
+<!-- Q2&#45;&gt;A -->
+<g id="edge2" class="edge">
+<title>Q2&#45;&gt;A</title>
+<path fill="none" stroke="#44576a" d="M165.28,-68.27C143.08,-55.86 113.9,-39.54 93.71,-28.25"/>
+<polygon fill="#44576a" stroke="#44576a" points="94.79,-26.25 88,-25.07 92.57,-30.22 94.79,-26.25"/>
+<text text-anchor="middle" x="131.5" y="-39.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- B -->
+<g id="node4" class="node">
+<title>B</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="240,-28 154,-28 154,0 240,0 240,-28"/>
+<text text-anchor="middle" x="197" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">access or demux</text>
+<text text-anchor="middle" x="197" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">module</text>
+</g>
+<!-- Q2&#45;&gt;B -->
+<g id="edge3" class="edge">
+<title>Q2&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M197,-54.65C197,-47.92 197,-40.99 197,-34.85"/>
+<polygon fill="#44576a" stroke="#44576a" points="199.28,-34.55 197,-28.05 194.73,-34.55 199.28,-34.55"/>
+<text text-anchor="middle" x="204" y="-39.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- C -->
+<g id="node6" class="node">
+<title>C</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="326,-28 254,-28 254,0 326,0 326,-28"/>
+<text text-anchor="middle" x="290" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">LibVLC video</text>
+<text text-anchor="middle" x="290" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">callbacks</text>
+</g>
+<!-- Q3&#45;&gt;C -->
+<g id="edge5" class="edge">
+<title>Q3&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M353.02,-70.24C340.27,-59.06 323.14,-44.05 309.96,-32.5"/>
+<polygon fill="#44576a" stroke="#44576a" points="311.33,-30.67 304.94,-28.1 308.33,-34.09 311.33,-30.67"/>
+<text text-anchor="middle" x="344.5" y="-39.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> to analyze </text>
+</g>
+<!-- D -->
+<g id="node7" class="node">
+<title>D</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="432,-25 340,-25 340,-3 432,-3 432,-25"/>
+<text text-anchor="middle" x="386" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">video filter module</text>
+</g>
+<!-- Q3&#45;&gt;D -->
+<g id="edge6" class="edge">
+<title>Q3&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M375.18,-66.22C377.46,-55.42 380.26,-42.19 382.43,-31.87"/>
+<polygon fill="#44576a" stroke="#44576a" points="384.71,-32.1 383.83,-25.27 380.26,-31.16 384.71,-32.1"/>
+<text text-anchor="middle" x="414" y="-39.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> to modify in VLC </text>
+</g>
+<!-- E -->
+<g id="node8" class="node">
+<title>E</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="543.5,-28 446.5,-28 446.5,0 543.5,0 543.5,-28"/>
+<text text-anchor="middle" x="495" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">LibVLC player, or rc</text>
+<text text-anchor="middle" x="495" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">and http interfaces</text>
+</g>
+<!-- Q3&#45;&gt;E -->
+<g id="edge7" class="edge">
+<title>Q3&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M397.78,-73.25C413.03,-65.75 432.36,-55.83 449,-46 456.26,-41.72 463.93,-36.74 470.88,-32.04"/>
+<polygon fill="#44576a" stroke="#44576a" points="472.44,-33.73 476.53,-28.19 469.88,-29.97 472.44,-33.73"/>
+<text text-anchor="middle" x="470" y="-39.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+</g>
+</svg>

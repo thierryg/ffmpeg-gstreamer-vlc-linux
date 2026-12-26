@@ -1,0 +1,10 @@
+---
+title: Two reference counts for one memory block
+---
+flowchart LR
+  P["Buffer pool of GStreamer"]:::hw --> B["GstBuffer, mapped for reading"]:::kernel
+  B --> H["struct held: GstVideoFrame"]:::sec
+  H --> R["AVBufferRef with a free callback"]:::user
+  R --> F["AVFrame given to the encoder"]:::good
+  F -->|"last unref by x264"| X["release_held(): unmap, unref"]:::sec
+  X -->|"returns to the pool"| P

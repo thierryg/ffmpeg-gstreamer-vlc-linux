@@ -1,0 +1,4 @@
+weasyprint>=57
+markdown-it-py>=2.1
+Pygments>=2.12
+Pillow

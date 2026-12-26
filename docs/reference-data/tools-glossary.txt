@@ -1,0 +1,26 @@
+AEC: acoustic echo cancellation; removes from the microphone signal the sound played by the loudspeaker.
+AGC: automatic gain control; keeps the level of the voice constant.
+Candidate: transport address that ICE can use: host, server reflexive, peer reflexive, or relay.
+Concealment: replacement of lost audio or video by an estimate made by the decoder.
+DTX: discontinuous transmission; no packets are sent during silence.
+FIR: full intra request; RTCP message that asks for a key frame.
+GCC: Google Congestion Control; bitrate estimation from the delay trend and the loss.
+ICE: Interactive Connectivity Establishment; finds a working path between two peers behind NATs.
+LADSPA: simple standard for Linux audio effect plug-ins.
+LV2: extensible successor of LADSPA, with MIDI, state, and user interfaces.
+MCU: multipoint control unit; server that decodes, mixes, and encodes the streams of a conference.
+Null sink: virtual audio output without hardware, whose monitor can be recorded.
+Offer and answer: SDP negotiation where one side proposes and the other keeps a subset.
+Pacer: component that spreads the packets of a frame over time.
+PLI: picture loss indication; RTCP message that reports a damaged picture.
+Portal: D-Bus service that gives a sandboxed or Wayland program access to the screen, camera, or files, with the consent of the user.
+RTX: retransmission stream of RTP, used after a NACK.
+SDP: Session Description Protocol; text that lists the media, codecs, addresses, and keys of a session.
+SFrame: end-to-end encryption of complete media frames, inside SRTP.
+SFU: selective forwarding unit; server that forwards packets without decoding them.
+Simulcast: the sender encodes the same picture several times with different sizes.
+SIP: Session Initiation Protocol; signaling of Internet telephony.
+STUN: protocol that tells a client its public address and tests a path.
+SVC: scalable video coding; one stream made of layers that can be removed.
+TURN: relay server for peers that cannot connect directly.
+TWCC: transport-wide congestion control; RTCP feedback with the arrival time of every packet.

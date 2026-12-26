@@ -1,0 +1,65 @@
+<svg width="101pt" height="313pt"
+ viewBox="0.00 0.00 101.20 313.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 309.6)">
+<title>G</title>
+<!-- Report -->
+<g id="node1" class="node">
+<title>Report</title>
+<polygon fill="#e3eefb" stroke="transparent" points="13,-285.5 13,-305.5 81,-305.5 81,-285.5 13,-285.5"/>
+<polygon fill="none" stroke="#2f6db3" points="13,-285.5 13,-305.5 81,-305.5 81,-285.5 13,-285.5"/>
+<text text-anchor="start" x="32" y="-294.3" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">Report</text>
+<polygon fill="white" stroke="transparent" points="13,-248.5 13,-285.5 81,-285.5 81,-248.5 13,-248.5"/>
+<polygon fill="none" stroke="#2f6db3" points="13,-248.5 13,-285.5 81,-285.5 81,-248.5 13,-248.5"/>
+<text text-anchor="start" x="18" y="-274.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+schema</text>
+<text text-anchor="start" x="18" y="-265.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+ffmpeg version</text>
+<text text-anchor="start" x="18" y="-256.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+tested</text>
+</g>
+<!-- Gpu -->
+<g id="node2" class="node">
+<title>Gpu</title>
+<polygon fill="#e3eefb" stroke="transparent" points="3,-193 3,-213 92,-213 92,-193 3,-193"/>
+<polygon fill="none" stroke="#2f6db3" points="3,-193 3,-213 92,-213 92,-193 3,-193"/>
+<text text-anchor="start" x="38.5" y="-201.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">Gpu</text>
+<polygon fill="white" stroke="transparent" points="3,-147 3,-193 92,-193 92,-147 3,-147"/>
+<polygon fill="none" stroke="#2f6db3" points="3,-147 3,-193 92,-193 92,-147 3,-147"/>
+<text text-anchor="start" x="8" y="-181.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+pci id</text>
+<text text-anchor="start" x="8" y="-172.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+node</text>
+<text text-anchor="start" x="8" y="-163.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+kernel driver, version</text>
+<text text-anchor="start" x="8" y="-154.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+user driver, version</text>
+</g>
+<!-- Report&#45;&gt;Gpu -->
+<g id="edge1" class="edge">
+<title>Report&#45;&gt;Gpu</title>
+<path fill="none" stroke="#44576a" d="M47,-248.88C47,-239.84 47,-229.62 47,-219.9"/>
+<polygon fill="#44576a" stroke="#44576a" points="47,-213.28 49.93,-219.78 47,-216.53 47,-219.78 47,-219.78 47,-219.78 47,-216.53 44.08,-219.78 47,-213.28 47,-213.28"/>
+<text text-anchor="middle" x="34.5" y="-215.88" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> many </text>
+<text text-anchor="middle" x="42" y="-242.48" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> 1 </text>
+</g>
+<!-- Row -->
+<g id="node3" class="node">
+<title>Row</title>
+<polygon fill="#e3eefb" stroke="transparent" points="0,-90.5 0,-110.5 94,-110.5 94,-90.5 0,-90.5"/>
+<polygon fill="none" stroke="#2f6db3" points="0,-90.5 0,-110.5 94,-110.5 94,-90.5 0,-90.5"/>
+<text text-anchor="start" x="37.5" y="-99.3" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">Row</text>
+<polygon fill="white" stroke="transparent" points="0,0.5 0,-90.5 94,-90.5 94,0.5 0,0.5"/>
+<polygon fill="none" stroke="#2f6db3" points="0,0.5 0,-90.5 94,-90.5 94,0.5 0,0.5"/>
+<text text-anchor="start" x="5" y="-79.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+api, codec, profile, bits</text>
+<text text-anchor="start" x="5" y="-70.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+direction</text>
+<text text-anchor="start" x="5" y="-61.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+max size</text>
+<text text-anchor="start" x="5" y="-52.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+theory</text>
+<text text-anchor="start" x="5" y="-43.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+driver</text>
+<text text-anchor="start" x="5" y="-34.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+library</text>
+<text text-anchor="start" x="5" y="-25.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+application</text>
+<text text-anchor="start" x="5" y="-16.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+tested</text>
+<text text-anchor="start" x="5" y="-7.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">+detail</text>
+</g>
+<!-- Gpu&#45;&gt;Row -->
+<g id="edge2" class="edge">
+<title>Gpu&#45;&gt;Row</title>
+<path fill="none" stroke="#44576a" d="M47,-146.81C47,-137.86 47,-127.83 47,-117.79"/>
+<polygon fill="#44576a" stroke="#44576a" points="47,-111.21 49.93,-117.71 47,-114.46 47,-117.71 47,-117.71 47,-117.71 47,-114.46 44.08,-117.71 47,-111.21 47,-111.21"/>
+<text text-anchor="middle" x="34.5" y="-113.81" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> many </text>
+<text text-anchor="middle" x="42" y="-140.41" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> 1 </text>
+</g>
+</g>
+</svg>

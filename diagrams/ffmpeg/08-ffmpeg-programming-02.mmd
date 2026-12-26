@@ -1,0 +1,6 @@
+---
+title: Data flow of transcode.c
+---
+flowchart LR
+  I[Demuxer]:::good -->|video packets| D[Decoder]:::user --> G[scale, fps]:::sec --> E[Encoder]:::user --> M[Muxer]:::good
+  I -->|audio packets, copied and rescaled| M

@@ -1,0 +1,15 @@
+---
+title: What avfilter_graph_config does
+---
+sequenceDiagram
+  participant G as Graph
+  participant A as Filter A
+  participant B as Filter B
+  G->>A: query_formats
+  A-->>G: yuv420p, nv12
+  G->>B: query_formats
+  B-->>G: rgb24, gbrp
+  G->>G: intersection is empty: insert auto_scale
+  G->>G: choose one format, one matrix, one range per link
+  G->>A: config_props: 1280x720, time base 1/15360
+  G->>B: config_props

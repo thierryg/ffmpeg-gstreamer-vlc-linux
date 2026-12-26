@@ -1,0 +1,11 @@
+---
+title: From a question to a figure
+---
+flowchart TB
+  Q["Question: which encoder for 8 live streams?"]:::user --> F[Fix: content, resolution, bitrate, GOP, versions]:::kernel
+  F --> V[Verify that each path does what its name says]:::sec
+  V --> W[Warm up, then repeat 3 to 10 times]:::kernel
+  W --> M[Median and spread]:::kernel
+  M --> S{Spread below 10 %?}
+  S -->|no| R[Quiet machine, longer run, count CPU time]:::bad --> W
+  S -->|yes| K[Compare the quality of the outputs]:::good --> A[Answer with its conditions]:::good

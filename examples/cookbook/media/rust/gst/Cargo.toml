@@ -1,0 +1,20 @@
+[package]
+name = "cookbook-gst"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.85"
+resolver = "3"          # chooses crates that this compiler accepts
+
+[dependencies]
+gst = { package = "gstreamer", version = "0.24", features = ["v1_24"] }
+gst-app = { package = "gstreamer-app", version = "0.24" }
+anyhow = "1"
+ctrlc = "3"
+
+[[bin]]
+name = "record"
+path = "src/record.rs"
+
+[[bin]]
+name = "frames"
+path = "src/frames.rs"

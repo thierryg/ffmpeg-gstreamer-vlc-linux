@@ -1,0 +1,9 @@
+{
+  "timeout_seconds": 10,
+  "disabled_commands": [],
+  "thresholds": {
+    "rcvbuf_errors": 100,
+    "rmem_max": 2500000,
+    "low_memory_mib": 500
+  }
+}

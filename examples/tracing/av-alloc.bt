@@ -1,0 +1,8 @@
+#!/usr/bin/env bpftrace
+// av-alloc.bt: uprobes on libavutil: who allocates memory, and which sizes, in FFmpeg programs.
+// Run with the path of the library:  bpftrace -c 'ffmpeg ...' av-alloc.bt
+uprobe:/usr/lib/x86_64-linux-gnu/libavutil.so.59:av_malloc { @size = hist(arg0); }
+uprobe:/usr/lib/x86_64-linux-gnu/libavutil.so.59:av_buffer_pool_get { @pool_get = count(); }
+uprobe:/usr/lib/x86_64-linux-gnu/libavutil.so.59:av_frame_get_buffer { @frame[ustack(4)] = count(); }
+
+END { print(@frame, 3); clear(@frame); }

@@ -1,0 +1,11 @@
+---
+title: Life of a pooled buffer
+---
+stateDiagram-v2
+  [*] --> Free: allocate N buffers
+  Free --> Writing: acquire, given to the producer
+  Writing --> Filled: decoder or camera finished
+  Filled --> Reading: consumers take a reference
+  Reading --> Reading: another reference
+  Reading --> Free: last reference released
+  Free --> [*]: stop

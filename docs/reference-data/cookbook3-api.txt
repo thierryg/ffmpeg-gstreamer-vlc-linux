@@ -1,0 +1,8 @@
+| Function | Purpose |
+|---|---|
+| `srt_setsockflag(SRTO_PBKEYLEN)` | Length of the AES key; necessary with some other implementations |
+| `srt.Dial()`, `srt.Listen()`, `Listener.Accept()` | SRT in Go (`gosrt`); the accept function decides for each request |
+| `SrtSocket::builder().call()`, `.listen_on()` | SRT in Rust (`srt-tokio`), a `Sink` and a `Stream` |
+| `rtc::PeerConnection::addTrack()`, `Track::send()` | libdatachannel: send complete RTP packets |
+| `webrtc.NewTrackLocalStaticRTP()` | Pion: a track that forwards RTP |
+| `MediaPlayer()`, `addTransceiver()` | aiortc: a file or a device as a source |

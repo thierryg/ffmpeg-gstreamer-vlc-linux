@@ -1,0 +1,20 @@
+---
+title: From an application to the sound card with PipeWire
+---
+sequenceDiagram
+  participant A as Application
+  participant P as PipeWire daemon
+  participant W as WirePlumber
+  participant K as ALSA kernel
+  participant H as Sound card
+  A->>P: create a stream node, 48 kHz stereo
+  P->>W: registry event: new node
+  W->>P: link the ports to the default sink
+  P->>K: snd_pcm_open(hw:0), hw_params, sw_params
+  loop each quantum, for example 1024 frames
+    P->>A: process(): fill this buffer
+    A-->>P: samples
+    P->>P: mix, volume, resample
+    P->>K: mmap write, commit
+    K->>H: DMA
+  end

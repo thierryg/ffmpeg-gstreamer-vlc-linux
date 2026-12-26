@@ -1,0 +1,2 @@
+ioctl(3, VIDIOC_QUERYCAP, 0x7ffd9d6dcd20) = -1 ENOTTY (Inappropriate ioctl for device)
+[video4linux2,v4l2 @ 0x56020cf20240] ioctl(VIDIOC_QUERYCAP): Inappropriate ioctl for device

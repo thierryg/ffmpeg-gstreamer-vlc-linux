@@ -1,0 +1,12 @@
+---
+title: Where a frame waits
+---
+flowchart LR
+  C["Camera: exposure, readout"]:::hw --> Q1[Capture queue]:::kernel
+  Q1 --> E["Encoder: look-ahead, B-frames, threads"]:::user
+  E --> P["Packetizer, VBV"]:::user
+  P --> N["Network: propagation, queues"]:::net
+  N --> J["Jitter buffer, retransmission"]:::sec
+  J --> D["Decoder: reordering, threads"]:::user
+  D --> R["Renderer: clock, compositor"]:::kernel
+  R --> S["Screen: scan, processing"]:::hw

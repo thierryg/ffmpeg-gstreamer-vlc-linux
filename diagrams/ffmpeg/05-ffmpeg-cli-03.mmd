@@ -1,0 +1,14 @@
+---
+title: How output streams are chosen
+---
+flowchart TB
+  A{{Is there a -map option?}} -->|No| B[Best video + best audio + first subtitle]:::user
+  A -->|Yes| C[Exactly the streams named by -map, in this order]:::good
+  C --> D{{-map with a minus sign?}}
+  D -->|"-map -0:s"| E[Remove these streams from the selection]:::user
+  B --> F{{-c given for the stream?}}
+  D -->|No| F
+  E --> F
+  F -->|copy| G[Packets are copied]:::good
+  F -->|NAME| H[This encoder]:::user
+  F -->|Nothing| I[Default encoder of the container]:::bad

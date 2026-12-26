@@ -1,0 +1,16 @@
+---
+title: Processing in mmlog
+---
+flowchart LR
+  subgraph I[Inputs]
+    K["kernel, journal"]:::kernel
+    G["GStreamer"]:::user
+    F["FFmpeg"]:::user
+    V["VLC, PipeWire, text"]:::user
+  end
+  I --> P["parse: time, severity, component, message"]:::sec
+  P --> N["normalize the time"]:::sec
+  N --> D["merge the duplicates"]:::sec
+  D --> C["classify: 16 filters"]:::good
+  C --> R["correlate: window of 2 s"]:::good
+  R --> O["time line, problems, hypotheses: text, Markdown, JSON, CSV"]:::good

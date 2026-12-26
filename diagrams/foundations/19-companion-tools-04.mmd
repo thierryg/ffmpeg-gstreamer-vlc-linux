@@ -1,0 +1,12 @@
+---
+title: Which virtual device for which need
+---
+flowchart TB
+  Q{What do you need?}:::user
+  Q -->|Give frames to a video call| L[v4l2loopback]:::kernel
+  Q -->|Test a V4L2 program| V[vivid]:::kernel
+  Q -->|Test Media Controller code| M[vimc]:::kernel
+  Q -->|Test codec code| C[vicodec]:::kernel
+  Q -->|Join two ALSA programs| A[snd-aloop]:::kernel
+  Q -->|A silent sound card| D[snd-dummy]:::kernel
+  Q -->|Mix or record a desktop| N[Null sink, pw-loopback]:::good

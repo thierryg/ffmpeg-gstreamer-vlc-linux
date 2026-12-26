@@ -1,0 +1,17 @@
+---
+title: Kinds of probes and the layers that they observe
+---
+flowchart TB
+  U["uprobe: function of libavcodec, libgstreamer"]:::user
+  D["USDT: probe written in the source"]:::user
+  T1["tracepoint: syscalls"]:::kernel
+  T2["tracepoint: vb2, sched, dma_fence, irq"]:::kernel
+  K["kprobe, fentry: any kernel function"]:::kernel
+  P["perf event: counter, timer"]:::hw
+  U --> M["Maps: histograms, counters"]:::good
+  D --> M
+  T1 --> M
+  T2 --> M
+  K --> M
+  P --> M
+  M --> O["Text at the end, or live"]:::good

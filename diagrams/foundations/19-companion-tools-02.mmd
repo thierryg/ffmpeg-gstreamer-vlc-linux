@@ -1,0 +1,11 @@
+---
+title: Voice processing of a call
+---
+flowchart LR
+  MIC[Microphone]:::hw --> AEC["AEC: subtract the echo"]:::good
+  FAR["Far voice, sent to the loudspeaker"]:::net --> AEC
+  FAR --> SPK[Loudspeaker]:::hw
+  SPK -.->|acoustic echo| MIC
+  AEC --> NS["NS: reduce the noise"]:::good
+  NS --> AGC["AGC: adjust the level"]:::good
+  AGC --> ENC[Encoder]:::user

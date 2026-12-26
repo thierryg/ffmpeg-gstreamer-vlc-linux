@@ -1,0 +1,10 @@
+---
+title: Where the time goes, and what observes it
+---
+flowchart LR
+  C[Capture]:::hw --> D[Decode]:::good --> P[Processing]:::user --> E[Encode]:::good --> O[Display or network]:::net
+  C -.- c["sequence, timestamp of V4L2"]:::sec
+  D -.- d["engine load, fdinfo"]:::sec
+  P -.- p["perf, per-thread CPU"]:::sec
+  E -.- e["queue depth, bitrate, VMAF"]:::sec
+  O -.- o["dropped frames, pacing"]:::sec

@@ -1,0 +1,21 @@
+---
+title: What happens between the insertion of a USB camera and the first ioctl
+---
+sequenceDiagram
+  participant H as USB device
+  participant C as USB core
+  participant V as uvcvideo
+  participant K as V4L2 core
+  participant U as systemd-udevd
+  participant A as Application
+  H->>C: electrical connection, hub interrupt
+  C->>H: reset, SET_ADDRESS, GET_DESCRIPTOR
+  C->>C: create device 3-2.4 and its interfaces, uevent
+  C->>V: match on class 0e, call probe
+  V->>H: read the video descriptors
+  V->>K: video_register_device
+  K->>K: create the class device, devtmpfs creates the node
+  K-->>U: uevent add (netlink)
+  U->>U: rules: group video, ACL, by-id links
+  U-->>A: udev event add
+  A->>K: open, VIDIOC_QUERYCAP

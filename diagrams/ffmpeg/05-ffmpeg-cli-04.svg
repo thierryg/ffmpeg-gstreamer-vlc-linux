@@ -1,0 +1,83 @@
+<svg width="482pt" height="93pt"
+ viewBox="0.00 0.00 482.20 93.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 89.6)">
+<title>G</title>
+<!-- Q -->
+<g id="node1" class="node">
+<title>Q</title>
+<polygon fill="#eef3f8" stroke="#5d7a96" points="263.16,-75 242.58,-86 201.42,-86 180.84,-75 201.42,-64 242.58,-64 263.16,-75"/>
+<text text-anchor="middle" x="222" y="-72.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">What is fixed?</text>
+</g>
+<!-- C -->
+<g id="node2" class="node">
+<title>C</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="56,-25 0,-25 0,-3 56,-3 56,-25"/>
+<text text-anchor="middle" x="28" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">CRF / CQ</text>
+</g>
+<!-- Q&#45;&gt;C -->
+<g id="edge1" class="edge">
+<title>Q&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M186.84,-71.76C149.87,-69 94.41,-63.6 75,-55 62.18,-49.32 50.19,-39 41.53,-30.26"/>
+<polygon fill="#44576a" stroke="#44576a" points="42.72,-28.22 36.58,-25.08 39.42,-31.36 42.72,-28.22"/>
+<text text-anchor="middle" x="104" y="-48.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> The quality, file </text>
+<text text-anchor="middle" x="104" y="-39.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> storage </text>
+</g>
+<!-- V -->
+<g id="node3" class="node">
+<title>V</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="156,-28 70,-28 70,0 156,0 156,-28"/>
+<text text-anchor="middle" x="113" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">CRF + maxrate +</text>
+<text text-anchor="middle" x="113" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">bufsize</text>
+</g>
+<!-- Q&#45;&gt;V -->
+<g id="edge2" class="edge">
+<title>Q&#45;&gt;V</title>
+<path fill="none" stroke="#44576a" d="M194.05,-67.78C183.33,-64.76 171.23,-60.57 161,-55 150.11,-49.07 139.38,-40.47 130.83,-32.76"/>
+<polygon fill="#44576a" stroke="#44576a" points="132.13,-30.85 125.81,-28.1 129.03,-34.19 132.13,-30.85"/>
+<text text-anchor="middle" x="190" y="-48.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> A maximum for </text>
+<text text-anchor="middle" x="190" y="-39.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> streaming </text>
+</g>
+<!-- P -->
+<g id="node4" class="node">
+<title>P</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="274,-28 170,-28 170,0 274,0 274,-28"/>
+<text text-anchor="middle" x="222" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Two passes, average</text>
+<text text-anchor="middle" x="222" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">bitrate</text>
+</g>
+<!-- Q&#45;&gt;P -->
+<g id="edge3" class="edge">
+<title>Q&#45;&gt;P</title>
+<path fill="none" stroke="#44576a" d="M222,-63.99C222,-56.05 222,-44.71 222,-34.94"/>
+<polygon fill="#44576a" stroke="#44576a" points="224.28,-34.67 222,-28.17 219.73,-34.67 224.28,-34.67"/>
+<text text-anchor="middle" x="257" y="-44.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> The size of the file </text>
+</g>
+<!-- B -->
+<g id="node5" class="node">
+<title>B</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="342,-25 288,-25 288,-3 342,-3 342,-25"/>
+<text text-anchor="middle" x="315" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">CBR</text>
+</g>
+<!-- Q&#45;&gt;B -->
+<g id="edge4" class="edge">
+<title>Q&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M256.34,-71.15C269.57,-68.59 284.11,-63.82 295,-55 302.35,-49.04 307.24,-39.69 310.34,-31.53"/>
+<polygon fill="#44576a" stroke="#44576a" points="312.6,-31.94 312.54,-25.05 308.29,-30.48 312.6,-31.94"/>
+<text text-anchor="middle" x="351" y="-48.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> The channel: </text>
+<text text-anchor="middle" x="351" y="-39.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> broadcast, SDI modem </text>
+</g>
+<!-- K -->
+<g id="node6" class="node">
+<title>K</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="454,-25 386,-25 386,-3 454,-3 454,-25"/>
+<text text-anchor="middle" x="420" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Constant QP</text>
+</g>
+<!-- Q&#45;&gt;K -->
+<g id="edge5" class="edge">
+<title>Q&#45;&gt;K</title>
+<path fill="none" stroke="#44576a" d="M261.28,-73.9C306.2,-73.09 376.32,-69.44 398,-55 406.3,-49.47 411.76,-39.7 415.16,-31.2"/>
+<polygon fill="#44576a" stroke="#44576a" points="417.32,-31.93 417.38,-25.04 413.04,-30.39 417.32,-31.93"/>
+<text text-anchor="middle" x="443.5" y="-48.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> Scientific </text>
+<text text-anchor="middle" x="443.5" y="-39.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> comparison only </text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+---
+title: A stream output chain with two branches
+---
+flowchart LR
+  IN[Input: packets]:::hw --> D[duplicate]:::good
+  D -->|branch 1| S1["std: access=file, mux=ts"]:::net
+  D -->|branch 2| T[transcode: decode, filter, encode]:::user --> S2["std: access=http, mux=ts"]:::net

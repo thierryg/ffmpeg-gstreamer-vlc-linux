@@ -1,0 +1,15 @@
+Bitstream filter: component that modifies compressed packets without decoding them.
+CRF: constant rate factor; rate control that keeps the quality constant and lets the bitrate vary.
+Capped CRF: constant quality with a maximum bitrate and a buffer size.
+Drain: send an end-of-stream signal to a codec or graph and take the frames that it still holds.
+Extradata: codec configuration, such as SPS and PPS, stored outside the packets.
+Filter graph: network of filters connected by links, with negotiated formats.
+Frames context: pool of GPU surfaces with one size and one format (AVHWFramesContext).
+Hardware device context: open connection to a GPU or codec device (AVHWDeviceContext).
+Linesize: number of bytes between two rows of a picture in memory; also called stride or pitch.
+Loopback decoder: decoder of ffmpeg that receives the packets of one of its own encoders.
+Remux: change the container without a new encode.
+Side data: additional information attached to a stream, packet, or frame.
+Software fallback: silent decoding by the CPU when the hardware refuses a stream.
+Stream specifier: suffix such as :v:0 that selects the streams an option applies to.
+Timeline editing: activation of a filter during a period with the option enable.

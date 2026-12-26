@@ -1,0 +1,22 @@
+---
+title: From the discovery of a device to its node
+---
+sequenceDiagram
+  participant B as Bus
+  participant K as Driver core
+  participant U as udev
+  participant D as Driver module
+  participant F as /lib/firmware
+  B->>K: new device with an identifier
+  K->>U: uevent with MODALIAS
+  U->>D: modprobe of the alias
+  K->>D: match, then probe()
+  D->>D: map registers, request interrupt, clocks
+  D->>F: request_firmware()
+  F-->>D: file, or error -2
+  alt success
+    D->>K: register the PCM, video, or DRM device
+    K->>U: uevent for the node, rules and ACL
+  else failure
+    D-->>K: negative error, no node
+  end

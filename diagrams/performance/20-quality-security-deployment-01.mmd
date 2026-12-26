@@ -1,0 +1,12 @@
+---
+title: Full-reference quality measurement
+---
+flowchart LR
+  R[Reference, lossless]:::hw --> E[Encoder under test]:::user --> D[Decoder]:::user --> A[Align size, format, time]:::good
+  R --> A
+  A --> P[PSNR]:::sec
+  A --> S[SSIM]:::sec
+  A --> V[VMAF]:::sec
+  P --> C[Compare at the same bitrate]:::good
+  S --> C
+  V --> C

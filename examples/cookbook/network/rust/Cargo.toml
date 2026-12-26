@@ -1,0 +1,45 @@
+[package]
+name = "cookbook-network"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.85"
+resolver = "3"          # chooses dependencies that this compiler accepts
+autobins = false
+
+# The heavy libraries are optional: "cargo build --features srt --bin srt"
+[features]
+srt = ["dep:srt-tokio", "dep:tokio", "dep:bytes", "dep:futures"]
+manifest = ["dep:ureq", "dep:roxmltree"]
+whip = ["dep:webrtc", "dep:tokio", "dep:ureq"]
+
+[dependencies]
+bytes = { version = "1", optional = true }
+futures = { version = "0.3", optional = true }
+roxmltree = { version = "0.20", optional = true }
+srt-tokio = { version = "0.4", optional = true }
+tokio = { version = ">=1.40, <1.48", features = ["full"], optional = true }    # rustc 1.85
+ureq = { version = "2", optional = true }
+webrtc = { version = "0.13", optional = true }
+
+[[bin]]
+name = "rtp"
+path = "src/rtp.rs"
+
+[[bin]]
+name = "latency"
+path = "src/latency.rs"
+
+[[bin]]
+name = "srt"
+path = "src/srt.rs"
+required-features = ["srt"]
+
+[[bin]]
+name = "manifest"
+path = "src/manifest.rs"
+required-features = ["manifest"]
+
+[[bin]]
+name = "whip"
+path = "src/whip.rs"
+required-features = ["whip"]

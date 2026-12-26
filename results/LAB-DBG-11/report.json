@@ -1,0 +1,1297 @@
+{
+ "events": [
+  {
+   "file": "kernel.log",
+   "line": 1,
+   "format": "kernel",
+   "time": 1798286453.403051,
+   "relative": false,
+   "last": 1798286453.403051,
+   "severity": "info",
+   "component": "usb usb1",
+   "message": "Product: xHCI Host Controller",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 2,
+   "format": "kernel",
+   "time": 1798286453.403052,
+   "relative": false,
+   "last": 1798286453.403052,
+   "severity": "info",
+   "component": "usb usb1",
+   "message": "Manufacturer: Linux 6.12.122+deb13-amd64 xhci-hcd",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 3,
+   "format": "kernel",
+   "time": 1798286453.403053,
+   "relative": false,
+   "last": 1798286453.403053,
+   "severity": "info",
+   "component": "usb usb1",
+   "message": "SerialNumber: 0000:00:0a.0",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 4,
+   "format": "kernel",
+   "time": 1798286453.403215,
+   "relative": false,
+   "last": 1798286453.403215,
+   "severity": "info",
+   "component": "hub 1-0:1.0",
+   "message": "USB hub found",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 5,
+   "format": "kernel",
+   "time": 1798286453.403339,
+   "relative": false,
+   "last": 1798286453.403339,
+   "severity": "info",
+   "component": "hub 1-0:1.0",
+   "message": "4 ports detected",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 6,
+   "format": "kernel",
+   "time": 1798286453.40393,
+   "relative": false,
+   "last": 1798286453.40393,
+   "severity": "info",
+   "component": "usb usb2",
+   "message": "We don't know the algorithms for LPM for this host, disabling LPM.",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 7,
+   "format": "kernel",
+   "time": 1798286453.403953,
+   "relative": false,
+   "last": 1798286453.403953,
+   "severity": "info",
+   "component": "usb usb2",
+   "message": "New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 6.12",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 8,
+   "format": "kernel",
+   "time": 1798286453.403955,
+   "relative": false,
+   "last": 1798286453.403955,
+   "severity": "info",
+   "component": "usb usb2",
+   "message": "New USB device strings: Mfr=3, Product=2, SerialNumber=1",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 9,
+   "format": "kernel",
+   "time": 1798286453.403957,
+   "relative": false,
+   "last": 1798286453.403957,
+   "severity": "info",
+   "component": "usb usb2",
+   "message": "Product: xHCI Host Controller",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 10,
+   "format": "kernel",
+   "time": 1798286453.403958,
+   "relative": false,
+   "last": 1798286453.403958,
+   "severity": "info",
+   "component": "usb usb2",
+   "message": "Manufacturer: Linux 6.12.122+deb13-amd64 xhci-hcd",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 11,
+   "format": "kernel",
+   "time": 1798286453.403971,
+   "relative": false,
+   "last": 1798286453.403971,
+   "severity": "info",
+   "component": "usb usb2",
+   "message": "SerialNumber: 0000:00:0a.0",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 12,
+   "format": "kernel",
+   "time": 1798286453.404142,
+   "relative": false,
+   "last": 1798286453.404142,
+   "severity": "info",
+   "component": "hub 2-0:1.0",
+   "message": "USB hub found",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 13,
+   "format": "kernel",
+   "time": 1798286453.404216,
+   "relative": false,
+   "last": 1798286453.404216,
+   "severity": "info",
+   "component": "hub 2-0:1.0",
+   "message": "4 ports detected",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 15,
+   "format": "kernel",
+   "time": 1798286453.427618,
+   "relative": false,
+   "last": 1798286453.427618,
+   "severity": "info",
+   "component": "scsi 1:0:0:0",
+   "message": "Attached scsi generic sg0 type 5",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 16,
+   "format": "kernel",
+   "time": 1798286453.497908,
+   "relative": false,
+   "last": 1798286453.497908,
+   "severity": "info",
+   "component": "sr 1:0:0:0",
+   "message": "[sr0] scsi3-mmc drive: 4x/4x cd/rw xa/form2 tray",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 17,
+   "format": "kernel",
+   "time": 1798286453.603382,
+   "relative": false,
+   "last": 1798286453.603382,
+   "severity": "info",
+   "component": "cdrom",
+   "message": "Uniform CD-ROM driver Revision: 3.20",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 18,
+   "format": "kernel",
+   "time": 1798286453.639343,
+   "relative": false,
+   "last": 1798286453.639343,
+   "severity": "info",
+   "component": "sr 1:0:0:0",
+   "message": "Attached scsi CD-ROM sr0",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 19,
+   "format": "kernel",
+   "time": 1798286453.658774,
+   "relative": false,
+   "last": 1798286453.658774,
+   "severity": "info",
+   "component": "usb 1-1",
+   "message": "new full-speed USB device number 2 using xhci_hcd",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 20,
+   "format": "kernel",
+   "time": 1798286453.707522,
+   "relative": false,
+   "last": 1798286453.707522,
+   "severity": "info",
+   "component": "intel_rapl_msr",
+   "message": "PL4 support detected.",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 21,
+   "format": "kernel",
+   "time": 1798286453.795705,
+   "relative": false,
+   "last": 1798286453.795705,
+   "severity": "info",
+   "component": "usb 1-1",
+   "message": "New USB device found, idVendor=46f4, idProduct=0002, bcdDevice= 0.00",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 22,
+   "format": "kernel",
+   "time": 1798286453.795711,
+   "relative": false,
+   "last": 1798286453.795711,
+   "severity": "info",
+   "component": "usb 1-1",
+   "message": "New USB device strings: Mfr=1, Product=2, SerialNumber=3",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 23,
+   "format": "kernel",
+   "time": 1798286453.795713,
+   "relative": false,
+   "last": 1798286453.795713,
+   "severity": "info",
+   "component": "usb 1-1",
+   "message": "Product: QEMU USB Audio",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 24,
+   "format": "kernel",
+   "time": 1798286453.795714,
+   "relative": false,
+   "last": 1798286453.795714,
+   "severity": "info",
+   "component": "usb 1-1",
+   "message": "Manufacturer: QEMU",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 25,
+   "format": "kernel",
+   "time": 1798286453.795715,
+   "relative": false,
+   "last": 1798286453.795715,
+   "severity": "info",
+   "component": "usb 1-1",
+   "message": "SerialNumber: 1-0000:00:0a.0-1",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 26,
+   "format": "kernel",
+   "time": 1798286453.862942,
+   "relative": false,
+   "last": 1798286453.862942,
+   "severity": "info",
+   "component": "mc",
+   "message": "Linux media interface: v0.10",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 27,
+   "format": "kernel",
+   "time": 1798286453.914607,
+   "relative": false,
+   "last": 1798286453.914607,
+   "severity": "info",
+   "component": "usbcore",
+   "message": "registered new interface driver snd-usb-audio",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 28,
+   "format": "kernel",
+   "time": 1798286454.365558,
+   "relative": false,
+   "last": 1798286454.365558,
+   "severity": "info",
+   "component": "virtme-init",
+   "message": "udev is done",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 29,
+   "format": "kernel",
+   "time": 1798286454.406921,
+   "relative": false,
+   "last": 1798286454.406921,
+   "severity": "info",
+   "component": "virtme-init",
+   "message": "Setting hostname to virtme-ng...",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 30,
+   "format": "kernel",
+   "time": 1798286454.686474,
+   "relative": false,
+   "last": 1798286454.686474,
+   "severity": "info",
+   "component": "virtme-init",
+   "message": "starting script",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 31,
+   "format": "kernel",
+   "time": 1798286455.040572,
+   "relative": false,
+   "last": 1798286455.040572,
+   "severity": "info",
+   "component": "videodev",
+   "message": "Linux video capture interface: v2.00",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 32,
+   "format": "kernel",
+   "time": 1798286455.081801,
+   "relative": false,
+   "last": 1798286455.081801,
+   "severity": "info",
+   "component": "vivid-000",
+   "message": "using single planar format API",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 34,
+   "format": "kernel",
+   "time": 1798286455.083192,
+   "relative": false,
+   "last": 1798286455.083192,
+   "severity": "info",
+   "component": "rc rc0",
+   "message": "vivid-000-vid-cap0 as /devices/platform/vivid.0/rc/rc0",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 35,
+   "format": "kernel",
+   "time": 1798286455.083221,
+   "relative": false,
+   "last": 1798286455.083221,
+   "severity": "info",
+   "component": "input",
+   "message": "vivid-000-vid-cap0 as /devices/platform/vivid.0/rc/rc0/input6",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 36,
+   "format": "kernel",
+   "time": 1798286455.083311,
+   "relative": false,
+   "last": 1798286455.083311,
+   "severity": "info",
+   "component": "vivid-000",
+   "message": "CEC adapter cec0 registered for HDMI input",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 37,
+   "format": "kernel",
+   "time": 1798286455.083352,
+   "relative": false,
+   "last": 1798286455.083352,
+   "severity": "info",
+   "component": "vivid-000",
+   "message": "V4L2 capture device registered as video0",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 39,
+   "format": "kernel",
+   "time": 1798286455.083364,
+   "relative": false,
+   "last": 1798286455.083364,
+   "severity": "info",
+   "component": "rc rc1",
+   "message": "vivid-000-vid-out0 as /devices/platform/vivid.0/rc/rc1",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 40,
+   "format": "kernel",
+   "time": 1798286455.083383,
+   "relative": false,
+   "last": 1798286455.083383,
+   "severity": "info",
+   "component": "input",
+   "message": "vivid-000-vid-out0 as /devices/platform/vivid.0/rc/rc1/input7",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 41,
+   "format": "kernel",
+   "time": 1798286455.083419,
+   "relative": false,
+   "last": 1798286455.083419,
+   "severity": "info",
+   "component": "vivid-000",
+   "message": "CEC adapter cec1 registered for HDMI output 0",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 42,
+   "format": "kernel",
+   "time": 1798286455.083477,
+   "relative": false,
+   "last": 1798286455.083477,
+   "severity": "info",
+   "component": "vivid-000",
+   "message": "V4L2 output device registered as video1",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 43,
+   "format": "kernel",
+   "time": 1798286455.083493,
+   "relative": false,
+   "last": 1798286455.083493,
+   "severity": "info",
+   "component": "vivid-000",
+   "message": "V4L2 capture device registered as vbi0, supports raw and sliced VBI",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 44,
+   "format": "kernel",
+   "time": 1798286455.08361,
+   "relative": false,
+   "last": 1798286455.08361,
+   "severity": "info",
+   "component": "vivid-000",
+   "message": "V4L2 output device registered as vbi1, supports raw and sliced VBI",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 45,
+   "format": "kernel",
+   "time": 1798286455.083659,
+   "relative": false,
+   "last": 1798286455.083659,
+   "severity": "info",
+   "component": "vivid-000",
+   "message": "V4L2 capture device registered as swradio0",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 46,
+   "format": "kernel",
+   "time": 1798286455.083676,
+   "relative": false,
+   "last": 1798286455.083676,
+   "severity": "info",
+   "component": "vivid-000",
+   "message": "V4L2 receiver device registered as radio0",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 47,
+   "format": "kernel",
+   "time": 1798286455.083695,
+   "relative": false,
+   "last": 1798286455.083695,
+   "severity": "info",
+   "component": "vivid-000",
+   "message": "V4L2 transmitter device registered as radio1",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 48,
+   "format": "kernel",
+   "time": 1798286455.083781,
+   "relative": false,
+   "last": 1798286455.083781,
+   "severity": "info",
+   "component": "vivid-000",
+   "message": "V4L2 metadata capture device registered as video2",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 49,
+   "format": "kernel",
+   "time": 1798286455.083844,
+   "relative": false,
+   "last": 1798286455.083844,
+   "severity": "info",
+   "component": "vivid-000",
+   "message": "V4L2 metadata output device registered as video3",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 50,
+   "format": "kernel",
+   "time": 1798286455.08387,
+   "relative": false,
+   "last": 1798286455.08387,
+   "severity": "info",
+   "component": "vivid-000",
+   "message": "V4L2 touch capture device registered as v4l-touch0",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 51,
+   "format": "kernel",
+   "time": 1798286456.791964,
+   "relative": false,
+   "last": 1798286456.791964,
+   "severity": "warning",
+   "component": "vivid-000",
+   "message": "disconnect",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 52,
+   "format": "kernel",
+   "time": 1798286456.807264,
+   "relative": false,
+   "last": 1798286456.807264,
+   "severity": "info",
+   "component": "vivid-000",
+   "message": "reconnect",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 1,
+   "format": "text",
+   "time": 1798286475.1392848,
+   "relative": false,
+   "last": 1798286475.1392848,
+   "severity": "info",
+   "component": "output",
+   "message": "Setting pipeline to PAUSED ...",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 3,
+   "format": "gstreamer",
+   "time": 1798286475.4427283,
+   "relative": false,
+   "last": 1798286475.4427283,
+   "severity": "warning",
+   "component": "alsa",
+   "message": "alsalib error: Cannot get card index for Audio:{AES0 0x02 AES1 0x82 AES2 0x00 AES3 0x02}",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 9,
+   "format": "gstreamer",
+   "time": 1798286479.1017385,
+   "relative": false,
+   "last": 1798286479.1017385,
+   "severity": "warning",
+   "component": "alsa",
+   "message": "error: Error outputting to audio device. The device has been disconnected.",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 14,
+   "format": "gstreamer",
+   "time": 1798286479.102951,
+   "relative": false,
+   "last": 1798286479.102951,
+   "severity": "warning",
+   "component": "alsa",
+   "message": "error: ErrSetting pipeline to NULL ...",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 16,
+   "format": "gstreamer",
+   "time": 1798286479.1037354,
+   "relative": false,
+   "last": 1798286479.1037354,
+   "severity": "warning",
+   "component": "alsa",
+   "message": "alsalib error: SNDRV_PCM_IOCTL_DELAY failed (-19): No such device",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 20,
+   "format": "gstreamer",
+   "time": 1798286479.1050136,
+   "relative": false,
+   "last": 1798286479.1050136,
+   "severity": "warning",
+   "component": "alsa",
+   "message": "alsalib error: SNDRV_PCM_IOCTL_DELAY failed (-19): No such device",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 21,
+   "format": "gstreamer",
+   "time": 1798286479.10555,
+   "relative": false,
+   "last": 1798286479.10555,
+   "severity": "warning",
+   "component": "alsa",
+   "message": "alsalib error: SNDRV_PCM_IOCTL_PAUSE failed (-19): No such device",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 22,
+   "format": "gstreamer",
+   "time": 1798286479.1060977,
+   "relative": false,
+   "last": 1798286479.1060977,
+   "severity": "warning",
+   "component": "alsa",
+   "message": "Error -19 (No such device) calling snd_pcm_pause (alsa->handle, 1)",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 23,
+   "format": "gstreamer",
+   "time": 1798286479.1065857,
+   "relative": false,
+   "last": 1798286479.1065857,
+   "severity": "error",
+   "component": "alsa",
+   "message": "alsa-pause: pcm pause error: No such device",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 24,
+   "format": "gstreamer",
+   "time": 1798286479.1069553,
+   "relative": false,
+   "last": 1798286479.1069553,
+   "severity": "warning",
+   "component": "alsa",
+   "message": "alsalib error: SNDRV_PCM_IOCTL_DROP failed (-19): No such device",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 25,
+   "format": "gstreamer",
+   "time": 1798286479.107414,
+   "relative": false,
+   "last": 1798286479.107414,
+   "severity": "warning",
+   "component": "alsa",
+   "message": "Error -19 (No such device) calling snd_pcm_drop (alsa->handle)",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 26,
+   "format": "gstreamer",
+   "time": 1798286479.1078548,
+   "relative": false,
+   "last": 1798286479.1078548,
+   "severity": "error",
+   "component": "alsa",
+   "message": "alsa-stop: pcm drop error: No such device",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 27,
+   "format": "gstreamer",
+   "time": 1798286479.1083345,
+   "relative": false,
+   "last": 1798286479.1083345,
+   "severity": "warning",
+   "component": "alsa",
+   "message": "alsalib error: SNDRV_PCM_IOCTL_DELAY failed (-19): No such device",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 28,
+   "format": "gstreamer",
+   "time": 1798286479.1088636,
+   "relative": false,
+   "last": 1798286479.1088636,
+   "severity": "warning",
+   "component": "alsa",
+   "message": "alsalib error: SNDRV_PCM_IOCTL_DROP failed (-19): No such device",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 29,
+   "format": "gstreamer",
+   "time": 1798286479.1092384,
+   "relative": false,
+   "last": 1798286479.1092384,
+   "severity": "warning",
+   "component": "alsa",
+   "message": "Error -19 (No such device) calling snd_pcm_drop (alsa->handle)",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 30,
+   "format": "gstreamer",
+   "time": 1798286479.1096175,
+   "relative": false,
+   "last": 1798286479.1096175,
+   "severity": "error",
+   "component": "alsa",
+   "message": "alsa-stop: pcm drop error: No such device",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 31,
+   "format": "gstreamer",
+   "time": 1798286479.1101835,
+   "relative": false,
+   "last": 1798286479.1101835,
+   "severity": "warning",
+   "component": "alsa",
+   "message": "alsalib error: SNDRV_PCM_IOCTL_DROP failed (-19): No such device",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 32,
+   "format": "gstreamer",
+   "time": 1798286479.110584,
+   "relative": false,
+   "last": 1798286479.110584,
+   "severity": "warning",
+   "component": "alsa",
+   "message": "alsalib error: SNDRV_PCM_IOCTL_HW_FREE failed (-19): No such device",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 53,
+   "format": "kernel",
+   "time": 1798286479.154294,
+   "relative": false,
+   "last": 1798286479.154294,
+   "severity": "warning",
+   "component": "usb 1-1",
+   "message": "USB disconnect, device number 2",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 54,
+   "format": "kernel",
+   "time": 1798286479.213108,
+   "relative": false,
+   "last": 1798286479.213108,
+   "severity": "info",
+   "component": "test_firmware",
+   "message": "interface ready",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 55,
+   "format": "kernel",
+   "time": 1798286479.214872,
+   "relative": false,
+   "last": 1798286479.214872,
+   "severity": "info",
+   "component": "test_firmware",
+   "message": "loading 'missing-codec.bin'",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 56,
+   "format": "kernel",
+   "time": 1798286479.216831,
+   "relative": false,
+   "last": 1798286479.220598,
+   "severity": "warning",
+   "component": "misc test_firmware",
+   "message": "firmware: failed to load missing-codec.bin (-2)",
+   "filters": [
+    "firmware"
+   ],
+   "count": 3
+  },
+  {
+   "file": "kernel.log",
+   "line": 59,
+   "format": "kernel",
+   "time": 1798286479.220603,
+   "relative": false,
+   "last": 1798286479.220603,
+   "severity": "warning",
+   "component": "misc test_firmware",
+   "message": "Direct firmware load for missing-codec.bin failed with error -2",
+   "filters": [
+    "firmware"
+   ],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 60,
+   "format": "kernel",
+   "time": 1798286479.220605,
+   "relative": false,
+   "last": 1798286479.220605,
+   "severity": "warning",
+   "component": "test_firmware",
+   "message": "load of 'missing-codec.bin' failed: -2",
+   "filters": [
+    "firmware"
+   ],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 14,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "info",
+   "component": "output",
+   "message": "2026-12-26T12:00:53,424996+00:00 AES CTR mode by8 optimization enabled",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 33,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "info",
+   "component": "output",
+   "message": "2026-12-26T12:00:55,083157+00:00 Registered IR keymap rc-cec",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "kernel.log",
+   "line": 38,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "info",
+   "component": "output",
+   "message": "2026-12-26T12:00:55,083353+00:00 Registered IR keymap rc-cec",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 2,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "info",
+   "component": "output",
+   "message": "Pipeline is PREROLLING ...",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 4,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "info",
+   "component": "output",
+   "message": "Redistribute latency...",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 5,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "info",
+   "component": "output",
+   "message": "Pipeline is PREROLLED ...",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 6,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "info",
+   "component": "output",
+   "message": "Setting pipeline to PLAYING ...",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 7,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "info",
+   "component": "output",
+   "message": "Redistribute latency...",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 8,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "info",
+   "component": "output",
+   "message": "New clock: GstAudioSinkClock",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 10,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "warning",
+   "component": "output",
+   "message": "ERROR: from element /GstPipeline:pipeline0/GstAlsaSink:alsasink0: Error outputting to audio device. The device has been disconnected.",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 11,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "info",
+   "component": "output",
+   "message": "Additional debug info:",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 12,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "info",
+   "component": "output",
+   "message": "../ext/alsa/gstalsasink.c(1141): gst_alsasink_write (): /GstPipeline:pipeline0/GstAlsaSink:alsasink0",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 13,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "info",
+   "component": "output",
+   "message": "Execution ended after 0:00:03.636234509",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 15,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "warning",
+   "component": "output",
+   "message": "or outputting to audio device. The device has been disconnected.",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 17,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "warning",
+   "component": "output",
+   "message": "ERROR: from element /GstPipeline:pipeline0/GstAlsaSink:alsasink0: Error outputting to audio device. The device has been disconnected.",
+   "filters": [
+    "disconnection"
+   ],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 18,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "info",
+   "component": "output",
+   "message": "Additional debug info:",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 19,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "info",
+   "component": "output",
+   "message": "../ext/alsa/gstalsasink.c(1141): gst_alsasink_write (): /GstPipeline:pipeline0/GstAlsaSink:alsasink0",
+   "filters": [],
+   "count": 1
+  },
+  {
+   "file": "usb-unplug.log",
+   "line": 33,
+   "format": "text",
+   "time": null,
+   "relative": false,
+   "last": null,
+   "severity": "info",
+   "component": "output",
+   "message": "Freeing pipeline ...",
+   "filters": [],
+   "count": 1
+  }
+ ],
+ "severities": {
+  "info": 66,
+  "warning": 22,
+  "error": 3
+ },
+ "components": [
+  [
+   "alsa",
+   17
+  ],
+  [
+   "output",
+   3
+  ],
+  [
+   "misc test_firmware",
+   2
+  ],
+  [
+   "vivid-000",
+   1
+  ],
+  [
+   "usb 1-1",
+   1
+  ],
+  [
+   "test_firmware",
+   1
+  ]
+ ],
+ "problems": [
+  {
+   "filter": "disconnection",
+   "count": 20,
+   "hypothesis": "the device left the bus: cable, power, hub, or driver removal",
+   "next": [
+    "udevadm monitor -k -u",
+    "lsusb -t"
+   ]
+  },
+  {
+   "filter": "firmware",
+   "count": 5,
+   "hypothesis": "firmware file absent or incompatible",
+   "next": [
+    "journalctl -k -b -g firmware",
+    "modinfo -F firmware MODULE"
+   ]
+  }
+ ],
+ "correlations": [
+  {
+   "earlier": "disconnection",
+   "later": "disconnection",
+   "seconds": 0.05255556106567383,
+   "hypothesis": "one event seen by two layers",
+   "evidence": [
+    "usb-unplug.log:9",
+    "kernel.log:53"
+   ],
+   "occurrences": 15
+  }
+ ]
+}

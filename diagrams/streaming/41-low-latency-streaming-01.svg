@@ -1,0 +1,123 @@
+<svg width="745pt" height="55pt"
+ viewBox="0.00 0.00 745.20 55.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 51.6)">
+<title>G</title>
+<!-- C -->
+<g id="node1" class="node">
+<title>C</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="57,-43 0,-43 0,-5 57,-5 57,-43"/>
+<text text-anchor="middle" x="28.5" y="-31.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Camera:</text>
+<text text-anchor="middle" x="28.5" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">exposure,</text>
+<text text-anchor="middle" x="28.5" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">readout</text>
+</g>
+<!-- Q1 -->
+<g id="node2" class="node">
+<title>Q1</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="152,-35 74,-35 74,-13 152,-13 152,-35"/>
+<text text-anchor="middle" x="113" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Capture queue</text>
+</g>
+<!-- C&#45;&gt;Q1 -->
+<g id="edge1" class="edge">
+<title>C&#45;&gt;Q1</title>
+<path fill="none" stroke="#44576a" d="M57.43,-24C60.54,-24 63.76,-24 67.01,-24"/>
+<polygon fill="#44576a" stroke="#44576a" points="67.21,-26.28 73.71,-24 67.21,-21.73 67.21,-26.28"/>
+</g>
+<!-- E -->
+<g id="node3" class="node">
+<title>E</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="234,-48 169,-48 169,0 234,0 234,-48"/>
+<text text-anchor="middle" x="201.5" y="-36.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Encoder:</text>
+<text text-anchor="middle" x="201.5" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">look&#45;ahead,</text>
+<text text-anchor="middle" x="201.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">B&#45;frames,</text>
+<text text-anchor="middle" x="201.5" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">threads</text>
+</g>
+<!-- Q1&#45;&gt;E -->
+<g id="edge2" class="edge">
+<title>Q1&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M152.19,-24C155.52,-24 158.9,-24 162.23,-24"/>
+<polygon fill="#44576a" stroke="#44576a" points="162.49,-26.28 168.99,-24 162.49,-21.73 162.49,-26.28"/>
+</g>
+<!-- P -->
+<g id="node4" class="node">
+<title>P</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="312,-38 251,-38 251,-10 312,-10 312,-38"/>
+<text text-anchor="middle" x="281.5" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Packetizer,</text>
+<text text-anchor="middle" x="281.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">VBV</text>
+</g>
+<!-- E&#45;&gt;P -->
+<g id="edge3" class="edge">
+<title>E&#45;&gt;P</title>
+<path fill="none" stroke="#44576a" d="M234.23,-24C237.43,-24 240.7,-24 243.96,-24"/>
+<polygon fill="#44576a" stroke="#44576a" points="244.07,-26.28 250.57,-24 244.07,-21.73 244.07,-26.28"/>
+</g>
+<!-- N -->
+<g id="node5" class="node">
+<title>N</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="397,-43 329,-43 329,-5 397,-5 397,-43"/>
+<text text-anchor="middle" x="363" y="-31.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Network:</text>
+<text text-anchor="middle" x="363" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">propagation,</text>
+<text text-anchor="middle" x="363" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">queues</text>
+</g>
+<!-- P&#45;&gt;N -->
+<g id="edge4" class="edge">
+<title>P&#45;&gt;N</title>
+<path fill="none" stroke="#44576a" d="M312.1,-24C315.44,-24 318.88,-24 322.31,-24"/>
+<polygon fill="#44576a" stroke="#44576a" points="322.4,-26.28 328.9,-24 322.4,-21.73 322.4,-26.28"/>
+</g>
+<!-- J -->
+<g id="node6" class="node">
+<title>J</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="491,-43 414,-43 414,-5 491,-5 491,-43"/>
+<text text-anchor="middle" x="452.5" y="-31.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Jitter</text>
+<text text-anchor="middle" x="452.5" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">buffer,</text>
+<text text-anchor="middle" x="452.5" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">retransmission</text>
+</g>
+<!-- N&#45;&gt;J -->
+<g id="edge5" class="edge">
+<title>N&#45;&gt;J</title>
+<path fill="none" stroke="#44576a" d="M397.08,-24C400.44,-24 403.89,-24 407.35,-24"/>
+<polygon fill="#44576a" stroke="#44576a" points="407.47,-26.28 413.97,-24 407.47,-21.73 407.47,-26.28"/>
+</g>
+<!-- D -->
+<g id="node7" class="node">
+<title>D</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="570,-43 508,-43 508,-5 570,-5 570,-43"/>
+<text text-anchor="middle" x="539" y="-31.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Decoder:</text>
+<text text-anchor="middle" x="539" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">reordering,</text>
+<text text-anchor="middle" x="539" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">threads</text>
+</g>
+<!-- J&#45;&gt;D -->
+<g id="edge6" class="edge">
+<title>J&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M491.3,-24C494.59,-24 497.91,-24 501.19,-24"/>
+<polygon fill="#44576a" stroke="#44576a" points="501.33,-26.28 507.83,-24 501.33,-21.73 501.33,-26.28"/>
+</g>
+<!-- R -->
+<g id="node8" class="node">
+<title>R</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="649,-43 587,-43 587,-5 649,-5 649,-43"/>
+<text text-anchor="middle" x="618" y="-31.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Renderer:</text>
+<text text-anchor="middle" x="618" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">clock,</text>
+<text text-anchor="middle" x="618" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">compositor</text>
+</g>
+<!-- D&#45;&gt;R -->
+<g id="edge7" class="edge">
+<title>D&#45;&gt;R</title>
+<path fill="none" stroke="#44576a" d="M570.43,-24C573.63,-24 576.9,-24 580.16,-24"/>
+<polygon fill="#44576a" stroke="#44576a" points="580.29,-26.28 586.79,-24 580.29,-21.73 580.29,-26.28"/>
+</g>
+<!-- S -->
+<g id="node9" class="node">
+<title>S</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="738,-38 666,-38 666,-10 738,-10 738,-38"/>
+<text text-anchor="middle" x="702" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Screen: scan,</text>
+<text text-anchor="middle" x="702" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">processing</text>
+</g>
+<!-- R&#45;&gt;S -->
+<g id="edge8" class="edge">
+<title>R&#45;&gt;S</title>
+<path fill="none" stroke="#44576a" d="M649.07,-24C652.41,-24 655.86,-24 659.31,-24"/>
+<polygon fill="#44576a" stroke="#44576a" points="659.43,-26.28 665.93,-24 659.43,-21.73 659.43,-26.28"/>
+</g>
+</g>
+</svg>

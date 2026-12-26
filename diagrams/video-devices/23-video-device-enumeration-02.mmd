@@ -1,0 +1,15 @@
+---
+title: From an open node to the first frame, and the possible errors
+---
+stateDiagram-v2
+  [*] --> Opened : open
+  Opened --> Known : QUERYCAP, ENUM_FMT
+  Known --> Configured : S_FMT, S_PARM
+  Configured --> Allocated : REQBUFS
+  Configured --> Busy : EBUSY, another owner
+  Busy --> Configured : retry later
+  Allocated --> Streaming : QBUF, STREAMON
+  Allocated --> NoBandwidth : ENOSPC, USB schedule full
+  Streaming --> Allocated : STREAMOFF
+  Streaming --> Gone : ENODEV, unplugged
+  Gone --> [*] : close

@@ -1,0 +1,99 @@
+<svg width="387pt" height="278pt"
+ viewBox="0.00 0.00 386.70 278.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 274.6)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="84,-271 0,-249 84,-227 168,-249 84,-271"/>
+<text text-anchor="middle" x="84" y="-251.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Do you need each</text>
+<text text-anchor="middle" x="84" y="-241.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">frame in your code?</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="100.5,-179 35.5,-179 35.5,-157 100.5,-157 100.5,-179"/>
+<text text-anchor="middle" x="68" y="-165.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Subprocess</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M79.88,-227.66C77.25,-214.66 73.88,-198.02 71.4,-185.78"/>
+<polygon fill="#44576a" stroke="#44576a" points="73.58,-185.07 70.06,-179.15 69.12,-185.97 73.58,-185.07"/>
+<text text-anchor="middle" x="85" y="-211.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="192,-200 115,-168 192,-136 269,-168 192,-200"/>
+<text text-anchor="middle" x="192" y="-175.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">More than about 1</text>
+<text text-anchor="middle" x="192" y="-165.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GB/s, or latency</text>
+<text text-anchor="middle" x="192" y="-155.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">below 20 ms?</text>
+</g>
+<!-- A&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M105.34,-232.39C120.82,-221.06 142.05,-205.53 159.62,-192.68"/>
+<polygon fill="#44576a" stroke="#44576a" points="161.05,-194.46 164.95,-188.79 158.36,-190.79 161.05,-194.46"/>
+<text text-anchor="middle" x="143.5" y="-211.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="197,-106 105,-106 105,-68 197,-68 197,-106"/>
+<text text-anchor="middle" x="151" y="-94.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Subprocess with a</text>
+<text text-anchor="middle" x="151" y="-84.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">raw pipe, or a</text>
+<text text-anchor="middle" x="151" y="-74.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">binding</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#44576a" d="M178.58,-141.13C173.75,-131.83 168.32,-121.38 163.57,-112.22"/>
+<polygon fill="#44576a" stroke="#44576a" points="165.57,-111.14 160.56,-106.42 161.53,-113.23 165.57,-111.14"/>
+<text text-anchor="middle" x="178" y="-120.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<polygon fill="#efe6fa" stroke="#7447b0" points="283,-109 211,-87 283,-65 355,-87 283,-109"/>
+<text text-anchor="middle" x="283" y="-89.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Is there an active</text>
+<text text-anchor="middle" x="283" y="-79.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">binding?</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M216.39,-145.83C229.86,-134.13 246.52,-119.67 259.8,-108.14"/>
+<polygon fill="#44576a" stroke="#44576a" points="261.48,-109.69 264.9,-103.71 258.5,-106.26 261.48,-109.69"/>
+<text text-anchor="middle" x="257.5" y="-120.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="270.5,-33 197.5,-33 197.5,-5 270.5,-5 270.5,-33"/>
+<text text-anchor="middle" x="234" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Binding in the</text>
+<text text-anchor="middle" x="234" y="-11.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">process</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#44576a" d="M270.13,-68.66C263.2,-59.34 254.67,-47.84 247.64,-38.37"/>
+<polygon fill="#44576a" stroke="#44576a" points="249.39,-36.92 243.69,-33.05 245.74,-39.63 249.39,-36.92"/>
+<text text-anchor="middle" x="268.5" y="-49.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes </text>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<polygon fill="#e3eefb" stroke="#2f6db3" points="379.5,-38 284.5,-38 284.5,0 379.5,0 379.5,-38"/>
+<text text-anchor="middle" x="332" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Small C library with</text>
+<text text-anchor="middle" x="332" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">5 to 10 functions,</text>
+<text text-anchor="middle" x="332" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">called by FFI</text>
+</g>
+<!-- E&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>E&#45;&gt;G</title>
+<path fill="none" stroke="#44576a" d="M295.87,-68.66C301.5,-61.09 308.18,-52.08 314.26,-43.89"/>
+<polygon fill="#44576a" stroke="#44576a" points="316.31,-44.95 318.35,-38.38 312.65,-42.24 316.31,-44.95"/>
+<text text-anchor="middle" x="318" y="-49.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no </text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+---
+title: Joining and leaving a multicast group
+---
+sequenceDiagram
+  participant R as Receiver
+  participant K as Kernel
+  participant W as Switch, IGMP snooping
+  participant Q as Router, querier
+  participant S as Sender 239.1.2.3
+  S->>W: packets to 239.1.2.3
+  W->>W: no member: only to the router port
+  R->>K: IP_ADD_MEMBERSHIP(239.1.2.3)
+  K->>W: IGMPv2 report 239.1.2.3
+  W->>Q: report
+  W->>R: stream forwarded to this port
+  loop every 125 s
+    Q->>R: general query
+    R-->>Q: report
+  end
+  R->>K: close()
+  K->>W: IGMP leave

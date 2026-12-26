@@ -1,0 +1,125 @@
+<svg width="168pt" height="466pt"
+ viewBox="0.00 0.00 167.70 466.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 462.6)">
+<title>G</title>
+<!-- Core -->
+<g id="node1" class="node">
+<title>Core</title>
+<polygon fill="#e3eefb" stroke="transparent" points="45.5,-438.5 45.5,-458.5 111.5,-458.5 111.5,-438.5 45.5,-438.5"/>
+<polygon fill="none" stroke="#2f6db3" points="45.5,-438.5 45.5,-458.5 111.5,-458.5 111.5,-438.5 45.5,-438.5"/>
+<text text-anchor="start" x="67.5" y="-447.3" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">Core</text>
+<polygon fill="white" stroke="transparent" points="45.5,-419.5 45.5,-438.5 111.5,-438.5 111.5,-419.5 45.5,-419.5"/>
+<polygon fill="none" stroke="#2f6db3" points="45.5,-419.5 45.5,-438.5 111.5,-438.5 111.5,-419.5 45.5,-419.5"/>
+<text text-anchor="start" x="50.5" y="-427.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">info, sync, error</text>
+</g>
+<!-- Registry -->
+<g id="node2" class="node">
+<title>Registry</title>
+<polygon fill="#e3eefb" stroke="transparent" points="34.5,-354.5 34.5,-374.5 123.5,-374.5 123.5,-354.5 34.5,-354.5"/>
+<polygon fill="none" stroke="#2f6db3" points="34.5,-354.5 34.5,-374.5 123.5,-374.5 123.5,-354.5 34.5,-354.5"/>
+<text text-anchor="start" x="60.5" y="-363.3" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">Registry</text>
+<polygon fill="white" stroke="transparent" points="34.5,-335.5 34.5,-354.5 123.5,-354.5 123.5,-335.5 34.5,-335.5"/>
+<polygon fill="none" stroke="#2f6db3" points="34.5,-335.5 34.5,-354.5 123.5,-354.5 123.5,-335.5 34.5,-335.5"/>
+<text text-anchor="start" x="39.5" y="-343.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">global, global_remove</text>
+</g>
+<!-- Core&#45;&gt;Registry -->
+<g id="edge1" class="edge">
+<title>Core&#45;&gt;Registry</title>
+<path fill="none" stroke="#44576a" d="M78.5,-419.89C78.5,-408.57 78.5,-393.96 78.5,-381.62"/>
+<polygon fill="#44576a" stroke="#44576a" points="78.5,-375.03 81.43,-381.53 78.5,-378.28 78.5,-381.53 78.5,-381.53 78.5,-381.53 78.5,-378.28 75.58,-381.53 78.5,-375.03 78.5,-375.03"/>
+<text text-anchor="middle" x="88" y="-395.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">gives</text>
+</g>
+<!-- Device -->
+<g id="node3" class="node">
+<title>Device</title>
+<polygon fill="#e3eefb" stroke="transparent" points="0.5,-270.5 0.5,-290.5 63.5,-290.5 63.5,-270.5 0.5,-270.5"/>
+<polygon fill="none" stroke="#2f6db3" points="0.5,-270.5 0.5,-290.5 63.5,-290.5 63.5,-270.5 0.5,-270.5"/>
+<text text-anchor="start" x="16.5" y="-279.3" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">Device</text>
+<polygon fill="white" stroke="transparent" points="0.5,-251.5 0.5,-270.5 63.5,-270.5 63.5,-251.5 0.5,-251.5"/>
+<polygon fill="none" stroke="#2f6db3" points="0.5,-251.5 0.5,-270.5 63.5,-270.5 63.5,-251.5 0.5,-251.5"/>
+<text text-anchor="start" x="5.5" y="-259.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">profiles, routes</text>
+</g>
+<!-- Registry&#45;&gt;Device -->
+<g id="edge3" class="edge">
+<title>Registry&#45;&gt;Device</title>
+<path fill="none" stroke="#44576a" d="M67.83,-335.89C61.22,-324.36 52.66,-309.42 45.51,-296.94"/>
+<polygon fill="#44576a" stroke="#44576a" points="42.12,-291.03 47.89,-295.22 43.74,-293.85 45.36,-296.67 45.36,-296.67 45.36,-296.67 43.74,-293.85 42.82,-298.13 42.12,-291.03 42.12,-291.03"/>
+<text text-anchor="middle" x="63" y="-311.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">lists</text>
+</g>
+<!-- Client -->
+<g id="node7" class="node">
+<title>Client</title>
+<polygon fill="#e3eefb" stroke="transparent" points="92.5,-270.5 92.5,-290.5 160.5,-290.5 160.5,-270.5 92.5,-270.5"/>
+<polygon fill="none" stroke="#2f6db3" points="92.5,-270.5 92.5,-290.5 160.5,-290.5 160.5,-270.5 92.5,-270.5"/>
+<text text-anchor="start" x="114" y="-279.3" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">Client</text>
+<polygon fill="white" stroke="transparent" points="92.5,-251.5 92.5,-270.5 160.5,-270.5 160.5,-251.5 92.5,-251.5"/>
+<polygon fill="none" stroke="#2f6db3" points="92.5,-251.5 92.5,-270.5 160.5,-270.5 160.5,-251.5 92.5,-251.5"/>
+<text text-anchor="start" x="97.5" y="-259.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">pid, permissions</text>
+</g>
+<!-- Registry&#45;&gt;Client -->
+<g id="edge2" class="edge">
+<title>Registry&#45;&gt;Client</title>
+<path fill="none" stroke="#44576a" d="M89.39,-335.89C96.14,-324.36 104.89,-309.42 112.2,-296.94"/>
+<polygon fill="#44576a" stroke="#44576a" points="115.65,-291.03 114.89,-298.12 114.01,-293.84 112.37,-296.64 112.37,-296.64 112.37,-296.64 114.01,-293.84 109.84,-295.17 115.65,-291.03 115.65,-291.03"/>
+<text text-anchor="middle" x="111" y="-311.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">lists</text>
+</g>
+<!-- Node -->
+<g id="node4" class="node">
+<title>Node</title>
+<polygon fill="#e3eefb" stroke="transparent" points="26.5,-186.5 26.5,-206.5 131.5,-206.5 131.5,-186.5 26.5,-186.5"/>
+<polygon fill="none" stroke="#2f6db3" points="26.5,-186.5 26.5,-206.5 131.5,-206.5 131.5,-186.5 26.5,-186.5"/>
+<text text-anchor="start" x="67.5" y="-195.3" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">Node</text>
+<polygon fill="white" stroke="transparent" points="26.5,-167.5 26.5,-186.5 131.5,-186.5 131.5,-167.5 26.5,-167.5"/>
+<polygon fill="none" stroke="#2f6db3" points="26.5,-167.5 26.5,-186.5 131.5,-186.5 131.5,-167.5 26.5,-167.5"/>
+<text text-anchor="start" x="31.5" y="-175.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">media.class, formats, state</text>
+</g>
+<!-- Device&#45;&gt;Node -->
+<g id="edge4" class="edge">
+<title>Device&#45;&gt;Node</title>
+<path fill="none" stroke="#44576a" d="M26.67,-251.91C25.41,-243.31 25.38,-233.2 29.5,-225 32,-220.03 35.53,-215.56 39.57,-211.6"/>
+<polygon fill="#44576a" stroke="#44576a" points="44.51,-207.18 41.61,-213.69 42.08,-209.35 39.66,-211.51 39.66,-211.51 39.66,-211.51 42.08,-209.35 37.71,-209.33 44.51,-207.18 44.51,-207.18"/>
+<text text-anchor="middle" x="60" y="-227.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">creates by profile</text>
+</g>
+<!-- Port -->
+<g id="node5" class="node">
+<title>Port</title>
+<polygon fill="#e3eefb" stroke="transparent" points="34.5,-102.5 34.5,-122.5 123.5,-122.5 123.5,-102.5 34.5,-102.5"/>
+<polygon fill="none" stroke="#2f6db3" points="34.5,-102.5 34.5,-122.5 123.5,-122.5 123.5,-102.5 34.5,-102.5"/>
+<text text-anchor="start" x="69.5" y="-111.3" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">Port</text>
+<polygon fill="white" stroke="transparent" points="34.5,-83.5 34.5,-102.5 123.5,-102.5 123.5,-83.5 34.5,-83.5"/>
+<polygon fill="none" stroke="#2f6db3" points="34.5,-83.5 34.5,-102.5 123.5,-102.5 123.5,-83.5 34.5,-83.5"/>
+<text text-anchor="start" x="39.5" y="-91.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">one channel, direction</text>
+</g>
+<!-- Node&#45;&gt;Port -->
+<g id="edge5" class="edge">
+<title>Node&#45;&gt;Port</title>
+<path fill="none" stroke="#44576a" d="M78.5,-167.89C78.5,-156.57 78.5,-141.96 78.5,-129.62"/>
+<polygon fill="#44576a" stroke="#44576a" points="78.5,-123.03 81.43,-129.53 78.5,-126.28 78.5,-129.53 78.5,-129.53 78.5,-129.53 78.5,-126.28 75.58,-129.53 78.5,-123.03 78.5,-123.03"/>
+<text text-anchor="middle" x="85" y="-143.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">has</text>
+</g>
+<!-- Link -->
+<g id="node6" class="node">
+<title>Link</title>
+<polygon fill="#e3eefb" stroke="transparent" points="23.5,-18.5 23.5,-38.5 133.5,-38.5 133.5,-18.5 23.5,-18.5"/>
+<polygon fill="none" stroke="#2f6db3" points="23.5,-18.5 23.5,-38.5 133.5,-38.5 133.5,-18.5 23.5,-18.5"/>
+<text text-anchor="start" x="69" y="-27.3" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-weight="bold" font-size="9.00" fill="#1b2733">Link</text>
+<polygon fill="white" stroke="transparent" points="23.5,0.5 23.5,-18.5 133.5,-18.5 133.5,0.5 23.5,0.5"/>
+<polygon fill="none" stroke="#2f6db3" points="23.5,0.5 23.5,-18.5 133.5,-18.5 133.5,0.5 23.5,0.5"/>
+<text text-anchor="start" x="28.5" y="-7.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#1b2733">output port, input port, state</text>
+</g>
+<!-- Port&#45;&gt;Link -->
+<g id="edge6" class="edge">
+<title>Port&#45;&gt;Link</title>
+<path fill="none" stroke="#44576a" d="M78.5,-83.89C78.5,-72.57 78.5,-57.96 78.5,-45.62"/>
+<polygon fill="#44576a" stroke="#44576a" points="78.5,-39.03 81.43,-45.53 78.5,-42.28 78.5,-45.53 78.5,-45.53 78.5,-45.53 78.5,-42.28 75.58,-45.53 78.5,-39.03 78.5,-39.03"/>
+<text text-anchor="middle" x="94.5" y="-59.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">joined by</text>
+</g>
+<!-- Client&#45;&gt;Node -->
+<g id="edge7" class="edge">
+<title>Client&#45;&gt;Node</title>
+<path fill="none" stroke="#44576a" d="M115.61,-251.89C108.86,-240.36 100.11,-225.42 92.8,-212.94"/>
+<polygon fill="#44576a" stroke="#44576a" points="89.35,-207.03 95.16,-211.17 90.99,-209.84 92.63,-212.64 92.63,-212.64 92.63,-212.64 90.99,-209.84 90.11,-214.12 89.35,-207.03 89.35,-207.03"/>
+<text text-anchor="middle" x="129.5" y="-227.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">owns streams</text>
+</g>
+</g>
+</svg>

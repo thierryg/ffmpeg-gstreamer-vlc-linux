@@ -1,0 +1,15 @@
+---
+title: The graph of transcode.c
+---
+flowchart LR
+  subgraph D[uridecodebin3]
+    S[source]:::hw --> DM[demuxer]:::user --> DV[avdec_h264]:::user
+    DM --> DA[opusdec]:::user
+  end
+  subgraph E[encodebin2, MP4 profile]
+    CV[convert, scale]:::user --> EV[x264enc]:::user --> MX[mp4mux]:::good
+    CA[convert, resample]:::user --> EA[voaacenc]:::user --> MX
+  end
+  DV -->|"pad-added: video_0"| Q1[queue]:::kernel --> CV
+  DA -->|"pad-added: audio_0"| Q2[queue]:::kernel --> CA
+  MX --> F[filesink]:::good

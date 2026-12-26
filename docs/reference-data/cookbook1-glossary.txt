@@ -1,0 +1,7 @@
+Back pressure: A slow consumer makes the producer wait, through a full pipe or a full queue, instead of filling the memory
+RAII: C++ rule that ties a resource to the lifetime of an object: the destructor closes the file or releases the buffer
+Stride: Distance in bytes between the beginnings of two lines of a picture; it can be larger than the width
+Marshaling: Conversion of the arguments and results between two languages, sometimes with a copy of each byte
+Atomic rename: Replacement of a name in one step: another program sees the old file or the complete new file, never a partial one
+Exit status: Number that a process returns when it ends; 0 means success
+Introspection (GObject): Description of a C library that lets a language build its binding at run time

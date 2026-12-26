@@ -1,0 +1,101 @@
+<svg width="313pt" height="319pt"
+ viewBox="0.00 0.00 313.05 319.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 315.6)">
+<title>G</title>
+<!-- __p1 -->
+<g id="node1" class="node">
+<title>__p1</title>
+<ellipse fill="#1b2733" stroke="black" cx="218.5" cy="-307" rx="5" ry="5"/>
+</g>
+<!-- Announced -->
+<g id="node2" class="node">
+<title>Announced</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M243.17,-261C243.17,-261 193.83,-261 193.83,-261 190.17,-261 186.5,-257.33 186.5,-253.67 186.5,-253.67 186.5,-246.33 186.5,-246.33 186.5,-242.67 190.17,-239 193.83,-239 193.83,-239 243.17,-239 243.17,-239 246.83,-239 250.5,-242.67 250.5,-246.33 250.5,-246.33 250.5,-253.67 250.5,-253.67 250.5,-257.33 246.83,-261 243.17,-261"/>
+<text text-anchor="middle" x="218.5" y="-247.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Announced</text>
+</g>
+<!-- __p1&#45;&gt;Announced -->
+<g id="edge1" class="edge">
+<title>__p1&#45;&gt;Announced</title>
+<path fill="none" stroke="#44576a" d="M218.5,-301.68C218.5,-294.55 218.5,-279.94 218.5,-268.23"/>
+<polygon fill="#44576a" stroke="#44576a" points="220.78,-267.9 218.5,-261.4 216.23,-267.9 220.78,-267.9"/>
+<text text-anchor="middle" x="247" y="-279.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">query the driver</text>
+</g>
+<!-- Probe -->
+<g id="node3" class="node">
+<title>Probe</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M177.17,-198C177.17,-198 137.83,-198 137.83,-198 134.17,-198 130.5,-194.33 130.5,-190.67 130.5,-190.67 130.5,-183.33 130.5,-183.33 130.5,-179.67 134.17,-176 137.83,-176 137.83,-176 177.17,-176 177.17,-176 180.83,-176 184.5,-179.67 184.5,-183.33 184.5,-183.33 184.5,-190.67 184.5,-190.67 184.5,-194.33 180.83,-198 177.17,-198"/>
+<text text-anchor="middle" x="157.5" y="-184.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Probe</text>
+</g>
+<!-- Announced&#45;&gt;Probe -->
+<g id="edge2" class="edge">
+<title>Announced&#45;&gt;Probe</title>
+<path fill="none" stroke="#44576a" d="M186.31,-243.75C174.25,-240.05 161.73,-233.74 154.5,-223 150.9,-217.65 150.78,-210.75 151.89,-204.49"/>
+<polygon fill="#44576a" stroke="#44576a" points="154.13,-204.91 153.46,-198.05 149.71,-203.83 154.13,-204.91"/>
+<text text-anchor="middle" x="204.5" y="-216.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">profile, depth, size are listed</text>
+</g>
+<!-- Software -->
+<g id="node4" class="node">
+<title>Software</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M190.17,-72C190.17,-72 150.83,-72 150.83,-72 147.17,-72 143.5,-68.33 143.5,-64.67 143.5,-64.67 143.5,-57.33 143.5,-57.33 143.5,-53.67 147.17,-50 150.83,-50 150.83,-50 190.17,-50 190.17,-50 193.83,-50 197.5,-53.67 197.5,-57.33 197.5,-57.33 197.5,-64.67 197.5,-64.67 197.5,-68.33 193.83,-72 190.17,-72"/>
+<text text-anchor="middle" x="170.5" y="-58.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Software</text>
+</g>
+<!-- Announced&#45;&gt;Software -->
+<g id="edge3" class="edge">
+<title>Announced&#45;&gt;Software</title>
+<path fill="none" stroke="#44576a" d="M242.24,-238.91C248.68,-234.94 254.87,-229.7 258.5,-223 273.51,-195.34 370.8,-330.1 232.5,-113 222.74,-97.67 206.84,-84.73 193.58,-75.72"/>
+<polygon fill="#44576a" stroke="#44576a" points="194.77,-73.78 188.09,-72.1 192.27,-77.58 194.77,-73.78"/>
+<text text-anchor="middle" x="275.5" y="-153.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">not listed</text>
+</g>
+<!-- Probe&#45;&gt;Software -->
+<g id="edge5" class="edge">
+<title>Probe&#45;&gt;Software</title>
+<path fill="none" stroke="#44576a" d="M158.56,-175.85C160.79,-154.6 165.97,-105.21 168.72,-79.02"/>
+<polygon fill="#44576a" stroke="#44576a" points="171.01,-78.99 169.42,-72.29 166.48,-78.51 171.01,-78.99"/>
+<text text-anchor="middle" x="194.5" y="-122.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">error or time&#45;out</text>
+</g>
+<!-- Hardware -->
+<g id="node5" class="node">
+<title>Hardware</title>
+<path fill="#e3eefb" stroke="#2f6db3" d="M49.67,-135C49.67,-135 7.33,-135 7.33,-135 3.67,-135 0,-131.33 0,-127.67 0,-127.67 0,-120.33 0,-120.33 0,-116.67 3.67,-113 7.33,-113 7.33,-113 49.67,-113 49.67,-113 53.33,-113 57,-116.67 57,-120.33 57,-120.33 57,-127.67 57,-127.67 57,-131.33 53.33,-135 49.67,-135"/>
+<text text-anchor="middle" x="28.5" y="-121.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Hardware</text>
+</g>
+<!-- Probe&#45;&gt;Hardware -->
+<g id="edge4" class="edge">
+<title>Probe&#45;&gt;Hardware</title>
+<path fill="none" stroke="#44576a" d="M130.41,-184.6C95.72,-182.18 38.52,-175.83 25.5,-160 21.35,-154.95 21.2,-147.99 22.43,-141.61"/>
+<polygon fill="#44576a" stroke="#44576a" points="24.71,-141.89 24.18,-135.02 20.31,-140.72 24.71,-141.89"/>
+<text text-anchor="middle" x="85.5" y="-153.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">10 frames decoded, pictures right</text>
+</g>
+<!-- __p2 -->
+<g id="node6" class="node">
+<title>__p2</title>
+<ellipse fill="#1b2733" stroke="black" cx="170.5" cy="-8.5" rx="4.5" ry="4.5"/>
+<ellipse fill="none" stroke="black" cx="170.5" cy="-8.5" rx="8.5" ry="8.5"/>
+</g>
+<!-- Software&#45;&gt;__p2 -->
+<g id="edge7" class="edge">
+<title>Software&#45;&gt;__p2</title>
+<path fill="none" stroke="#44576a" d="M170.5,-49.78C170.5,-42.29 170.5,-32.03 170.5,-23.73"/>
+<polygon fill="#44576a" stroke="#44576a" points="172.78,-23.57 170.5,-17.07 168.23,-23.57 172.78,-23.57"/>
+</g>
+<!-- Hardware&#45;&gt;Software -->
+<g id="edge6" class="edge">
+<title>Hardware&#45;&gt;Software</title>
+<path fill="none" stroke="#44576a" d="M35.45,-112.87C41.44,-104.92 50.8,-94.19 61.5,-88 84.64,-74.61 114.35,-68.1 136.91,-64.95"/>
+<polygon fill="#44576a" stroke="#44576a" points="137.21,-67.2 143.36,-64.11 136.63,-62.69 137.21,-67.2"/>
+<text text-anchor="middle" x="103.5" y="-90.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a">error during the stream</text>
+</g>
+<!-- __p3 -->
+<g id="node7" class="node">
+<title>__p3</title>
+<ellipse fill="#1b2733" stroke="black" cx="10.5" cy="-61" rx="4.5" ry="4.5"/>
+<ellipse fill="none" stroke="black" cx="10.5" cy="-61" rx="8.5" ry="8.5"/>
+</g>
+<!-- Hardware&#45;&gt;__p3 -->
+<g id="edge8" class="edge">
+<title>Hardware&#45;&gt;__p3</title>
+<path fill="none" stroke="#44576a" d="M25.53,-112.93C22.55,-102.84 17.95,-87.23 14.62,-75.95"/>
+<polygon fill="#44576a" stroke="#44576a" points="16.76,-75.17 12.74,-69.58 12.39,-76.46 16.76,-75.17"/>
+</g>
+</g>
+</svg>

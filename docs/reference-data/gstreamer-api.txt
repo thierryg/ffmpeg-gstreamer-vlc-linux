@@ -1,0 +1,22 @@
+| Function | Purpose |
+|---|---|
+| `gst_init`, `gst_parse_launch` | Start the library; build a pipeline from text |
+| `gst_element_factory_find`, `gst_element_factory_make` | Test and create an element |
+| `gst_bin_add`, `gst_element_link`, `gst_element_sync_state_with_parent` | Build the graph, also during the run |
+| `gst_element_set_state`, `gst_element_get_state` | Change and read the state |
+| `gst_bus_add_watch`, `gst_bus_timed_pop_filtered` | Receive messages in the main loop, or wait for them |
+| `gst_message_parse_error` | Read an error and its debug text |
+| `gst_element_query_position`, `gst_element_query_duration`, `gst_element_seek` | Position, duration, seek |
+| `gst_bin_recalculate_latency` | Distribute the latency after a `LATENCY` message |
+| `gst_element_request_pad_simple`, `gst_element_release_request_pad` | Request and release a pad |
+| `gst_pad_add_probe` | Observe, modify, or block a pad |
+| `gst_pad_get_current_caps`, `gst_pad_query_caps` | Negotiated format; possible formats |
+| `gst_caps_from_string`, `gst_caps_to_string`, `gst_caps_intersect` | Work with caps |
+| `gst_buffer_map`, `gst_video_frame_map` | Access to bytes; access to planes with strides |
+| `gst_buffer_pool_acquire_buffer` | Take a recycled buffer |
+| `gst_app_src_push_buffer`, `gst_app_sink_try_pull_sample` | Exchange buffers with the program |
+| `gst_segment_to_running_time` | Convert a time stamp to the common time line |
+| `gst_discoverer_discover_uri` | Describe a file or a stream |
+| `gst_device_monitor_get_devices`, `gst_device_create_element` | List devices; create the source of a device |
+| `gst_plugin_feature_set_rank` | Change the priority of an element |
+| `GST_DEBUG_BIN_TO_DOT_FILE` | Write the graph of the pipeline |

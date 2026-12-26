@@ -1,0 +1,14 @@
+---
+title: Sharing of a device between elements
+---
+sequenceDiagram
+  participant D as Decoder
+  participant F as Your filter
+  participant A as Application or bin
+  F->>D: query CONTEXT gst.va.display.handle
+  D-->>F: the same VADisplay
+  Note over F: if nobody answers
+  F->>A: message NEED_CONTEXT
+  A-->>F: gst_element_set_context
+  Note over F: last choice: create one
+  F->>A: message HAVE_CONTEXT

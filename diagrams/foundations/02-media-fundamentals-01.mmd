@@ -1,0 +1,18 @@
+---
+title: Synchronization with the audio clock as master
+---
+sequenceDiagram
+  participant D as Demultiplexer
+  participant A as Audio output
+  participant K as Clock
+  participant V as Video output
+  D->>A: audio, PTS 10.000 s
+  D->>V: frame, PTS 10.033 s
+  A->>K: 48000 samples were played
+  V->>K: what time is it?
+  K-->>V: 10.020 s
+  V->>V: early by 13 ms: wait
+  D->>V: frame, PTS 10.066 s
+  V->>K: what time is it?
+  K-->>V: 10.120 s
+  V->>V: late by 54 ms: drop

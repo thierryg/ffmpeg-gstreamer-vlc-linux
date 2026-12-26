@@ -1,0 +1,15 @@
+---
+title: How the kernel learns that a device exists
+---
+flowchart TB
+  Q{Can the bus enumerate?}:::user
+  Q -->|yes| E[Self-describing bus]:::good
+  Q -->|no| F[Description by the firmware]:::sec
+  E --> P[PCI and PCIe: configuration space]:::hw
+  E --> U[USB: descriptors]:::hw
+  E --> SW[SoundWire: device ID registers]:::hw
+  F --> A[ACPI tables, on PC and servers]:::kernel
+  F --> D[Device Tree, on ARM and RISC-V boards]:::kernel
+  A --> PD[Platform, I2C and SPI devices]:::hw
+  D --> PD
+  PD --> X[Sensors, audio codecs, ISP, I2S controllers]:::hw

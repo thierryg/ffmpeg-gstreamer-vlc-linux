@@ -1,0 +1,13 @@
+---
+title: No picture from a camera
+---
+flowchart TB
+  A{"In lsusb, or on the I2C bus?"} -->|no| A1["9: cable, port, shutter"]:::bad
+  A -->|yes| B{"In v4l2-ctl --list-devices?"}
+  B -->|no| B1["9, 13: driver, or libcamera only"]:::bad
+  B -->|yes| C{"Does open work for this user?"}
+  C -->|no| C1["10, 35, 36: access"]:::bad
+  C -->|yes| D{"Does v4l2-ctl --stream-mmap work?"}
+  D -->|"ENOSPC"| D1["12: bandwidth"]:::bad
+  D -->|"EPIPE or timeout"| D2["13, 14: graph, sensor"]:::bad
+  D -->|yes| E["11: format asked by the application"]:::good

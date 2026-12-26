@@ -1,0 +1,7 @@
+---
+title: A filter graph in a program
+---
+flowchart LR
+  D[Decoder]:::user -->|av_buffersrc_add_frame_flags| B[buffer]:::hw
+  B --> S[scale]:::sec --> P[fps]:::sec --> K[buffersink]:::hw
+  K -->|av_buffersink_get_frame| E[Encoder]:::user

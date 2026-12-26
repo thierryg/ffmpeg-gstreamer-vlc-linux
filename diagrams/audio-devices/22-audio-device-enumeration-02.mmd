@@ -1,0 +1,22 @@
+---
+title: Enumeration with alsa-lib
+---
+sequenceDiagram
+  participant P as Program
+  participant L as alsa-lib
+  participant K as Kernel
+  loop until card = -1
+    P->>L: snd_card_next
+    L->>K: test of controlC0, controlC1...
+  end
+  P->>L: snd_ctl_open "hw:0"
+  L->>K: open controlC0
+  P->>L: snd_ctl_card_info
+  loop until device = -1
+    P->>L: snd_ctl_pcm_next_device
+    P->>L: snd_ctl_pcm_info, playback then capture
+    L-->>P: name, subdevices, or ENOENT
+  end
+  P->>L: snd_pcm_open with NONBLOCK, optional
+  L->>K: open pcmC0D0p, or EBUSY
+  P->>L: snd_pcm_hw_params_any and tests

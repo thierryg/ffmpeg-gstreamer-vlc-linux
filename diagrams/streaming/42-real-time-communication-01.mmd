@@ -1,0 +1,12 @@
+---
+title: What a real-time call contains
+---
+flowchart TB
+  S["Signaling: SIP, WebSocket, WHIP, with SDP"]:::user --> C["ICE, STUN, TURN: find a path"]:::net
+  C --> D["DTLS: exchange the keys"]:::sec
+  D --> E["AEC, NS, AGC, encoder"]:::good
+  E --> P["SRTP packets"]:::net
+  P --> J["Jitter buffer, concealment, decoder"]:::good
+  J --> R["RTCP: reports, NACK, PLI"]:::kernel
+  R --> B["Bandwidth estimation"]:::kernel
+  B -->|"bitrate, key frames"| E

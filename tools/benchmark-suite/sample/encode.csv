@@ -1,0 +1,10 @@
+group,name,streams,fps,ms_per_frame,cpu_ms_per_frame,cpu_cores,rss_mib,spread_pct,gpu_render_pct,gpu_video_pct,nv_enc,nv_dec,nv_sm,nv_watt,nv_mem_mib
+encode,x264 veryfast,1,51.34,19.48,68.65,3.49,760.12,10.2,,,,,,,
+encode,x264 medium,1,17.79,56.22,173.99,2.94,981.36,22.6,,,,,,,
+encode,h264_vaapi,1,177.88,5.62,5.69,1.01,134.72,31.6,34.42,33.49,,,,,
+encode,h264_qsv medium,1,183.88,5.44,7.1,1.3,188.08,21.9,34.66,31.19,,,,,
+encode,h264_nvenc p4,1,199.49,5.01,3.27,0.65,387.02,15.2,,,31.2,0.0,10.9,19.4,249.4
+encode,x265 fast,1,4.64,215.63,302.22,1.38,589.64,20.8,,,,,,,
+encode,hevc_vaapi,1,99.2,10.08,6.58,0.67,181.04,6.9,76.14,10.61,,,,,
+encode,hevc_nvenc p4,1,184.72,5.41,3.46,0.63,373.01,2.3,,,53.3,0.0,10.7,18.0,583.2
+encode,SVT-AV1 preset 8,1,19.14,52.25,281.33,5.34,1431.11,30.3,,,,,,,

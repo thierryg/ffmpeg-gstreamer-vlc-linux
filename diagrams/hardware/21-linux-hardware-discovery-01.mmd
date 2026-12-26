@@ -1,0 +1,37 @@
+---
+title: Map of the four levels, with the tool that reads each of them
+---
+flowchart LR
+  subgraph L1[1. Hardware]
+    PCI[PCIe devices]:::hw
+    USB[USB devices]:::hw
+    SOC[SoC blocks, I2C sensors]:::hw
+  end
+  subgraph L2[2. Kernel]
+    DRV[Drivers bound in sysfs]:::kernel
+    NOD["Nodes in /dev"]:::kernel
+  end
+  subgraph L3[3. Media interfaces]
+    ALSA[ALSA cards and PCMs]:::kernel
+    V4L[V4L2 and Media Controller]:::kernel
+    DRM[DRM render nodes, connectors]:::kernel
+  end
+  subgraph L4[4. Applications]
+    PW[PipeWire nodes]:::user
+    CAM[libcamera cameras]:::user
+    GST[GStreamer devices]:::user
+  end
+  PCI --> DRV
+  USB --> DRV
+  SOC --> DRV
+  DRV --> NOD
+  NOD --> ALSA
+  NOD --> V4L
+  NOD --> DRM
+  ALSA --> PW
+  V4L --> PW
+  V4L --> CAM
+  CAM --> PW
+  PW --> GST
+  ALSA --> GST
+  V4L --> GST

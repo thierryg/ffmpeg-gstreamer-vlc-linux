@@ -1,0 +1,15 @@
+---
+title: The two families of objects
+---
+flowchart LR
+  subgraph O["GstObject: name, parent, lock, properties, signals"]
+    E[GstElement]:::user --> B[GstBin]:::user --> P[GstPipeline]:::user
+    F["GstPad, GstBus, GstClock"]:::net
+    A["GstAllocator, GstBufferPool"]:::kernel
+    R["GstPluginFeature, GstElementFactory"]:::net
+  end
+  subgraph M["GstMiniObject: reference count, copy on write"]
+    D["GstBuffer, GstMemory"]:::good
+    C["GstCaps, GstSample"]:::good
+    V["GstEvent, GstQuery, GstMessage"]:::good
+  end

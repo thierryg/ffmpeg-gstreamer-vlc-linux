@@ -1,0 +1,100 @@
+<svg width="486pt" height="147pt"
+ viewBox="0.00 0.00 486.20 147.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 143.6)">
+<title>G</title>
+<g id="clust1" class="cluster">
+<title>cluster_1</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M20,-8C20,-8 459,-8 459,-8 465,-8 471,-14 471,-20 471,-20 471,-54 471,-54 471,-60 465,-66 459,-66 459,-66 20,-66 20,-66 14,-66 8,-60 8,-54 8,-54 8,-20 8,-20 8,-14 14,-8 20,-8"/>
+<text text-anchor="middle" x="60" y="-54.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">Two copies per frame</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_2</title>
+<path fill="#f8fafc" stroke="#b9c6d3" d="M20,-74C20,-74 278,-74 278,-74 284,-74 290,-80 290,-86 290,-86 290,-120 290,-120 290,-126 284,-132 278,-132 278,-132 20,-132 20,-132 14,-132 8,-126 8,-120 8,-120 8,-86 8,-86 8,-80 14,-74 20,-74"/>
+<text text-anchor="middle" x="33" y="-120.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#5b6b7a">No copy</text>
+</g>
+<!-- A1 -->
+<g id="node1" class="node">
+<title>A1</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="88,-39 17,-39 17,-17 88,-17 88,-39"/>
+<text text-anchor="middle" x="52.5" y="-25.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Decode GPU</text>
+</g>
+<!-- A2 -->
+<g id="node2" class="node">
+<title>A2</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="184,-39 115,-39 115,-17 184,-17 184,-39"/>
+<text text-anchor="middle" x="149.5" y="-25.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">hwdownload</text>
+</g>
+<!-- A1&#45;&gt;A2 -->
+<g id="edge1" class="edge">
+<title>A1&#45;&gt;A2</title>
+<path fill="none" stroke="#44576a" d="M88.07,-28C94.59,-28 101.47,-28 108.15,-28"/>
+<polygon fill="#44576a" stroke="#44576a" points="108.25,-30.28 114.75,-28 108.25,-25.73 108.25,-30.28"/>
+</g>
+<!-- A3 -->
+<g id="node3" class="node">
+<title>A3</title>
+<polygon fill="#fdf1dc" stroke="#c58a1e" points="276,-39 216,-39 216,-17 276,-17 276,-39"/>
+<text text-anchor="middle" x="246" y="-25.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">scale CPU</text>
+</g>
+<!-- A2&#45;&gt;A3 -->
+<g id="edge2" class="edge">
+<title>A2&#45;&gt;A3</title>
+<path fill="none" stroke="#44576a" d="M184.08,-28C192.21,-28 200.92,-28 209.14,-28"/>
+<polygon fill="#44576a" stroke="#44576a" points="209.41,-30.28 215.91,-28 209.41,-25.73 209.41,-30.28"/>
+</g>
+<!-- A4 -->
+<g id="node4" class="node">
+<title>A4</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="365,-39 308,-39 308,-17 365,-17 365,-39"/>
+<text text-anchor="middle" x="336.5" y="-25.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">hwupload</text>
+</g>
+<!-- A3&#45;&gt;A4 -->
+<g id="edge3" class="edge">
+<title>A3&#45;&gt;A4</title>
+<path fill="none" stroke="#44576a" d="M276.47,-28C284.4,-28 293.06,-28 301.23,-28"/>
+<polygon fill="#44576a" stroke="#44576a" points="301.45,-30.28 307.95,-28 301.45,-25.73 301.45,-30.28"/>
+</g>
+<!-- A5 -->
+<g id="node5" class="node">
+<title>A5</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="462,-39 392,-39 392,-17 462,-17 462,-39"/>
+<text text-anchor="middle" x="427" y="-25.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Encode GPU</text>
+</g>
+<!-- A4&#45;&gt;A5 -->
+<g id="edge4" class="edge">
+<title>A4&#45;&gt;A5</title>
+<path fill="none" stroke="#44576a" d="M365.02,-28C371.41,-28 378.35,-28 385.18,-28"/>
+<polygon fill="#44576a" stroke="#44576a" points="385.45,-30.28 391.95,-28 385.45,-25.73 385.45,-30.28"/>
+</g>
+<!-- B1 -->
+<g id="node6" class="node">
+<title>B1</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="88,-105 17,-105 17,-83 88,-83 88,-105"/>
+<text text-anchor="middle" x="52.5" y="-91.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Decode GPU</text>
+</g>
+<!-- B2 -->
+<g id="node7" class="node">
+<title>B2</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="182.5,-105 116.5,-105 116.5,-83 182.5,-83 182.5,-105"/>
+<text text-anchor="middle" x="149.5" y="-91.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">scale_vaapi</text>
+</g>
+<!-- B1&#45;&gt;B2 -->
+<g id="edge5" class="edge">
+<title>B1&#45;&gt;B2</title>
+<path fill="none" stroke="#44576a" d="M88.07,-94C95.13,-94 102.61,-94 109.82,-94"/>
+<polygon fill="#44576a" stroke="#44576a" points="109.83,-96.28 116.33,-94 109.83,-91.73 109.83,-96.28"/>
+</g>
+<!-- B3 -->
+<g id="node8" class="node">
+<title>B3</title>
+<polygon fill="#e8e9ec" stroke="#5e6673" points="281,-105 211,-105 211,-83 281,-83 281,-105"/>
+<text text-anchor="middle" x="246" y="-91.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Encode GPU</text>
+</g>
+<!-- B2&#45;&gt;B3 -->
+<g id="edge6" class="edge">
+<title>B2&#45;&gt;B3</title>
+<path fill="none" stroke="#44576a" d="M182.76,-94C189.72,-94 197.16,-94 204.39,-94"/>
+<polygon fill="#44576a" stroke="#44576a" points="204.45,-96.28 210.95,-94 204.45,-91.73 204.45,-96.28"/>
+</g>
+</g>
+</svg>

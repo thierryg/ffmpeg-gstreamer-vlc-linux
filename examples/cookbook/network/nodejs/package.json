@@ -1,0 +1,8 @@
+{
+  "name": "cookbook-network",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Network media in Node.js: SRT, manifests, WHIP",
+  "dependencies": { "fast-xml-parser": "^5.0.0", "koffi": "^2.9.0", "werift": "^0.29.4" }
+}

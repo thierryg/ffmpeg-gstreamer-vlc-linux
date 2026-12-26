@@ -1,0 +1,7 @@
+---
+title: The same design in all languages
+---
+flowchart LR
+  T["Streaming or VLC thread"]:::hw --> CB["C callback: copy, or take a reference"]:::kernel
+  CB --> Q["Queue: channel, asyncio, N-API thread-safe function"]:::good
+  Q --> E["Event loop or application thread"]:::user

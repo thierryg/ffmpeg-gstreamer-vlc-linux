@@ -1,0 +1,13 @@
+[package]
+name = "cookbook-devices"
+version = "1.0.0"
+edition = "2021"
+autobins = false
+
+# Only "frames" needs a crate. The other programs also compile with rustc alone.
+[[bin]]
+name = "frames"
+path = "frames.rs"
+
+[dependencies]
+libc = "0.2"

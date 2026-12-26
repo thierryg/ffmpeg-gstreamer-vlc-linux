@@ -1,0 +1,128 @@
+kernel 6.8.0-149-generic x86_64  board: ACPI or none
+
+PCI
+  0000:00:00.0 8086:a707 0x0600               driver=igen6_edac iommu=1 irqs=0 active
+  0000:00:02.0 8086:a7a0 VGA controller       driver=i915 iommu=0 irqs=1 active
+  0000:00:04.0 8086:a71d 0x1180               driver=proc_thermal_pci iommu=2 irqs=1 active
+  0000:00:06.0 8086:a74d 0x0604               driver=pcieport iommu=3 irqs=1 active
+  0000:00:06.2 8086:a73d 0x0604               driver=pcieport iommu=4 irqs=1 active
+  0000:00:07.0 8086:a76e 0x0604               driver=pcieport iommu=5 irqs=1 active
+  0000:00:07.1 8086:a73f 0x0604               driver=pcieport iommu=6 irqs=1 active
+  0000:00:08.0 8086:a74f 0x0880               driver=NONE iommu=7 irqs=1 active
+  0000:00:0a.0 8086:a77d 0x1180               driver=intel_vsec iommu=8 irqs=0 active
+  0000:00:0d.0 8086:a71e USB controller       driver=xhci_hcd iommu=9 irqs=8 active
+  0000:00:0d.2 8086:a73e USB controller       driver=thunderbolt iommu=9 irqs=16 active
+  0000:00:12.0 8086:51fc 0x0700               driver=intel_ish_ipc iommu=10 irqs=1 active
+  0000:00:14.0 8086:51ed USB controller       driver=xhci_hcd iommu=11 irqs=8 active
+  0000:00:14.2 8086:51ef 0x0500               driver=NONE iommu=11 irqs=0 active
+  0000:00:14.3 8086:51f1 network              driver=iwlwifi iommu=12 irqs=16 active
+  0000:00:15.0 8086:51e8 0x0c80               driver=intel-lpss iommu=13 irqs=1 suspended
+  0000:00:15.1 8086:51e9 0x0c80               driver=intel-lpss iommu=13 irqs=1 suspended
+  0000:00:16.0 8086:51e0 0x0780               driver=mei_me iommu=14 irqs=1 suspended
+  0000:00:1f.0 8086:519d 0x0601               driver=NONE iommu=15 irqs=0 active
+  0000:00:1f.3 8086:51ca HDA audio            driver=snd_hda_intel iommu=15 irqs=1 suspended
+  0000:00:1f.4 8086:51a3 0x0c05               driver=i801_smbus iommu=15 irqs=1 suspended
+  0000:00:1f.5 8086:51a4 0x0c80               driver=intel-spi iommu=15 irqs=0 active
+  0000:00:1f.6 8086:0dc5 ethernet             driver=e1000e iommu=15 irqs=1 active
+  0000:01:00.0 1344:5416 NVMe                 driver=nvme iommu=16 irqs=17 active
+  0000:02:00.0 10de:25bb 3D controller        driver=nvidia iommu=17 irqs=1 active
+
+USB
+  2-2      2109:0817  5000 Mbit/s  USB3.0 Hub
+      2-2:1.0      hub      driver=hub alt=0 endpoints=1
+  2-2.1    05e3:0626  5000 Mbit/s  USB3.1 Hub
+      2-2.1:1.0    hub      driver=hub alt=0 endpoints=1
+  2-2.1.2  2109:0817  5000 Mbit/s  USB3.0 Hub
+      2-2.1.2:1.0  hub      driver=hub alt=0 endpoints=1
+  2-2.1.2.3 05e3:0626  5000 Mbit/s  USB3.1 Hub
+      2-2.1.2.3:1.0 hub      driver=hub alt=0 endpoints=1
+  2-2.1.2.4 2109:0817  5000 Mbit/s  USB3.0 Hub
+      2-2.1.2.4:1.0 hub      driver=hub alt=0 endpoints=1
+  2-2.1.2.4.4 152d:0581  5000 Mbit/s  USB Storage Device
+      2-2.1.2.4.4:1.0 storage  driver=uas alt=1 endpoints=4
+  2-2.2    058f:8468  5000 Mbit/s  Mass Storage Device
+      2-2.2:1.0    storage  driver=usb-storage alt=0 endpoints=2
+  2-2.3    0bda:8153  5000 Mbit/s  USB 10/100/1000 LAN
+      2-2.3:1.0    vendor   driver=r8152 alt=0 endpoints=3
+  3-10     8087:0033    12 Mbit/s  None
+      3-10:1.0     wireless driver=btusb alt=0 endpoints=3
+      3-10:1.1     wireless driver=btusb alt=0 endpoints=2
+  3-2      2109:2817   480 Mbit/s  USB2.0 Hub
+      3-2:1.0      hub      driver=hub alt=1 endpoints=1
+  3-2.1    05e3:0610   480 Mbit/s  USB2.1 Hub
+      3-2.1:1.0    hub      driver=hub alt=0 endpoints=1
+  3-2.1.1  1a40:0101   480 Mbit/s  USB2.0 HUB
+      3-2.1.1:1.0  hub      driver=hub alt=0 endpoints=1
+  3-2.1.1.2 05ac:024f   1.5 Mbit/s  USB Keyboard
+      3-2.1.1.2:1.0 HID      driver=usbhid alt=0 endpoints=1
+      3-2.1.1.2:1.1 HID      driver=usbhid alt=0 endpoints=1
+  3-2.1.1.3 0461:574a   1.5 Mbit/s  HP 125 USB Optical Mouse
+      3-2.1.1.3:1.0 HID      driver=usbhid alt=0 endpoints=1
+  3-2.1.1.4 0b0e:245e    12 Mbit/s  Jabra Link 370
+      3-2.1.1.4:1.0 audio    driver=snd-usb-audio alt=0 endpoints=1
+      3-2.1.1.4:1.1 audio    driver=snd-usb-audio alt=1 endpoints=1
+      3-2.1.1.4:1.2 audio    driver=snd-usb-audio alt=0 endpoints=0
+      3-2.1.1.4:1.3 HID      driver=usbhid alt=0 endpoints=1
+  3-2.1.2  2109:2817   480 Mbit/s  USB2.0 Hub
+      3-2.1.2:1.0  hub      driver=hub alt=1 endpoints=1
+  3-2.1.2.3 05e3:0610   480 Mbit/s  USB2.1 Hub
+      3-2.1.2.3:1.0 hub      driver=hub alt=0 endpoints=1
+  3-2.1.2.4 2109:2817   480 Mbit/s  USB2.0 Hub
+      3-2.1.2.4:1.0 hub      driver=hub alt=1 endpoints=1
+  3-2.1.2.4.5 2109:8817   480 Mbit/s  USB Billboard Device
+      3-2.1.2.4.5:1.0 ?        driver=NONE alt=0 endpoints=0
+  3-2.1.2.5 2109:8817   480 Mbit/s  USB Billboard Device
+      3-2.1.2.5:1.0 ?        driver=NONE alt=0 endpoints=0
+  3-2.1.3  0b0e:0306    12 Mbit/s  Jabra EVOLVE LINK
+      3-2.1.3:1.0  audio    driver=snd-usb-audio alt=0 endpoints=0
+      3-2.1.3:1.1  audio    driver=snd-usb-audio alt=0 endpoints=0
+      3-2.1.3:1.2  audio    driver=snd-usb-audio alt=1 endpoints=1
+      3-2.1.3:1.3  HID      driver=usbhid alt=0 endpoints=1
+  3-2.4    046d:082d   480 Mbit/s  HD Pro Webcam C920
+      3-2.4:1.0    video    driver=uvcvideo alt=0 endpoints=1
+      3-2.4:1.1    video    driver=uvcvideo alt=0 endpoints=0
+      3-2.4:1.2    audio    driver=snd-usb-audio alt=0 endpoints=0
+      3-2.4:1.3    audio    driver=snd-usb-audio alt=0 endpoints=0
+  3-2.5    2109:8817   480 Mbit/s  USB Billboard Device
+      3-2.5:1.0    ?        driver=NONE alt=0 endpoints=0
+  3-3      1050:0407    12 Mbit/s  YubiKey OTP+FIDO+CCID
+      3-3:1.0      HID      driver=usbhid alt=0 endpoints=1
+      3-3:1.1      HID      driver=usbhid alt=0 endpoints=2
+      3-3:1.2      ?        driver=usbfs alt=0 endpoints=3
+  3-6      0c45:6d22   480 Mbit/s  Integrated_Webcam_FHD
+      3-6:1.0      video    driver=uvcvideo alt=0 endpoints=1
+      3-6:1.1      video    driver=uvcvideo alt=0 endpoints=0
+      3-6:1.2      ?        driver=NONE alt=0 endpoints=0
+  3-8      0a5c:5842   480 Mbit/s  58200
+      3-8:1.0      ?        driver=NONE alt=0 endpoints=3
+      3-8:1.1      ?        driver=usbfs alt=0 endpoints=3
+  usb1     1d6b:0002   480 Mbit/s  xHCI Host Controller
+  usb2     1d6b:0003 20000 Mbit/s  xHCI Host Controller
+  usb3     1d6b:0002   480 Mbit/s  xHCI Host Controller
+  usb4     1d6b:0003 10000 Mbit/s  xHCI Host Controller
+
+Nodes
+  card0                PCH                      0000:00:1f.3[snd_hda_intel] < pci0000:00[]
+  card1                LINK                     3-2.1.3:1.0[snd-usb-audio] < 3-2.1.3[usb] < 3-2.1[usb] < 3-2[usb]
+  card2                J370                     3-2.1.1.4:1.0[snd-usb-audio] < 3-2.1.1.4[usb] < 3-2.1.1[usb] < 3-2.1[usb]
+  card3                C920                     3-2.4:1.2[snd-usb-audio] < 3-2.4[usb] < 3-2[usb] < usb3[usb]
+  /dev/video0          Virtual Camera           
+  /dev/video1          Integrated_Webcam_FHD: Integrat 3-6:1.0[uvcvideo] < 3-6[usb] < usb3[usb] < 0000:00:14.0[xhci_hcd]
+  /dev/video2          Integrated_Webcam_FHD: Integrat 3-6:1.0[uvcvideo] < 3-6[usb] < usb3[usb] < 0000:00:14.0[xhci_hcd]
+  /dev/video3          HD Pro Webcam C920       3-2.4:1.0[uvcvideo] < 3-2.4[usb] < 3-2[usb] < usb3[usb]
+  /dev/video4          HD Pro Webcam C920       3-2.4:1.0[uvcvideo] < 3-2.4[usb] < 3-2[usb] < usb3[usb]
+  /dev/media0                                   3-6:1.0[uvcvideo] < 3-6[usb] < usb3[usb] < 0000:00:14.0[xhci_hcd]
+  /dev/media1                                   3-2.4:1.0[uvcvideo] < 3-2.4[usb] < 3-2[usb] < usb3[usb]
+  /dev/dri/card0                                0000:02:00.0[nvidia] < 0000:00:06.2[pcieport] < pci0000:00[]
+  /dev/dri/card1                                0000:00:02.0[i915] < pci0000:00[]
+  /dev/dri/renderD128                           0000:00:02.0[i915] < pci0000:00[]
+  /dev/dri/renderD129                           0000:02:00.0[nvidia] < 0000:00:06.2[pcieport] < pci0000:00[]
+  /dev/hidraw0                                  0018:0488:104B.0001[hid-multitouch] < i2c-VEN_0488:00[i2c_hid_acpi] < i2c-2[i2c] < i2c_designware.1[i2c_designware]
+  /dev/hidraw1                                  001F:8087:0AC2.0002[hid-sensor-hub] < {33AECD58-B679-4E54-9BD9-A04D34F0C226}[ish-hid] < 0000:00:12.0[intel_ish_ipc] < pci0000:00[]
+  /dev/hidraw2                                  0003:1050:0407.0021[hid-generic] < 3-3:1.0[usbhid] < 3-3[usb] < usb3[usb]
+  /dev/hidraw3                                  0003:1050:0407.000E[hid-generic] < 3-3:1.1[usbhid] < 3-3[usb] < usb3[usb]
+  /dev/hidraw4                                  0003:05AC:024F.0017[apple] < 3-2.1.1.2:1.0[usbhid] < 3-2.1.1.2[usb] < 3-2.1.1[usb]
+  /dev/hidraw5                                  0003:05AC:024F.0018[apple] < 3-2.1.1.2:1.1[usbhid] < 3-2.1.1.2[usb] < 3-2.1.1[usb]
+  /dev/hidraw6                                  0003:0B0E:0306.0019[jabra] < 3-2.1.3:1.3[usbhid] < 3-2.1.3[usb] < 3-2.1[usb]
+  /dev/hidraw7                                  0003:0461:574A.001A[hid-generic] < 3-2.1.1.3:1.0[usbhid] < 3-2.1.1.3[usb] < 3-2.1.1[usb]
+  /dev/hidraw8                                  0003:0B0E:245E.001B[jabra] < 3-2.1.1.4:1.3[usbhid] < 3-2.1.1.4[usb] < 3-2.1.1[usb]

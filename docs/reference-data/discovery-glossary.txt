@@ -1,0 +1,29 @@
+ACL: Access control list; rights added to a file for named users. systemd-logind uses it to give devices to the user of the seat.
+ACPI: Tables of the PC firmware that describe the devices which cannot be discovered on a bus.
+Alternate setting: Variant of a USB interface with other endpoints, usually another bandwidth. Alternate 0 is the idle state.
+Backoff: Waiting time that grows after each failed attempt.
+BAR: Base Address Register; a memory window through which the CPU reaches a PCI device.
+Connector: In DRM, a physical output such as HDMI, DisplayPort, or eDP.
+debugfs: Virtual file system for kernel developers, mounted on /sys/kernel/debug, without a stable format.
+Device Tree: Data structure given by the boot loader that describes the hardware of an embedded board.
+EDID: Block of data in which a screen describes its modes, colors, and audio formats.
+ELD: EDID-Like Data; the audio part of the EDID, given by the graphics driver to the audio driver.
+Entity: In the Media Controller, one block of the hardware graph: sensor, scaler, ISP, or DMA engine.
+Hotplug: Insertion or removal of a device while the system runs.
+HFP and A2DP: Bluetooth profiles: hands-free with a microphone, and high-quality playback without one.
+IOMMU: Unit that translates and restricts the memory addresses used by the devices.
+IPA: Image Processing Algorithm module of libcamera: exposure, white balance, focus.
+Isochronous transfer: USB transfer with reserved bandwidth and without retransmission, used by microphones and webcams.
+modalias: String with the identifiers of a device, used to find the right kernel module.
+Pipeline handler: Part of libcamera that knows how to configure one camera platform.
+Profile (audio card): Combination of inputs and outputs that a card offers at one time.
+Registry: List of the global objects of a PipeWire server; it announces additions and removals.
+Route: Physical path inside an audio profile, such as the internal microphone or the headset jack. In the Media Controller, a stream inside an entity.
+SPA POD: Self-describing binary value of PipeWire, used for formats and parameters.
+Subdevice: In ALSA, one of the streams that a PCM device accepts at the same time. In V4L2, a block of the camera with its own node.
+UAC: USB Audio Class, the standard for USB microphones, headsets, and sound cards.
+UCM: Use Case Manager; ALSA files that describe the profiles of complex sound cards.
+udev: Service that receives the device events of the kernel, sets names and permissions, and informs the applications.
+uevent: Message of the kernel about the creation, change, or removal of a device.
+UVC: USB Video Class, the standard for webcams.
+Watchdog: Periodic check that detects a stream which has stopped without an error.

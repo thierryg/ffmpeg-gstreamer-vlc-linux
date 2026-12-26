@@ -1,0 +1,19 @@
+---
+title: Publishing with RTMP
+---
+sequenceDiagram
+  participant E as Encoder
+  participant S as Server, port 1935
+  E->>S: C0, C1: version, time, random bytes
+  S->>E: S0, S1, S2
+  E->>S: C2: end of the handshake
+  E->>S: connect(app = "live")
+  S->>E: window size, chunk size, _result
+  E->>S: createStream
+  S->>E: _result(stream 1)
+  E->>S: publish("stream-key", "live")
+  S->>E: onStatus NetStream.Publish.Start
+  E->>S: onMetaData, AVC and AAC configuration
+  loop live
+    E->>S: audio and video messages in FLV format
+  end

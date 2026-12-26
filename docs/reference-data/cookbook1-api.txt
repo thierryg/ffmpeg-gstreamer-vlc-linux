@@ -1,0 +1,19 @@
+### Control of a process in six languages
+
+| Language | Start | Lines of stdout | Stop | Wait |
+|---|---|---|---|---|
+| C, C++ | `posix_spawnp()` | `fdopen()`, `fgets()` | `kill(pid, SIGINT)` | `waitpid()` |
+| Go | `exec.CommandContext()` | `StdoutPipe()`, `bufio.Scanner` | `Cancel`, `WaitDelay` | `Wait()` |
+| Rust | `Command::spawn()` | `BufReader::lines()` | `kill()` is SIGKILL; write `q` | `wait()` |
+| Python | `create_subprocess_exec()` | `async for line in p.stdout` | `send_signal()` | `await p.wait()` |
+| Node.js | `spawn()` | `readline.createInterface()` | `signal`, `killSignal` | event `close` |
+
+### GStreamer calls in six languages
+
+| C | Go (go-gst) | Rust | Python | Node.js (node-gtk) |
+|---|---|---|---|---|
+| `gst_parse_launch()` | `gst.ParseLaunch()` | `gst::parse::launch()` | `Gst.parse_launch()` | `Gst.parseLaunch()` |
+| `gst_bus_timed_pop_filtered()` | `TimedPopFiltered()` | `timed_pop_filtered()` | `timed_pop_filtered()` | `popFiltered()` |
+| `gst_element_send_event()` | `SendEvent()` | `send_event()` | `send_event()` | `sendEvent()` |
+| `gst_app_sink_try_pull_sample()` | `TryPullSample()` | `try_pull_sample()` | `try_pull_sample()` | `tryPullSample()` |
+| `gst_app_src_push_buffer()` | `PushBuffer()` | `push_buffer()` | `push_buffer()` | `pushBuffer()` |

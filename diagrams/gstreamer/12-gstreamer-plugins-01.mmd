@@ -1,0 +1,15 @@
+---
+title: Choose the base class
+---
+flowchart TB
+  A{"What does the element do?"}:::net
+  A -->|creates data| S["GstBaseSrc, GstPushSrc"]:::good
+  A -->|consumes data| K["GstBaseSink, GstVideoSink, GstAudioSink"]:::good
+  A -->|one input, one output| T{"Same number of buffers?"}:::net
+  T -->|yes, raw video| V[GstVideoFilter]:::good
+  T -->|yes, raw audio| AF[GstAudioFilter]:::good
+  T -->|yes, other| B[GstBaseTransform]:::good
+  T -->|no, codec| C["GstVideoEncoder, GstVideoDecoder, GstAudioEncoder, GstAudioDecoder"]:::good
+  T -->|no, bytes to frames| P[GstBaseParse]:::good
+  A -->|several inputs| G["GstAggregator, GstVideoAggregator, GstAudioAggregator"]:::good
+  A -->|several outputs| E[GstElement with your pads]:::bad

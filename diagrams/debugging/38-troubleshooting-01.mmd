@@ -1,0 +1,14 @@
+---
+title: No sound, or no microphone
+---
+flowchart TB
+  A{"Card in /proc/asound/cards?"} -->|no| A1["1, 31, 32: hardware, driver, firmware"]:::bad
+  A -->|yes| B{"PCM in aplay -l or arecord -l?"}
+  B -->|no| B1["3: codec, topology"]:::bad
+  B -->|yes| C{"Node in wpctl status?"}
+  C -->|no| C1["2, 4, 5: profile, session manager"]:::bad
+  C -->|yes| D{"Link in pw-link -l?"}
+  D -->|no| D1["6: routing"]:::bad
+  D -->|yes| E{"ERR increases in pw-top?"}
+  E -->|yes| E1["8: xruns"]:::bad
+  E -->|no| F["7: signal, clocks, or volume"]:::good

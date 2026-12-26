@@ -1,0 +1,154 @@
+<svg width="549pt" height="206pt"
+ viewBox="0.00 0.00 549.20 206.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(3.6 202.6)">
+<title>G</title>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="239.5,-199 178.5,-177 239.5,-155 300.5,-177 239.5,-199"/>
+<text text-anchor="middle" x="239.5" y="-179.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">What does the</text>
+<text text-anchor="middle" x="239.5" y="-169.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">element do?</text>
+</g>
+<!-- S -->
+<g id="node2" class="node">
+<title>S</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="67,-111 0,-111 0,-83 67,-83 67,-111"/>
+<text text-anchor="middle" x="33.5" y="-99.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstBaseSrc,</text>
+<text text-anchor="middle" x="33.5" y="-89.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstPushSrc</text>
+</g>
+<!-- A&#45;&gt;S -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;S</title>
+<path fill="none" stroke="#44576a" d="M195.25,-170.8C167.73,-166.49 132.07,-158.91 102.5,-146 84.83,-138.28 67.02,-125.75 53.92,-115.42"/>
+<polygon fill="#44576a" stroke="#44576a" points="55.1,-113.45 48.61,-111.15 52.25,-117 55.1,-113.45"/>
+<text text-anchor="middle" x="127" y="-135.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> creates data </text>
+</g>
+<!-- K -->
+<g id="node3" class="node">
+<title>K</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="155.5,-116 81.5,-116 81.5,-78 155.5,-78 155.5,-116"/>
+<text text-anchor="middle" x="118.5" y="-104.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstBaseSink,</text>
+<text text-anchor="middle" x="118.5" y="-94.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstVideoSink,</text>
+<text text-anchor="middle" x="118.5" y="-84.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstAudioSink</text>
+</g>
+<!-- A&#45;&gt;K -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;K</title>
+<path fill="none" stroke="#44576a" d="M212.53,-164.61C201.37,-159.48 188.5,-153 177.5,-146 165.74,-138.51 153.64,-129.04 143.49,-120.48"/>
+<polygon fill="#44576a" stroke="#44576a" points="144.79,-118.6 138.36,-116.11 141.83,-122.06 144.79,-118.6"/>
+<text text-anchor="middle" x="207" y="-135.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> consumes data </text>
+</g>
+<!-- T -->
+<g id="node4" class="node">
+<title>T</title>
+<polygon fill="#dff3f4" stroke="#1c8088" points="239.5,-119 169.5,-97 239.5,-75 309.5,-97 239.5,-119"/>
+<text text-anchor="middle" x="239.5" y="-99.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">Same number of</text>
+<text text-anchor="middle" x="239.5" y="-89.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">buffers?</text>
+</g>
+<!-- A&#45;&gt;T -->
+<g id="edge3" class="edge">
+<title>A&#45;&gt;T</title>
+<path fill="none" stroke="#44576a" d="M239.5,-154.69C239.5,-145.76 239.5,-135.26 239.5,-125.74"/>
+<polygon fill="#44576a" stroke="#44576a" points="241.78,-125.52 239.5,-119.02 237.23,-125.52 241.78,-125.52"/>
+<text text-anchor="middle" x="267.5" y="-139.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> one input, one </text>
+<text text-anchor="middle" x="267.5" y="-130.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> output </text>
+</g>
+<!-- G -->
+<g id="node10" class="node">
+<title>G</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="425,-116 324,-116 324,-78 425,-78 425,-116"/>
+<text text-anchor="middle" x="374.5" y="-104.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstAggregator,</text>
+<text text-anchor="middle" x="374.5" y="-94.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstVideoAggregator,</text>
+<text text-anchor="middle" x="374.5" y="-84.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstAudioAggregator</text>
+</g>
+<!-- A&#45;&gt;G -->
+<g id="edge9" class="edge">
+<title>A&#45;&gt;G</title>
+<path fill="none" stroke="#44576a" d="M264.46,-163.95C275.07,-158.66 287.51,-152.25 298.5,-146 312.86,-137.84 328.35,-128.21 341.57,-119.74"/>
+<polygon fill="#44576a" stroke="#44576a" points="342.85,-121.62 347.08,-116.18 340.39,-117.79 342.85,-121.62"/>
+<text text-anchor="middle" x="355.5" y="-135.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> several inputs </text>
+</g>
+<!-- E -->
+<g id="node11" class="node">
+<title>E</title>
+<polygon fill="#fce6e4" stroke="#c0392b" points="542,-111 439,-111 439,-83 542,-83 542,-111"/>
+<text text-anchor="middle" x="490.5" y="-99.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstElement with your</text>
+<text text-anchor="middle" x="490.5" y="-89.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">pads</text>
+</g>
+<!-- A&#45;&gt;E -->
+<g id="edge10" class="edge">
+<title>A&#45;&gt;E</title>
+<path fill="none" stroke="#44576a" d="M281.37,-169.98C310.92,-165.11 351.19,-157.21 385.5,-146 411.51,-137.5 439.64,-124.42 460.23,-114.05"/>
+<polygon fill="#44576a" stroke="#44576a" points="461.34,-116.05 466.1,-111.07 459.28,-111.99 461.34,-116.05"/>
+<text text-anchor="middle" x="459" y="-135.1" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> several outputs </text>
+</g>
+<!-- V -->
+<g id="node5" class="node">
+<title>V</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="91.5,-35 17.5,-35 17.5,-13 91.5,-13 91.5,-35"/>
+<text text-anchor="middle" x="54.5" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstVideoFilter</text>
+</g>
+<!-- T&#45;&gt;V -->
+<g id="edge4" class="edge">
+<title>T&#45;&gt;V</title>
+<path fill="none" stroke="#44576a" d="M204.79,-85.78C191.62,-82.1 176.43,-78.1 162.5,-75 139.6,-69.91 132.09,-75.17 110.5,-66 95.58,-59.66 80.87,-48.66 70.28,-39.65"/>
+<polygon fill="#44576a" stroke="#44576a" points="71.52,-37.72 65.13,-35.15 68.53,-41.14 71.52,-37.72"/>
+<text text-anchor="middle" x="138.5" y="-59.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes, raw video </text>
+</g>
+<!-- AF -->
+<g id="node6" class="node">
+<title>AF</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="179.5,-35 105.5,-35 105.5,-13 179.5,-13 179.5,-35"/>
+<text text-anchor="middle" x="142.5" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstAudioFilter</text>
+</g>
+<!-- T&#45;&gt;AF -->
+<g id="edge5" class="edge">
+<title>T&#45;&gt;AF</title>
+<path fill="none" stroke="#44576a" d="M210.14,-84.01C199.95,-79.17 188.77,-73.05 179.5,-66 169.95,-58.74 160.9,-48.78 154.14,-40.5"/>
+<polygon fill="#44576a" stroke="#44576a" points="155.66,-38.76 149.84,-35.08 152.1,-41.59 155.66,-38.76"/>
+<text text-anchor="middle" x="208" y="-59.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes, raw audio </text>
+</g>
+<!-- B -->
+<g id="node7" class="node">
+<title>B</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="285.5,-35 193.5,-35 193.5,-13 285.5,-13 285.5,-35"/>
+<text text-anchor="middle" x="239.5" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstBaseTransform</text>
+</g>
+<!-- T&#45;&gt;B -->
+<g id="edge6" class="edge">
+<title>T&#45;&gt;B</title>
+<path fill="none" stroke="#44576a" d="M239.5,-74.7C239.5,-64.18 239.5,-51.67 239.5,-41.83"/>
+<polygon fill="#44576a" stroke="#44576a" points="241.78,-41.71 239.5,-35.21 237.23,-41.71 241.78,-41.71"/>
+<text text-anchor="middle" x="259.5" y="-59.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> yes, other </text>
+</g>
+<!-- C -->
+<g id="node8" class="node">
+<title>C</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="391,-48 300,-48 300,0 391,0 391,-48"/>
+<text text-anchor="middle" x="345.5" y="-36.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstVideoEncoder,</text>
+<text text-anchor="middle" x="345.5" y="-26.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstVideoDecoder,</text>
+<text text-anchor="middle" x="345.5" y="-16.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstAudioEncoder,</text>
+<text text-anchor="middle" x="345.5" y="-6.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstAudioDecoder</text>
+</g>
+<!-- T&#45;&gt;C -->
+<g id="edge7" class="edge">
+<title>T&#45;&gt;C</title>
+<path fill="none" stroke="#44576a" d="M260.95,-81.63C273.77,-73.04 290.47,-61.86 305.64,-51.7"/>
+<polygon fill="#44576a" stroke="#44576a" points="307.01,-53.52 311.14,-48.01 304.48,-49.74 307.01,-53.52"/>
+<text text-anchor="middle" x="316.5" y="-59.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no, codec </text>
+</g>
+<!-- P -->
+<g id="node9" class="node">
+<title>P</title>
+<polygon fill="#e2f4e8" stroke="#2c8a4f" points="480,-35 405,-35 405,-13 480,-13 480,-35"/>
+<text text-anchor="middle" x="442.5" y="-21.8" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="9.00" fill="#1b2733">GstBaseParse</text>
+</g>
+<!-- T&#45;&gt;P -->
+<g id="edge8" class="edge">
+<title>T&#45;&gt;P</title>
+<path fill="none" stroke="#44576a" d="M275.12,-86C314.48,-74.81 375.26,-57.06 397.5,-48 404.47,-45.16 411.82,-41.65 418.51,-38.22"/>
+<polygon fill="#44576a" stroke="#44576a" points="419.73,-40.15 424.44,-35.13 417.63,-36.12 419.73,-40.15"/>
+<text text-anchor="middle" x="409" y="-59.6" font-family="Liberation Sans, Arimo, Arial, Helvetica, DejaVu Sans, sans-serif" font-size="8.00" fill="#5b6b7a"> no, bytes to frames </text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+---
+title: Ways to reach a codec engine
+---
+flowchart TB
+  F[FFmpeg, GStreamer, VLC]:::user
+  F --> VA[libva]:::user
+  F --> NV[NVENC and NVDEC libraries]:::user
+  F --> QS[libvpl]:::user
+  F --> VK[Vulkan Video]:::user
+  F --> V4[V4L2 M2M, direct]:::user
+  VA --> D1[Media driver: iHD, i965, radeonsi]:::user
+  QS --> D1
+  VK --> D2[Mesa ANV, RADV, or NVIDIA]:::user
+  D1 --> K1[i915, xe, amdgpu]:::kernel
+  D2 --> K1
+  D2 --> K2
+  NV --> K2[nvidia]:::kernel
+  V4 --> K3[SoC driver: hantro, rkvdec, venus]:::kernel
+  K1 --> H1[Intel, AMD codec engine]:::hw
+  K2 --> H2[NVIDIA codec engine]:::hw
+  K3 --> H3[SoC codec engine]:::hw

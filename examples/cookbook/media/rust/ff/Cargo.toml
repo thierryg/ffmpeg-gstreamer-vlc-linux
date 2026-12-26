@@ -1,0 +1,19 @@
+[package]
+name = "cookbook-ff"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+ffmpeg-next = "7.1"     # the major version must be that of the installed FFmpeg
+
+[[bin]]
+name = "probe"
+path = "src/probe.rs"
+
+[[bin]]
+name = "convert"
+path = "src/convert.rs"
+
+[[bin]]
+name = "hwpick"
+path = "src/hwpick.rs"

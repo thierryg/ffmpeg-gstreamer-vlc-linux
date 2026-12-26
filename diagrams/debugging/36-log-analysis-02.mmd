@@ -1,0 +1,14 @@
+---
+title: Bringing the logs on one axis
+---
+flowchart TB
+  A{"Which time does the line have?"}
+  A -->|"ISO date"| B["convert to seconds since the epoch"]:::good
+  A -->|"since boot or start"| C{"Is START given?"}
+  C -->|yes| D["add START"]:::good
+  C -->|no| E["keep as relative: +3.711"]:::sec
+  A -->|none| F["keep the order of the lines only"]:::sec
+  B --> G["comparable between files"]:::good
+  D --> G
+  E --> H["comparable inside one file"]:::sec
+  F --> H

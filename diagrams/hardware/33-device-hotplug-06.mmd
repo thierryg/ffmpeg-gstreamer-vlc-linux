@@ -1,0 +1,18 @@
+---
+title: Camera disconnected during streaming
+---
+sequenceDiagram
+  participant K as uvcvideo
+  participant S as v4l2src
+  participant B as Bus
+  participant A as Application
+  participant D as udevd
+  K->>K: cancel the USB transfers, wake up poll
+  K-->>S: DQBUF returns ENODEV
+  S->>B: ERROR: Could not read from resource
+  S->>S: EOS or error flow to the rest
+  B-->>A: message error
+  A->>S: state NULL: close the descriptor
+  K-->>D: remove video0
+  D-->>A: udev remove
+  Note over K: The number 0 is free only when all descriptors are closed

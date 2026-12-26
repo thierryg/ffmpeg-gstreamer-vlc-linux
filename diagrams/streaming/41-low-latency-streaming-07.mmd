@@ -1,0 +1,14 @@
+---
+title: Method
+---
+flowchart TB
+  M["Measure end to end: p50, p95"]:::good --> B["Measure each stage"]:::good
+  B --> W{{"Largest stage: CPU busy or waiting?"}}
+  W -->|Busy| C["perf: faster code, preset, GPU, smaller picture"]:::user
+  W -->|Waiting for data| Q["Look at the stage before, buffers, options"]:::kernel
+  W -->|Waiting for a CPU| S["Scheduling: priority, affinity, load"]:::sec
+  W -->|Waiting for the network| N["RTT, loss, bit rate, send queue"]:::net
+  C --> M
+  Q --> M
+  S --> M
+  N --> M
